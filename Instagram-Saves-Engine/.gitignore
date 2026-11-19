@@ -5,3 +5,5 @@ sync.log
 __pycache__/
 *.pyc
 .DS_Store
+# The saved posts list (saves_djboglemusic.json) is tracked. Only its temporary write file stays out.
+saves_*.tmp
