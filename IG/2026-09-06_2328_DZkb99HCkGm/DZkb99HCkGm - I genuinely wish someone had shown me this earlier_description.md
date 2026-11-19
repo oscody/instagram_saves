@@ -37,20 +37,33 @@ If coding interviews have ever felt overwhelming, this is one of those resources
 
 ## Research
 
-* Verdict: Unresolved. The reel only calls the repo "algorithm patterns" and shows no link, owner or name. I found several similar public repos but can't tell which one it is.
-* Checked: 2026-10-22 by claude-sonnet-5-5
+* Verdict: Partly valid. The reel shows no link or repo name. "Enthusiastic name" plausibly points to labuladong/fucking-algorithm, which does teach these patterns, but nothing in the post confirms it. The pattern-based approach is sound.
+* Checked: 2026-11-13 by claude-sonnet-5-5
 
 ### Resources
 
-* [aha-med/coding-interview-pattern (github.com)](https://github.com/aha-med/coding-interview-pattern): repo, found by search, not opened, low confidence. Search result describes folders per pattern (sliding window, two pointers, binary search, backtracking, DP), matching the caption's topics, but I didn't open it and nothing ties it to the reel.
-* [ambicuity/Coding-Interview-Questions-and-Patterns (github.com)](https://github.com/ambicuity/Coding-Interview-Questions-and-Patterns): repo, found by search, not opened, low confidence. Search result shows two pointers, sliding window and backtracking sections; it is a generic candidate only.
-* [ByteByteGoHq/coding-interview-patterns (github.com)](https://github.com/ByteByteGoHq/coding-interview-patterns): repo, found by search, not opened, low confidence. Companion repo for the book Coding Interview Patterns. It is pattern-based, but the name differs from the one in the reel.
+* [labuladong/fucking-algorithm (github.com)](https://github.com/labuladong/fucking-algorithm): repo, found by search, verified, low confidence. Opened it. It teaches sliding window, two pointers, binary search, backtracking and DP as reusable frameworks, and its name fits the 'a little enthusiastic' remark. The reel never names it, so this is a guess.
+* [pinkyjie/leetcode-patterns (github.com)](https://github.com/pinkyjie/leetcode-patterns): repo, found by search, not opened, low confidence. Only seen in search results: LeetCode problems grouped into pattern folders. A generic alternative.
+* [ambicuity/Coding-Interview-Questions-and-Patterns (github.com)](https://github.com/ambicuity/Coding-Interview-Questions-and-Patterns): repo, found by search, not opened, low confidence. Only seen in search results: a pattern table with complexity notes. A generic alternative.
 
 ### Already in the vault
 
-* Vault: `3. Resources/0. note idea draft/Algo Monster Study Guide.md`: Related interview pattern study guide; not this repo.
-* Vault: `ZAIHub/study - Interview Mastery Guide.md`: Related interview prep material mentioning sliding window; not this repo.
+* Vault: `ZAIHub/study - Interview Mastery Guide.md`: Related interview prep material mentioning sliding window. Not this repo.
+* Vault: `3. Resources/0. note idea draft/Algo Monster Study Guide.md`: A pattern-based algorithm study guide. Related, not this repo.
+
+### Already in IG saves
+
+* Similar: Web: [Coding is logic building, not syntax (instagram.com)](https://instagram.com/p/DZalExDujId/) (`DZalExDujId`). Points to a video on 8 LeetCode patterns, starting with two pointers and sliding window.
+* Similar: Web: [Using Claude to master DSA interview patterns (instagram.com)](https://instagram.com/p/DdhzEBOqxlp/) (`DdhzEBOqxlp`). Teaches DSA by pattern (e.g. sliding window) with Claude instead of random grinding.
+
+### Key steps
+
+1. Open the repo and read the README table of contents, or use the English site labuladong.online.
+2. Start with the sliding window and two pointers articles, then binary search.
+3. Move on to the backtracking and dynamic programming frameworks.
+4. For each pattern, solve the linked LeetCode problems yourself, then compare with the article.
+5. For a fixed-size sliding window, keep a running sum: add the element that enters, subtract the one that leaves.
 
 ### Not found
 
-The exact repo. Check the creator's profile (algorithmswithpeter) bio or pinned comments for the link. I did not open any candidate repo.
+The exact repo the reel means. No link, owner or name is shown, so fucking-algorithm is an inference from the 'enthusiastic name' remark.

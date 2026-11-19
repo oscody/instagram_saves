@@ -33,19 +33,19 @@ Would you spend your last tokens on this? And which game should I bring into the
 
 ## Research
 
-* Verdict: Unresolved. The reel is a demo of a vibe-coded Pokémon AR world. I found no public repo, app or tool from ae.t.he.r. The post says nothing verifiable about the engine or tools, and "GPT6" is only a hashtag.
-* Checked: 2026-10-22 by claude-sonnet-5-5
+* Verdict: Unresolved. The reel is a demo of a vibe-coded Pokémon AR world. I found no public repo, app or download from ae.t.he.r. The post doesn't name the engine, headset or AI model, and "GPT6" appears only as a hashtag.
+* Checked: 2026-11-13 by claude-sonnet-5-5
 
 ### Already in the vault
 
-* Vault: `ZAIHub/search - competition  ideas by codex.md`: Lists this reel as a visual reference for a mixed-reality (MR) board on a real surface. It notes the engine and Meta compatibility were not verified.
-* Vault: `ZAIHub/search - competition ideas by claude.md`: Uses the reel as the passthrough look to aim for: board and pieces on a real table. It has no link to the project itself.
+* Vault: `ZAIHub/search - competition  ideas by codex.md`: Lists the reel as a visual reference for mixed reality. Its engine and Meta compatibility were not verified.
+* Vault: `ZAIHub/search - competition ideas by claude.md`: Lists the reel as the passthrough look to aim for: the board and pieces on a real table.
 
-### Key steps
+### Already in IG saves
 
-1. Checked the vault notes that mention the post.
-2. Ran one web search for the creator and project. It found only unrelated Pokémon AR projects.
+* Similar: Web: [Pokémon VR Tutorial for Quest 2 and 3 (instagram.com)](https://instagram.com/p/DcyXmPzOl6i/) (`DcyXmPzOl6i`). Pokémon games played in VR/MR on Quest through the Dramatic Shape app. It is a different tool, but it also puts Pokémon in a headset.
+* Similar: Web: [AI-generated playable game clones showcase (instagram.com)](https://instagram.com/p/Dd0j_P5FQKt/) (`Dd0j_P5FQKt`). AI-generated game demos, including a Pokémon-style battle page.
 
 ### Not found
 
-No public source, repo or download for the Pokémon AR world. I did not open the creator's Instagram profile, so a link in their bio or a reply to a comment is possible. The tools used, such as the engine, headset or AI model, are not stated.
+There is no public source for the Pokémon AR world. One web search for the creator and project returned only unrelated results: Google's Vibe Coding XR research and Niantic's Pokémon Playgrounds. I did not open the creator's Instagram profile, so a bio link or a reply to a comment is possible. The tools used are not stated.

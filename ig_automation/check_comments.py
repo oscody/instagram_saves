@@ -73,6 +73,7 @@ logger = logging.getLogger("ig_check_comments")
 WARNING_JS = r"""
 const re = /Try Again Later|Action Blocked|We restrict certain activity|We limit how often|Confirm it'?s you|suspicious activity|automated behavior|Your account has been/i;
 for (const el of document.querySelectorAll('[role="dialog"], [role="alertdialog"], [role="alert"]')) {
+  if ((el.innerText || '').length >= 600) continue;  // a real warning is short; a post opened as a pop up is not
   const m = (el.innerText || '').match(re);
   if (m) return m[0];
 }
@@ -392,13 +393,31 @@ def apply(entry: dict, verdict: dict, ig: dict | None, gh: dict, dry_run: bool =
 # ---------------------------------------------------------------- one run
 
 
-def run(github_only: bool, shortcode: str | None, again: bool, dry_run: bool, limit: int) -> int:
+def daily_summary(found: list, empty: list, skipped: str | None, left: int) -> str:
+    """The group message after the daily run: short, what was found, what was not, what is left."""
+    parts = [f"🔎 Comment check, {now():%b %-d}"]
+    if skipped:
+        parts.append(f"Instagram look skipped: {skipped}. GitHub only.")
+    parts.append(f"Found {len(found)}:\n" + "\n".join(found) if found else "Found nothing new.")
+    if empty:
+        parts.append(f"Nothing in the comments ({len(empty)}):\n" + "\n".join(empty))
+    parts.append(f"Still to check: {left}")
+    parts.append("From: the dead ends list (Need you posts), their comments, the creator's bio and GitHub. "
+                 "A wrong find: clear its Link: line in the dead ends note.")
+    return "\n\n".join(parts)
+
+
+def run(github_only: bool, shortcode: str | None, again: bool, dry_run: bool, limit: int,
+        wait: int = 0, report: bool = False) -> int:
+    """report: always send a summary to the group (the daily timer), not only when something is found."""
     import comment_gated as cg
 
     entries = dead_ends.load()
     todo = targets(entries, again or bool(shortcode), shortcode)
     if not todo:
         print("Nothing to check")
+        if report and not dry_run:
+            cg.send("🔎 Comment check: nothing left to check. Every dead end that needs you has been looked at.")
         return 0
     state = cg.read_json(STATE_FILE, {})
     reason = None if github_only else why_not_now(state, force=bool(shortcode))
@@ -406,6 +425,11 @@ def run(github_only: bool, shortcode: str | None, again: bool, dry_run: bool, li
         print(f"Instagram look skipped: {reason}. Doing the GitHub look only.")
     use_ig = not github_only and reason is None
     lock = cg.pipeline_lock() if use_ig else True
+    waited = 0
+    while use_ig and lock is None and waited < wait:
+        time.sleep(60)  # the pipeline is running: wait for it instead of skipping the Instagram look
+        waited += 1
+        lock = cg.pipeline_lock()
     if use_ig and lock is None:
         print("The pipeline is running; the Instagram look waits. Doing the GitHub look only.")
         use_ig = False
@@ -442,7 +466,7 @@ def run(github_only: bool, shortcode: str | None, again: bool, dry_run: bool, li
         verdict = judge(entry, ig, gh)
         results.append((entry, verdict, ig, gh))
 
-    lines = []
+    lines, empty = [], []
     with dead_ends.locked():
         fresh = dead_ends.load()
         for entry, verdict, ig, gh in results:
@@ -455,13 +479,17 @@ def run(github_only: bool, shortcode: str | None, again: bool, dry_run: bool, li
                 continue
             note = apply(target if not dry_run else json.loads(json.dumps(target)), verdict, ig, gh, dry_run)
             print(f"{entry['shortcode']}: {note}")
+            if not verdict["status"]:
+                empty.append(f"* {entry.get('title') or entry['shortcode']} (@{entry['author']})")
             if verdict["status"]:
                 label = "Received" if verdict["status"] == "received" else "Queued"
                 lines.append(f"* {label}: {entry.get('title') or entry['shortcode']} (@{entry['author']})\n  "
                              f"{verdict.get('link') or ('full text saved in the post folder' if verdict.get('text') else 'comment ' + verdict.get('keyword', ''))}\n  from {verdict['source']}")
         if not dry_run:
             dead_ends.save(fresh)
-    if lines and not dry_run:
+    if report and not dry_run:
+        cg.send(daily_summary(lines, empty, reason, len(targets(dead_ends.load()))))
+    elif lines and not dry_run:
         cg.send("🔎 Dead ends: found in the comments, bio or GitHub\n\n" + "\n".join(lines) +
                 "\n\nCheck them in the dead ends notes. A wrong one: clear its Link: line and untick it.")
     if lock not in (True, None):
@@ -477,6 +505,8 @@ def main(argv=None) -> int:
     p.add_argument("--again", action="store_true", help="also posts that were checked before")
     p.add_argument("--dry-run", action="store_true", help="do the looks, save nothing, send nothing")
     p.add_argument("--limit", type=int, default=PER_RUN, help=f"Instagram looks this run (default {PER_RUN})")
+    p.add_argument("--wait", type=int, default=0, help="minutes to wait for a running pipeline before the Instagram look")
+    p.add_argument("--report", action="store_true", help="always send a summary to the group (the daily timer)")
     p.add_argument("--debug", action="store_true", help=f"save what the pages showed to {DEBUG_FILE.name}")
     args = p.parse_args(argv)
     global DEBUG
@@ -487,7 +517,7 @@ def main(argv=None) -> int:
         for e in targets(dead_ends.load(), args.again, args.shortcode):
             print(f"{e['shortcode']}  {e['status']:10} {e.get('type', ''):12} @{e['author']}: {e.get('title', '')[:60]}")
         return 0
-    return run(args.github_only, args.shortcode, args.again, args.dry_run, args.limit)
+    return run(args.github_only, args.shortcode, args.again, args.dry_run, args.limit, args.wait, args.report)
 
 
 if __name__ == "__main__":

@@ -25,13 +25,17 @@ The ONLY vegan St. Lucian Cuisine out there 🔥 their food is seasoned to the N
 
 ## Research
 
-* Verdict: Unresolved. The post is a restaurant review, and the restaurant's name isn't in the caption or description. The hashtag #auntsetuncles hints at Aunts et Uncles, but I couldn't confirm that it serves St. Lucian food or that it's the place in the video.
-* Checked: 2026-10-22 by claude-sonnet-5-5
+* Verdict: Partly valid. The restaurant is Aunts et Uncles (the transcript's "onset uncles", plus the hashtag), a vegan Caribbean café in Flatbush. It isn't strictly St. Lucian: the owner's family is St. Lucian and the menu is broadly Caribbean, so "the only vegan St. Lucian" is overstated.
+* Checked: 2026-11-13 by claude-sonnet-5-5
 
 ### Resources
 
-* [Aunts et Uncles (possible match, via hashtag #auntsetuncles) (theinfatuation.com)](https://www.theinfatuation.com/new-york/reviews/aunts-et-uncles-1): page, found by search, not opened, low confidence. The hashtag names it and it's an all-vegan Caribbean spot in Flatbush, but the search results didn't mention St. Lucian food and I didn't open the page.
+* [Aunts et Uncles (Black Owned Brooklyn profile) (blackownedbrooklyn.com)](https://blackownedbrooklyn.com/stories/auntsetuncles): page, found by search, verified, high confidence. Opened it. It gives 1407 Nostrand Ave in Flatbush, a fully vegan menu and an owner of St. Lucian descent. It doesn't mention the dishes shown in the reel.
+
+### Already in IG saves
+
+* Same: Web: [Legacy 100 Brunch honoree announcement for Aunts et Uncles (instagram.com)](https://instagram.com/p/Db0-T5WFoB8/) (`Db0-T5WFoB8`). Announcement naming the Aunts et Uncles (@auntsetuncles) co-founders Mike and Nicole Nicholas as honorees.
 
 ### Not found
 
-The restaurant's name was not confirmed. I didn't open any page, and I didn't check whether the 'only vegan St. Lucian' claim is true. To settle it, check the reel's location tag or the author's profile (aleenaseats).
+I didn't confirm the specific dishes (sorrel, lasagna, mushroom sandwich, pudding cake) on a current menu. The profile page doesn't list them.

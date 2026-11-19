@@ -56,9 +56,10 @@ QUEUE_NOTE = LIBRARY / "IG review queue by claude.md"
 PLAN_NOTE = "Plan - Telegram review loop by claude"
 
 HERMES_BIN = os.environ.get("HERMES_SEND_BIN", str(Path.home() / ".local/bin/hermes"))
-HERMES_TARGET = os.environ.get("HERMES_STATUS_TARGET", "telegram")
+HERMES_TARGET = os.environ.get("HERMES_STATUS_TARGET", "telegram:-1003669321180:1792")
 HERMES_DB = Path(os.environ.get("HERMES_STATE_DB", Path.home() / ".hermes/state.db"))
-HERMES_CHAT = os.environ.get("HERMES_REVIEW_CHAT", "6261465035")
+HERMES_CHAT = os.environ.get("HERMES_REVIEW_CHAT", "-1003669321180")
+HERMES_THREAD = os.environ.get("HERMES_REVIEW_THREAD", "1792")
 
 COME_BACK_DAYS = 3
 LETTERS = {"playbook": "P", "digest": "D", "focus": "F", "deadend": "X"}
@@ -585,8 +586,9 @@ def hermes_messages(since: float) -> list[tuple[float, str]]:
         con = sqlite3.connect(f"file:{HERMES_DB}?mode=ro", uri=True, timeout=10)
         rows = con.execute(
             "select m.timestamp, m.content from messages m join sessions s on s.id = m.session_id "
-            "where s.source = 'telegram' and s.chat_id = ? and m.role = 'user' and m.timestamp > ? "
-            "and m.platform_message_id is not null order by m.timestamp", (HERMES_CHAT, since)).fetchall()
+            "where s.source = 'telegram' and s.chat_id = ? and s.thread_id = ? "
+            "and m.role = 'user' and m.timestamp > ? and m.platform_message_id is not null order by m.timestamp",
+            (HERMES_CHAT, HERMES_THREAD, since)).fetchall()
         con.close()
     except sqlite3.Error as exc:
         log("could not read Hermes replies", error=str(exc))

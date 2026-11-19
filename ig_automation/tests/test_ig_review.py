@@ -101,13 +101,14 @@ class ReviewLoopTest(unittest.TestCase):
         fake.chmod(0o755)
         self.db = root / "state.db"
         con = sqlite3.connect(self.db)
-        con.execute("create table sessions (id text, source text, chat_id text)")
+        con.execute("create table sessions (id text, source text, chat_id text, thread_id text)")
         con.execute("create table messages (session_id text, role text, content text, timestamp real, platform_message_id text)")
-        con.execute("insert into sessions values ('s', 'telegram', '1')")
+        con.execute("insert into sessions values ('s', 'telegram', '1', '1792')")
+        con.execute("insert into sessions values ('other-topic', 'telegram', '1', '1791')")
         con.commit()
         con.close()
         os.environ.update(IG_VAULT=str(root / "vault"), HERMES_SEND_BIN=str(fake), HERMES_STATE_DB=str(self.db),
-                          HERMES_REVIEW_CHAT="1")
+                          HERMES_REVIEW_CHAT="1", HERMES_REVIEW_THREAD="1792")
         import ig_review
         self.r = importlib.reload(ig_review)
         self.r.OUTPUT_DIR = root / "out"
@@ -127,6 +128,13 @@ class ReviewLoopTest(unittest.TestCase):
     def reply(self, content, after=1.0):
         con = sqlite3.connect(self.db)
         con.execute("insert into messages values ('s', 'user', ?, ?, '9')", (content, self.r.now().timestamp() + after))
+        con.commit()
+        con.close()
+
+    def reply_in_other_topic(self, content, after=1.0):
+        con = sqlite3.connect(self.db)
+        con.execute("insert into messages values ('other-topic', 'user', ?, ?, '10')",
+                    (content, self.r.now().timestamp() + after))
         con.commit()
         con.close()
 
@@ -182,6 +190,12 @@ class ReviewLoopTest(unittest.TestCase):
         self.r.main(["send", "focus"])
         self.reply("done with the laundry")
         self.reply("P1 is a parking spot")
+        self.r.main(["check"])
+        self.assertEqual(self.queue()["items"]["focus:Run doctor"]["status"], "sent")
+
+    def test_reply_from_another_group_topic_is_ignored(self):
+        self.r.main(["send", "focus"])
+        self.reply_in_other_topic("reviewed F1")
         self.r.main(["check"])
         self.assertEqual(self.queue()["items"]["focus:Run doctor"]["status"], "sent")
 

@@ -71,6 +71,9 @@ OTHER_STOPS = [OUTPUT_DIR / "BLOCKED", OUTPUT_DIR / "LOGGED_OUT", OUTPUT_DIR / "
 OWN_USERNAME = os.environ.get("IG_USERNAME", "djboglemusic")
 # Your main account. If it already commented the keyword by hand, nothing is posted and its DM is the one to check.
 MAIN_USERNAME = os.environ.get("IG_MAIN_USERNAME", "iambogle")
+# These messages ask you to finish something on the phone, so they go to the IG review topic (Bogle World),
+# not the Status topic, which may be muted. The review reply reader ignores them: they carry no review id.
+HERMES_COMMENT_TARGET = os.environ.get("HERMES_COMMENT_TARGET", "telegram:-1003669321180:1792")
 FIREFOX_PROFILE = Path.home() / ".config/mozilla/firefox/413ffz8o.default-esr"
 
 DAILY_MIN, DAILY_MAX = 2, 3  # comments per day; the day's number is picked from the date
@@ -102,7 +105,12 @@ return {
   title: document.title,
   login: /\/accounts\/login/.test(location.pathname) || !!document.querySelector('input[name="username"]'),
   challenge: /\/challenge|\/accounts\/suspended|\/accounts\/disabled/.test(location.pathname),
-  warning: (text.match(/Try Again Later|Action Blocked|We restrict certain activity|We limit how often|Confirm it'?s you|suspicious activity|automated behavior|Your account has been|couldn'?t post comment/i) || [null])[0],
+  // Only Instagram's own pop ups, alerts and toasts count. People's comments on the page can quote the same
+  // words (a joke comment "Your account has been temporarily restricted" paused everything on 2026-11-11).
+  warning: [...document.querySelectorAll('[role="dialog"], [role="alertdialog"], [role="alert"], [role="status"], [aria-live]')]
+    .filter(el => (el.innerText || '').length < 600)  // a real warning is short; a post opened as a pop up is not
+    .map(el => ((el.innerText || '').match(/Try Again Later|Action Blocked|We restrict certain activity|We limit how often|Confirm it'?s you|suspicious activity|automated behavior|Your account has been|couldn'?t post comment/i) || [null])[0])
+    .find(Boolean) || null,
   gone: has(/Sorry, this page isn'?t available|Post isn'?t available|may have been removed|Page Not Found/i),
   comments_off: has(/Comments on this post have been limited|Comments are turned off|Commenting has been turned off/i),
   follow: buttons.some(b => label(b) === 'Follow'),
@@ -311,10 +319,10 @@ def next_post(entries: list, shortcode: "str | None" = None) -> "dict | None":
 def send(text: str) -> bool:
     from status_report import send_hermes
 
-    sent, error = send_hermes(text)
+    sent, error = send_hermes(text, target=HERMES_COMMENT_TARGET)
     if not sent:  # Hermes sometimes fails once (seen 2026-11-10); the message matters, so try again
         time.sleep(20)
-        sent, error = send_hermes(text)
+        sent, error = send_hermes(text, target=HERMES_COMMENT_TARGET)
     if not sent:
         logger.error(f"Could not send the Telegram message: {error}")
     return sent
@@ -744,6 +752,38 @@ def status_lines() -> list:
     ]
 
 
+def day_report(now: "datetime | None" = None) -> str:
+    """The evening message to the group: today's comments, links that came in, what waits. No Instagram requests."""
+    now = now or datetime.now()
+    today = now.date().isoformat()
+    state = load_state()
+    entries = [e for e in dead_ends.load() if e["list"] == "comment_to_get"]
+    name = lambda e: f"{e.get('title') or e['shortcode']} (@{e.get('author') or '?'})"
+    commented = [c for c in state["comments"] if c["at"].startswith(today)]
+    by_code = {e["shortcode"]: e for e in entries}
+    got = [e for e in entries if e["status"] == "received"
+           and any(h["at"].startswith(today) and h["event"].startswith("received") for h in e.get("history", []))]
+    waiting = [e for e in entries if e["status"] == "commented_waiting"]
+    queued = [e for e in entries if e["status"] == "queued" and e.get("keyword")]
+    parts = [f"💬 Comments, {now:%b %-d}"]
+    until = paused_until()
+    if until:
+        parts.append(f"⚠️ Commenting is paused until {until:%b %-d %H:%M}. Reason in output/COMMENT_PAUSED")
+    if commented:
+        parts.append(f"Commented today ({len(commented)}):\n" + "\n".join(
+            f"* \"{c['keyword']}\" on " + (name(by_code[c["shortcode"]]) if c["shortcode"] in by_code else c["shortcode"])
+            for c in commented))
+    else:
+        parts.append("No comments today.")
+    if got:
+        parts.append(f"Links received today ({len(got)}):\n" + "\n".join(
+            f"* {name(e)}\n  {e.get('received_link') or 'see the dead ends note'}" for e in got))
+    parts.append(f"Waiting for a DM: {len(waiting)} | Still to comment: {len(queued)}")
+    parts.append("From: the dead ends list (comment to get it). Comments are posted as "
+                 f"@{OWN_USERNAME}, {DAILY_MIN} to {DAILY_MAX} a day.")
+    return "\n\n".join(parts)
+
+
 def probe(shortcode: str) -> int:
     """Open the post and print what the page shows. Clicks and types nothing."""
     lock = pipeline_lock()
@@ -764,6 +804,7 @@ def main() -> int:
     parser.add_argument("--now", action="store_true",
                         help="Ignore the hours, the daily limit, the gap and the chance. A pause or a download stop still holds.")
     parser.add_argument("--check-dms", action="store_true", help="Only look for replies to earlier comments. Posts nothing.")
+    parser.add_argument("--report", action="store_true", help="Send the day's summary to the Telegram group. No Instagram requests.")
     parser.add_argument("--resume", action="store_true", help="Lift the commenting pause.")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s", datefmt="%Y-%m-%d %H:%M:%S",
@@ -781,6 +822,11 @@ def main() -> int:
         return 0
     if args.probe:
         return probe(args.probe)
+    if args.report:
+        text = day_report()
+        print(text)
+        send(text)
+        return 0
     logger.info("=== comment_gated.py")
     for line in follow_ups() + check_dms():
         logger.info(f"  {line}")

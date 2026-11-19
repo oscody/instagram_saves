@@ -38,9 +38,14 @@ Please prepare for all of the life systems, operations and strategies to come. E
 
 ## Research
 
-* Verdict: Unresolved. The framework appears to exist only in the reel and its caption. I found no public guide, template or page from the creator, and the vault has nothing on it.
-* Checked: 2026-10-22 by claude-sonnet-5-5
+* Verdict: Unresolved. The post describes a framework that only exists as a talking-head reel, and the day-by-day details are promised for later episodes (11–13). I found no public written copy.
+* Checked: 2026-11-13 by claude-sonnet-5-5
+
+### Already in IG saves
+
+* Same: Web: [How to keep going with nothing left (instagram.com)](https://instagram.com/p/DeakBGoSyKe/) (`DeakBGoSyKe`). Same creator (wellbycami); titled 'How to keep going with nothing left', probably another part of the same series.
+* Same: Web: [How to focus when you have no focus (instagram.com)](https://instagram.com/p/DfWCk4RS22s/) (`DfWCk4RS22s`). Same creator (wellbycami); titled 'How to focus when you have no focus', likely the know-focus follow-up in the series.
 
 ### Not found
 
-I searched the vault for "wellbycami" and "strategy sync" and found nothing. One web search on the creator and the framework names returned only unrelated strategy workshops. I did not open her Instagram profile or any link-in-bio page. The detailed content may be released later in her series or sent privately.
+There is no public written version of the 3-day sync. One web search on the creator and framework names returned only unrelated strategy pages. I did not open her Instagram profile, link in bio, or podcast page. The vault has no notes on her. The day-by-day takeaways are promised in "Behind the Business" episodes 11–13.

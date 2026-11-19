@@ -4,6 +4,23 @@ The Instagram pipeline: `export_chat_links.py` exports the links, `download.py` 
 
 `export_chat_links.py` exports the posts and reels shared in one Instagram DM chat to a JSON file. Each later run adds only links it has not saved before. It reads the chat through Instagram's Android app API. If that fails, it reads new messages through headless Firefox instead (`export_chat_browser.py`).
 
+## Two sources: the chat and the saves (since 2026-11-17)
+
+The pipeline reads two lists of posts, in the same record format:
+
+* `output/iambogle.json`: posts shared in the chat, written by `export_chat_links.py`.
+* `../Instagram-Saves-Engine/saves_djboglemusic.json`: posts saved on Instagram by `djboglemusic`, with their collections, written by `../Instagram-Saves-Engine/sync_saves.py`. `run_pipeline.py` starts that sync at most once every 20 hours.
+
+Each run does download, transcribe and describe on the saves file first, then on the chat file. Rules:
+
+* A saved post that is also in the chat has `in_chat: true` and is left to the chat file, so no post is processed twice.
+* At most 10 saved posts are downloaded in any 24 hours (`SAVES_DAILY` in `download.py`, counted in `output/saves_download_attempts.json`). They also count toward the daily cap.
+* A post has one folder. `post_dir` reuses the folder a post already has under any date. A saved post's folder date is when the sync first saw it.
+* Notes of saved posts carry `source: "saves"` and `collections` in the frontmatter. A chat post that is also saved gets `collections` too.
+* To run a stage on the saves file by hand: `download.py --json ../Instagram-Saves-Engine/saves_djboglemusic.json --source-cap 10` (the same `--json` works for `transcribe.py` and `describe.py`).
+
+Tests: `tests/test_saves_source.py`. Plan and findings: vault note `plan - ig saves sync by claude`.
+
 ## Run it
 
 ```
@@ -176,7 +193,7 @@ Offline regression checks:
 
 At the end of each pipeline run, `run_pipeline.py` refreshes `output/daily_status.md`. It reports total completed posts and those completed today, per-stage backlog, descriptions eligible for Claude upgrade, failed posts, the latest successful chat sync, chat history scan progress and the next scheduled timer window. It flags a logged out session, a failed latest export, and identical post errors affecting at least three posts. The sync attempt and success timestamps are stored in `output/pipeline_health.json`.
 
-Every pipeline run appends a timestamped snapshot to `output/daily_status.md` and sends only that new snapshot to the configured Hermes home chat using `hermes send`. If delivery fails, the next run tries again with its newer snapshot. By default it uses `/home/homepi/.local/bin/hermes` and the `telegram` home target; override these with `HERMES_SEND_BIN` and `HERMES_STATUS_TARGET`. It records the latest delivery state in `pipeline_health.json`. `hermes send` uses its configured platform credentials and does not require the gateway process to be running.
+Every pipeline run appends a timestamped snapshot to `output/daily_status.md` and sends only that new snapshot to the Status topic of the Telegram group Bogle World (`telegram:-1003669321180:1791`, override with `HERMES_STATUS_TARGET`) using `hermes send`. Crash, logout and block alerts go to the Alerts topic (`:1790`, `HERMES_ALERT_TARGET`). If delivery fails, the next run tries again with its newer snapshot. By default it uses `/home/homepi/.local/bin/hermes` and the `telegram` home target; override these with `HERMES_SEND_BIN` and `HERMES_STATUS_TARGET`. It records the latest delivery state in `pipeline_health.json`. `hermes send` uses its configured platform credentials and does not require the gateway process to be running.
 
 The **last successful chat sync** is when the pipeline most recently finished reading the `iambogle` Instagram DM thread for shared post and reel links. It records a successful check even if there were no new links. It is separate from downloading or processing saved posts. `exported_at` in `iambogle.json` is used as a fallback until the pipeline records its first explicit sync result.
 
@@ -556,19 +573,20 @@ The Telegram status has a `### Dead ends` section (`dead_ends_section()` in `sta
 * By hand: `python3 dead_ends.py --due` (what is due, runs nothing) and `python3 dead_ends.py --retry 3` (run up to 3 now).
 * Tests, offline: `python3 -m unittest tests.test_dead_ends`.
 
-**Automatic comments: `comment_gated.py`** (added 2026-11-10, not in the pipeline yet). For `queued` posts on the `comment_to_get` list. A test by hand showed the creator's DM comes with buttons that only show in the phone app, so the machine does the follow and the comment, and a person finishes in the DM.
+**Automatic comments: `comment_gated.py`** (added 2026-11-10, running on its own since 2026-11-17). For `queued` posts on the `comment_to_get` list. A test by hand showed the creator's DM comes with buttons that only show in the phone app, so the machine does the follow and the comment, and a person finishes in the DM.
 
 * One run, at most one post (Focus topics first): opens `instagram.com/p/<shortcode>/` in headless Firefox on a throwaway copy of the profile (`open_firefox` from `export_chat_browser.py`), follows the account if needed, types the keyword and posts it, then checks that a comment by `djboglemusic` (the logged in account) with that text shows.
-* Then the entry becomes `commented_waiting` (`commented_at`), and a Telegram message goes out through Hermes: the account, the keyword, the post link, and "open the DM on your phone and tap the button". You paste the link after `Link:` in the vault list and the sync makes it `received`.
+* Then the entry becomes `commented_waiting` (`commented_at`), and a Telegram message goes out through Hermes to the IG review topic (`telegram:-1003669321180:1792`, override with `HERMES_COMMENT_TARGET`; since 2026-11-17, before that the Status topic): the account, the keyword, the post link, and "open the DM on your phone and tap the button". You paste the link after `Link:` in the vault list and the sync makes it `received`.
 * If your account already commented the keyword by hand, nothing is posted again; the entry still becomes `commented_waiting` and you get the Telegram message.
 * **One comment per post, ever.** Only `queued` posts are commented on, and a comment makes the post `commented_waiting`, so it is never commented on again. The daily number counts different posts.
 * **Reading the reply** (`check_dms`, added 2026-11-10): later runs open the inbox once and read what the creator sent since the comment, from the page's data store. Plain text is read without opening the chat. A link card or buttons ("sent an attachment") only load inside the chat, so that chat is opened (at most 3 per look); the buttons are then in the data with their web addresses (`cta_buttons[].action_url`), so a "tap the button" reply is read without tapping. The first outside link (card link, then first button, then links in the text; tracking parts like `fbclid` removed) is saved as `received_link` and the post becomes `received`, with a Telegram message. If the creator asked something first (reply "yes", an email, a button that sends a message), you get one Telegram message with their words and it keeps checking. First look 15 minutes after the comment, then every 2 hours, 6 looks per post. Only for comments made by `@djboglemusic`. `--check-dms` runs just this.
 * Follow ups, no Instagram requests: one Telegram reminder after 3 days without a link, `needs_you` after 7.
 * Limits: 2 or 3 comments a day (picked per day), 9:00 to 21:00 only, at least 90 minutes apart, and a run only comments half the time so the times vary. Comments are recorded in `output/comment_state.json`.
-* Safety stop: a login page, a challenge, an Instagram warning, a Follow button that does not change, a missing comment box or a comment that does not show up writes `output/COMMENT_PAUSED` (7 days) and sends a Telegram alert. It also does nothing while `output/BLOCKED`, `LOGGED_OUT` or `PAUSED` exists, and it takes `pipeline.lock` so it never overlaps a pipeline run. A gone post or closed comments only moves that post to `needs_you`.
+* Safety stop: a login page, a challenge, an Instagram warning (only in Instagram's own short pop ups, alerts and toasts, never text in people's comments; fixed 2026-11-17), a Follow button that does not change, a missing comment box or a comment that does not show up writes `output/COMMENT_PAUSED` (7 days) and sends a Telegram alert. It also does nothing while `output/BLOCKED`, `LOGGED_OUT` or `PAUSED` exists, and it takes `pipeline.lock` so it never overlaps a pipeline run. A gone post or closed comments only moves that post to `needs_you`.
 * A screenshot of every run is kept in `output/comment_shots/` (newest 40).
 * Commands (venv Python, it needs selenium): `comment_gated.py --status` (no Instagram requests), `--probe CODE` (opens the post, clicks nothing), `--shortcode CODE --now` (comment on this post now), `--resume` (lift the pause).
 * Tests, offline: `python -m unittest tests.test_comment_gated`.
+* **Timers** (systemd user, since 2026-11-17): `ig-commenter.timer` runs `comment_gated.py` every 2 hours from 9 AM (9, 11, 1, 3, 5, 7, each up to 45 minutes later), between pipeline runs. Each run first follows up and looks for DM replies, then comments about half the time, within the 2 to 3 a day limit. Every comment sends a Telegram message to the group. `ig-commenter-report.timer` runs `comment_gated.py --report` at 9:30 PM: the day's comments, links that came in, and what is still waiting (no Instagram requests).
 * **Which account:** Firefox is logged into `@djboglemusic` (`OWN_USERNAME`), not the main account `@iambogle` (`MAIN_USERNAME`). So the follows and comments come from `@djboglemusic`, and the creator's DM lands in that account's inbox. If `@iambogle` already commented the keyword by hand, nothing is posted and the DM to check is in `@iambogle`.
 * Tested 2026-11-10: the probe; the already commented path on `DdWt-Y6x2Y9`; and one real run on `DecEOALjiQc` (`PHYSICAL`, @brochbuilds). The follow and the comment went through, but the check looked for a comment by `iambogle`, did not find it, and paused commenting by mistake. Fixed (it now looks for `djboglemusic`) and the pause was lifted. The fixed check has not yet been through a real comment, so it is not hooked into `run_pipeline.py`.
 * A failed Telegram send is tried once more after 20 seconds.
@@ -584,7 +602,8 @@ Before a dead end is left to you, look where creators usually put the answer. Re
 * **Instagram (look only):** opens the post in the same headless Firefox profile copy as `comment_gated.py`, reads the creator's own comments (not the caption, which is compared with the saved one) and then the profile's bio links
 * **Result:** a long comment by the creator (a prompt, a list) is saved next to the post as `<code>_creator_comment.txt` and the post becomes Received; a link in the creator's comment, or a strong GitHub match, becomes Received; a comment keyword queues it for `comment_gated.py`; a bio link counts only for "link in bio" posts; weaker finds are kept as hints in the history. One Telegram message lists what was found
 * **Limits:** 3 posts a run, 6 a day, 9 AM to 9 PM; waits while commenting is paused or downloads are stopped. A real Instagram warning (in a pop up or alert, not text in the comments) pauses it and commenting for 7 days
-* **Not in the pipeline yet.** First run 2026-11-11: of 3 posts read, one had the full prompt in the creator's comment, one had the comment word in the caption, one had nothing
+* **Runs once a day** (since 2026-11-17): systemd user timer `ig-comment-check.timer`, 3:30 PM (up to 10 minutes later), between pipeline runs. It runs `check_comments.py --limit 6 --wait 45 --report`: up to 6 Instagram looks, waits up to 45 minutes if the pipeline is running, and always posts a summary to the Telegram group (the pipeline status topic): what was found, what had nothing, how many are still to check
+* First run 2026-11-11: of 3 posts read, one had the full prompt in the creator's comment, one had the comment word in the caption, one had nothing
 
 ```bash
 python check_comments.py --list            # which posts would be checked, no requests
@@ -592,6 +611,8 @@ python check_comments.py --github-only     # GitHub only, every post
 python check_comments.py                   # GitHub, then Instagram for up to 3 posts
 python check_comments.py --shortcode CODE  # one post now
 python check_comments.py --dry-run --debug # save nothing; write what the pages showed to output/check_comments_last.json
+python check_comments.py --limit 6 --wait 45 --report  # what the daily timer runs
+systemctl --user list-timers ig-comment-check.timer       # next run
 python -m unittest tests.test_check_comments
 ```
 

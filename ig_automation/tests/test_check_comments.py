@@ -116,5 +116,14 @@ class TargetsTest(unittest.TestCase):
                 dead_ends.IG_DIR = old
 
 
+class SummaryTest(unittest.TestCase):
+    def test_daily_summary(self):
+        text = cc.daily_summary(["* Received: A (@maker)\n  https://x.com"], ["* B (@other)"], None, 5)
+        self.assertIn("Found 1:", text)
+        self.assertIn("Nothing in the comments (1):\n* B (@other)", text)
+        self.assertIn("Still to check: 5", text)
+        self.assertIn("Found nothing new.", cc.daily_summary([], [], "outside hours", 0))
+
+
 if __name__ == "__main__":
     unittest.main()

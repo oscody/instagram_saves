@@ -23,13 +23,22 @@ Everything we did in Utah Day 2: Steal my itinerary 🏞️
 
 ## Research
 
-* Verdict: Unresolved. This is a personal travel itinerary reel. The "Clear Star Resort" in the post didn't match any search result, and I couldn't confirm the place or a written itinerary. A similarly named place, Clear Sky Resorts, is a dome resort near Bryce Canyon, but the post shows a glamping tent, so I can't say it's the same place.
-* Checked: 2026-10-22 by claude-sonnet-5-5
+* Verdict: Partly valid. This is a personal itinerary reel. The "Clear Star Resort" is almost certainly Clear Sky Resorts Bryce Canyon, since the transcript mentions a glass dome. The creator's written itinerary isn't public.
+* Checked: 2026-11-13 by claude-sonnet-5-5
 
 ### Resources
 
-* [Coral Pink Sand Dunes State Park (Visit Southern Utah) (visitsouthernutah.com)](https://www.visitsouthernutah.com/coral-pink-sand-dunes-state-park/): page, found by search, not opened, medium confidence. Search result describing the park shown in the reel (sandboarding and ATV). I didn't open the page.
+* [Clear Sky Resorts (Bryce Canyon glass domes) (clearskyresorts.com)](https://www.clearskyresorts.com/): product, found by search, verified, medium confidence. The official site lists a Glass Dome resort in Cannonville, UT near Bryce Canyon, matching the 'glass' glamping and the route from Red Canyon. The post's name 'Clear Star' is a transcription error or slight misname, and the post shows a tent room.
+* [Coral Pink Sand Dunes State Park (Visit Southern Utah) (visitsouthernutah.com)](https://www.visitsouthernutah.com/coral-pink-sand-dunes-state-park/): page, found by search, not opened, medium confidence. Park shown on the sign in the reel (sandboarding, ATV). The page was not opened.
+
+### Key steps
+
+1. Day 2 route: Colorado City, AZ to Coral Pink Sand Dunes State Park (about 25 min). The Utah park is on a different time zone from the Arizona base, so check your reservation time.
+2. Book the ATV tour, which includes a short hike, and try sandboarding.
+3. Drive to Bryce Canyon (about 1.5 hours) and stop at Red Canyon to pull over for photos.
+4. Check in at the glass dome resort (Clear Sky Bryce Canyon, Cannonville). Book through the site's Cloudbeds links or call 1-888-704-4445.
+5. Ask the resort ahead of time about room decoration, as the creator did.
 
 ### Not found
 
-The creator's written itinerary, the exact glamping property ("Clear Star Resort" didn't match anything), and the ATV tour operator. I couldn't check these from public pages. The vault has no related notes.
+The creator's written itinerary, the ATV tour operator, and an exact confirmation that "Clear Star Resort" is Clear Sky. I did not open the Coral Pink Sand Dunes page.

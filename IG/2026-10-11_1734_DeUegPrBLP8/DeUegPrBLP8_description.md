@@ -31,13 +31,18 @@ Music: “Resonance” by Scott Buckley, CC BY 4.0. Edited excerpt. Www.scottbuc
 
 ## Research
 
-* Verdict: Unresolved. I found no public copy of the creator's build, chart or files. The physics is plausible, but I couldn't check the 271 lb and 164 lb figures or the 40% claim.
-* Checked: 2026-10-22 by claude-sonnet-5-5
+* Verdict: Unresolved. The post is a project update with no public files, link or write-up that I could find. The 40% figure matches the on-screen chart (271 lb vs 164 lb is about 39.5% lower), but it's the creator's own calculation and I couldn't check it.
+* Checked: 2026-11-13 by claude-sonnet-5-5
 
 ### Resources
 
-* [The Counterintuitive Physics Behind Magnetically Levitated Hoverboards (COMSOL paper, Korocencev & Sewing) (comsol.com)](https://comsol.com/paper/the-counterintuitive-physics-behind-magnetically-levitated-hoverboards-123811): paper, found by search, not opened, low confidence. Background on a 12-magnet eddy-current hover engine. It is a different project and was not opened, so it doesn't confirm the creator's numbers.
+* [Hackaday: hoverboard rides on eddy currents (Ripulse) (hackaday.com)](https://hackaday.com/2023/05/22/hoverboard-rides-on-eddy-currents): page, found by search, not opened, low confidence. A different project with the same spinning-magnet eddy-current lift principle. I only saw it in search results and did not open it. It is background, not the creator's work.
+
+### Already in the vault
+
+* Vault: `ZAIHub/Vault knowledge library/deadends/IG dead ends - other.md`: Lists this post as a dead end: no creator files, STLs or write-up found.
+* Vault: `ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md`: Has a checklist entry for the eddy-current hoverboard rotor (12 magnets instead of 16).
 
 ### Not found
 
-The creator's (aprotohype) own files, STL models, calculations or write-up. A vault search for the creator and "hoverboard" returned nothing. I didn't check the creator's Instagram profile or links.
+The creator's (aprotohype) STL files, calculations or write-up. A web search for the handle returned nothing. I did not check the creator's Instagram profile or bio link.

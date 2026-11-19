@@ -9,7 +9,8 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from describe import needs_description, written_by_hailo
-from download import BLOCKED_FILE, DEFAULT_JSON, IG_DIR, LOGGED_OUT_FILE, blocked_until, needs_download
+from download import (BLOCKED_FILE, DEFAULT_JSON, IG_DIR, LOGGED_OUT_FILE, SAVES_ATTEMPTS_FILE, SAVES_DAILY,
+                      SAVES_JSON, blocked_until, needs_download, recent_attempts)
 from transcribe import needs_transcript
 
 HERE = Path(__file__).resolve().parent
@@ -18,7 +19,8 @@ HEALTH_FILE = OUTPUT_DIR / "pipeline_health.json"
 REPORT_FILE = OUTPUT_DIR / "daily_status.md"
 CAP_RETRY_FILE = OUTPUT_DIR / "download_cap_retry.json"
 HERMES_SEND = os.environ.get("HERMES_SEND_BIN", "/home/homepi/.local/bin/hermes")
-HERMES_STATUS_TARGET = os.environ.get("HERMES_STATUS_TARGET", "telegram")
+HERMES_STATUS_TARGET = os.environ.get("HERMES_STATUS_TARGET", "telegram:-1003669321180:1791")
+HERMES_ALERT_TARGET = os.environ.get("HERMES_ALERT_TARGET", "telegram:-1003669321180:1790")
 
 
 def research_waiting() -> int | str:
@@ -112,6 +114,27 @@ def next_run_window(now: datetime) -> str:
     return f"{next_start.strftime('%a %b %-d, %-I:%M %p')}–{(next_start + timedelta(minutes=20)).strftime('%-I:%M %p %Z')}"
 
 
+def saves_section() -> list:
+    """The saved posts list (the second source). Posts also in the chat are counted under Posts, not here."""
+    data = read_json(SAVES_JSON, None)
+    if not data:
+        return []
+    own = [r for r in data.get("links", []) if not r.get("in_chat")]
+    failed = [r for r in own if r.get("error")]
+    done = [r for r in own if r.get("described") and not r.get("error")]
+    waiting = [r for r in own if needs_download(r, IG_DIR, False)]
+    return [
+        "### Saved posts",
+        "",
+        f"* On Instagram: {data.get('link_count', len(data.get('links', [])))} saved, "
+        f"{data.get('in_chat_count', 0)} of them also in the chat (counted above)",
+        f"* Only in saves: {len(own)} total, {len(done)} completed, {len(waiting)} to download, {len(failed)} failed",
+        f"* Downloads in the last 24 h: {len(recent_attempts(SAVES_ATTEMPTS_FILE))} of {SAVES_DAILY} a day",
+        f"* Last saves sync: {local_timestamp(data.get('synced_at'))}",
+        "",
+    ]
+
+
 def write_daily_status() -> tuple[Path, str]:
     data = read_json(DEFAULT_JSON, {"links": [], "scan": {}})
     health = read_json(HEALTH_FILE, {})
@@ -183,6 +206,7 @@ def write_daily_status() -> tuple[Path, str]:
         f"* Chat history scan: {history} ({scan.get('oldest_us') and 'oldest messages covered' or 'scan starting point not recorded'})",
         "",
         *dead_ends_section(),
+        *saves_section(),
         "### Chat sync",
         "",
         f"* Last successful chat sync: {local_timestamp(sync_success)}{sync_label}",
@@ -205,11 +229,11 @@ def write_daily_status() -> tuple[Path, str]:
     return REPORT_FILE, snapshot
 
 
-def send_hermes(text: str) -> tuple[bool, str | None]:
+def send_hermes(text: str, target: str | None = None) -> tuple[bool, str | None]:
     """Send text to the Hermes chat; returns whether it was sent and the error if not."""
     try:
         result = subprocess.run(
-            [HERMES_SEND, "send", "--to", HERMES_STATUS_TARGET, "--quiet"],
+            [HERMES_SEND, "send", "--to", target or HERMES_STATUS_TARGET, "--quiet"],
             capture_output=True,
             text=True,
             input=text,

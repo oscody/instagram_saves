@@ -48,9 +48,9 @@ Early arrival is highly suggested! Gather your crew, lace up your skates, and le
 
 ## Research
 
-* Verdict: Unresolved. The post is an event flyer for a July 24, 2026 Haitian skate party. I found no public listing or ticket page for it. The date has also passed (today is Oct 22, 2026).
-* Checked: 2026-10-22 by claude-sonnet-5-5
+* Verdict: Nothing to find. This is an event flyer for a party on July 24, 2026. The date has already passed, the venue was never announced, and no resource, guide or claim needs checking.
+* Checked: 2026-11-13 by claude-sonnet-5-5
 
 ### Not found
 
-No ticket page, venue or organizer listing for "Skate & Gouyad" turned up in one web search. The venue was still TBA in the post. The vault had no related notes. Only the creator's Instagram (@djeq_theboss1) might hold more details.
+I did no searching, because the post is a party flyer with no resource. The venue was listed as TBA, and the post names no ticket link.

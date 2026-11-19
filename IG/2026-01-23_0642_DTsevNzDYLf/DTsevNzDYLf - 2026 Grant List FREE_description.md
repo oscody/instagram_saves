@@ -20,13 +20,20 @@ Written by claude-haiku-5-5.
 
 ## Research
 
-* Verdict: Unresolved. The calendar is an image in the post, and I found no public copy from thebizkore. The grants on it can't be checked from here.
-* Checked: 2026-10-23 by claude-sonnet-5-5
+* Verdict: Partly valid. The post is an image-only grant list with no link. Two grants on it (Get Nearshored, Breva Thrive) are real, but the list covers January to May 2026 and is now out of date. Sources disagree on the Nearshored amount.
+* Checked: 2026-11-14 by claude-sonnet-5-5
 
 ### Resources
 
-* [Startup Grant of the Month News | October 2026 (MEAN CEO) (blog.mean.ceo)](https://blog.mean.ceo/?p=11194): page, found by search, not opened, low confidence. A similar monthly grant roundup, not the thebizkore calendar. I saw it only in search results and didn't open it.
+* [Get Nearshored 2026 small business grant cycle (blog.nearshored.ai)](https://blog.nearshored.ai/blog/the-get-nearshored-2026-small-business-grant-cycle-is-officially-open): page, found by search, not opened, medium confidence. The search result matches the 'Get Nearshored Grant' on the image. Listings give the application deadline as May 15, 2026 and disagree on the amount ($1,000 vs more). I did not open the page.
+* [Breva Thrive Grant Program (fundsforcompanies.fundsforngos.org)](https://fundsforcompanies.fundsforngos.org/grant/breva-thrive-grant-program-united-states/): page, in the vault, not opened, medium confidence. A vault-linked note on another saved post cites this page: a $5,000 quarterly grant with a Jan 31 close, matching the image. I did not open it.
+
+### Already in IG saves
+
+* Same: Web: [Grants to apply for before January ends (instagram.com)](https://instagram.com/p/DTRIT_EASus/) (`DTRIT_EASus`). Same link: Breva Thrive Grant Program.
+* Similar: Web: [Grant funding reel with comment prompt (instagram.com)](https://instagram.com/p/DaRPDRytol0/) (`DaRPDRytol0`). A free grant list for entrepreneurs, sent only after a comment.
+* Similar: Web: [4 Monthly Grants You Should Be Applying For (instagram.com)](https://instagram.com/p/DabofZoNu_m/) (`DabofZoNu_m`). A grant list of monthly grants, gated behind a comment and a Skool community.
 
 ### Not found
 
-The thebizkore "2026 Entrepreneur Grant Calendar" image has no public copy that I could find. The vault has no notes on it. The grant names, amounts and dates exist only in the post image. Because the list is dated January to May 2026, it is now out of date. Check each grant on its official site before relying on it.
+I found no public copy of the thebizkore calendar image. The full text (other grants, amounts, dates) is only in the image, and the OCR is garbled. I did not open the Nearshored or Breva pages, and the official Nearshored and Breva sites are unchecked.

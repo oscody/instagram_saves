@@ -22,13 +22,13 @@ GYAL A BRUK OUT RIDDIM by @zimifranc
 
 ## Research
 
-* Verdict: Unresolved. The post is a DJ's tracklist for a riddim by Zimi Franc (FrancWhite). Two searches found no public page for "Gyal A Bruk Out Riddim". The tracklist exists only in the reel itself.
-* Checked: 2026-10-22 by claude-sonnet-5-5
+* Verdict: Partly valid. The post is a DJ mix with an on-screen tracklist. The only public match is Zimi's single "Gyal A Bruk Out" (ZimiRecords and FrancWhite). I found no public riddim page that lists the nine tracks shown.
+* Checked: 2026-11-13 by claude-sonnet-5-5
 
 ### Resources
 
-* [Ychop Riddim – Zimi / Franc White (Riddims World) (riddimsworld.com)](https://riddimsworld.com/ychop-riddim-zimi-franc-white/): page, found by search, not opened, low confidence. Another riddim by the same producer, which may help find the producer's catalogue. It is not the riddim in the post.
+* [Zimi – Gyal A Bruk Out (single, prod. ZimiRecords & FrancWhite) (riddimsworld.com)](https://riddimsworld.com/singles/zimi-gyal-a-bruk-out/): page, found by search, verified, medium confidence. The page lists the 2025 single with producer credits that match the caption (@zimifranc, FrancWhite), but only one track and streaming links.
 
 ### Not found
 
-No official page, streaming playlist or riddim listing for "Gyal A Bruk Out Riddim" turned up. The vault had nothing on it. To look further, check @zimifranc on Instagram, YouTube or Spotify, or search Riddims World for Zimi Records.
+No public release page shows the full riddim tracklist: Influencer (Valiant), Mawnin (Pablo YG), Gyal a bruk out (Govana), Sticky (Tielo Lanez), Good ole (Skeng), Do it (Sean Paul), Cut water (Iwaata), Island (Rajahwild, Chi Ching Ching), How she bad suh (Yung Bredda). That list comes only from the post's partly garbled on-screen text. I did not check the individual songs.

@@ -25,17 +25,19 @@ Can’t tell me I don’t put you on 😉
 
 ## Research
 
-* Verdict: Unresolved. The post gives three Uniqlo-style product numbers, but I couldn't match them to a named product. The Uniqlo pages timed out and the search found no exact match.
-* Checked: 2026-10-22 by claude-sonnet-5-5
+* Verdict: Partly valid. The numbers on screen look like Uniqlo item codes, and E479284 is a real Uniqlo wide-cut pant. I couldn't open the pages to confirm the product names or the other two codes.
+* Checked: 2026-11-13 by claude-sonnet-5-5
 
 ### Resources
 
-* [Uniqlo Men's Pleated Wide Pants (closest candidate, US page from search) (uniqlo.com)](https://www.uniqlo.com/us/en/products/E462429-000/00): product, found by search, not opened, low confidence. The search summary said this page lists IDs 482914, 479367 and 475569, which are close to but not the same as the post's numbers. I couldn't open it.
+* [Uniqlo E479284-000 (wide pants, navy per post) (uniqlo.com)](https://www.uniqlo.com/ca/en/products/E479284-000/): product, found by search, not opened, medium confidence. The search snippet describes a moderately wide, straight-cut, relaxed, mid-rise pant with pockets. This fits the post's code 479284, but the page timed out when I tried to open it.
 
 ### Key steps
 
-1. Search uniqlo.com for each number (479284, 482287, 476550) in the site search or the app to see which pants they are.
+1. Open uniqlo.com and search the item code (E479284 navy, E482287 black, E476550 brown).
+2. Pick your size and choose the colour that matches the code.
+3. Inseam alteration is available, but altered items can't be returned.
 
 ### Not found
 
-I couldn't confirm what product 479284, 482287 or 476550 is. The post's #uniqlo tag suggests Uniqlo wide or pleated pants, but that is unconfirmed. The Uniqlo page fetches timed out.
+I couldn't open the Uniqlo product pages (timeouts), so the product names and prices are unconfirmed. Codes 482287 and 476550 were not found in search results. The post doesn't show which colour goes with which code, so that mapping is unverified.

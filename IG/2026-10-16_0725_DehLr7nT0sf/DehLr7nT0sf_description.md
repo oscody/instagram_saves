@@ -25,14 +25,14 @@ Full episode out NOW 📍 YOUTUBE
 
 ## Research
 
-* Verdict: Unresolved. The post points to a full YouTube episode of the Invisible History podcast, but I couldn't find a public page or link for it. The claim itself is plausible but I couldn't check the ~1,000,000 figure against a source.
-* Checked: 2026-10-22 by claude-sonnet-5-5
+* Verdict: Partly valid. The source is a podcast episode, and the "about a million" figure for Jamaica fits Slave Voyages estimates. The Saint-Domingue figure and the "most densely populated" wording were not confirmed.
+* Checked: 2026-11-13 by claude-sonnet-5-5
 
 ### Resources
 
-* [Margarita L. Rosa – Brown CLACS profile (host) (clacs.watson.brown.edu)](https://clacs.watson.brown.edu/about/people/margarita-l-rosa): page, found by search, not opened, low confidence. Shows the host is a historian of Afro-Latin American and Caribbean history, but it is not the podcast episode.
-* [Lissette Acosta – BMCC faculty page (guest) (bmcc.cuny.edu)](https://www.bmcc.cuny.edu/faculty/lissette-acosta/): page, found by search, not opened, low confidence. Guest's academic background on slavery in colonial Santo Domingo, but it is not the episode.
+* [Invisible History podcast: Ayiti | The Caribbean Island Where the Modern World Began ft. Dr. Lissette Acosta Corniel (playpodcast.net)](https://www.playpodcast.net/podcast/invisible-history-with-dr-margarita-lila-rosa/): video, found by search, not opened, medium confidence. The listing shows the episode with the guest named in the post, dated 10/13/2026, three days before the save. The page has no episode-specific description or link.
+* [Slave Voyages (Jamaica estimates, via Statista) (fr.statista.com)](https://fr.statista.com/statistics/1101390/slaves-brought-africa-to-jamaica-1607-1840/): page, found by search, not opened, low confidence. A search snippet gives about 1.02 million captives disembarked in Jamaica from 1607 to 1842, which fits the 'over a million' claim. I did not open the page.
 
 ### Not found
 
-The Invisible History YouTube episode itself. Two searches turned up no channel or episode page, and the vault has no matching notes. To find it, search YouTube for "Invisible History" with the host names, or open the @invisiblehistory profile on Instagram and follow its link.
+No direct URL for the episode (the post says YouTube). I found no Slave Voyages colony total for Saint-Domingue, only a single-port figure (Cap-Français, about 406,000). I did not check the "most densely populated" wording.

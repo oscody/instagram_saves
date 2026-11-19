@@ -27,9 +27,9 @@ Also what did I miss?
 
 ## Research
 
-* Verdict: Unresolved. The reel is a list of NYC August 2026 events shown on screen. The description gives no event names or dates, and the event list isn't in the caption. I didn't search, so I couldn't check it. The month has also already passed.
-* Checked: 2026-10-22 by claude-sonnet-5-5
+* Verdict: Nothing to find. The reel is a dated list of NYC events for August 2026 shown on screen. It has no single resource to look up, and the event dates have already passed.
+* Checked: 2026-11-13 by claude-sonnet-5-5
 
 ### Not found
 
-The specific events listed on screen (markets, movie nights, concerts, Yankees games, US Open events). Only the reel itself has them. No vault notes matched, and I did not search the web.
+The on-screen text is garbled, so most event names and dates can't be read. I didn't search because the post is a general events list with no specific resource.

@@ -48,6 +48,18 @@ OUTPUT_DIR = HERE / "output"
 DEAD_ENDS_FILE = OUTPUT_DIR / "dead_ends.json"
 LOCK_FILE = OUTPUT_DIR / "dead_ends.lock"
 EXPORT_FILE = OUTPUT_DIR / "iambogle.json"
+SAVES_FILE = HERE.parent / "Instagram-Saves-Engine" / "saves_djboglemusic.json"  # the second source of posts
+
+
+def export_links() -> list:
+    """Every post the pipeline handles: the chat file, plus the saved posts that are not in the chat."""
+    links = json.loads(EXPORT_FILE.read_text())["links"]
+    if EXPORT_FILE == OUTPUT_DIR / "iambogle.json":  # not when a test swaps the file
+        try:
+            links = links + [r for r in json.loads(SAVES_FILE.read_text())["links"] if not r.get("in_chat")]
+        except (OSError, ValueError, KeyError):
+            pass
+    return links
 RESEARCH_FILE = OUTPUT_DIR / "research.json"
 IG_DIR = HERE.parent / "IG"
 TOPICS_FILE = HERE.parent / "knowledge_library" / "topics.json"
@@ -307,7 +319,7 @@ def apply_research(entries: list, shortcode: str, result: dict, record: dict, fo
 def update_from_research(shortcode: str, result: dict) -> None:
     """research.py calls this after each post (or failed post)."""
     try:
-        links = json.loads(EXPORT_FILE.read_text())["links"]
+        links = export_links()
         record = next((r for r in links if r.get("shortcode") == shortcode), {})
     except (OSError, ValueError, KeyError):
         record = {}
@@ -320,7 +332,7 @@ def update_from_research(shortcode: str, result: dict) -> None:
 def sync() -> dict:
     """Bring the file up to date from the export file and research.json. Code only, no network."""
     counts = {"added": 0, "updated": 0, "resolved": 0}
-    links = json.loads(EXPORT_FILE.read_text())["links"]
+    links = export_links()
     by_code = {r["shortcode"]: r for r in links if r.get("shortcode")}
     try:
         research = json.loads(RESEARCH_FILE.read_text())

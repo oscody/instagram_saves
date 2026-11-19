@@ -25,13 +25,18 @@ gonna be turning this into a real company so follow for the journey 😛
 
 ## Research
 
-* Verdict: Unresolved. The post is a hackathon-win demo with no link. I found no public copy of "Neuroflix" and no record of the win. The creator says they plan to turn it into a company.
-* Checked: 2026-10-23 by claude-sonnet-5-5
+* Verdict: Unresolved. The hackathon is real and press coverage mentions a winning corporate-training video generator, but I found no public Neuroflix site, repo or demo. The creator's tutorial is promised but not linked.
+* Checked: 2026-11-14 by claude-sonnet-5-5
 
 ### Resources
 
-* [Cursor Singapore: Build Night (Luma) (luma.com)](https://luma.com/56a0izj4): page, found by search, not opened, low confidence. A Cursor community event in Singapore that may be related, but the page doesn't mention Neuroflix or any winners. I only saw it in search results.
+* [Straits Times: Over 400 compete in 24-hour hackathon backed by AI giants (Magzter) (magzter.com)](https://www.magzter.com/en/stories/newspaper/The-Straits-Times/OVER-400-COMPETE-IN-24HOUR-HACKATHON-BACKED-BY-AI-GIANTS): page, found by search, not opened, medium confidence. The search snippet says a winning project was a video generator making corporate training feel like a Netflix show, at the Oct 18 Cursor hackathon at SUTD. I did not open the page, and the snippet doesn't name Neuroflix.
+* [Cursor Singapore hackathon (Luma) (luma.com)](https://luma.com/cursor-hack-sg): page, found by search, not opened, low confidence. The event page for the hackathon. I saw it only in search results, and it may not list winners.
+
+### Already in the vault
+
+* Vault: `ZAIHub/Vault knowledge library/deadends/IG dead ends - other.md`: Mentions Neuroflix or the creator, apparently as a dead end with no resource.
 
 ### Not found
 
-No public Neuroflix site, repo or demo, and no confirmation of the hackathon win. A search of the vault for Neuroflix and the creator's name found nothing. The creator's profile (aantoinelee) wasn't checked, and the only way to follow the project is through their posts.
+No public Neuroflix app, repo or tutorial found. The AI Tinkerers team page returned 403, so I couldn't check it. The AOL/Business Insider article doesn't mention a corporate-training winner. The win is plausible, because the Straits Times snippet describes a similar project, but it is not confirmed by name. The creator's promised "vibe coding tutorial" is not linked in the post.

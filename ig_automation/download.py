@@ -45,6 +45,12 @@ logging.basicConfig(
 logger = logging.getLogger("ig_download")
 
 DEFAULT_JSON = OUTPUT_DIR / "iambogle.json"
+# The second source: posts saved on Instagram, written by ../Instagram-Saves-Engine/sync_saves.py. Its records
+# have the same format. A saved post that is also in the chat file has `in_chat` set and is left to the chat file.
+SAVES_JSON = Path(__file__).resolve().parent.parent / "Instagram-Saves-Engine" / "saves_djboglemusic.json"
+SAVES_DAILY = 10  # most saved posts downloaded in any 24 hours; they also count toward --daily-cap
+SAVES_ATTEMPTS_FILE = OUTPUT_DIR / "saves_download_attempts.json"
+FOLDER_RE = re.compile(r"^\d{4}-\d{2}-\d{2}_\d{4}_(.+)$")
 IG_DIR = Path(__file__).resolve().parent.parent / "IG"
 TITLE_MAX_CHARS = 50
 LOGGED_OUT_FILE = OUTPUT_DIR / "LOGGED_OUT"
@@ -120,6 +126,15 @@ def parse_args() -> argparse.Namespace:
         help="Most posts tried in any 24 hours, counting every run. Each day uses a random cap between 60%% and "
         "100%% of it, so the volume is not the same every day. 0 turns the cap off. Default: 40",
     )
+    parser.add_argument(
+        "--source-cap",
+        type=int,
+        default=0,
+        help="A second cap for this export file only: most of its posts tried in any 24 hours, counted in "
+        "--source-attempts. Used for the saves file (10 a day). Posts still count toward --daily-cap. Default: 0 (off)",
+    )
+    parser.add_argument("--source-attempts", type=Path, default=SAVES_ATTEMPTS_FILE,
+                        help=f"Where --source-cap counts its tries. Default: {SAVES_ATTEMPTS_FILE}")
     parser.add_argument(
         "--max-fail-streak",
         type=int,
@@ -231,21 +246,22 @@ def cap_for_today(daily_cap: int, today: datetime) -> int:
     return max(1, round(daily_cap * random.Random(f"cap-{today:%Y-%m-%d}").uniform(0.6, 1.0)))
 
 
-def recent_attempts() -> list:
+def recent_attempts(path: Path = None) -> list:
     """Times (epoch seconds) of the posts tried in the last 24 hours."""
     try:
-        times = json.loads(ATTEMPTS_FILE.read_text())
+        times = json.loads((path or ATTEMPTS_FILE).read_text())
     except (OSError, ValueError):
         times = []
     cutoff = time.time() - 24 * 3600
     return [t for t in times if t > cutoff]
 
 
-def note_attempt() -> None:
-    times = recent_attempts() + [time.time()]
-    tmp = ATTEMPTS_FILE.with_suffix(".json.tmp")
+def note_attempt(path: Path = None) -> None:
+    path = path or ATTEMPTS_FILE
+    times = recent_attempts(path) + [time.time()]
+    tmp = path.with_suffix(".json.tmp")
     tmp.write_text(json.dumps(times))
-    tmp.replace(ATTEMPTS_FILE)
+    tmp.replace(path)
 
 
 def next_allowed_time(slot: datetime, quiet_hours: str) -> datetime:
@@ -291,7 +307,32 @@ def post_dir(ig_dir: Path, record: dict) -> Path:
     For example IG/2026-10-05_2332_DeArCx4K4x6 (24 hour time, local).
     """
     sent_at = datetime.strptime(record["sent_at"], SENT_AT_FORMAT)
-    return ig_dir / f"{sent_at:%Y-%m-%d_%H%M}_{record['shortcode']}"
+    folder = ig_dir / f"{sent_at:%Y-%m-%d_%H%M}_{record['shortcode']}"
+    if folder.exists():
+        return folder
+    # A post has one folder, whichever list it came from: if another source already made one (a saved post
+    # later shared in the chat, or the other way round), that folder is used and nothing is downloaded twice.
+    return existing_dir(ig_dir, record["shortcode"]) or folder
+
+
+_folder_index: dict = {}
+
+
+def existing_dir(ig_dir: Path, shortcode: str) -> Optional[Path]:
+    """The folder a post already has under any date, or None. The index is rebuilt when IG/ changes."""
+    try:
+        stamp = ig_dir.stat().st_mtime_ns
+    except OSError:
+        return None
+    cached = _folder_index.get(ig_dir)
+    if not cached or cached[0] != stamp:
+        index = {}
+        for entry in ig_dir.iterdir():
+            match = FOLDER_RE.match(entry.name)
+            if match and entry.is_dir():
+                index.setdefault(match.group(1), entry)
+        cached = _folder_index[ig_dir] = (stamp, index)
+    return cached[1].get(shortcode)
 
 
 def base_name(record: dict) -> str:
@@ -312,6 +353,8 @@ def files_present(record: dict, folder: Path) -> bool:
 
 
 def needs_download(record: dict, ig_dir: Path, retry_failed: bool) -> bool:
+    if record.get("in_chat"):  # a saved post the chat file already has: the chat file's run handles it
+        return False
     if record.get("error") and not retry_failed:
         return False
     if not record.get("downloaded"):
@@ -429,7 +472,11 @@ def prepare_carousel_audio(record: dict, folder: Path) -> bool:
     return True
 
 
-def best(versions: list) -> str:
+def best(versions: list) -> str | None:
+    """Largest version's URL, or None when Instagram lists no versions (seen on ad carousels)."""
+    versions = [v for v in versions or [] if v.get("url")]
+    if not versions:
+        return None
     return max(versions, key=lambda v: v.get("width", 0) * v.get("height", 0))["url"]
 
 
@@ -453,13 +500,20 @@ def download_images(media: dict, folder: Path, base: str) -> list:
         slides, names = [media], [base]
     files = []
     for slide, name in zip(slides, names):
-        if slide.get("video_versions"):
+        # A slide can list no versions at all; use the image if the video is missing, skip it if both are.
+        video = best(slide.get("video_versions"))
+        image = best((slide.get("image_versions2") or {}).get("candidates"))
+        if video:
             path = folder / f"{name}.mp4"
-            save_url(best(slide["video_versions"]), path)
-        else:
+            save_url(video, path)
+        elif image:
             path = folder / f"{name}.jpg"
-            save_url(best(slide["image_versions2"]["candidates"]), path)
+            save_url(image, path)
+        else:
+            continue
         files.append(path.name)
+    if not files:
+        raise RuntimeError("No image or video links in the post (empty slides)")
     return files
 
 
@@ -527,7 +581,8 @@ def main() -> int:
         for record in todo:
             print(f"{record['sent_at']}  {record['type']:<8}  {base_name(record)}")
         return 0
-    CAP_RETRY_FILE.unlink(missing_ok=True)
+    if not args.source_cap:  # the cap retry belongs to the chat file's run
+        CAP_RETRY_FILE.unlink(missing_ok=True)
     if not todo:
         return 0
     if LOGGED_OUT_FILE.exists():
@@ -551,6 +606,9 @@ def main() -> int:
         if in_quiet_hours(args.quiet_hours, datetime.now()):
             logger.info(f"Quiet hours ({args.quiet_hours}), stopping; the rest waits for the next run")
             break
+        if args.source_cap and len(recent_attempts(args.source_attempts)) >= args.source_cap:
+            logger.info(f"This list's own cap reached ({args.source_cap} posts in 24 h), the rest waits")
+            break
         if daily_cap and len(recent_attempts()) >= daily_cap:
             next_slot = datetime.fromtimestamp(min(recent_attempts()) + 24 * 3600).astimezone()
             retry_at = save_cap_retry(next_slot, args.quiet_hours)
@@ -562,6 +620,8 @@ def main() -> int:
             time.sleep(random.uniform(args.min_sleep, args.max_sleep))
         logger.info(f"[{index}/{len(todo)}] {record['type']} {record['shortcode']}")
         note_attempt()
+        if args.source_cap:
+            note_attempt(args.source_attempts)
         try:
             download_post(record, args.ig_dir, cookies, args.firefox_profile)
             done += 1

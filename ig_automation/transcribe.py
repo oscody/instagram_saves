@@ -176,6 +176,8 @@ def transcript_path(record: dict, ig_dir: Path) -> Path:
 
 
 def needs_transcript(record: dict, ig_dir: Path, retry_failed: bool) -> bool:
+    if record.get("in_chat"):  # a saved post the chat file already has
+        return False
     if record.get("error") and not retry_failed:
         return False
     if not record.get("downloaded") or not audio_name(record):

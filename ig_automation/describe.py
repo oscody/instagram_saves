@@ -29,7 +29,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-from download import DEFAULT_JSON, IG_DIR, OUTPUT_DIR, post_dir, save, short_error
+from download import DEFAULT_JSON, IG_DIR, OUTPUT_DIR, SAVES_JSON, post_dir, save, short_error
 from export_chat_links import SENT_AT_FORMAT
 from research import existing_research
 
@@ -196,6 +196,8 @@ def transcript_text(record: dict, folder: Path) -> str:
 
 
 def needs_description(record: dict, retry_failed: bool, redo: bool) -> bool:
+    if record.get("in_chat"):  # a saved post the chat file already has
+        return False
     if record.get("error") and not retry_failed:
         return False
     if not record.get("downloaded") or (record.get("described") and not redo):
@@ -658,6 +660,26 @@ def read_text_file(path: Path) -> str:
     return path.read_text(encoding="utf-8").strip() if path.exists() else ""
 
 
+_saves_collections: dict = {}
+
+
+def saved_collections(record: dict) -> list:
+    """The Instagram collections a post is saved in. Chat posts are looked up in the saves file by shortcode."""
+    if record.get("collections"):
+        return list(record["collections"])
+    try:
+        stamp = SAVES_JSON.stat().st_mtime_ns
+    except OSError:
+        return []
+    if _saves_collections.get("stamp") != stamp:
+        try:
+            links = json.loads(SAVES_JSON.read_text())["links"]
+        except (OSError, ValueError, KeyError):
+            links = []
+        _saves_collections.update(stamp=stamp, by_code={r["shortcode"]: r.get("collections") or [] for r in links})
+    return list(_saves_collections["by_code"].get(record.get("shortcode"), []))
+
+
 def write_note(record: dict, folder: Path, teaches: list = (), source: dict = None) -> Path:
     """`<base>_description.md`: title, summary, who wrote them, what it teaches, its source, and the post's own text.
 
@@ -674,6 +696,9 @@ def write_note(record: dict, folder: Path, teaches: list = (), source: dict = No
         "type": record.get("type", ""),
         "author": record.get("author", ""),
         "shared": record.get("sent_at", ""),
+        # Saved posts: where the post came from and the Instagram collections it is saved in.
+        **({"source": "saves"} if record.get("source") == "saves" else {}),
+        **({"collections": collections} if (collections := saved_collections(record)) else {}),
         # Groq or local Whisper, including carousel audio.
         **({"transcribed_by": record["transcribed_by"]} if record.get("transcribed_by") else {}),
         "described_by": record.get("described_by", ""),

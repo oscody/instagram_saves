@@ -26,13 +26,22 @@ Every time I see a mustache, the line, fo I put this 🐈 on your mustache pops 
 
 ## Research
 
-* Verdict: Unresolved. The post credits crochet patterns (Burlap Chap, Bone Daddy, plus patterns by @wickedlyhandmade and @stonesparrowcrochet). I couldn't find a public listing for the creator's own patterns. The post makes no claim that needs checking.
-* Checked: 2026-10-22 by claude-sonnet-5-5
+* Verdict: Partly valid. The post is a crochet showcase, not a how-to. The finished pieces are sold out, but the creator's own hood patterns (Bone Daddy, Burlap Chap) are listed on Ravelry. The cardigan, scarf and coat patterns are only named by designer handle.
+* Checked: 2026-11-13 by claude-sonnet-5-5
 
 ### Resources
 
-* [Twisted Bleeding Tooth (The Twisted Hatter, Ravelry) (ravelry.com)](https://www.ravelry.com/patterns/library/twisted-bleeding-tooth/people): page, found by search, not opened, low confidence. Another hood pattern attributed to The Twisted Hatter, likely the same designer. It is not Burlap Chap or Bone Daddy, and I did not open it.
+* [Bone Daddy hood pattern (The Twisted Hatter) (ravelry.com)](https://www.ravelry.com/patterns/library/bone-daddy): product, found by search, not opened, medium confidence. Search result lists it under The Twisted Hatter, matching the caption's 'Bone Daddy' hood. I did not open the page myself.
+* [Burlap Chap Hood pattern (The Twisted Hatter) (ravelry.com)](https://ravelry.com/patterns/library/burlap-chap-hood): product, found by search, not opened, medium confidence. Search result title matches the caption's 'Burlap Chap' hood. I did not open the page myself.
+* [Wild Oleander Hexagon Cardigan (possibly Wickedly Handmade) (ravelry.com)](https://www.ravelry.com/patterns/library/wild-oleander-hexagon-cardigan): product, found by search, not opened, low confidence. The search summary tied it to Wickedly Handmade, but the post doesn't say which cardigan or scarf pattern was used. Treat this as a guess.
+
+### Key steps
+
+1. Buy the Bone Daddy or Burlap Chap hood pattern from The Twisted Hatter on Ravelry or Etsy.
+2. Bone Daddy is intermediate. The base is worked double-stranded with an 8 mm (L) hook. Gauge is 7 hdc = 3.25 in (per the search result).
+3. For the multicolor hood, modify Burlap Chap with the stitch pattern from the Wickedly Handmade scarf.
+4. Find the cardigan and scarf patterns under @wickedlyhandmade and the coat pattern under @stonesparrowcrochet. The post doesn't name the exact patterns.
 
 ### Not found
 
-No listing found for Burlap Chap or Bone Daddy. I also didn't find the @wickedlyhandmade cardigan and scarf patterns or the @stonesparrowcrochet coat pattern. Next step: check the creator's Instagram bio link, Etsy shop or Ravelry store. The vault has no notes on this post.
+The exact Wickedly Handmade cardigan and scarf patterns and the Stone Sparrow Crochet coat pattern were not identified. I did not open any of the listings, so none are marked verified.

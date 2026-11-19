@@ -30,8 +30,15 @@
    "kind": "playbook",
    "key": "playbook:Claude Code first-run setup and shortcut commands",
    "title": "Claude Code first-run setup and shortcut commands",
-   "status": "new",
-   "sends": [],
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-11-11T21:01:01-05:00"
+    },
+    {
+     "at": "2026-11-15T21:01:02-05:00"
+    }
+   ],
    "replies": [],
    "added_at": "2026-11-11T05:00:54-05:00"
   },
@@ -162,10 +169,13 @@
    "kind": "deadend",
    "key": "deadend:DYMsOCuNr-z:research",
    "title": "Claude, Obsidian et NotebookLM : second cerveau",
-   "status": "later",
+   "status": "sent",
    "sends": [
     {
      "at": "2026-11-11T14:02:23-05:00"
+    },
+    {
+     "at": "2026-11-15T14:01:00-05:00"
     }
    ],
    "replies": [
@@ -184,21 +194,319 @@
    "kind": "digest",
    "key": "digest:https://github.com/max-sixty/worktrunk",
    "title": "Worktrunk",
-   "status": "sent",
+   "status": "reviewed",
    "sends": [
     {
      "at": "2026-11-11T19:00:59-05:00"
     }
    ],
+   "replies": [
+    {
+     "at": "2026-11-11T20:43:37-05:00",
+     "word": "save",
+     "text": "save D3",
+     "source": "manual"
+    }
+   ],
+   "added_at": "2026-11-11T19:00:53-05:00",
+   "answered_at": "2026-11-11T20:43:37-05:00"
+  },
+  "playbook:Codebase Q&A and git-history questions": {
+   "id": "P3",
+   "kind": "playbook",
+   "key": "playbook:Codebase Q&A and git-history questions",
+   "title": "Codebase Q&A and git-history questions",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-11-12T05:01:07-05:00"
+    },
+    {
+     "at": "2026-11-16T05:01:01-05:00"
+    }
+   ],
    "replies": [],
-   "added_at": "2026-11-11T19:00:53-05:00"
+   "added_at": "2026-11-12T05:00:54-05:00"
+  },
+  "digest:https://github.com/waywardgeek/ensemble": {
+   "id": "D4",
+   "kind": "digest",
+   "key": "digest:https://github.com/waywardgeek/ensemble",
+   "title": "Ensemble development-driven specs",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-11-12T08:00:59-05:00"
+    },
+    {
+     "at": "2026-11-16T08:02:17-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-11-12T08:00:54-05:00"
+  },
+  "focus:Read the official best practices once": {
+   "id": "F3",
+   "kind": "focus",
+   "key": "focus:Read the official best practices once",
+   "title": "Read the official best practices once",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-11-12T10:01:03-05:00"
+    },
+    {
+     "at": "2026-11-16T10:02:06-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-11-12T10:00:54-05:00"
+  },
+  "deadend:DeBDbMhRHva:research": {
+   "id": "X3",
+   "kind": "deadend",
+   "key": "deadend:DeBDbMhRHva:research",
+   "title": "DIY AR swim goggles version 2 showcase",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-11-12T14:00:35-05:00"
+    },
+    {
+     "at": "2026-11-17T14:01:03-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-11-12T14:00:28-05:00"
+  },
+  "digest:https://mer.vin/2026/11/harness-engineering-build-your-first-ai-harness-in-26-lines/": {
+   "id": "D5",
+   "kind": "digest",
+   "key": "digest:https://mer.vin/2026/11/harness-engineering-build-your-first-ai-harness-in-26-lines/",
+   "title": "Harness engineering in 26 lines",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-11-12T19:00:59-05:00"
+    },
+    {
+     "at": "2026-11-16T19:01:00-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-11-12T19:00:54-05:00"
+  },
+  "playbook:Plan before coding, then give the agent a check it can run": {
+   "id": "P4",
+   "kind": "playbook",
+   "key": "playbook:Plan before coding, then give the agent a check it can run",
+   "title": "Plan before coding, then give the agent a check it can run",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-11-13T05:01:02-05:00"
+    },
+    {
+     "at": "2026-11-17T05:01:00-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-11-12T21:00:54-05:00"
+  },
+  "digest:https://aitoolly.com/ai-news/article/2026-11-06-matt-pocock-releases-skills-an-open-source-ai-agent-skillset-direct-from-the-agents-directory": {
+   "id": "D6",
+   "kind": "digest",
+   "key": "digest:https://aitoolly.com/ai-news/article/2026-11-06-matt-pocock-releases-skills-an-open-source-ai-agent-skillset-direct-from-the-agents-directory",
+   "title": "Matt Pocock skills repo",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-11-13T08:00:58-05:00"
+    },
+    {
+     "at": "2026-11-17T08:01:00-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-11-13T08:00:53-05:00"
+  },
+  "focus:Ask the official setup plugin what to automate": {
+   "id": "F4",
+   "kind": "focus",
+   "key": "focus:Ask the official setup plugin what to automate",
+   "title": "Ask the official setup plugin what to automate",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-11-13T10:02:10-05:00"
+    },
+    {
+     "at": "2026-11-17T10:01:00-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-11-13T10:00:54-05:00"
+  },
+  "deadend:DcrFYPLJ4cI:research": {
+   "id": "X4",
+   "kind": "deadend",
+   "key": "deadend:DcrFYPLJ4cI:research",
+   "title": "Introducing Neurosynth: real-time brain-response content",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-11-13T14:00:59-05:00"
+    },
+    {
+     "at": "2026-11-18T14:00:59-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-11-13T14:00:53-05:00"
+  },
+  "digest:https://github.com/cloudflare/security-audit-skill": {
+   "id": "D7",
+   "kind": "digest",
+   "key": "digest:https://github.com/cloudflare/security-audit-skill",
+   "title": "Cloudflare security-audit-skill",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-11-13T19:00:59-05:00"
+    },
+    {
+     "at": "2026-11-17T19:01:00-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-11-13T19:00:54-05:00"
+  },
+  "playbook:Headless automation with claude -p": {
+   "id": "P5",
+   "kind": "playbook",
+   "key": "playbook:Headless automation with claude -p",
+   "title": "Headless automation with claude -p",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-11-13T21:01:07-05:00"
+    },
+    {
+     "at": "2026-11-17T21:01:01-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-11-13T21:00:54-05:00"
+  },
+  "playbook:Running several Claude sessions in parallel": {
+   "id": "P6",
+   "kind": "playbook",
+   "key": "playbook:Running several Claude sessions in parallel",
+   "title": "Running several Claude sessions in parallel",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-11-14T05:01:05-05:00"
+    },
+    {
+     "at": "2026-11-18T05:00:59-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-11-14T05:00:54-05:00"
+  },
+  "digest:https://github.com/PeepSick/usbplus": {
+   "id": "D8",
+   "kind": "digest",
+   "key": "digest:https://github.com/PeepSick/usbplus",
+   "title": "USB trust layer for skills and MCP",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-11-14T08:00:59-05:00"
+    },
+    {
+     "at": "2026-11-18T08:01:00-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-11-14T08:00:54-05:00"
+  },
+  "focus:Try Spec Kit on your next feature": {
+   "id": "F5",
+   "kind": "focus",
+   "key": "focus:Try Spec Kit on your next feature",
+   "title": "Try Spec Kit on your next feature",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-11-14T10:01:03-05:00"
+    },
+    {
+     "at": "2026-11-18T10:00:59-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-11-14T10:00:54-05:00"
+  },
+  "deadend:Daz5rXbz2w3:research": {
+   "id": "X5",
+   "kind": "deadend",
+   "key": "deadend:Daz5rXbz2w3:research",
+   "title": "Website with anime reference sheets and palettes",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-11-14T14:01:01-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-11-14T14:00:53-05:00"
+  },
+  "playbook:Workflow-rules CLAUDE.md template (plan, subagents, lessons, verify)": {
+   "id": "P7",
+   "kind": "playbook",
+   "key": "playbook:Workflow-rules CLAUDE.md template (plan, subagents, lessons, verify)",
+   "title": "Workflow-rules CLAUDE.md template (plan, subagents, lessons, verify)",
+   "status": "new",
+   "sends": [],
+   "replies": [],
+   "added_at": "2026-11-14T21:00:54-05:00"
+  },
+  "focus:unlazy": {
+   "id": "F6",
+   "kind": "focus",
+   "key": "focus:unlazy",
+   "title": "unlazy",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-11-15T10:01:09-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-11-15T10:00:54-05:00"
+  },
+  "digest:https://www.reddit.com/r/ClaudeCode/comments/1xw7ylh/i_spent_4500_hours_coding_with_ai_this_is_the/": {
+   "id": "D9",
+   "kind": "digest",
+   "key": "digest:https://www.reddit.com/r/ClaudeCode/comments/1xw7ylh/i_spent_4500_hours_coding_with_ai_this_is_the/",
+   "title": "4,500-hour Claude Code setup repo",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-11-18T19:01:00-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-11-18T19:00:54-05:00"
   }
  },
  "next_number": {
-  "P": 3,
-  "D": 4,
-  "F": 3,
-  "X": 3
+  "P": 8,
+  "D": 10,
+  "F": 7,
+  "X": 6
  },
- "replies_checked_until": 1794444152.0
+ "replies_checked_until": 1795023429.0
 }

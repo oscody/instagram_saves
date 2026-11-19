@@ -49,7 +49,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from describe import CLAUDE_LIMIT_EXIT, needs_description, written_by_hailo
-from download import (BLOCKED_EXIT, BLOCKED_FILE, CAP_RETRY_FILE, DEFAULT_JSON, IG_DIR, LOGGED_OUT_EXIT,
+from download import (SAVES_DAILY, SAVES_JSON, BLOCKED_EXIT, BLOCKED_FILE, CAP_RETRY_FILE, DEFAULT_JSON, IG_DIR, LOGGED_OUT_EXIT,
                       LOGGED_OUT_FILE, blocked_until, needs_download)
 from research import CLAUDE_LIMIT_EXIT as RESEARCH_LIMIT_EXIT, existing_research, post_notes
 from transcribe import needs_transcript
@@ -135,8 +135,55 @@ def rest_reason(now: datetime) -> str | None:
     return None
 
 
-def pending() -> dict:
-    links = json.loads(DEFAULT_JSON.read_text())["links"]
+SAVES_SYNC = SAVES_JSON.parent / "sync_saves.py"
+SAVES_SYNC_EVERY = 20  # hours between reads of the saved list (about 10 requests; a full read once a week)
+
+
+def source_files() -> list:
+    """The export files the stages run on. Saves go first, so their 10 a day are not crowded out by the chat backlog."""
+    return ([SAVES_JSON] if SAVES_JSON.exists() else []) + [DEFAULT_JSON]
+
+
+def source_args(source: Path, script: str = "") -> tuple:
+    """Extra stage arguments for an export file: none for the chat file."""
+    if source == DEFAULT_JSON:
+        return ()
+    return ("--json", str(source)) + (("--source-cap", str(SAVES_DAILY)) if script == "download.py" else ())
+
+
+def sync_saves() -> None:
+    """Read the saved list about once a day. A failure is only logged; the saves file keeps what it had."""
+    if not SAVES_SYNC.exists():
+        return
+    try:
+        synced = datetime.fromisoformat(json.loads(SAVES_JSON.read_text())["synced_at"])
+        age = (datetime.now(timezone.utc) - synced).total_seconds() / 3600
+    except (OSError, ValueError, KeyError, TypeError):
+        age = float("inf")
+    if age < SAVES_SYNC_EVERY:
+        logger.info(f"  Saved list read {age:.1f} h ago, next read after {SAVES_SYNC_EVERY} h")
+        return
+    started = time.monotonic()
+    try:
+        result = subprocess.run([sys.executable, str(SAVES_SYNC)], cwd=SAVES_SYNC.parent,
+                                env={**os.environ, "IG_PIPELINE": "1"})
+        logger.info(f"  sync_saves.py finished in {(time.monotonic() - started) / 60:.1f} min (exit code {result.returncode})")
+        if result.returncode:
+            logger.warning(f"  SAVES SYNC FAILED: no new saved posts this run. See {SAVES_SYNC.parent / 'sync.log'}")
+    except OSError:
+        logger.exception("Could not start the saves sync")
+
+
+def pending(source: Path = None) -> dict:
+    """What is left to do, in one export file or (with no file given) in all of them."""
+    links = []
+    for path in ([source] if source else source_files()):
+        try:
+            links += json.loads(path.read_text())["links"]
+        except (OSError, ValueError, KeyError):
+            if path == DEFAULT_JSON:
+                raise
+            logger.warning(f"  Could not read {path.name}; saved posts are skipped this time")
     return {
         "download": sum(needs_download(r, IG_DIR, False) for r in links),
         "transcribe": sum(needs_transcript(r, IG_DIR, False) for r in links),
@@ -338,7 +385,7 @@ def save_health_state(state: dict) -> None:
 
 def alert(key: str, text: str) -> None:
     """Report a stop or failure to the Hermes chat, once per key and again daily while it lasts."""
-    from status_report import send_hermes
+    from status_report import HERMES_ALERT_TARGET, send_hermes
 
     state = load_health_state()
     last = state.get("last_alert") or {}
@@ -348,7 +395,7 @@ def alert(key: str, text: str) -> None:
                 return
         except (KeyError, ValueError, TypeError):
             pass
-    sent, error = send_hermes(f"{ALERT_PREFIX} {text}")
+    sent, error = send_hermes(f"{ALERT_PREFIX} {text}", target=HERMES_ALERT_TARGET)
     if not sent:
         logger.error(f"Could not send the alert to Hermes: {error}")
         return
@@ -360,13 +407,14 @@ def alert(key: str, text: str) -> None:
 
 def resolve_alert() -> None:
     """After an alert, say once that the pipeline finished a batch normally again."""
-    from status_report import send_hermes
+    from status_report import HERMES_ALERT_TARGET, send_hermes
 
     state = load_health_state()
     last = state.get("last_alert")
     if not last or last.get("resolved"):
         return
-    sent, error = send_hermes(f"{ALERT_PREFIX} Running again: a batch finished normally.")
+    sent, error = send_hermes(f"{ALERT_PREFIX} Running again: a batch finished normally.",
+                              target=HERMES_ALERT_TARGET)
     if not sent:
         logger.error(f"Could not send the running again message to Hermes: {error}")
         return
@@ -519,6 +567,7 @@ def main() -> int:
                     export(args.backfill_pages)
                 else:
                     logger.info(f"  Chat read {age:.1f} h ago, next read after {args.export_every:g} h")
+                sync_saves()
             before = pending()
             logger.info(f"Pending: {before}")
             if not any(before[k] for k in work):
@@ -527,9 +576,10 @@ def main() -> int:
             batch_no += 1
             logger.info(f"{BATCH_LINE} {batch_no} === ({pi_status()})")
             describe_hit_limit = False
-            for script, key in (("download.py", "download"), ("transcribe.py", "transcribe"), ("describe.py", "describe")):
-                if pending()[key]:
-                    code = run_stage(script, args.batch)
+            stages = (("download.py", "download"), ("transcribe.py", "transcribe"), ("describe.py", "describe"))
+            for source, (script, key) in ((s, st) for s in source_files() for st in stages):
+                if pending(source)[key]:
+                    code = run_stage(script, args.batch, *source_args(source, script))
                     if script == "download.py" and code == LOGGED_OUT_EXIT:
                         logger.error(f"  LOGGED OUT: Instagram logged the session out, see {LOGGED_OUT_FILE}")
                     if script == "download.py" and code == BLOCKED_EXIT:
@@ -538,11 +588,15 @@ def main() -> int:
                         describe_hit_limit = claude_limited = True
                         logger.info("  Claude hit its usage limit during describe, the Hailo did the rest")
             # Each batch tries again, so upgrades start again on their own once the limit resets.
-            if args.upgrade_batch and pending()["qwen"]:
+            for source in source_files() if args.upgrade_batch else ():
+                if not pending(source)["qwen"]:
+                    continue
                 if describe_hit_limit:
                     logger.info("  Upgrade skipped this batch: Claude is at its usage limit")
-                elif run_stage("describe.py", args.upgrade_batch, "--upgrade") == CLAUDE_LIMIT_EXIT:
+                    break
+                if run_stage("describe.py", args.upgrade_batch, "--upgrade", *source_args(source)) == CLAUDE_LIMIT_EXIT:
                     logger.info("  Upgrade stopped: Claude is at its usage limit")
+                    break
             after = pending()
             if all(after[k] >= before[k] for k in work):
                 logger.warning(f"Batch {batch_no} made no progress, stopping: {after}")

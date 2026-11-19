@@ -21,14 +21,14 @@ Like and follow if you enjoyed the content!
 
 ## Research
 
-* Verdict: Unresolved. I found no public copy of the code or a write-up of the reverse engineering. The claim that these snippets come from Duolingo's app is unverified.
-* Checked: 2026-10-22 by claude-sonnet-5-5
+* Verdict: Unresolved. I found no public copy of the code or a write-up of this reverse engineering. The snippets come from a decompiled app, so the post is plausible, but I couldn't confirm it.
+* Checked: 2026-11-13 by claude-sonnet-5-5
 
 ### Resources
 
-* [Duobot (mc51/duobot) (github.com)](https://github.com/mc51/duobot): repo, found by search, not opened, low confidence. It is a reverse-engineering project on Duolingo's API for lesson automation. It does not cover notifications or churn, so it is probably not what the post shows.
-* [How Duolingo Perfected the Art of Push Notifications (tinomwadeyi.substack.com)](https://tinomwadeyi.substack.com/p/how-duolingo-perfected-the-art-of): page, found by search, not opened, low confidence. Third-party commentary on Duolingo's notification strategy, including a bandit algorithm. It is not a source for the code in the post.
+* [How does Duolingo monetize? I decompiled the Android app v6.79.5 (DEV Community) (dev.to)](https://dev.to/orange_black_1c98182920bb/how-does-duolingo-monetize-i-decompiled-the-android-app-v6795-5bmn): page, found by search, not opened, low confidence. It is a separate decompile of Duolingo's Android app, but it covers ads and billing, not churn or notifications. It shows decompiling is feasible but is not the post's source.
+* [Duolingo notifications system summary (andymakes.read.cv) (andymakes.read.cv)](https://andymakes.read.cv/duolingo-notifications): page, found by search, not opened, low confidence. Secondhand description of the notification system as a multi-armed bandit over templates. It gives no code and doesn't mention the churn folder.
 
 ### Not found
 
-The code from the post, a public write-up of the reverse engineering, and any evidence for the "tomorrow probability", Wi-Fi tracking or silent-mode snippets. I did not open any search result. The vault has no related notes.
+The code from the post, a public write-up of it, and any evidence for the "latest_tomorrow_prob" churn calculation, Wi-Fi fingerprinting or silent-mode tracking. I did not open any search result. The vault has no notes on this post.
