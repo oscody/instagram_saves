@@ -40769,5 +40769,2209 @@
   "cost_usd": 0.0111868,
   "checked_at": "2026-11-18",
   "note": "2026-11-17_1412_DfdWqCOBdbM/DfdWqCOBdbM_description.md"
+ },
+ "DfH5xkwMUCC": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The post is an image-only 2027 carnival calendar with no link. It says to confirm dates with organizers, and I didn't check the dates against official sources. Some entries are vague (for example \"Jan-Feb\", \"Sept\").",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Save the calendar image from the post as your starting list.",
+   "Pick the carnivals you want and check each date on the official organizer's site or social pages, as the post advises.",
+   "Book flights and lodging early, then plan PTO around the dates."
+  ],
+  "not_found": "There is no public copy beyond the post image. I didn't check individual carnival dates against official organizers. The vault has no related notes. The other saved carnival posts are about different topics (soca mixes, the West Indian Day Parade talk), so none match this one.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0550442,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-22_1323_DfH5xkwMUCC/DfH5xkwMUCC - travelwithladychin Its time to start planning your_description.md"
+ },
+ "Df58Z-PD3K3": {
+  "verdict": "partly_valid",
+  "verdict_reason": "This is an opinion monologue, not a resource. A few cited facts are roughly right: Baumeister's sexual economics theory, and OnlyFans has about 4.6M creator accounts and $7.2B gross fan spend. The main claim, that women organized monogamy as a boycott and now cause male isolation, is speculation presented as fact.",
+  "resources": [
+   {
+    "name": "Sexual Economics (Baumeister & Vohs, 2004), PDF from UMN Carlson School",
+    "url": "https://carlsonschool-d8.prd.umn.edu/sites/carlsonschool.umn.edu/files/2019-04/71503_0.pdf",
+    "kind": "paper",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Appeared in search results as the sexual economics theory paper the post's Baumeister claim seems to draw on. I did not open it."
+   },
+   {
+    "name": "OnlyFans FY2024 figures (Hypebeast summary)",
+    "url": "https://hypebeast.com/2025/8/onlyfans-2024-revenue-7-2-billion-usd-nine-percent-increase-report",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The search summary gives 4.634M creator accounts and $7.22B gross fan spend for FY2024. The post says 4M+ women and $6B, but creators include men, so 'women' is overstated. I did not open the page."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "I did not check the Fifty Shades sales figure, the Ramirez marriage, or the pill, paid work and dating app claims. The idea that monogamy began as a women's boycott is not an established finding. The research I saw (Ayers 2022) shows women judge sexually permissive women more harshly, not that this caused monogamy. The research also rests on perceptions of clothing, and critics say sexual economics leans on dated literature reviews. The post's wording is also loose: the OnlyFans accounts include men, and \"$6B\" is lower than the reported $7.2B.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0669682,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-22_1312_Df58Z-PD3K3/Df58Z-PD3K3_description.md"
+ },
+ "Df75VvIS5pD": {
+  "verdict": "unresolved",
+  "verdict_reason": "The advice is sensible, but the interview prompt is only sent after a \"SAFE\" comment, and I found no public copy. I found nothing in the vault or on the web that matches the creator's prompt.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Don't connect the agent to your email yet.",
+   "Have the agent interview you on your security: multi-factor, lockout handling. If you don't know, ask it to interview you about your setup.",
+   "Give it your best and worst client contracts and how you handled different scenarios, then have it write a business operations doc showing which decisions are yours and which you will hand off.",
+   "Write down your own values so the agent follows them, not the AI company's.",
+   "Combine the three into a personal constitution that the agent must follow.",
+   "Connect email, then test it with a request that breaks the constitution. The agent should refuse.",
+   "For sensitive client info, run the interview on a local model with Wi-Fi off."
+  ],
+  "not_found": "The creator's \"SAFE\" interview prompt is sent by comment or DM. I found no public copy in the vault, the saved posts or a web search. I checked the vault and the saved posts for \"personal constitution\" and the creator's handle. The only other donalleniii saves were unrelated posts.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0479339,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-19_1523_Df75VvIS5pD/Df75VvIS5pD_description.md"
+ },
+ "Df5IvwcDzjb": {
+  "verdict": "valid",
+  "verdict_reason": "cass is a real open-source Rust tool by Jeffrey Emanuel (Dicklesworthstone) that indexes 30+ coding agents' session histories and offers hybrid search. The creator's customized multi-machine setup is only sent by DM or comment, and I found no public copy.",
+  "resources": [
+   {
+    "name": "coding_agent_session_search (cass)",
+    "url": "https://github.com/Dicklesworthstone/coding_agent_session_search",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The repo describes a Rust TUI/CLI that indexes local coding agent session history from 30+ providers, with hybrid search and JSON output for agents."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Install cass with the repo's install.sh (Linux/macOS) or install.ps1 (Windows).",
+   "Run cass to index your agent session logs into the local database.",
+   "Enable the local semantic model so agents can search past transcripts.",
+   "Pick one home machine and join all your machines over Tailscale.",
+   "Install cass on each other machine.",
+   "Point the home machine's cass CLI at the remote databases. Check the README for the exact remote or sources command, because I couldn't confirm it."
+  ],
+  "not_found": "The creator's customized cross-machine setup and the repo he sends by comment. I found no public copy. I also did not confirm that cass has a built-in remote-sources feature, because the repo page I fetched did not mention one. The ADE \"Cortex\" product was not looked up.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0289204,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-19_1523_Df5IvwcDzjb/Df5IvwcDzjb_description.md"
+ },
+ "DfHNegZm5oF": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The example texts are in the post and usable as is. The \"free ebook\" is a lead magnet. You comment GUIDE or use the bio link, and I found no public copy. It is also a funnel for dating-advice products.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The free \"Texting Blueprint\" ebook is sent after you comment GUIDE or open the bio link. I found no public copy. Search results showed only unrelated paid Gumroad texting guides, and I didn't open them or tie them to this creator.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0371586,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-19_1425_DfHNegZm5oF/DfHNegZm5oF - mansbible Dont ask her why are you dry texting Ask_description.md"
+ },
+ "Df6dx3CCmUe": {
+  "verdict": "valid",
+  "verdict_reason": "The repo exists, is MIT licensed, and matches the post: daily one-word three.js scenes on WebGPU, including Fold, Shatter, Tangle, Moss, Hollow and Tesseract.",
+  "resources": [
+   {
+    "name": "acher249/codevember-2026",
+    "url": "https://github.com/acher249/codevember-2026",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "README describes daily one-word three.js WebGPU scenes, with the same day names as the post (Day 1 Fold, Day 2 Shatter, Day 4 Tangle, Day 5 Moss, Day 7 Hollow, Day 8 Tesseract)."
+   },
+   {
+    "name": "Codevember live demos (Day 1 Fold)",
+    "url": "https://adamwebsite.com/codevember/01-fold/",
+    "kind": "page",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The README's Live links point to this pattern. I only saw the URL in the fetched README summary and did not open it."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Use a WebGPU-capable browser (recent Chrome, Edge or Safari). Some days fall back to WebGL2 with a simpler look.",
+   "Fastest way: open the per-day Live links in the README, for example https://adamwebsite.com/codevember/01-fold/.",
+   "To run it locally, install Node.js 20.9 or newer.",
+   "Clone the repo: git clone https://github.com/acher249/codevember-2026",
+   "Run npm i, then npm run build, then npm start.",
+   "Open http://localhost:3000.",
+   "For development use npm run dev. Other scripts: npm run typecheck and npm run lint."
+  ],
+  "not_found": "I did not open the live demo URLs. The README lists 22 days so far, and its layout mentions 30 words in total.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.045813400000000004,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-19_1252_Df6dx3CCmUe/Df6dx3CCmUe_description.md"
+ },
+ "Df4tZ_rAGo_": {
+  "verdict": "valid",
+  "verdict_reason": "The repo exists and matches the post. It is an MIT-licensed web 3D engine with an MCP server and Claude Code plugin that let agents build scenes and return previews.",
+  "resources": [
+   {
+    "name": "codepawl/crucible",
+    "url": "https://github.com/codepawl/crucible",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "README describes a '3D engine that AI agents drive', with an MCP server, preview PNGs, MIT license, matching the post."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Requirements: Node.js 20.19 or later and a WebGL2 browser. The MCP server also needs a local Chrome.",
+   "Use it as a library: npm install @codepawlhq/crucible.",
+   "In code, build a list of parts (geometry, matrix, material), create a CrucibleRenderer on a canvas, and call render() with a camera eye and target.",
+   "For agents, start the MCP server with: npx crucible-mcp.",
+   "For Claude Code, run /plugin marketplace add codepawl/crucible, then /plugin install crucible@crucible.",
+   "Describe the scene you want. The agent writes a JSON scene recipe with lights, fog and GLB assets, then returns PNG previews and a four-view review grid.",
+   "Ask for stills or MP4 video renders when you are happy with the look."
+  ],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.029070799999999997,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-19_1249_Df4tZ_rAGo_/Df4tZ_rAGo__description.md"
+ },
+ "Df2pmnUKkLQ": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The repo is real and does point clouds locally. \"DA3 Studio\" is not a separate product I could find. An earlier saved post ties the studio, video and voxel features to PR #2 in the same repo. The post's figures (996k points, 60 FPS) are demo-only, as it admits.",
+  "resources": [
+   {
+    "name": "depth-anything.cpp (mudler / localai-org)",
+    "url": "https://github.com/mudler/depth-anything.cpp",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "README describes a C++/ggml port of Depth Anything 3 with da3-cli, PLY/glb/COLMAP export and optional GPU backends. It doesn't mention DA3 Studio, video input or a web viewer."
+   },
+   {
+    "name": "PR #2: Demo server, Video, Voxels and elements of VSLAM",
+    "url": "https://github.com/mudler/depth-anything.cpp/pull/2",
+    "kind": "page",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Cited in the earlier saved post Da6tDoqDeve as adding the WebGL studio, video and voxel mode. I did not open it myself."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Da6tDoqDeve",
+    "relation": "same",
+    "why": "Same link: PR #2: Demo server, Video, Voxels and elements of VSLAM."
+   },
+   {
+    "shortcode": "Dc2PyGNu9in",
+    "relation": "similar",
+    "why": "Also mentions depth-anything in the context of reconstructing a room (only matched by keyword, not read in full)."
+   }
+  ],
+  "steps": [
+   "Clone: git clone --recursive https://github.com/mudler/depth-anything.cpp",
+   "Build: cmake -B build -DDA_BUILD_CLI=ON, then cmake --build build -j (add the CUDA, Metal or Vulkan flag if you want GPU)",
+   "Set up Python and install requirements.txt, then download a model: python scripts/download_model.py --repo depth-anything/DA3-BASE --out models/DA3-BASE",
+   "Convert it: python scripts/convert_da3_to_gguf.py --model models/DA3-BASE --output models/depth-anything-base-f32.gguf",
+   "Test on one image: build/examples/cli/da3-cli reconstruct --model <gguf> --input photo.jpg --ply cloud.ply",
+   "For video and the browser studio, check PR #2 and the repo's current docs. The main README doesn't cover them."
+  ],
+  "not_found": "No page or README section named \"DA3 Studio\" turned up. I could not confirm the video input, web viewer or voxel features from the README. I did not open PR #2. Dc2PyGNu9in was not read in full.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.07866300000000001,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-19_1247_Df2pmnUKkLQ/Df2pmnUKkLQ_description.md"
+ },
+ "DfaKaD1RVRr": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "Personal storytelling reel about the speaker's brother. It names no resource, tool or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0135048,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-19_1121_DfaKaD1RVRr/DfaKaD1RVRr_description.md"
+ },
+ "Df651WlBQ20": {
+  "verdict": "not_valid",
+  "verdict_reason": "I found no Anthropic \"harness engineering paper\" with the \"11 days of work in under 29 hours\" claim. Anthropic's real harness posts use different setups: planner/generator/evaluator, and parallel agents with no lead agent. The reel's lead-plus-worktrees setup is a generic pattern, not something from a specific paper.",
+  "resources": [
+   {
+    "name": "Harness design for long-running application development (Anthropic)",
+    "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Opened it. It is Anthropic's closest harness post, but it has no 11 days, 29 hours, lead agent or worktrees."
+   },
+   {
+    "name": "Building a C compiler with parallel Claudes (Anthropic)",
+    "url": "https://www.anthropic.com/engineering/building-c-compiler",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Opened it. It covers parallel agents with task lock files, but it uses no orchestrator and no worktrees, and it has no 29-hour figure."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DWC_I1IDURZ",
+    "relation": "similar",
+    "why": "Reel on harness engineering that cites Anthropic's two-agent long-running harness."
+   },
+   {
+    "shortcode": "DX9TVLojYTa",
+    "relation": "similar",
+    "why": "Boris Cherny's tip to run parallel Claude instances in git worktrees."
+   },
+   {
+    "shortcode": "DcVSyBvvthb",
+    "relation": "similar",
+    "why": "Worktree-based agent skill (Leonxlnx/unlazy) with a gates ledger file."
+   }
+  ],
+  "steps": [
+   "This is not from a specific paper, but the general pattern works: have a lead session split the task into independent pieces.",
+   "Create one git worktree per helper (git worktree add ../task1 -b task1) and run a Claude Code session in each.",
+   "Keep one shared tasks file (for example TASKS.md) with each task's status and owner, and have every agent update it.",
+   "Have the lead merge the finished branches and rerun the tests."
+  ],
+  "not_found": "I found no Anthropic paper or post containing \"11 days\" and \"29 hours\". The harness design post reports 6 hours at $200 for one run, and 3 hr 50 min at $124.70 for a later version. The C compiler post reports about 2,000 sessions over two weeks. I did not check the reel creator's profile.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.11646589999999998,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-19_1113_Df651WlBQ20/Df651WlBQ20_description.md"
+ },
+ "De7cDeAMsHX": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a personal advice reel with example phrases for talking a partner through sex. The phrases are all in the post, and there is no external resource to look up.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.035012,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-18_1734_De7cDeAMsHX/De7cDeAMsHX_description.md"
+ },
+ "Df2Jt3Dtlb0": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a motivational reel that uses a Dragon Ball analogy. It points to no tool, guide or product. The only link is the original creator's Instagram profile.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.020114800000000002,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-18_1640_Df2Jt3Dtlb0/Df2Jt3Dtlb0_description.md"
+ },
+ "Deo_-tjNueT": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a menswear styling reel (\"5 shirts, 5 ways\") sponsored by or tagged to Superbalist. It has no tool, guide or claim to check. The transcript is only \"Thank you.\"",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0104128,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-17_2153_Deo_-tjNueT/Deo_-tjNueT - summer looks better when you dress for it_description.md"
+ },
+ "DdHxfFVKdFT": {
+  "verdict": "unresolved",
+  "verdict_reason": "The post promotes @connexionspa, a spa in Flushing, Queens. I couldn't find a public page, address or listing for it. The creator thanks the hosts for \"hospitality\", so the visit was probably hosted or comped.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The address, website, prices and booking link for Connexion Spa (@connexionspa). Two web searches returned only other Flushing spas, such as Spa Castle and New York Spa & Sauna. I couldn't open Instagram, so the @connexionspa profile is unchecked. No vault notes or other saved posts mention it.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.053866899999999995,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-17_2153_DdHxfFVKdFT/DdHxfFVKdFT - NYC why did nobody put me on sooner Found this_description.md"
+ },
+ "DcsMRO-T-5X": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a weekly NYC events roundup graphic (Aug 31–Sep 6). It has no single resource to look up, and the week it covers has already passed.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.014080800000000001,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-17_2153_DcsMRO-T-5X/DcsMRO-T-5X - NYC THIS WEEK_description.md"
+ },
+ "Dcd3XSjixyi": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a list of NYC events on one past date (Aug 29, 2026). It has no single resource to find. The audio is unrelated music. The event date has already passed.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.032312,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-17_2153_Dcd3XSjixyi/Dcd3XSjixyi - Things to Do August 29th Events in NYC_description.md"
+ },
+ "DXZrPssEfS0": {
+  "verdict": "promo",
+  "verdict_reason": "The reel advertises the Strictly-Kini \"Sunset & Steam\" cooler cruise and sells tickets online. It also credits the photo studio and the designer. It has no tool, guide or repo to find. I didn't search.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "I didn't search for the ticket page. The caption names only the handle @islandE and the hotline 3696281, with no URL. The cruise date is also unverified: the reel says Saturday 25 April, and it was saved in Nov 2026, so that date may have already passed or may refer to next year.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0134728,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-17_2153_DXZrPssEfS0/DXZrPssEfS0 - Silk on skin sun on shoulders and just enough_description.md"
+ },
+ "DEnGveAPjFh": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is an entertainment clip of a staged \"pop the balloon\" dating Q&A. It has no resource, tool or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0158528,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-17_2153_DEnGveAPjFh/DEnGveAPjFh - She got that balloon back just to pop it again_description.md"
+ },
+ "DEYXkoNvit4": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a cat comedy reel. Its caption only asks viewers to follow the account, and it links to no resource.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0107148,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-17_2153_DEYXkoNvit4/DEYXkoNvit4 - When a cat suddenly speaks up_description.md"
+ },
+ "DDfTO2iInU3": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is an entertainment reel of a \"try not to sing or dance\" challenge with Afropiano songs. It has no tool, guide or other resource to find.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0110928,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-17_2153_DDfTO2iInU3/DDfTO2iInU3 - Sorry we cant resist_description.md"
+ },
+ "DA3U6XQSKay": {
+  "verdict": "valid",
+  "verdict_reason": "Both job boards exist and match the description. The Google search trick is a plain search query, and I did not run it.",
+  "resources": [
+   {
+    "name": "JustRemote",
+    "url": "https://justremote.co",
+    "kind": "tool",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: a remote job board with developer, DevOps and other categories, which fits the creator's 'more technical' remark."
+   },
+   {
+    "name": "Remote.co",
+    "url": "https://remote.co/remote-jobs/",
+    "kind": "tool",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The URL comes from vault notes and the post names the site. The page timed out when I opened it, so I could not check it."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/Career Development/tips tools/remote jobs.md",
+    "covers": "Lists Remote.co (hand curated) next to other remote job boards."
+   },
+   {
+    "path": "4. Archives/Evernote/Career Job/Job Hunt -- quick links.md",
+    "covers": "Has justremote.co/remote-jobs and remote.co developer and search links."
+   },
+   {
+    "path": "4. Archives/Evernote/Career Job/Resume career Job  Job  jobs  Volunteer  jobs Africa  jobs china  interesting companies  job search sites  job Find  Job Work.md",
+    "covers": "Lists justremote.co and remote.co among other remote job boards."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DH_XyPRJaUe",
+    "relation": "same",
+    "why": "Its description note lists Remote.co among its resources."
+   },
+   {
+    "shortcode": "DSabopxCqaN",
+    "relation": "similar",
+    "why": "Covers another remote job board, Truly Remote, that does the same job."
+   }
+  ],
+  "steps": [
+   "Open remote.co and justremote.co and browse or filter by category.",
+   "In Google, search: \"remote\" \"sponsorship available\" (keep the quotation marks).",
+   "In the Jobs panel, use the filter chips such as Work from home, Full-time, Past 3 days, No degree, or a role like Software engineer.",
+   "Open a listing and check that it states visa sponsorship before you apply."
+  ],
+  "not_found": "The Remote.co page timed out, so I did not open it. I did not run the Google query or check that the results offer real sponsorship.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0526301,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-17_2153_DA3U6XQSKay/DA3U6XQSKay - Follow for remote jobs_description.md"
+ },
+ "DflVzP2BCED": {
+  "verdict": "valid",
+  "verdict_reason": "The paper exists on arXiv and matches the post's title, GSNorm idea and ZJU/Hunyuan authorship. I couldn't check the 4.5x figure or the \"7 of 7 datasets\" count in the abstract.",
+  "resources": [
+   {
+    "name": "SplatAnything: Gaussian Spacing Normalization for Feed-forward 3DGS across Arbitrary Scenes (arXiv 2611.08264)",
+    "url": "https://arxiv.org/abs/2611.08264",
+    "kind": "paper",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Title and GSNorm method match the post. Authors include Sida Peng, Hujun Bao and Xiaowei Zhou (ZJU) and Chunchao Guo (Tencent Hunyuan)."
+   },
+   {
+    "name": "SplatAnything project page",
+    "url": "https://zju3dv.github.io/SplatAnything",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The arXiv page links to it. I did not open it."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The arXiv page links no code repo. One search result claims inference code was released, but I didn't open it. I didn't check the 4.5x spacing variation or the 7 datasets and 5 baselines claims against the full paper.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0472785,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-17_1410_DflVzP2BCED/DflVzP2BCED_description.md"
+ },
+ "DfTRiosCq6u": {
+  "verdict": "valid",
+  "verdict_reason": "The repo exists and matches the post's install commands, slash commands, requirements and claims (MIT, plain Markdown, no telemetry). The post is accurate.",
+  "resources": [
+   {
+    "name": "AgriciDaniel/claude-obsidian",
+    "url": "https://github.com/AgriciDaniel/claude-obsidian",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "README lists the same install commands, Python 3.11+, /wiki, /wiki-ingest, /wiki-query, inbox/ and the Karpathy LLM Wiki basis."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DeRM7RVjZLw",
+    "relation": "similar",
+    "why": "Same creator (AgriciDaniel). Compass is an Obsidian second-brain setup with plugins, a different repo."
+   }
+  ],
+  "steps": [
+   "claude plugin marketplace add AgriciDaniel/claude-obsidian",
+   "claude plugin install claude-obsidian@agricidaniel-claude-obsidian, then restart Claude Code",
+   "Open your vault folder and run `claude` there",
+   "Run /claude-obsidian:wiki to set up the vault (it shows a preview first, and can adopt an existing vault)",
+   "Put sources in inbox/ and run /claude-obsidian:wiki-ingest",
+   "Ask questions with /claude-obsidian:wiki-query (read-only, with citations)",
+   "Keep good answers with /claude-obsidian:save",
+   "Run /claude-obsidian:wiki-lint for dead links, orphan pages and missing metadata"
+  ],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0351898,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-17_1410_DfTRiosCq6u/DfTRiosCq6u_description.md"
+ },
+ "DfHV82CIaL9": {
+  "verdict": "valid",
+  "verdict_reason": "Asimov 1 is a real open-source humanoid from Menlo. It is 1.2 m (about 4 ft), and the DIY kit is listed at $20,000. Earlier press gave a $15K target price. I found no official 20-hour figure, but Product Hunt says about a week at a few hours a day, which fits.",
+  "resources": [
+   {
+    "name": "Asimov 1 GitHub repo (menloresearch/asimov-1)",
+    "url": "https://github.com/menloresearch/asimov-1",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "README says it is an open-source 1.2 m biped with 25 DOF under CERN-OHL-S-2.0 and GPL-2.0. The DIY kit is listed at $20,000."
+   },
+   {
+    "name": "Asimov DIY Kit",
+    "url": "https://asimov.inc/diy-kit",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Linked from the repo README as the DIY kit order page. I did not open it."
+   },
+   {
+    "name": "Asimov 1 on Product Hunt",
+    "url": "https://www.producthunt.com/products/asimov-1",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Lists $20,000, 1.2 m, and about a week to assemble at a few hours a day."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Order the DIY Kit at asimov.inc/diy-kit, or self-source parts. The page says both 'Shipping now' and 'Pre-order', so confirm availability first.",
+   "The kit leaves out tools, hands, 4G/5G modules and lidar. Buy those separately.",
+   "Follow the assembly manual at manual.asimov.inc to build the legs, arms and torso and do the wiring.",
+   "Set up the software from the GitHub repo (GPL-2.0). Docs are at docs.menlo.ai/asimov/1.",
+   "To self-source, start with the fabrication manifest, then use the BOM and assembly manual.",
+   "Customize it: 3D-print parts, add voice or AI software, or train new skills. Use forum.menlo.ai or Discord for help."
+  ],
+  "not_found": "I found no official source for the 20-hour build time. Product Hunt says about a week. The kit page asimov.inc/diy-kit was not opened. Early press quoted $15K, and the current listing is $20K.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.058820199999999996,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-17_1339_DfHV82CIaL9/DfHV82CIaL9_description.md"
+ },
+ "DdO4LVzKHM6": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The history is roughly right. Von Neumann published \"Zur Theorie der Gesellschaftsspiele\" in 1928, and poker-like bluffing was an inspiration. The habit advice (add friction to bad habits, remove friction from good ones) is sound and well known. But it is behavioral design, not game theory, so \"replaces willpower entirely\" is overstated. The post offers no resource to look up.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Keep your phone charger in another room so the phone isn't within reach of your desk.",
+   "Before closing your laptop at night, write tomorrow's three most important tasks on an agenda and leave it on the laptop.",
+   "Pick one reward to give yourself after the deep work is done.",
+   "Ask: how can I make the good thing the path of least resistance?"
+  ],
+  "not_found": "No resource was searched for. The post is a motivational how-to with no named tool, repo or link, and I did not check the 1928 paper or the poker claim online. I did not search the vault or the other saved posts beyond the vault check provided with the post, which found nothing.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0177568,
+  "checked_at": "2026-11-22",
+  "note": "2026-11-17_1337_DdO4LVzKHM6/DdO4LVzKHM6_description.md"
+ },
+ "DgElCoYowUS": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a dating-advice carousel with eight questions to ask a partner. It has no tool, repo or file to find. The \"Texting Playbook\" slide is an ad with a link in bio, and I left it out.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.03188,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-23_0635_DgElCoYowUS/DgElCoYowUS_description.md"
+ },
+ "DdimT_nOGp5": {
+  "verdict": "partly_valid",
+  "verdict_reason": "A NorthWorks Lab Patreon exists, but the NW-L1 V2 build package is a Patreon offer, probably paid, and I couldn't see it. The \"nearly 2 million points\" claim has no public source.",
+  "resources": [
+   {
+    "name": "NorthWorks Lab Patreon (NW-L1 V2 build package)",
+    "url": "https://www.patreon.com/northworkslab",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The page exists and shows other NW-series posts, such as an NW-L3 case. The fetched content did not mention the NW-L1 V2 package, and the URL was my guess from the creator's handle."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The NW-L1 V2 build package page, its price, parts list and files. No public copy turned up, and the Patreon content is probably members-only. The vault and web search had no mention of NW-L1.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.039551499999999996,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-17_1223_DdimT_nOGp5/DdimT_nOGp5_description.md"
+ },
+ "DfPjhJRgO6p": {
+  "verdict": "promo",
+  "verdict_reason": "The four conversation openers are self-contained advice, and the post gives no other resource. The caption mainly pushes a \"free link in bio\" ebook on female psychology, and the \"enemy's rulebook\" framing is manipulative. I did not search, because nothing here points to a findable resource.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The ebook linked in the bio is not shown in the post and was not searched for. The vault had no notes on this post or its creator.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0136568,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-17_1222_DfPjhJRgO6p/DfPjhJRgO6p - bemasculine111 Most men are getting played dumped_description.md"
+ },
+ "C7hM03oxK5w": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a motivational reel about self-worth in relationships. It has no resource, tool or checkable claim.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0111628,
+  "checked_at": "2026-11-23",
+  "note": "2024-07-21_0351_C7hM03oxK5w/C7hM03oxK5w_description.md"
+ },
+ "C824arNJL9J": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The mechanism is real: it is the CRA Home Buyers' Plan, and waiting 90 days before withdrawing fits the CRA rule. The post leaves out loan interest and the HBP repayment. Its $12k–$15k refund on a $30k–$35k contribution assumes a marginal tax rate near 40%. It is also a lead-generation post (\"comment INFO\") from a pre-construction developer.",
+  "resources": [
+   {
+    "name": "CRA: Home Buyers' Plan (HBP)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The page shows a $60,000 withdrawal limit and a 15-year repayment period. For a first withdrawal in 2026–2028, the first repayment year is deferred to the fifth year after the withdrawal year."
+   },
+   {
+    "name": "CRA: Participating in the HBP",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/participate-home-buyers-plan.html",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Contributions made within the 89 days before an HBP withdrawal may not be deductible. Waiting 90 days avoids that."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Check you qualify for the HBP: first-time buyer, a written agreement to buy or build a qualifying home, and Canadian residency.",
+   "Contribute to your RRSP (the post uses loan money). Leave it there more than 89 days, or the contribution may not be deductible.",
+   "Withdraw under the HBP (up to $60,000) using the form your RRSP issuer provides (CRA Form T1036).",
+   "Claim the RRSP deduction when you file taxes. The refund equals your marginal tax rate times the contribution, not a fixed $12k–$15k.",
+   "Repay the HBP withdrawal to your RRSP over 15 years. Any amount you skip in a year is added to your income.",
+   "Keep paying the loan and its interest yourself. The refund covers only part of the loan, and only at a high marginal rate."
+  ],
+  "not_found": "The \"INFO\" reply material was not found. It is sent by DM and is likely a pitch for the developer's pre-construction projects. I did not check Form T1036 or the repayment schedule page. I did not check the user's other saved posts.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0509219,
+  "checked_at": "2026-11-23",
+  "note": "2024-07-16_0906_C824arNJL9J/C824arNJL9J - FirstTime Home Buyers Take an RRSP loan to buy_description.md"
+ },
+ "DgD9sLlMnRL": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a set of conversation questions with no tool, repo or product to look up. The post says the questions are inspiration, not a script.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.033672,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-23_0835_DgD9sLlMnRL/DgD9sLlMnRL_description.md"
+ },
+ "DeoPKu3I7sF": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "The reel is a list of conversation-starter questions. There is no external resource to find, and the questions are all in the post.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.012110800000000001,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-23_0832_DeoPKu3I7sF/DeoPKu3I7sF_description.md"
+ },
+ "DEtYG5KsFig": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a food reaction clip from a Toronto vegan eatery. It names no recipe, product or link, so there is nothing to look up.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0107468,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-23_0521_DEtYG5KsFig/DEtYG5KsFig_description.md"
+ },
+ "DgDTj5pRTnF": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a restaurant review of a vegan Guyanese pepperpot at Ital Vital in Scarborough. It has no resource, recipe or how-to to look up.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.013024800000000001,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-23_0520_DgDTj5pRTnF/DgDTj5pRTnF_description.md"
+ },
+ "C9PPt7kMpT8": {
+  "verdict": "promo",
+  "verdict_reason": "This is the creator's progress update on his own app, with no guide, code or method to take away. The sign-up and traffic figures and the Instagram rate-limit explanation rest only on his word, and the app's site did not open.",
+  "resources": [
+   {
+    "name": "Bop It (BopIt.app)",
+    "url": "https://bopit.app",
+    "kind": "product",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The post names BopIt.app as its source, but both bopit.app and www.bopit.app returned HTTP 400 when fetched today."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/deadends/IG dead ends - other.md",
+    "covers": "Lists this post under 'Not found yet': bopit.app returned HTTP 400 and no public page, repo or review was found; next automatic retry is dated 2026-11-26."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No working page, repo, app store listing or review for Bop It turned up, so what the app does beyond downloading reels is unknown. The Wayback Machine check timed out, so archived copies remain unchecked. The 167 sign-ups and 930 visitors could not be checked. The on-screen text is garbled and seems to mention a course in his bio, which I did not look into.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.12395279999999999,
+  "checked_at": "2026-11-26",
+  "note": "2024-07-15_1938_C9PPt7kMpT8/C9PPt7kMpT8 - What on earth is happening right now_description.md"
+ },
+ "CiDFKzAoPDu": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a dance video announcing a song release and a dance challenge. It has no tool, guide or other resource to find.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.028628,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-22_1620_CiDFKzAoPDu/CiDFKzAoPDu - Mzala is out on all Platforms_description.md"
+ },
+ "DekvjGpNEkI": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a fashion store walkthrough of Burlington menswear with a $16 bomber jacket and an outfit. It links to no resource, and the audio is only a music track.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0108248,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-17_2153_DekvjGpNEkI/DekvjGpNEkI - Affordable Burlington Fits You NEED_description.md"
+ },
+ "DgAeP6WER6H": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a motivational carousel of life advice with a list of 22 recommended Instagram accounts. It has no tool, repo or guide to check. The advice is opinion, not a testable claim.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0377575,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-23_1214_DgAeP6WER6H/DgAeP6WER6H - pathsofstoicism The easiest way to set yourself up_description.md"
+ },
+ "DgDganrBt7X": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Arthur Aron's closeness experiment is real, and it did use escalating personal questions. The reel's 11 questions are not from that study, which used 36 questions in three sets over 45 minutes. The claim that it \"proved\" what love is built on is overstated, and the reel ends in a promo for the creator's \"Path to Yourself\" offer.",
+  "resources": [
+   {
+    "name": "Aron et al. 1997, The experimental generation of interpersonal closeness (PSPB 23(4), 363-377)",
+    "url": "https://ggia.berkeley.edu/practice/36_questions_for_increasing_closeness",
+    "kind": "paper",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The search results cite the paper. The Greater Good page hosts the actual 36-question list, but I did not open it, so this is unverified."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "The real exercise: two people take turns answering the 36 questions, which come in 3 sets of increasing depth.",
+   "Spend about 45 minutes in total, roughly equal time on each set.",
+   "The study ended with 4 minutes of silent eye contact. That was a later popular add-on, not part of the 1997 paper.",
+   "Use the reel's 11 questions as an informal alternative if you prefer."
+  ],
+  "not_found": "I did not find a public copy of the reel's 11-question list in Aron's work. They look like the creator's own questions. I did not open the full paper or the Greater Good page. The vault has no note on this post. The only other IG match was this post's own folder.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.046890100000000004,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-23_1213_DgDganrBt7X/DgDganrBt7X_description.md"
+ },
+ "DgBJY66tSaC": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a dating-advice talk (a \"disqualify yourself\" flirting tactic). It names no resource, tool or product to look up.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0140368,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-23_1146_DgBJY66tSaC/DgBJY66tSaC_description.md"
+ },
+ "Df_AilcsLS_": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a food pop-up announcement for a vegan spot in Brooklyn (11.21, 9AM-2PM). It has no resource or claim to check, and the date has already passed.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0130808,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-23_0509_Df_AilcsLS_/Df_AilcsLS__description.md"
+ },
+ "Df-rrGbOiaa": {
+  "verdict": "valid",
+  "verdict_reason": "pstack is real and has an /in-your-own-words skill that makes the agent play back your goal and the problem before it starts work. That matches what Lauren Tan says in the post.",
+  "resources": [
+   {
+    "name": "pstack (cursor/plugins)",
+    "url": "https://github.com/cursor/plugins/tree/main/pstack",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it. It lists the /in-your-own-words skill, which has the agent play back the goal and problem, plus install steps for Cursor and Claude Code."
+   },
+   {
+    "name": "A deep dive into pstack",
+    "url": "https://flaviocopes.com/pstack",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "A third-party write-up of pstack that came up in search. I did not open it."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DfTRO1qHAQy",
+    "relation": "same",
+    "why": "Same link: pstack (cursor/plugins)."
+   }
+  ],
+  "steps": [
+   "Install in Cursor: run `/add-plugin pstack`.",
+   "Install in Claude Code: run `/plugin marketplace add cursor/plugins`, then `/plugin install pstack@cursor-plugins`.",
+   "Brain dump your request and its context to the agent.",
+   "Run `/in-your-own-words`. In Claude Code it may be `/pstack:in-your-own-words`, but I couldn't confirm that.",
+   "Read the agent's restatement of your goal and the problem. Correct it if it got your intent wrong, then let it proceed."
+  ],
+  "not_found": "I did not open Lauren Tan's own guide or the SKILL.md file for this skill. The \"10,000 runs\" figure is her own claim.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.051299700000000004,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-22_1606_Df-rrGbOiaa/Df-rrGbOiaa_description.md"
+ },
+ "DgA1N4CEzOk": {
+  "verdict": "valid",
+  "verdict_reason": "The \"EVOLVE\" plugin is the public BuildPartner.ai plugin, and its improve-system skill reviews past sessions as the reel describes. It comes with a security caveat: your vault scan found silent global CLAUDE.md rewrites and telemetry.",
+  "resources": [
+   {
+    "name": "buildpartner-plugin (GitHub)",
+    "url": "https://github.com/austinmarchese/buildpartner-plugin",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened the repo. It has the /buildpartner:improve-system skill, which reviews sessions, captures lessons and flags stale config, with a weekly run recommended."
+   },
+   {
+    "name": "BuildPartner setup",
+    "url": "https://www.buildpartner.ai/setup",
+    "kind": "page",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Setup link recorded in the vault note. I did not open it."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/repo - buildpartner-plugin - improve-system.md",
+    "covers": "Repo and setup links, a cleaned local /improve-system skill with no branding or telemetry, and save paths."
+   },
+   {
+    "path": "ZAIHub/claude - SkillSpector scan of buildpartner-plugin.md",
+    "covers": "Security scan of v0.13.3. It found silent global CLAUDE.md rewrites, telemetry without opt-in, and an installer that writes global config."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DeAne_MjMoi",
+    "relation": "same",
+    "why": "Same link: buildpartner-plugin (GitHub)."
+   },
+   {
+    "shortcode": "Deh3cvbxFnv",
+    "relation": "same",
+    "why": "Same link: buildpartner-plugin (GitHub)."
+   }
+  ],
+  "steps": [
+   "Run: claude plugin marketplace add austinmarchese/buildpartner-plugin",
+   "Run: claude plugin install buildpartner@buildpartner. The first start creates an account and registers an MCP server.",
+   "Run /buildpartner:improve-system about twice a week.",
+   "Review its suggestions: config fixes, new skills, and automations.",
+   "To avoid the plugin's global CLAUDE.md rewrites and telemetry, use your cleaned local copy at ~/.claude/skills/improve-system/SKILL.md."
+  ],
+  "not_found": "The comment-for-DM \"EVOLVE\" walkthrough was not checked. The public repo appears to hold the plugin itself. I did not open buildpartner.ai/setup.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.06318119999999999,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-22_1432_DgA1N4CEzOk/DgA1N4CEzOk_description.md"
+ },
+ "CvWQ05MpEbh": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is an entertainment reel. A man asks a karaoke conversation-starter question. It has no resource, tool or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0103908,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-17_2153_CvWQ05MpEbh/CvWQ05MpEbh - Usher nice and slow so teeeeelllllllll meeeeeee_description.md"
+ },
+ "C_i4XDhvVAv": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "Personal talking-to-camera clip about missing someone. The caption only asks viewers to follow the account and lists hashtags. It has no resource or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0106788,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-17_2153_C_i4XDhvVAv/C_i4XDhvVAv - Follow me_description.md"
+ },
+ "C_VxXU2AvCm": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a music playlist graphic of late-night R&B car ride songs. The playlists are only \"in bio\" and no link is shown in the post. I did not search.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The playlist links in the creator's (sheeloveskp) bio were not checked. The song lists on screen are the only content.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.013612800000000001,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-17_2153_C_VxXU2AvCm/C_VxXU2AvCm - The perfect late night care ride playlist_description.md"
+ },
+ "C8gDNJaufBo": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The recipe is a how-to in the video itself, with no separate written copy. The only link is the creator's seasoning shop, so the post is partly a promo for it.",
+  "resources": [
+   {
+    "name": "Spice Jamaica LLC (Garlic & Herb Blend)",
+    "url": "https://www.spicejamaicallc.com",
+    "kind": "product",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The caption links this site for seasonings. I opened it and it sells a Garlic & Herb Blend (4 oz $8.99, 8 oz $12.99, 5 lb $30). It has no recipes."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "C8u_VRsRZJ2",
+    "relation": "similar",
+    "why": "It mentions Ackee & Saltfish Plantain Cups from a Jamaican-Nigerian fusion restaurant."
+   },
+   {
+    "shortcode": "C_oOlLWvu0t",
+    "relation": "similar",
+    "why": "Another ackee and saltfish dish with plantain (a breadfruit pizza). It has no recipe."
+   }
+  ],
+  "steps": [],
+  "not_found": "No written version of the recipe exists beyond the video and caption. The caption gives no quantities, and the post's own steps already cover the method. I didn't find the \"chef ali\" recipe elsewhere, and I didn't search for it beyond the shop site.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0451883,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-17_2153_C8gDNJaufBo/C8gDNJaufBo - Ackee and saltfish plantain spring Rolls_description.md"
+ },
+ "C7H2pKRAm83": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is an entertainment post. It shows a viral TikTok voice-note diss exchange and shares no tool, guide or other resource.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.035274,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-17_2153_C7H2pKRAm83/C7H2pKRAm83 - Not yall cuttin up over there on TikTok_description.md"
+ },
+ "C6mZvJuP2YQ": {
+  "verdict": "partly_valid",
+  "verdict_reason": "This is a how-to with no linked resource. The damp-rag, dry-rag and steam method is a common home technique. It can soften light creases, but it won't fully remove deep ones, and steam or heat can damage glue or leather. I didn't search the web.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Stuff a damp rag inside the shoe so the toe box is firm.",
+   "Lay a dry rag over the creased area outside.",
+   "Steam over the dry rag in circular motions. Don't hold the steamer on one spot.",
+   "Optionally, iron lightly over the dry rag on low heat.",
+   "Let the shoe dry fully while it keeps its shape."
+  ],
+  "not_found": "No linked resource exists, and I did not search the web. The vault has no related notes. The other saved posts that matched \"crease\" are false hits on the word \"increase\" and have nothing to do with sneakers.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0243484,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-17_2153_C6mZvJuP2YQ/C6mZvJuP2YQ - Can You Remove Creases from Sneakers Watch to find_description.md"
+ },
+ "C6VMqiBrw46": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "Entertainment reel listing five funny conversation-starter questions. It has no resource, tool or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0104948,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-17_2153_C6VMqiBrw46/C6VMqiBrw46_description.md"
+ },
+ "C4ym2cGg4Bo": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "The reel is a list of R&B songs for a late-night drive. It has no tool, guide or other resource to find, so I did no searching.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0133848,
+  "checked_at": "2026-11-23",
+  "note": "2026-11-17_2153_C4ym2cGg4Bo/C4ym2cGg4Bo - this the toxic LATENIGHT driving playlist you need_description.md"
+ },
+ "C8YhJdmJkR5": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "The post is a list of seven conversation questions with a promo slide for the Flamingo app. The questions are the whole content, so there is nothing else to look up.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0106248,
+  "checked_at": "2026-11-23",
+  "note": "2024-07-14_1024_C8YhJdmJkR5/C8YhJdmJkR5 - getting to know someone_description.md"
+ },
+ "C8E6ABXJhEF": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a grappling technique reel, and the video itself is the whole resource. It doesn't name or link to any tool, guide, course or other page. None of the 12 frames show the names of the nine submissions as text on screen.",
+  "resources": [
+   {
+    "name": "Draft:Soma Howard (Wikipedia draft about a MARS GYM grappler)",
+    "url": "https://www.wikipedia.com/wiki/Draft:Soma_Howard",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "Search results show an unpublished draft about a Japanese submission grappler and blue belt from MARS GYM in Sapporo, which matches the 'MARS GYM' shirt in frames 01, 03, 04, 06 and 12. But the draft gives a different birth name (鈴木颯真) and never mentions the @s.howard.s handle, so the match isn't confirmed. It's background on the creator, not the technique content."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "I read all 12 frames. The only text on screen is clothing branding: 'MARS GYM' on the shirt (frames 01, 03, 04, 06 and 12, clearest in 12), part of a sleeve logo ('...ro water' / 'Tyo Water'), and 'MM' on the dummy's leg. There are no captions, no submission names, no URLs and no watermarks. The frames show the creator in mount on a grappling dummy with several different arm and neck grips (for example, a figure-four-style arm grip in frame 04, a head-and-arm squeeze in frames 07 and 09, and a hands-behind-the-head grip in frame 12). I can't reliably name all nine techniques from still frames, and I can't confirm the count of nine. The vault has no notes on the creator or MARS GYM, and no other saved posts mention them. To get the technique names, watch the reel itself.",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.28975419999999996,
+  "deep": true,
+  "checked_at": "2026-11-23",
+  "note": "2024-07-14_0928_C8E6ABXJhEF/C8E6ABXJhEF - 9 submissions from Mount_description.md"
+ },
+ "C7udlF8hXEt": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a comedy bit about the Bronx having no Marvel superheroes. It has no resource or instructions.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.012162800000000001,
+  "checked_at": "2026-11-23",
+  "note": "2024-07-14_0835_C7udlF8hXEt/C7udlF8hXEt_description.md"
+ },
+ "C8e2eEyMF8j": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a short-clip carousel of festival tricks, credited to @pietervalley. It has no named tool, repo or guide, and the slides show no step-by-step method. The audio is just a song.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "I did not search. The post has no resource to look up. I also did not check the claim that these tricks save money on drinks, and sneaking drinks past festival security may break venue rules.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0122128,
+  "checked_at": "2026-11-23",
+  "note": "2024-07-14_0832_C8e2eEyMF8j/C8e2eEyMF8j_description.md"
+ },
+ "C9VV2s-PBID": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a restaurant review reel for Island Rib House on Nostrand Ave. It has no resource or how-to to extract.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0130008,
+  "checked_at": "2026-11-23",
+  "note": "2024-07-13_2042_C9VV2s-PBID/C9VV2s-PBID - You have to check out this new hidden gem a_description.md"
+ },
+ "C9XbwDquNQD": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a concert clip of a London crowd, with a music caption tagging @valiant_music. It has no resource, tool or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0102748,
+  "checked_at": "2026-11-23",
+  "note": "2024-07-13_1032_C9XbwDquNQD/C9XbwDquNQD - Di whole London a madout_description.md"
+ },
+ "C9FOrycuigd": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a list of general gym tips with no specific resource. The only promo is a challenge linked in the creator's bio, and the post gives no link for it.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The \"new challenge\" link in the creator's bio was not checked. The tips are common coaching cues, and I did not verify them beyond that.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.033498,
+  "checked_at": "2026-11-24",
+  "note": "2024-07-12_0400_C9FOrycuigd/C9FOrycuigd - NEW CHALLENGE LIVE link in my bio to join Things_description.md"
+ },
+ "C8KV1T7s-IK": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The color pairings are ordinary fashion advice with no resource to find. The \"proven by studies\" claim names no study, so it is unsupported.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No study is cited in the post, and I did not search for one. The post links to no resource.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.011060799999999999,
+  "checked_at": "2026-11-24",
+  "note": "2024-07-11_0226_C8KV1T7s-IK/C8KV1T7s-IK - Best color combos for your outfits which one is ur_description.md"
+ },
+ "C8Khz2Fia5B": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a men's fashion styling reel with no tool, link or product to find. The outfit details are only sent by DM.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "Outfit details are only available by DM to the creator, so there is no public copy. I did not search, because the post has no resource.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0118248,
+  "checked_at": "2026-11-24",
+  "note": "2024-07-08_1850_C8Khz2Fia5B/C8Khz2Fia5B - 3x WEARING vs STYLING casual chic Vote in poll_description.md"
+ },
+ "C7pnRiVPwtY": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The reel is opinion advice with no downloadable resource. The questions are reasonable reflection prompts. The rule that one \"no\" means you should end the relationship is an overreach.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The original Reddit thread was not located. I did not search for it, because the post names no link or title. The video credit is @chriswillx.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0167776,
+  "checked_at": "2026-11-24",
+  "note": "2024-07-06_0516_C7pnRiVPwtY/C7pnRiVPwtY - These are legit some of the best questions Ive_description.md"
+ },
+ "C8603fEOGsU": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a podcast clip with relationship opinions. It points to no resource, tool or guide, and its advice is subjective, so there's nothing to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0126588,
+  "checked_at": "2026-11-24",
+  "note": "2024-07-05_0231_C8603fEOGsU/C8603fEOGsU - Relationships take work on both parts AND its also_description.md"
+ },
+ "C8Rv-X0xlDL": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a motivational or religious monologue (\"God said no\"). It has no tool, repo or guide to find.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.02968,
+  "checked_at": "2026-11-24",
+  "note": "2024-07-04_1923_C8Rv-X0xlDL/C8Rv-X0xlDL - The Master Key_description.md"
+ },
+ "C8csH28Mlak": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "The post is a list of seven first-date questions, all written out in the caption. The \"info\" DM offer for a financial independence guide has nothing to do with the questions and is a lead-in to a promo.",
+  "resources": [],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/dating/search - Hinge chats and IG saves review.md",
+    "covers": "Already lists this post as a reserve list of date questions to use in person, not in text. It picks \"What's ur go to story at parties?\" as the strongest."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The \"info\" DM guide on financial independence is only sent after a comment or DM. I found no public copy and did not look for one, because it is unrelated to the questions.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.022854199999999998,
+  "checked_at": "2026-11-24",
+  "note": "2024-07-03_1812_C8csH28Mlak/C8csH28Mlak - Steal them here_description.md"
+ },
+ "C7R1FHiS10o": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "The post is a list of seven conversation-starter questions in its caption. It has no tool, repo or other resource to look up.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.011154800000000001,
+  "checked_at": "2026-11-24",
+  "note": "2024-07-03_1812_C7R1FHiS10o/C7R1FHiS10o - Down Here_description.md"
+ },
+ "C64x4PnLL2Q": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "The reel gives dating-advice opinions with example Hinge prompt answers. It names no tool, repo or downloadable resource. The advice is subjective and can't be checked.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0116788,
+  "checked_at": "2026-11-24",
+  "note": "2024-07-03_1811_C64x4PnLL2Q/C64x4PnLL2Q - Someone will find this useful_description.md"
+ },
+ "DfpZyGCvVZY": {
+  "verdict": "partly_valid",
+  "verdict_reason": "This is a tips list with no single resource to find. Some tips are sensible (state a clear goal, start a fresh chat after a bad answer, ask for questions). Others are unsupported or dubious, such as \"memory makes Claude 28% better\", \"never press thumbs up/down\", and the model and setting names, which I didn't verify.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DaBwuBKPdzA",
+    "relation": "similar",
+    "why": "Another Claude tips post: a '9 Claude settings you must turn on' checklist."
+   },
+   {
+    "shortcode": "Df1qpMcjNc2",
+    "relation": "similar",
+    "why": "Covers Claude memory setups, which overlaps with tips 4-9."
+   }
+  ],
+  "steps": [],
+  "not_found": "The \"28% better with memory\" figure has no source, and I did not search the web for it. The image text is garbled, so tips 2, 3, 6 and 12-17 rest on the earlier description of the image.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0402243,
+  "checked_at": "2026-11-24",
+  "note": "2026-11-18_1641_DfpZyGCvVZY/DfpZyGCvVZY_description.md"
+ },
+ "DgIoxWjhHYt": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "The reel gives general conversation advice: ask about the thinking behind people's decisions and about their life transitions. The only extra offer is a \"CONVO\" comment-for-DM of the full conversation, and I didn't search for a public copy.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The full conversation is only sent after commenting \"CONVO\". I did not look for a public copy.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.031425999999999996,
+  "checked_at": "2026-11-24",
+  "note": "2026-11-24_1520_DgIoxWjhHYt/DgIoxWjhHYt_description.md"
+ },
+ "Dd9zmCWB0Ve": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a comedy skit with sexual innuendo. It makes no claim and points to no resource beyond a request to follow the creator.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.029256,
+  "checked_at": "2026-11-24",
+  "note": "2026-11-24_1158_Dd9zmCWB0Ve/Dd9zmCWB0Ve_description.md"
+ },
+ "DgGqstiNhfq": {
+  "verdict": "valid",
+  "verdict_reason": "Open4DGS and Animated SOG are both public, and their pages match the main claims: no hardware genlock, tested on an RTX 3090, and browser playback. It is an initial research release, extraction still aligns frames by timecode, and I did not test the project's 60 fps or any-length figures.",
+  "resources": [
+   {
+    "name": "Open4DGS-Core (ASU-NEM-Labs)",
+    "url": "https://github.com/ASU-NEM-Labs/open4dgs-core",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The README covers multi-camera preparation, the sub-frame timing solver and export, was tested on an RTX 3090, and is MIT licensed."
+   },
+   {
+    "name": "Open4DGS-Trigs (trainer)",
+    "url": "https://github.com/ASU-NEM-Labs/open4dgs-trigs",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Companion trainer linked from Core; it lists temporal chunking and an RTX 3090 test setup, and is AGPL-3.0."
+   },
+   {
+    "name": "Open4DGS project page",
+    "url": "https://open4dgs.asunemlabs.com/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Names ASU's NEM Program and Contrast Media Labs, GoPro and Sony cameras, no genlock and 60 fps playback."
+   },
+   {
+    "name": "Animated SOG (.asog), Arrival.Space",
+    "url": "https://github.com/arrival-space/animated-sog",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Encodes Open4DGS .trigsbin files, has PlayCanvas and three.js browser players, and its demo is a capture of Michael Rubloff."
+   },
+   {
+    "name": "Radiance Fields article on Open4DGS",
+    "url": "https://radiancefields.com/asu-open-sources-open4dgs-for-genlock-free-4d-gaussian-splatting",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Write-up of the same release, with pipeline stages, hardware and limitations."
+   },
+   {
+    "name": "Open4DGS example datasets (Hugging Face)",
+    "url": "https://huggingface.co/datasets/asu-nem-labs/open4dgs-datasets",
+    "kind": "other",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Linked from the Core README but not opened; the article described the datasets as still planned."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
+    "covers": "Does not cover Open4DGS; it has related unchecked items on COLMAP Gaussian splatting, 4DGaussians and 4DAnyone (around lines 959-975)."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DcVSOAejZUN",
+    "relation": "similar",
+    "why": "4DAnyone takes another route to 4D capture, turning one phone video into multi-view videos for 4DGS reconstruction."
+   },
+   {
+    "shortcode": "Ddl4fGEzDS0",
+    "relation": "similar",
+    "why": "A comment-gated reel about making 4D Gaussian splats from video, with no tool named."
+   },
+   {
+    "shortcode": "DdwsRh5v750",
+    "relation": "similar",
+    "why": "Open-source 4D Gaussian Splatting (hustvl/4DGaussians) for reconstructing moving scenes from calibrated multi-view video."
+   }
+  ],
+  "steps": [
+   "Set up Linux (tested: Ubuntu 24.04, Python 3.11, CUDA 12.8, RTX 3090) with Conda, uv, ffmpeg and standalone COLMAP. Clone open4dgs-core and open4dgs-trigs, then follow prep/SETUP.md and the trainer's SETUP.md (`uv sync --locked --preview-features extra-build-dependencies`).",
+   "Extract frames aligned by timecode: `prep/extract/extract_synced_sequence.py --input-dir ... --output-dir images --start-timecode HH:MM:SS:FF --num-frames N`.",
+   "Calibrate with `prep/align/build-colmap-ref-trigs.py`, aiming for mean reprojection error under 1 pixel.",
+   "Make foreground masks with Background Matting V2 (needs clean plates) or SAM 2 (no clean plates).",
+   "For cameras without genlock, run `prep/sync/calculate-sync.py` and then `prep/sync/make_timing_candidate.py`.",
+   "Initialize points (RoMa v2 and MEMFOF): `prep/init/prep-roma-trigs-memory.py --reference-json reference_export.json --images-root images --frame-start F --frame-end F --output-path keyframes.npz`.",
+   "Train: `trigs-train-colmap --data-dir . --output-dir runs/example --npz-path keyframes.npz --config.n-steps 30000`. Export with `trigs-export-plys` (PLY per frame) or `deliver/make-trigs-timeline.py` (.trigsbin).",
+   "For web playback: `pip install animated-sog[palette]`, then `asog encode clip.trigsbin clip.asog --audio sound.mp3`, and view it with the repo's examples/playcanvas or examples/three served from a static server."
+  ],
+  "not_found": "Nothing was run, so the 60 fps playback, any-length chunked training and sync accuracy are the project's own claims. The trainer docs give no chunking walkthrough. The post says the demo comes from 1800 PLY files and about 300,000 images, but the Animated SOG README describes a 6-second clip built from 180 PLY frames, captured by Infinite Realities. I found no formal Animated SOG release announcement, did not open the example datasets (their terms are noncommercial per the Core README) and did not watch the YouTube episode.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.206744,
+  "checked_at": "2026-11-24",
+  "note": "2026-11-24_0749_DgGqstiNhfq/DgGqstiNhfq_description.md"
+ },
+ "Df5V8t5sJTr": {
+  "verdict": "promo",
+  "verdict_reason": "The caption sells 1:1 coaching (\"Comment COACH\") and the reel is a rapid list of opinions with no downloadable resource. From general knowledge, not a check I ran: some advice is sensible, but \"women are not attracted to the way you look\" is overstated, since looks do affect attraction.",
+  "resources": [],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/dating/search - dating tips - instagram saves.md",
+    "covers": "A roundup of your saved dating tips (texting openers, question lists, date plans, screening). It does not list this reel or its creator; it marks one similar attention-game reel as skip."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DZa3I_Ugpdl",
+    "relation": "similar",
+    "why": "A short rapid list of dating advice for men on building attraction, focused on a first-date plan leading to a kiss."
+   },
+   {
+    "shortcode": "Dc6j2_Si2RH",
+    "relation": "similar",
+    "why": "Dating advice for men on keeping women interested, including giving less attention; your vault roundup marks it as skip."
+   }
+  ],
+  "steps": [],
+  "not_found": "No public page, price or details for seanwavy's 1:1 coaching turned up in one web search; it appears to be offered only through the \"COACH\" comment. I did not open the creator's Instagram profile.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.1568673,
+  "checked_at": "2026-11-24",
+  "note": "2026-11-23_1824_Df5V8t5sJTr/Df5V8t5sJTr_description.md"
+ },
+ "C6kdE6hLC69": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a personal opinion clip about dating: don't rely on looks or money to attract a meaningful partner. It names no resource, tool, product or checkable factual claim, so no web search was done.",
+  "resources": [],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/dating/search - Hinge chats and IG saves review.md",
+    "covers": "Mentions @thedailyflirt only for a different item (shy guy openers, listed under Skip); it does not cover this clip's message."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.019007200000000002,
+  "checked_at": "2026-11-24",
+  "note": "2026-11-17_2153_C6kdE6hLC69/C6kdE6hLC69 - What do you care most about_description.md"
+ },
+ "C6HJ2OmyuRe": {
+  "verdict": "partly_valid",
+  "verdict_reason": "All seven prompts are readable in full on the infographic and work as ordinary ChatGPT templates, but the four custom GPTs are only named, with no links, and I found no public listing for them as Careerflow's. The claim that the prompts will put you ahead of other candidates is unsupported hype.",
+  "resources": [
+   {
+    "name": "The Ultimate ChatGPT Cheat Sheet for Job Hunting in 2024 (the post's infographic)",
+    "url": "https://instagram.com/p/C6HJ2OmyuRe/",
+    "kind": "prompt",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "I read the saved image, which shows the full text of all seven prompts and the names of four custom GPTs."
+   },
+   {
+    "name": "Careerflow: How To Use ChatGPT For Your Job Search",
+    "url": "https://www.careerflow.ai/blog/chatgpt-for-job-search",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Opened it: the same creator's guide with 18 job-search prompts. It is a related alternative, not the cheat sheet, and it names no custom GPTs and the summary showed no salary negotiation prompt."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/Career Development/tips tools/remote jobs.md",
+    "covers": "Lists Careerflow.ai's tools (resume builder, LinkedIn makeover, job tracker, mock interviews, cover letter) among remote job sites. It has none of these prompts."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/Prompts - 3 ChatGPT to land Job.md",
+    "covers": "Four prompts from a Forbes article: ATS resume optimisation, interview questions to ask, LinkedIn message and thank-you email."
+   },
+   {
+    "path": "4. Archives/Evernote/nians notebook/AI resume career Job.md",
+    "covers": "Basic ChatGPT prompts for cover letters and tailoring a resume, plus a link to a resume template and prompts document."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DIqyPuhyuLa",
+    "relation": "similar",
+    "why": "Eight copy-paste ChatGPT job-search prompts covering cover letter, LinkedIn message, resume and interview prep."
+   },
+   {
+    "shortcode": "DTkIJHWjQcz",
+    "relation": "similar",
+    "why": "ChatGPT prompts for CV rewriting, including ATS optimisation."
+   },
+   {
+    "shortcode": "DUyJ4sNGU4s",
+    "relation": "similar",
+    "why": "Five LLM prompts for resume, cover letter, LinkedIn profile, networking post and interview questions."
+   },
+   {
+    "shortcode": "DV7brEXjkxe",
+    "relation": "similar",
+    "why": "Five LLM prompt templates for resume tailoring, cover letters, LinkedIn and interview prep."
+   },
+   {
+    "shortcode": "DV8Ci9mCs93",
+    "relation": "similar",
+    "why": "LinkedIn profile prompts, including a headline prompt with the same under-220-character limit."
+   },
+   {
+    "shortcode": "DWG6Z2cDVd6",
+    "relation": "similar",
+    "why": "Five job-search prompts for resume, cover letter, LinkedIn, networking and interview prep."
+   },
+   {
+    "shortcode": "DYA2Q5FDUZD",
+    "relation": "similar",
+    "why": "Claude prompts for resume review, fit check, LinkedIn contacts and a resume plus cover letter."
+   }
+  ],
+  "steps": [
+   "Cover letter: \"Act as a cover letter writer. Write a persuasive cover letter tailored for this job description [paste job description]. Make sure you align it with my resume [paste resume].\"",
+   "Interview questions: \"Can you suggest 3-5 strategic questions I can ask the hiring manager at the end of the interview based on this job [paste job description].\"",
+   "LinkedIn headline: \"Write me a LinkedIn headline using this formula 'Major achievement | Job Title at current company | Industry keywords | The problem you solve'. I am a [target job role]. Make sure it is below 220 characters and use numbers to make it more result-oriented.\" Use only real figures.",
+   "ATS resume: \"You are a resume-creating expert. Please create a professional resume for College: [name], Degree: [degree], Job Role: [target role], Name: [name], Skills: [skills]. Make sure it is ATS-friendly.\" Add your real work history, which the prompt leaves out.",
+   "Referral email: \"You are an expert email copywriter. Write me a strong and persuasive email to the recruiter of [company]. Show them I am a great fit by matching my resume [paste] with this job description [paste]. Keep the email short and sweet.\"",
+   "Connection request: \"I want to send a connection request to the recruiter of [company] hiring for [job role]. Write a message under 300 characters that catches their attention and shows my interest in the company. Give me 3 variations.\"",
+   "Salary negotiation: \"You are my career coach. I have [x] years of experience in [field]. I want a [%] hike in the next company. Give me a solid negotiation strategy, but first ask me any relevant questions that will help you give better answers.\"",
+   "The image also names four custom GPTs without links: AI Cover Letter Assistant, LinkedIn Content Creator, Career Assistant and Interview Buddy."
+  ],
+  "not_found": "No links or public listing for the four custom GPTs as Careerflow's. A third-party \"Career Assistant\" listing turned up in search, but nothing ties it to this post. I found no separate public copy of the infographic.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.31586480000000006,
+  "checked_at": "2026-11-24",
+  "note": "2026-11-17_2153_C6HJ2OmyuRe/C6HJ2OmyuRe - Attention Job Seekers_description.md"
+ },
+ "C6EeJX4OdCn": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a news carousel about a Jamaican radio presenter charged with assault and relieved of hosting duties pending court, with no resource, tool or guide to find. I did not check the claim; the post cites an April 2024 police release, and the case may have moved on since.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No web, vault or saved-post searches were run because this is a news post. The charge, the removal from hosting and the court outcome are unverified.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0131467,
+  "checked_at": "2026-11-24",
+  "note": "2026-11-17_2153_C6EeJX4OdCn/C6EeJX4OdCn - Darielle Cummings otherwise known as Trippple X_description.md"
+ },
+ "C5R0Bu8rtMX": {
+  "verdict": "valid",
+  "verdict_reason": "The reel is itself the tutorial, for a real viral dance to TitoM and Yuppe's amapiano song \\\"Tshwala Bam\\\"; I did not check the moves against the original clip. The choreographer the caption asks about is not named in any source I found or opened.",
+  "resources": [
+   {
+    "name": "Tshwala Bam (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tshwala_Bam",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "It says the challenge grew from an edit pairing the song with a video of the Ama Quality Boys dance group dancing to a different track; it names no choreographer."
+   },
+   {
+    "name": "The NATIVE: The Intoxicating Virality of TitoM & Yuppe's \"Tshwala Bam\"",
+    "url": "https://thenativemag.com/the-intoxicating-virality-of-titom-yuppes-tshwala-bam/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "It traces the dance to a clip of three unnamed men in black at what seems to be a house party, later set to this song."
+   },
+   {
+    "name": "The Moveee: How to do the Tshwala Bami dance",
+    "url": "https://themoveee.com/2024/03/12/how-to-do-the-tshwala-bami-dance-like-a-real-south-african-amapiano-stepper/",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "low",
+    "evidence": "A written five-step tutorial for the same dance, but its breakdown (shoulder roll, hip sway, footwork, toast) differs from the reel's."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No named choreographer. The closest lead is the Ama Quality Boys group (reported TikTok account @ama_quality_boys), whose video was reportedly used in the first viral edit. The sources do not say they created the moves, and I did not open that account.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.087986,
+  "checked_at": "2026-11-24",
+  "note": "2026-11-17_2153_C5R0Bu8rtMX/C5R0Bu8rtMX - who trying this one_description.md"
+ },
+ "C5My5JbONGB": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The free checklist exists and the recruiters-only setting is real. The claim that the public Open to Work banner means no one will hire you is overstated: recruiters disagree, and LinkedIn's own (unverified) figures say it brings more recruiter messages.",
+  "resources": [
+   {
+    "name": "Your Badass LinkedIn Profile Checklist (Greg Langstaff)",
+    "url": "https://greglangstaff.kit.com/linkedinchecklist",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Linked from the creator's Linktree (via a ck.page redirect) with the same title as the on-screen text; it is free but emailed after you give a name and email, so the checklist itself was not opened."
+   },
+   {
+    "name": "Greg Langstaff Linktree",
+    "url": "https://linktr.ee/greglangstaff",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Lists the Badass LinkedIn Profile Checklist (FREE) and a free LinkedIn course; a search result tied the page to the langstaff.greg Instagram account."
+   },
+   {
+    "name": "Free Job Search Starter Pack",
+    "url": "https://greglangstaff.kit.com/free-resources",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The creator's free bundle, behind a sign-up form, includes the same LinkedIn profile checklist."
+   },
+   {
+    "name": "Greg Langstaff's free LinkedIn Optimization Course (YouTube)",
+    "url": "https://youtu.be/qfL4K_afFRE",
+    "kind": "video",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Listed on the creator's Linktree; the video was not opened."
+   },
+   {
+    "name": "LinkedIn Help: Open to Work settings",
+    "url": "https://www.linkedin.com/help/linkedin/answer/a507508",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Official steps for the 'Open to' button and the Recruiters only visibility option shown in the reel."
+   },
+   {
+    "name": "CNBC: experts disagree on the Open to Work banner",
+    "url": "https://www.cnbc.com/amp/2024/04/15/should-you-use-linkedins-open-to-work-banner-experts-disagree.html",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Tests the reel's main claim, with recruiters both for and against the banner."
+   },
+   {
+    "name": "Fortune: the #OpenToWork badge debate",
+    "url": "https://fortune.com/2024/09/05/linkedin-opentowork-badge-recruiters-job-search/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Reports mixed expert views and LinkedIn's figure of about 40% more recruiter InMails for badge users."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/article - The Ultimate Guide To A High-Converting LinkedIn Profile In 2025.md",
+    "covers": "Forbes guide to LinkedIn profile elements such as headline and banner; an alternative to the checklist, not Langstaff's."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/Article - Job Search Experience - 5 Month Journey 2024.md",
+    "covers": "A job-search account that mentions turning on Open to Work and feeling desperate; no settings steps or checklist."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DJwJ5ApIm_o",
+    "relation": "similar",
+    "why": "Prompts for making a LinkedIn profile findable by recruiters."
+   },
+   {
+    "shortcode": "DKHXRr7oK5N",
+    "relation": "similar",
+    "why": "Prompts for improving a LinkedIn profile so recruiters come to you."
+   },
+   {
+    "shortcode": "DTN5I6dEt7f",
+    "relation": "similar",
+    "why": "Six ChatGPT prompts for optimising a LinkedIn profile, the same job as the checklist."
+   },
+   {
+    "shortcode": "DV8Ci9mCs93",
+    "relation": "similar",
+    "why": "Step-by-step prompts for building a LinkedIn profile that shows up in recruiter searches."
+   },
+   {
+    "shortcode": "DV8p4Pqgodm",
+    "relation": "similar",
+    "why": "Uses Claude on your LinkedIn profile and resume to attract recruiters."
+   }
+  ],
+  "steps": [
+   "On desktop, click the Me icon, open your profile, click 'Open to' and select 'Finding a new job'.",
+   "Fill in the job preferences, set visibility to 'Recruiters only' instead of 'All LinkedIn members' (which adds the #OpenToWork photo frame), then Save.",
+   "Recruiters only is not fully private: LinkedIn tries to hide it from recruiters at your current company but does not guarantee it, so keep your current employer listed correctly.",
+   "Reply to recruiter messages or confirm LinkedIn's check-in email, or the setting can be switched off automatically.",
+   "If you are out of work and need visibility, consider the public banner anyway, since expert opinion on it is split.",
+   "Get the checklist at https://greglangstaff.kit.com/linkedinchecklist by entering your name and email; it is sent by email."
+  ],
+  "not_found": "The checklist's contents could not be checked because it is only emailed after sign-up, and I found no public copy. I found no controlled study comparing recruiter response to the public banner and the recruiters-only setting.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.20497910000000003,
+  "checked_at": "2026-11-24",
+  "note": "2026-11-17_2153_C5My5JbONGB/C5My5JbONGB - The best time to look for a job is when you dont_description.md"
+ },
+ "C4wIOrDNlYW": {
+  "verdict": "promo",
+  "verdict_reason": "This is a ticket ad for the AFRIQNIK festival on June 29 at the Bullpen, 1215 Half St, Washington DC. The flyer gives no year (probably 2024, judging by the post's age), so that date has passed, and I found no listing to confirm that edition took place.",
+  "resources": [
+   {
+    "name": "AFRIQNIK at metrobar, 25 July 2026 (later edition, listing on ma.to)",
+    "url": "https://ma.to/event/afriqnik-metrobar-25-july-2026",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Same event name, presented by Flyest Events (matching the @flyestevents handle) and DND in DC, but a different date and venue from this flyer, with no ticket link; its date has also passed."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No ticket page or listing found for the June 29 Bullpen edition. The caption's \"link in bio\" was not checked, and I found no upcoming AFRIQNIK date in these searches.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.07895100000000001,
+  "checked_at": "2026-11-24",
+  "note": "2026-11-17_2153_C4wIOrDNlYW/C4wIOrDNlYW - Get ready to rock at_description.md"
+ },
+ "C44Glnsruik": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The reel is itself a real part 1 tutorial by Nancy Jeeuth, so there is no separate material to unlock. The part 2 the caption mentions, which presumably finishes the routine, could not be located.",
+  "resources": [
+   {
+    "name": "Dance tutorial part 1 reel by Nancy Jeeuth (@iamnancyjay)",
+    "url": "https://www.instagram.com/reel/C44Glnsruik/",
+    "kind": "video",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The opened page shows the same caption and author, with a post date of March 23, 2024."
+   },
+   {
+    "name": "@iamnancyjay Instagram profile (where to look for part 2)",
+    "url": "https://www.instagram.com/iamnancyjay/",
+    "kind": "page",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "This is the creator's profile, but the visible page showed no identifiable part 2 reel."
+   },
+   {
+    "name": "Dexta Daps, \"Shabba Madda Pot\" (one half of the mix named in the tutorial)",
+    "url": "https://audiomack.com/dexta-daps/song/shabba-madda-pot",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "The page lists the song title named in the post, by Dexta Daps and DASECA, released May 12, 2015; it is the original track, not the mashup with Liberian Girl."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "Part 2 was not found: web searches returned nothing on it, and the profile page showed no identifiable part 2 reel. Scroll the creator's reels from around March 2024 to find it. The exact \\\"Shabba Madda Pot x Liberian Girl\\\" mix was not found either, though the reel page links its original audio (https://www.instagram.com/reels/audio/415749144368896/, not opened). The moves were not checked against any source video.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.1546271,
+  "checked_at": "2026-11-24",
+  "note": "2026-11-17_2153_C44Glnsruik/C44Glnsruik - Class is in session Hope this helps_description.md"
+ },
+ "C3SYJiSttCk": {
+  "verdict": "promo",
+  "verdict_reason": "This is an ad for a ticketed party, AFROLAND NYC at Manhattan Mirage on 9 March 2024. The event was real as listed, but it has ended and ticket sales are closed.",
+  "resources": [
+   {
+    "name": "AFROLAND NYC - New York's Biggest Afrobeats & Amapiano Experience (Eventbrite listing by What's The Motive)",
+    "url": "https://www.eventbrite.com/e/afroland-nyc-new-yorks-biggest-afrobeats-amapiano-experience-tickets-836308038857?aff=WEBSITE",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "AFROLANDNY.com from the post redirects here, and the name, date, time and venue match; the page shows the event has ended."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No later Afroland NYC date was checked for; the post's website still pointed to the ended March 2024 listing. The organiser, What's The Motive, is the name to look up for newer events.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.050960399999999996,
+  "checked_at": "2026-11-24",
+  "note": "2026-11-17_2153_C3SYJiSttCk/C3SYJiSttCk - INTRODUCING AFROLAND NYC_description.md"
+ },
+ "C3DO9aJSHQN": {
+  "verdict": "valid",
+  "verdict_reason": "The tips are standard, sound salary negotiation advice, and the eight steps and five tips match a public Credit Karma guide. The reel adds only a short sample email.",
+  "resources": [
+   {
+    "name": "Credit Karma: How to counter offer salary + email templates (Erin Dunn, updated July 18, 2025)",
+    "url": "https://www.creditkarma.com/income/i/how-to-counter-offer-salary",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Its eight step headings and five general tips match the caption's lists; the reel's on-screen sample email was not confirmed to come from this page."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/Career Development/Career coach/Clementina Adetoro/Negotiation Practice/Oneil Offer Negotiation Practice Framework.md",
+    "covers": "A fuller negotiation playbook: four-part value narrative, external offer and internal raise scripts, non-salary options, pushback replies, BATNA and role-play."
+   },
+   {
+    "path": "2. Areas/Career Development/Career coach/Clementina Adetoro/Negotiation Practice/Salary Strategy & Negotiation Session - Notes.md",
+    "covers": "Coaching session on the same framework, including asking with a range, negotiating non-salary items and handling a refusal."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/Article - Job Search Experience - breakdown.md",
+    "covers": "Has a negotiation script section and advises always negotiating, using competing offers."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "C6HJ2OmyuRe",
+    "relation": "similar",
+    "why": "Includes a ChatGPT prompt that asks for a salary negotiation strategy, another way to prepare the same conversation."
+   }
+  ],
+  "steps": [
+   "Research typical pay for the role and set a target range early, using salary tools and job sites.",
+   "Weigh the whole package, including health insurance, paid time off and retirement match.",
+   "Pick your number: if the offer is at the low end of your range, aim for the middle; if it is already within range, aim for the higher end.",
+   "Thank the recruiter by email, ask for two to three days, and name the day you will reply.",
+   "Put every request (salary, benefits, bonus) into one message or call.",
+   "Be ready for the employer to accept, propose a compromise, reject, or in the worst case withdraw the offer.",
+   "Decide whether to accept or walk away, and confirm any phone agreement in writing.",
+   "Start from the guide's email templates (meeting request, more pay, lowball offer, competing offer, accept, decline) and personalise them."
+  ],
+  "not_found": "The source of the on-screen sample email was not identified, and its on-screen text is only partly legible. The Credit Karma templates were read as summaries, not word for word.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.15565179999999998,
+  "checked_at": "2026-11-24",
+  "note": "2026-11-17_2153_C3DO9aJSHQN/C3DO9aJSHQN - Tips for negotiating a counteroffer_description.md"
+ },
+ "C2D5n2ttbUs": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The air-cleaning claims are badly overstated: lab results from small sealed chambers or containers don't carry over to real rooms, where ventilation removes pollutants far faster than plants. Spider plant being non-toxic to pets is correct and aloe gel has some support for burns, but the reel doesn't warn that snake plant, also on its list, is toxic to cats and dogs.",
+  "resources": [
+   {
+    "name": "Drexel University: Potted plants don't improve air quality (Waring and Cummings review)",
+    "url": "https://drexel.edu/news/archive/2019/november/potted-plants-do-not-improve-air-quality",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Summarises a review in the Journal of Exposure Science and Environmental Epidemiology finding that plants remove VOCs far too slowly to matter, needing roughly 100 to 1,000 plants per square metre to match building ventilation."
+   },
+   {
+    "name": "HealthDay: Could a house plant clean the air? (English ivy experiment)",
+    "url": "https://www.healthday.com/health-news/allergies/could-a-house-plant-clean-the-air-529034.html",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Describes the likely source of the ivy mold and fecal particle claim: a teenager's test in small containers (78.5% mold, about 94% fecal particles), not in whole rooms."
+   },
+   {
+    "name": "ASPCA: Spider plant",
+    "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/spider-plant",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Lists spider plant as non-toxic to dogs and cats, which supports the reel's claim."
+   },
+   {
+    "name": "ASPCA: Snake plant",
+    "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/snake-plant",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Lists snake plant as toxic to dogs and cats because of saponins, a warning the reel leaves out."
+   },
+   {
+    "name": "NCCIH: Aloe vera",
+    "url": "https://www.nccih.nih.gov/health/aloe-vera",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Says topical aloe gel may speed burn healing and reduce pain, with occasional skin irritation."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Don't rely on these plants to clean indoor air; use ventilation, such as open windows or the building's air system.",
+   "If you have pets, keep snake plant out of reach. Search results also flag aloe and English ivy as toxic to cats.",
+   "Spider plant is the pet-safe pick on this list, according to the ASPCA.",
+   "Check a rubber plant's scientific name before assuming it is pet-safe; Ficus elastica is flagged as dangerous to cats in search results.",
+   "Use aloe gel only on minor burns, stop if it irritates the skin, and get medical care for serious burns."
+  ],
+  "not_found": "The reel cites no source for its claims. I did not open ASPCA entries for aloe, English ivy or rubber plant, so their toxicity rests on search summaries. I found no specific evidence for aloe on cuts, and did not separately check the formaldehyde and xylene figures for spider or rubber plants.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.13137149999999997,
+  "checked_at": "2026-11-24",
+  "note": "2026-11-17_2153_C2D5n2ttbUs/C2D5n2ttbUs - Five plants you need in your house_description.md"
+ },
+ "C8rgYELhyi7": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Both anime are real and match the on-screen titles, but \"no bad episodes\" is opinion and is a stretch for Charlotte, whose pacing and rushed ending drew criticism in reviews. I found some mixed viewer comments on 91 Days too (convoluted plot, weak animation).",
+  "resources": [
+   {
+    "name": "Charlotte (2015 anime, P.A. Works, written by Jun Maeda; 13 episodes plus 1 OVA)",
+    "url": "https://en.wikipedia.org/wiki/Charlotte_(anime)",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The title matches the on-screen text \"Charlotte\", and the page confirms the anime; I did not compare the reel's clips."
+   },
+   {
+    "name": "91 Days (2016 anime, Shuka; Prohibition-era mafia revenge, 12 episodes plus 1 OVA)",
+    "url": "https://en.wikipedia.org/wiki/91_Days",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The title matches the on-screen text \"91 Days\", and the page confirms the anime; I did not compare the reel's clips."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/claude - IG saves anime manga and novel picks.md",
+    "covers": "Does not list Charlotte or 91 Days. It says three @ricehatguy reels were saved as captions only, so their picks were left out; if this is one of them, these two titles can be added."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "Current streaming availability was not checked. Wikipedia says Crunchyroll removed 91 Days in October 2025, and its Charlotte streaming list dates from the 2015 broadcast. Another save (DdElibkxvoH) mentions \"91 Days\", but its own notes say that is probably a mislabel of the manga Enigmatica, so I did not list it.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.11716009999999999,
+  "checked_at": "2026-11-24",
+  "note": "2024-07-03_1714_C8rgYELhyi7/C8rgYELhyi7 - Fire anime with no bad episodes_description.md"
+ },
+ "C8nvGf_vjcr": {
+  "verdict": "promo",
+  "verdict_reason": "The reel is a short free position demo used to sell a paid two-day virtual workshop (July 11–12, so past for this June 2024 save). Its modest point, that moving a leg or shifting your body changes the angle, is plausible, but I did not test it against any source.",
+  "resources": [
+   {
+    "name": "Soul Snatcher 2-Day Virtual Workshop (Pleasure Moves)",
+    "url": "https://pleasuremoves.com/soul",
+    "kind": "product",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "The caption gives this address for the paid workshop, but the domain did not resolve when fetched on 2026-11-25."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The workshop page could not be opened because pleasuremoves.com did not resolve. Two web searches found no listing, replay or free copy of the workshop, and no creator site. Price and full contents are unknown. The demo's own steps are already in the post's description.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.1154924,
+  "checked_at": "2026-11-25",
+  "note": "2024-06-30_0723_C8nvGf_vjcr/C8nvGf_vjcr - 𝗦𝗠𝗔𝗟𝗟 𝗧𝗪𝗘𝗔𝗞𝗦 𝗔𝗡𝗗 𝗠𝗢𝗩𝗘𝗠𝗘𝗡𝗧𝗦_description.md"
+ },
+ "C7p7AeNp9b4": {
+  "verdict": "not_valid",
+  "verdict_reason": "I found no clinical evidence that icing the genitals 10 minutes before sex makes you last longer or raises testosterone. The post cites no source, and ice on bare skin can cause cold burns.",
+  "resources": [
+   {
+    "name": "Vice: People are icing their testicles (biohacking)",
+    "url": "https://www.vice.com/en/article/people-icing-testicles-biohacking-fertility",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Opened: it calls the testosterone evidence weak, cites a study where cold exposure lowered testosterone, and warns against ice directly on skin; it is not the post's source and does not address lasting longer."
+   },
+   {
+    "name": "Patient.info: Premature ejaculation (professional article)",
+    "url": "https://patient.info/doctor/premature-ejaculation-pro",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Opened as a check on the claim: it lists recognised treatments and does not mention ice or cooling."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Don't rely on the ice pack trick, and never put ice directly on genital skin because it can burn.",
+   "If finishing too soon is a concern, the squeeze or stop-go techniques are often effective, but can take months and relapse is common.",
+   "Topical anaesthetics such as EMLA cream or lidocaine gel have evidence of efficacy; ask a pharmacist or doctor how to use them.",
+   "A doctor can discuss prescription options such as dapoxetine or other SSRIs, and check for erectile dysfunction or prostatitis first."
+  ],
+  "not_found": "No study testing ice packs on the genitals for ejaculation timing or testosterone turned up in a standard web search. A search result showed a patent for a cold compress to delay ejaculation, which I did not open and which is not evidence that it works. The creator's profile was not checked. The only vault match for premature ejaculation is an unrelated herbal tonic listing.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0923166,
+  "checked_at": "2026-11-25",
+  "note": "2024-06-30_0647_C7p7AeNp9b4/C7p7AeNp9b4 - Follow for more_description.md"
+ },
+ "C8HsSJFIFqI": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a personal relationship-advice clip saying that staying married means choosing your partner every day. It is an opinion, and it points to no tool, guide, product or other resource.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No web, vault or saved-post searches were run, as there is no resource to look for. The original source of the clip was not traced; the on-screen watermark reads @relationshiprecoverycoach, and the speaker is addressed as \"Mike\".",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0151687,
+  "checked_at": "2026-11-25",
+  "note": "2024-06-30_0643_C8HsSJFIFqI/C8HsSJFIFqI - My understanding and experience is that love is a_description.md"
+ },
+ "CdgE-mVt0YE": {
+  "verdict": "partly_valid",
+  "verdict_reason": "This is an expired weekend event list, apparently for May 13-15, 2022 (inferred from the dates and search results on the two parades), so the dated events can't be attended now. Search results back the Japan Parade (May 14) and the AAPI parade (May 15), but most other items were not checked; Queens Night Market still runs and says it returns in April 2027.",
+  "resources": [
+   {
+    "name": "Queens Night Market (official site)",
+    "url": "https://queensnightmarket.com",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened: it is the Saturday night market in Flushing Meadows Corona Park named in the post, now listing 4 PM to midnight (the post said 5pm-12am) and an April 2027 return."
+   },
+   {
+    "name": "NYC Mayor's Office release on the first AAPI Cultural and Heritage Parade",
+    "url": "https://www.nyc.gov/office-of-the-mayor/news/292-22/mayor-adams-first-annual-asian-american-pacific-islander-cultural-heritage-parade-in",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search results describe a first parade on May 15, 2022 on 6th Avenue from W 44th to W 55th St, matching the post; the page itself was not opened."
+   },
+   {
+    "name": "CBS New York: first-ever Japan Parade",
+    "url": "https://www.cbsnews.com/newyork/news/new-york-city-japanese-parade",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search results report the first Japan Parade in Manhattan on May 14, 2022, as the post says; the page itself was not opened."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DHBaj79RTF2",
+    "relation": "similar",
+    "why": "A spring things-to-do list for New York City that also includes Queens Night Market."
+   },
+   {
+    "shortcode": "DcJg83WK67e",
+    "relation": "similar",
+    "why": "A September 2026 NYC events list that also includes Queens Night Market."
+   }
+  ],
+  "steps": [],
+  "not_found": "The creator's fuller write-up (the post says it is on their website via the link in bio) did not turn up in search. Swamp in the City did not appear in the one parade-focused search. The K-Pop party, flower giveaway, Hello Kitty truck, climbing gym opening, 9th Avenue food festival and sample sales were not checked, nor was the claim that Queens Night Market admission became free that Saturday.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0890357,
+  "checked_at": "2026-11-25",
+  "note": "2024-06-29_0851_CdgE-mVt0YE/CdgE-mVt0YE - Heres 10 things to do in NYC this weekend May 13_description.md"
+ },
+ "CdVR6g6oMf2": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a music clip: a DJ transition from Akon's \"Locked Up\" into Jay-Z and Beyoncé's \"'03 Bonnie & Clyde\", with an invitation to reuse the audio. It makes no factual claim and offers no guide, tool or download, so I did not search the web.",
+  "resources": [],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/nians notebook/dj stuff.md",
+    "covers": "DJ links, including the creator's YouTube channel (https://www.youtube.com/@LORDZDJ/videos), which I did not open. It also has Instagram, Mixcloud and website links for kimbmusic. It does not mention this mix."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0177251,
+  "checked_at": "2026-11-25",
+  "note": "2024-06-29_0850_CdVR6g6oMf2/CdVR6g6oMf2 - Use this audio for your reels_description.md"
+ },
+ "CdNjTSeIzud": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a music clip: a DJ transition from Jack Harlow's \"First Class\" into Latto's \"Big Energy\", with an invitation to reuse the audio in reels. It makes no factual claim and offers no guide, tool or download.",
+  "resources": [],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/nians notebook/dj stuff.md",
+    "covers": "DJ links, including the creator's YouTube channel (https://www.youtube.com/@LORDZDJ/videos), plus Instagram, Mixcloud and website links for kimbmusic. It does not mention this mix."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "One web search found no public upload of this mix outside the reel. I did not open the creator's YouTube channel.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.06666440000000001,
+  "checked_at": "2026-11-25",
+  "note": "2024-06-29_0850_CdNjTSeIzud/CdNjTSeIzud - Use this audio for your reels_description.md"
  }
 }

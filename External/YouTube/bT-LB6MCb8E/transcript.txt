@@ -1,0 +1,185 @@
+[00:00] I'm honored to be here and to be able to speak with you all at this important time.
+[00:04] We've been talking about artificial intelligence for years,
+[00:07] but it feels different in recent weeks and months.
+[00:10] Rapid model progress has made the timeline feel more compressed,
+[00:13] the upside more tangible, but also the stakes and the risks more immediate.
+[00:18] We have a choice in front of us.
+[00:20] AI can either be more like a new renaissance of creativity and discovery
+[00:25] or more like a new industrial revolution of upheaval and disarray.
+[00:29] The renaissance was the time when new tools, new ideas,
+[00:32] and new institutions expanded what people believed they could do.
+[00:37] AI can play that role for our time.
+[00:39] I believe that people are much more capable than they imagine themselves to be,
+[00:44] but have been held back by limited technology that was meant to empower,
+[00:47] but instead distracts and often steals attention.
+[00:50] The best version of AI is not about making people cogs in a giant machine,
+[00:54] or optimizing every part of life until the human parts disappear.
+[00:58] It's about giving people more agency in an ever more complex world,
+[01:02] more ability to learn, to create, discover, build, participate.
+[01:07] There are many things that AI cannot and should not automate.
+[01:10] AI should be built for people not simply to turn the crank,
+[01:13] crank of the machines faster for their own sake.
+[01:17] Some of the things people working to build AI have said are so dystopian
+[01:20] that they sound like the plot of bad science fiction movies.
+[01:24] Anything this power is also powerful is also intimidating.
+[01:27] This moment is complicated as we feel both tremendous potential
+[01:31] and very understandable anxiety at the same time.
+[01:35] These models can help people discover new knowledge, new medicines,
+[01:38] better health care, stronger education,
+[01:40] and build more productive economies.
+[01:41] They can be new tools for people to pursue dreams and ambition
+[01:45] that today feel out of reach.
+[01:47] The complexity of life has increased so dramatically for the average person.
+[01:51] AI can be a defensive tool against this complexity
+[01:54] as much as it can be this tool of unprecedented discovery and innovation.
+[01:59] On the other hand, as AI systems become more capable and more autonomous,
+[02:04] they could move faster than our institutions, concentrate power in two few hands,
+[02:09] or make decisions that people no longer understand or control.
+[02:14] That concern becomes especially important
+[02:16] as we approach systems that can improve themselves and future versions of themselves,
+[02:21] often called recursive self-improvement.
+[02:24] As the process of building AI becomes more automated,
+[02:27] the pace of AI progress could accelerate rapidly.
+[02:30] This moment calls for extreme care.
+[02:33] I largely agree with Professor Benjio, although I'll say two instead of three,
+[02:37] I believe there are two ways that AI progress could go very badly
+[02:41] that we have to avoid.
+[02:42] First, we could lose control of the future to AI.
+[02:47] The risk is that it moves so fast that people can no longer follow what's happening
+[02:51] or intervene when needed.
+[02:52] This would obviously be terrible.
+[02:54] The industry must not accept too much technological risk
+[02:57] just because the benefits are too great
+[02:59] and that they feel too important to slow down.
+[03:01] Beating companies in competitive race is not a reason to make rash decisions.
+[03:05] Nor do we believe we are locked in a race where we are unable to do that.
+[03:08] We have unilaterally slowed down in the past.
+[03:10] We will do so in the future.
+[03:11] We do not want to build systems.
+[03:12] We think it's important that everyone avoids building systems
+[03:15] where we cannot make the alignment,
+[03:17] monitorability, and safety guarantees that we must.
+[03:20] We need to understand what these systems are doing
+[03:22] and have strong evidence that they will do what people intend,
+[03:25] even as they get very, very smart.
+[03:27] Actually, especially as they get very, very smart.
+[03:30] It doesn't matter whether people put their risk of catastrophe at 10% or 1%,
+[03:33] or 12%, or 0.1%, none of these levels are remotely acceptable.
+[03:38] And we should not train models that we cannot make an extremely strong case.
+[03:41] They will be able to keep under human control.
+[03:44] So that's one way things can go wrong.
+[03:47] In the other direction, these systems could concentrate too much power
+[03:50] in too few hands.
+[03:51] No one person, or company, or country
+[03:54] should be able to use the most powerful AI models
+[03:57] to impose their worldview on everyone else.
+[04:00] A company or country that believes only it can be trusted with this technology
+[04:03] can use that belief to justify almost anything else.
+[04:06] We have to reject that logic, even when it's convenient for anyone actor.
+[04:11] I believe there is a pragmatic path through both of these.
+[04:14] At OpenAI, we approach these questions with a clear goal.
+[04:18] AI should give people more power over their own lives,
+[04:21] more freedom to live lives the way they want,
+[04:23] more ability to solve problems,
+[04:25] bigger small, and to improve their communities.
+[04:27] We don't want to fall into the trap of blind optimism.
+[04:30] We also don't want to fall into the trap of humorism, either.
+[04:33] Getting pulled into either extreme will not help us successfully figure out
+[04:37] the challenges in front of us,
+[04:38] especially the time when the world and its people face such enormous challenges
+[04:43] that this technology can help solve.
+[04:45] So we try to walk the middle path between these two poles.
+[04:48] For us, that means three principles.
+[04:51] First, as AI becomes more capable,
+[04:54] people must remain at the center of AI decision making.
+[04:57] Alignment is not an abstract research question.
+[05:00] It is the work of ensuring that these systems
+[05:02] reliably remain under human control,
+[05:04] reflect human values, and help people guide the next stages of the development.
+[05:09] We are not trying to and must not automate human judgment or human values.
+[05:13] Second, the benefits of scientific progress and economic growth
+[05:17] must be by people and for people.
+[05:19] AI should help researchers make discoveries, doctors, treat patients,
+[05:22] teachers teach students, entrepreneurs to our companies,
+[05:25] community self-problems that fell out of reach, and much more.
+[05:28] The continuous story of human progress
+[05:30] is not the tool's reprised human agency.
+[05:33] It is that the right tools make people more capable,
+[05:35] and I believe this is going to go much further than we believe possible.
+[05:39] Third, this technology must empower people individually.
+[05:43] A great future will come from people realising their potential
+[05:45] and building value for themselves, their communities,
+[05:48] their countries in the broader world.
+[05:50] We might be the builders, one of the builders of this technology,
+[05:53] but we are not the heroes of this story.
+[05:55] Our role is to enable people all over the world
+[05:57] and to trust in the magic of humanity's skill and faculties.
+[06:02] We now have models capable of discovering knowledge that we have never had before.
+[06:07] Consider the progress we've seen in math.
+[06:09] Three summers ago, our models were OK at grade school math.
+[06:13] Two summers ago, they were pretty good at high school math competitions.
+[06:17] Last summer, we reached a gold level medal
+[06:19] in the most prestigious international math competition.
+[06:23] And just a few weeks ago, this summer,
+[06:25] one of our models solved one of the millennium prize problems
+[06:27] the Navier Stokes equations.
+[06:29] These equations are used for aircraft design,
+[06:32] weather forecasting, and the study of blood flow.
+[06:34] We are not solving math problems for their own sake,
+[06:36] but to empower people to discover new knowledge
+[06:39] and to use it to improve healthcare,
+[06:41] race standards of living and expand everyone's potential around the world,
+[06:45] there remains so much to be discovered.
+[06:48] But it's very important that companies not substitute for the democratic process.
+[06:52] If AI is to be democratic,
+[06:54] the most important decisions cannot be made by labs and San Francisco alone.
+[06:58] They must be shaped through democratic processes
+[07:01] and by governments accountable to the people that they serve.
+[07:04] At the international level, this will require cooperation.
+[07:08] In our history, there have been times where countries who compete
+[07:11] and don't always like each other very much
+[07:13] still come together for shared interests
+[07:15] and the collective good in the face of a powerful new technology.
+[07:18] We believe this must be one of those times.
+[07:22] We need a mechanism for complimentary national
+[07:24] and international frontier AI standards.
+[07:27] Standards for measuring capabilities, assessing risks,
+[07:30] determining whether safeguards are sufficient
+[07:32] and preserving meaningful human oversight
+[07:34] as systems become more autonomous.
+[07:37] We need common standards so countries can compare evidence,
+[07:40] verify compliance, and have a shared language and understanding about what is happening.
+[07:45] We need to accurate and speedy incident reporting,
+[07:48] classification and reporting protocols
+[07:50] so the world can learn from failures before they become catastrophes.
+[07:54] And we need secure channels among governments,
+[07:57] critical infrastructure operators and technical experts,
+[07:59] to share emerging vulnerabilities and new threats.
+[08:03] Obviously, these standards should not lock in in comments
+[08:06] or favor one business model over another.
+[08:08] They must support open and closed model developers,
+[08:11] new entrants and established labs, national authority,
+[08:14] and international cooperation.
+[08:16] Each government should decide how to incorporate standards
+[08:18] into its own legal system, but we will all be better off
+[08:21] if we can agree on what good evidence, good safeguards,
+[08:24] and good oversight look like on the global stage.
+[08:28] We do not have all the answers, and we're very open to any better ideas.
+[08:31] We're ready to work with you all and try our hardest
+[08:33] to figure out the path forward.
+[08:36] We are at a crossroads.
+[08:38] One path leads to a world where power is concentrated,
+[08:41] decisions are opaque, and people feel
+[08:43] that the most important technology of their lifetime
+[08:45] is something being done to them.
+[08:48] The other path leads to a world where AI works for people,
+[08:51] because people, through democratic institutions,
+[08:54] help decide how it should develop and guide it,
+[08:57] where scientific progress improves real lives,
+[08:59] where more people can participate in the future,
+[09:01] and where this technology continues to give individuals
+[09:04] and communities greater power to live life as they choose.
+[09:07] This is a future of realized potential,
+[09:09] excitement and wonder, and it is the future we believe
+[09:11] is worth building.
+[09:12] Thank you very much.

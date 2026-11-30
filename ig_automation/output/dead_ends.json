@@ -1882,6 +1882,58 @@
   ]
  },
  {
+  "shortcode": "Df75VvIS5pD",
+  "list": "comment_to_get",
+  "stage": "research",
+  "type": "gated",
+  "status": "queued",
+  "reason": "The creator's \"SAFE\" interview prompt is sent by comment or DM. I found no public copy in the vault, the saved posts or a web search. I checked the vault and the saved posts for \"personal constitution\" and the creator's handle. The only other donalleniii saves were unrelated posts.",
+  "keyword": "SAFE",
+  "focus": false,
+  "url": "https://instagram.com/reel/Df75VvIS5pD/",
+  "author": "donalleniii",
+  "title": "Build a personal constitution before connecting AI email",
+  "covered_by": [],
+  "next_retry": null,
+  "attempts": [],
+  "added_at": "2026-11-22T14:37:13-05:00",
+  "updated_at": "2026-11-22T14:37:13-05:00",
+  "history": [
+   {
+    "at": "2026-11-22T14:37:13-05:00",
+    "event": "added: gated"
+   }
+  ]
+ },
+ {
+  "shortcode": "DdHxfFVKdFT",
+  "list": "comment_to_get",
+  "stage": "research",
+  "type": "gated",
+  "status": "needs_you",
+  "reason": "The address, website, prices and booking link for Connexion Spa (@connexionspa). Two web searches returned only other Flushing spas, such as Spa Castle and New York Spa & Sauna. I couldn't open Instagram, so the @connexionspa profile is unchecked. No vault notes or other saved posts mention it.",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/reel/DdHxfFVKdFT/",
+  "author": "ikingdavid",
+  "title": "Hidden Flushing spa experience in Queens",
+  "covered_by": [],
+  "next_retry": null,
+  "attempts": [],
+  "added_at": "2026-11-22T18:06:26-05:00",
+  "updated_at": "2026-11-22T18:06:26-05:00",
+  "history": [
+   {
+    "at": "2026-11-22T18:06:26-05:00",
+    "event": "added: gated"
+   },
+   {
+    "at": "2026-11-22T18:06:26-05:00",
+    "event": "needs you: comment keyword unclear"
+   }
+  ]
+ },
+ {
   "shortcode": "DcrFYPLJ4cI",
   "list": "comment_to_get",
   "stage": "research",
@@ -2530,9 +2582,9 @@
   "shortcode": "C9q6PaKI2YL",
   "list": "other",
   "stage": "download",
-  "type": "download_failed",
+  "type": "gone",
   "status": "open",
-  "reason": "ERROR: [Instagram] C9q6PaKI2YL: Video info extraction failed: HTTP Error 400: Bad Request (caused by <HTTPError 400: Bad Request>)",
+  "reason": "Gone: removed or not available. HTTP 400 on every try (Nov 17 and Nov 24) while other posts downloaded fine.",
   "keyword": null,
   "focus": false,
   "url": "https://instagram.com/reel/C9q6PaKI2YL/",
@@ -2542,7 +2594,7 @@
   "next_retry": null,
   "attempts": [],
   "added_at": "2026-11-17T12:29:44-05:00",
-  "updated_at": "2026-11-17T12:29:44-05:00",
+  "updated_at": "2026-11-24T11:20:17-05:00",
   "history": [
    {
     "at": "2026-11-17T12:29:44-05:00",
@@ -2554,9 +2606,9 @@
   "shortcode": "C91MpxZxzG2",
   "list": "other",
   "stage": "download",
-  "type": "download_failed",
+  "type": "gone",
   "status": "open",
-  "reason": "ERROR: [Instagram] C91MpxZxzG2: Video info extraction failed: HTTP Error 400: Bad Request (caused by <HTTPError 400: Bad Request>)",
+  "reason": "Gone: removed or not available. HTTP 400 on every try (Nov 17 and Nov 24) while other posts downloaded fine.",
   "keyword": null,
   "focus": false,
   "url": "https://instagram.com/reel/C91MpxZxzG2/",
@@ -2566,7 +2618,7 @@
   "next_retry": null,
   "attempts": [],
   "added_at": "2026-11-17T16:15:03-05:00",
-  "updated_at": "2026-11-17T16:15:03-05:00",
+  "updated_at": "2026-11-24T11:20:17-05:00",
   "history": [
    {
     "at": "2026-11-17T16:15:03-05:00",
@@ -2578,9 +2630,9 @@
   "shortcode": "C9sJ-V2IxZb",
   "list": "other",
   "stage": "download",
-  "type": "download_failed",
+  "type": "gone",
   "status": "open",
-  "reason": "ERROR: [Instagram] C9sJ-V2IxZb: Video info extraction failed: HTTP Error 400: Bad Request (caused by <HTTPError 400: Bad Request>)",
+  "reason": "Gone: removed or not available. HTTP 400 on every try (Nov 17 and Nov 24) while other posts downloaded fine.",
   "keyword": null,
   "focus": false,
   "url": "https://instagram.com/reel/C9sJ-V2IxZb/",
@@ -2590,34 +2642,10 @@
   "next_retry": null,
   "attempts": [],
   "added_at": "2026-11-17T16:15:03-05:00",
-  "updated_at": "2026-11-17T16:15:03-05:00",
+  "updated_at": "2026-11-24T11:20:17-05:00",
   "history": [
    {
     "at": "2026-11-17T16:15:03-05:00",
-    "event": "added: download_failed"
-   }
-  ]
- },
- {
-  "shortcode": "DfpZyGCvVZY",
-  "list": "other",
-  "stage": "download",
-  "type": "download_failed",
-  "status": "open",
-  "reason": "HTTP 400 on /media/4028864735284647512/info/",
-  "keyword": null,
-  "focus": false,
-  "url": "https://instagram.com/p/DfpZyGCvVZY/",
-  "author": null,
-  "title": null,
-  "covered_by": [],
-  "next_retry": null,
-  "attempts": [],
-  "added_at": "2026-11-18T18:15:41-05:00",
-  "updated_at": "2026-11-18T18:15:41-05:00",
-  "history": [
-   {
-    "at": "2026-11-18T18:15:41-05:00",
     "event": "added: download_failed"
    }
   ]
@@ -3686,6 +3714,114 @@
    {
     "at": "2026-11-16T16:08:37-05:00",
     "event": "resolved: verdict promo"
+   }
+  ]
+ },
+ {
+  "shortcode": "DfpZyGCvVZY",
+  "list": "other",
+  "stage": "download",
+  "type": "download_failed",
+  "status": "resolved",
+  "reason": "HTTP 400 on /media/4028864735284647512/info/",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/p/DfpZyGCvVZY/",
+  "author": null,
+  "title": null,
+  "covered_by": [],
+  "next_retry": null,
+  "attempts": [],
+  "added_at": "2026-11-18T18:15:41-05:00",
+  "updated_at": "2026-11-24T11:20:17-05:00",
+  "history": [
+   {
+    "at": "2026-11-18T18:15:41-05:00",
+    "event": "added: download_failed"
+   },
+   {
+    "at": "2026-11-24T11:20:17-05:00",
+    "event": "resolved: the stage worked"
+   }
+  ]
+ },
+ {
+  "shortcode": "C9PPt7kMpT8",
+  "list": "other",
+  "stage": "research",
+  "type": "not_found",
+  "status": "resolved",
+  "reason": "I could not open bopit.app or www.bopit.app (HTTP 400). No public page, repo or review for Bop It turned up. The post's claims (167 sign-ups, 930 visitors, Instagram rate limiting) come only from the creator. I found no other saved posts or vault notes about it.",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/reel/C9PPt7kMpT8/",
+  "author": "sebastian_volkis",
+  "title": "Bop It launch update and Instagram downloader bug",
+  "covered_by": [],
+  "next_retry": null,
+  "attempts": [
+   {
+    "at": "2026-11-26T08:08:09-05:00",
+    "kind": "retry",
+    "verdict": "promo",
+    "model": "claude-sonnet-5-5",
+    "cost_usd": 0.12395279999999999
+   }
+  ],
+  "added_at": "2026-11-23T10:07:08-05:00",
+  "updated_at": "2026-11-26T08:08:09-05:00",
+  "history": [
+   {
+    "at": "2026-11-23T10:07:08-05:00",
+    "event": "added: not_found"
+   },
+   {
+    "at": "2026-11-26T08:08:09-05:00",
+    "event": "resolved: verdict promo"
+   },
+   {
+    "at": "2026-11-26T08:08:09-05:00",
+    "event": "retry 1: promo"
+   }
+  ]
+ },
+ {
+  "shortcode": "C8E6ABXJhEF",
+  "list": "other",
+  "stage": "research",
+  "type": "unnamed",
+  "status": "resolved",
+  "reason": "The nine submissions are not named in the caption or transcript, and the post links to nothing. I found no vault notes and no other saved posts that match. I did not search the web, because the only source is the video. You would need to watch the reel or the @s.howard.s profile to see which techniques it shows.",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/reel/C8E6ABXJhEF/",
+  "author": "s.howard.s",
+  "title": "9 submissions from Mount",
+  "covered_by": [],
+  "next_retry": null,
+  "attempts": [
+   {
+    "at": "2026-11-23T22:19:13-05:00",
+    "kind": "deep",
+    "verdict": "nothing_to_find",
+    "model": "claude-opus-5-5",
+    "cost_usd": 0.28975419999999996
+   }
+  ],
+  "added_at": "2026-11-23T22:18:13-05:00",
+  "updated_at": "2026-11-23T22:19:13-05:00",
+  "history": [
+   {
+    "at": "2026-11-23T22:18:13-05:00",
+    "event": "added: unnamed"
+   },
+   {
+    "at": "2026-11-23T22:19:13-05:00",
+    "event": "resolved: verdict nothing_to_find"
+   },
+   {
+    "at": "2026-11-23T22:19:13-05:00",
+    "event": "second look: nothing_to_find"
    }
   ]
  }

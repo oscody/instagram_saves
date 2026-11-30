@@ -1,10 +1,11 @@
 {
   "account": "djboglemusic",
   "source": "saves",
-  "synced_at": "2026-11-17T21:53:13-05:00",
+  "synced_at": "2026-11-24T12:10:41-05:00",
   "all_posts_count": null,
   "collections_complete": true,
-  "link_count": 492,
+  "last_full_read": "2026-11-17T21:53:13-05:00",
+  "link_count": 493,
   "in_chat_count": 323,
   "collections": {
     "2113821759237338": {
@@ -684,11 +685,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "DekvjGpNEkI - Affordable Burlington Fits You NEED.mp4",
+        "DekvjGpNEkI - Affordable Burlington Fits You NEED.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Affordable Burlington men's fits under $20",
+      "summary": "A store walkthrough of Burlington's men's section, with holiday \"Deals That Give Santa\" signage and jackets on racks, followed by a $16 olive bomber jacket. It closes with an outfit of a tan and cream striped collared sweater, dark wide-leg jeans, a navy cap and cream sneakers.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -711,11 +720,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Deo_-tjNueT - summer looks better when you dress for it.mp4",
+        "Deo_-tjNueT - summer looks better when you dress for it.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Five summer shirts, five ways to wear them",
+      "summary": "A menswear reel captioned \"5 shirts, 5 ways\" for summer dressing, shown in a home interior. The three frames show a man in a blue linen shirt with light wash flared jeans and black sandals, a black palm-print resort shirt with dark trousers, a brown bag and sandals, and a brown shirt with white trousers and bare feet.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-22"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -734,11 +751,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "DdHxfFVKdFT - NYC why did nobody put me on sooner Found this.mp4",
+        "DdHxfFVKdFT - NYC why did nobody put me on sooner Found this.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Hidden Flushing spa experience in Queens",
+      "summary": "A creator promotes a spa in Flushing, Queens, presented as a hidden gem for a reset, date night, or self-care day. The frames show a dim intro with the on-screen text \"And it's in QUEENS, NY,\" a Monopoly box on a marble table, and a man in shorts standing in a tiled steam-style room.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-22"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -757,11 +782,17 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
+      "downloaded": true,
       "transcribed": false,
-      "described": false,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "DcsMRO-T-5X - NYC THIS WEEK.jpg"
+      ],
+      "ai_title": "NYC Events Listing: Aug 31 – Sep 6",
+      "summary": "A weekly roundup graphic of NYC events from Monday Aug 31 to Sunday Sep 6, with day-by-day times and venues across Manhattan, Brooklyn, Queens and Staten Island. Highlights named in the caption include Bryant Park Movie Night, JAPAN Fes, BrasilFest NYC, Smorgasburg, SummerStage and ÄGAPĒ Festival.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-22"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -780,11 +811,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Dcd3XSjixyi - Things to Do August 29th Events in NYC.mp4",
+        "Dcd3XSjixyi - Things to Do August 29th Events in NYC.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "NYC Events Saturday, August 29th Listings",
+      "summary": "A listing of NYC events on Saturday, August 29th, with venues and prices (mostly free, some marked $$), including block parties, a pool party brunch, and a food truck festival. A slide also gives details for the Emblem Health and Senator Zellnor Myrie Back to School Block Party (11:00am–4pm, Lincoln Road between Nostrand Ave and New York Ave) and a BrukOut Session Outside Edition (3pm–9pm, Brooklyn).",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-22"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -1011,11 +1050,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "DXZrPssEfS0 - Silk on skin sun on shoulders and just enough.mp4",
+        "DXZrPssEfS0 - Silk on skin sun on shoulders and just enough.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Strictly-Kini cooler cruise swimwear promo",
+      "summary": "A promotional reel for the Strictly-Kini \"Sunset & Steam\" cooler cruise, showing three models in swimwear and cover-ups in a white pergola set with pampas grass. The caption and on-screen text give the cruise date (Saturday 25 April, boarding 1PM, sailing 2PM) and point to online tickets.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-22"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -1626,11 +1673,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "DEnGveAPjFh - She got that balloon back just to pop it again.mp4",
+        "DEnGveAPjFh - She got that balloon back just to pop it again.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Pop the balloon dating Q&A clip",
+      "summary": "A staged \"pop the balloon\" dating Q&A where a man answers questions from a group of women about cooking, children, religion, and needing space in a relationship. One woman gets her balloon back and pops it again, as the caption jokes.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-22"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -1649,11 +1704,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "DEYXkoNvit4 - When a cat suddenly speaks up.mp4",
+        "DEYXkoNvit4 - When a cat suddenly speaks up.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "When a cat suddenly speaks up",
+      "summary": "A short comedy reel of cats with added speech captions, including a striped cat on the floor saying \"What?\", a white-and-black cat on a rooftop labeled as an \"Arab speaking cat,\" and a wet cat in a shower captioned \"car said hello.\" The caption is a follow request with hashtags.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-22"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -1672,11 +1735,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "DDfTO2iInU3 - Sorry we cant resist.mp4",
+        "DDfTO2iInU3 - Sorry we cant resist.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Try Not to Sing or Dance Song Challenge",
+      "summary": "A DJ and a group of friends play a numbered list of songs and react as they try not to sing or dance along. The on-screen list runs from 1 Benin Boys to 8 Not Like Us (Remix), with Afropiano credited.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-22"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -1749,11 +1820,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "DA3U6XQSKay - Follow for remote jobs.mp4",
+        "DA3U6XQSKay - Follow for remote jobs.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Three remote job sites and Google search",
+      "summary": "The creator shares three places to look for remote work: two job sites (remote.co and justremote.co) and a Google search that brings up a Jobs panel for remote roles that offer sponsorship. The screens show the search URL \"remote\" \"sponsorship available\" and Google's Jobs filters.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-22"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -1776,11 +1855,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "C_VxXU2AvCm - The perfect late night care ride playlist.mp4",
+        "C_VxXU2AvCm - The perfect late night care ride playlist.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Late Night Car Ride Songs by Artist, Pt. 2",
+      "summary": "A graphic over a bedroom scene lists each artist's top 5 songs for late night car rides, with Jhene Aiko, PARTYNEXTDOOR, Kehlani, Frank Ocean, H.E.R, and The Weeknd featured. The caption says it's a late night car ride playlist, and the graphic says playlists are in the bio.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -1959,11 +2046,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "C_i4XDhvVAv - Follow me.mp4",
+        "C_i4XDhvVAv - Follow me.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Man in car talking about missing someone",
+      "summary": "A man in a car, wearing a grey headwrap, speaks to the camera about missing someone he can't be around and not being able to stop thinking about them, with matching on-screen captions. The caption is a list of hashtags and a request to follow the account.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -2090,11 +2185,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "C6mZvJuP2YQ - Can You Remove Creases from Sneakers Watch to find.mp4",
+        "C6mZvJuP2YQ - Can You Remove Creases from Sneakers Watch to find.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Removing Sneaker Creases with Rags and Steam",
+      "summary": "A short video showing a rag-and-steam method for smoothing creases on a white leather sneaker toe box, with \"before\" marked on screen. The on-screen text and frames show the creased toe before treatment.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -2194,11 +2297,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "C8gDNJaufBo - Ackee and saltfish plantain spring Rolls.mp4",
+        "C8gDNJaufBo - Ackee and saltfish plantain spring Rolls.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Ackee and Saltfish Plantain Spring Rolls",
+      "summary": "A cook shows how to make plantain-dough spring rolls filled with ackee and saltfish, from mashing the plantain to frying the wrapped rolls until golden. The video ends with the rolls being fried.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -2329,11 +2440,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CvWQ05MpEbh - Usher nice and slow so teeeeelllllllll meeeeeee.mp4",
+        "CvWQ05MpEbh - Usher nice and slow so teeeeelllllllll meeeeeee.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Karaoke prize question of the day",
+      "summary": "A man in a Rams cap sits at a microphone and asks what song you could absolutely kill in karaoke if someone offered a $1000 prize. On-screen text reads \"Here's the question of the day\" and \"Good question,\" with a Usher caption.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -2645,11 +2764,39 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "C7H2pKRAm83 - Not yall cuttin up over there on TikTok_1.jpg",
+        "C7H2pKRAm83 - Not yall cuttin up over there on TikTok_2.mp4",
+        "C7H2pKRAm83 - Not yall cuttin up over there on TikTok_3.mp4",
+        "C7H2pKRAm83 - Not yall cuttin up over there on TikTok_4.mp4",
+        "C7H2pKRAm83_carousel_audio.mp3"
+      ],
+      "carousel_audio_sources": [
+        {
+          "file": "C7H2pKRAm83 - Not yall cuttin up over there on TikTok_2.mp4",
+          "start_seconds": 0.0,
+          "end_seconds": 59.0033125
+        },
+        {
+          "file": "C7H2pKRAm83 - Not yall cuttin up over there on TikTok_3.mp4",
+          "start_seconds": 59.0033125,
+          "end_seconds": 90.7464375
+        },
+        {
+          "file": "C7H2pKRAm83 - Not yall cuttin up over there on TikTok_4.mp4",
+          "start_seconds": 90.7464375,
+          "end_seconds": 144.8735625
+        }
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Voice-note diss battle between two dating rivals",
+      "summary": "Revolt's carousel reports on a man who answered being ghosted by a woman named Sarah with a diss voice note over a \"Meet the Grahams\" beat, and her reply with her own voice note. The post asks readers to swipe, listen, and vote on who won.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -2749,11 +2896,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "C4ym2cGg4Bo - this the toxic LATENIGHT driving playlist you need.mp4",
+        "C4ym2cGg4Bo - this the toxic LATENIGHT driving playlist you need.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Toxic R&B songs for a late-night drive",
+      "summary": "A creator shares a two-column playlist titled \"The Most TOXIC R&B Songs For A Late Night Drive,\" with 10 songs listed under \"Gents\" and 10 under \"Ladies.\" The reel is a list of songs, not a how-to.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -2772,11 +2927,17 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
+      "downloaded": true,
       "transcribed": false,
-      "described": false,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "C6VMqiBrw46.mp4"
+      ],
+      "ai_title": "Funny Conversation Starters",
+      "summary": "A reel over a dusk road-drive video listing five playful conversation starter questions, such as the rudest talking animal and whether to fight 100 duck-sized horses or one horse-sized duck. The caption is only heart and repeat emojis.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -2876,11 +3037,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "C6kdE6hLC69 - What do you care most about.mp4",
+        "C6kdE6hLC69 - What do you care most about.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Attention from looks or money versus real connection",
+      "summary": "A woman in a pink ribbed top speaks to the camera and compares a single woman with a large chest to a single man with a lot of money: both open doors and draw attention. She asks whether those people are good and why they are interested, then tells viewers they have more to offer than looks or money.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-24"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -2899,11 +3068,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "C5My5JbONGB - The best time to look for a job is when you dont.mp4",
+        "C5My5JbONGB - The best time to look for a job is when you dont.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Hiding Job Search Status on LinkedIn",
+      "summary": "A reel warning that LinkedIn's \"Open to Work\" banner makes job seekers look desperate, with a screen recording of the \"Open to\" settings. It also shows a LinkedIn profile checklist and points viewers to it.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-24"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -2922,11 +3099,17 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
+      "downloaded": true,
       "transcribed": false,
-      "described": false,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "C6HJ2OmyuRe - Attention Job Seekers.jpg"
+      ],
+      "ai_title": "ChatGPT Cheat Sheet for Job Hunting",
+      "summary": "An infographic with seven ChatGPT prompts for job seekers, covering cover letters, interview questions, LinkedIn headlines and messages, ATS-friendly resumes, referral emails, and salary negotiation. It also lists four custom GPTs.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-24"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -2949,11 +3132,17 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
+      "downloaded": true,
       "transcribed": false,
-      "described": false,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "C4wIOrDNlYW - Get ready to rock at.jpg"
+      ],
+      "ai_title": "AFRIQNIK summer festival promo, Washington DC",
+      "summary": "A promotional flyer for the AFRIQNIK summer festival on 06/29 at the Bullpen in Washington, D.C., presented by Fly Shikis Ent. The caption invites followers to get early bird tickets via the link in bio and describes games, vendors, and performances, inspired by the original Freaknik.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-24"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -2999,11 +3188,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
+      "downloaded": true,
       "transcribed": false,
-      "described": false,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "C6EeJX4OdCn - Darielle Cummings otherwise known as Trippple X_1.jpg",
+        "C6EeJX4OdCn - Darielle Cummings otherwise known as Trippple X_2.jpg",
+        "C6EeJX4OdCn - Darielle Cummings otherwise known as Trippple X_3.jpg"
+      ],
+      "ai_title": "Radio host Trippple X removed from NNN pending trial",
+      "summary": "A news carousel reporting that radio presenter Darielle Cummings (\"Trippple X\") was charged with assault occasioning bodily harm, according to a Jamaica Constabulary Force release dated April 13, 2024. It says NNN relieved him of his hosting duties until the matter is dealt with in court, and that his court date was April 23, 2024.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-24"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -3107,11 +3304,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "C5R0Bu8rtMX - who trying this one.mp4",
+        "C5R0Bu8rtMX - who trying this one.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Tshwala Bami dance tutorial in steps",
+      "summary": "A tutorial reel teaching the Tshwala Bami dance, with the creator demonstrating each move in a shirt-credited outfit and an on-screen title. The caption asks viewers to tag the dance's choreographer, whose name isn't given.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-24"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -3242,11 +3447,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "C44Glnsruik - Class is in session Hope this helps.mp4",
+        "C44Glnsruik - Class is in session Hope this helps.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Dance tutorial part 1: Looney Tunes and gun fingers",
+      "summary": "Part 1 of a dance tutorial for \"Shabba Madda Pot x Liberian Girl (MJ),\" with the dancer demonstrating the opening moves in a dimly lit room. The caption says part 2 is already up.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-24"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -3674,11 +3887,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "C3SYJiSttCk - INTRODUCING AFROLAND NYC.mp4",
+        "C3SYJiSttCk - INTRODUCING AFROLAND NYC.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Afroland NYC event announcement",
+      "summary": "A promotional reel announcing AFROLAND NYC, an African music and culture party at Manhattan Mirage on Saturday 9 March, 10:00PM to 3:00AM, with Amapiano, Kwaito, Afro-House and Afrobeats. Tickets go on sale 17 February at 8:00PM, with a waiting list at the site below.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-24"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -3697,11 +3918,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "C2D5n2ttbUs - Five plants you need in your house.mp4",
+        "C2D5n2ttbUs - Five plants you need in your house.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Five plants you need in your house",
+      "summary": "A narrated reel by Mr Think About It that presents five houseplants and the benefits it attributes to each: snake plant, English ivy, aloe vera, spider plant, and rubber plant.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-24"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -3747,11 +3976,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "C3DO9aJSHQN - Tips for negotiating a counteroffer.mp4",
+        "C3DO9aJSHQN - Tips for negotiating a counteroffer.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Responding to a low salary offer",
+      "summary": "A reel showing a sample counteroffer email to a low salary offer, with a caption listing negotiation tips and eight steps for countering a salary offer.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-24"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7128,6 +7365,41 @@
       "described": false,
       "error": false,
       "files": []
+    },
+    {
+      "sent_at": "Nov 22, 2026, 04:20 PM",
+      "url": "https://instagram.com/reel/CiDFKzAoPDu/",
+      "shortcode": "CiDFKzAoPDu",
+      "type": "Reel",
+      "author": "gucci.weirdo",
+      "caption": "Mzala is out on all Platforms❤️‍🔥🥷🏿\n\nTag your friend and do the Mzala challenge🔥\n@blessingsithole_ ❤️",
+      "source": "saves",
+      "media_id": "2919199715664916718",
+      "product_type": "clips",
+      "published_at": "2022-09-03T10:38:47-04:00",
+      "first_seen": "2026-11-22",
+      "found_in": "saved_list",
+      "collection_ids": [
+        "17980814455502382"
+      ],
+      "collections": [
+        "Dancers"
+      ],
+      "still_saved": true,
+      "in_chat": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
+      "error": false,
+      "files": [
+        "CiDFKzAoPDu - Mzala is out on all Platforms.mp4",
+        "CiDFKzAoPDu - Mzala is out on all Platforms.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Mzala dance challenge release announcement",
+      "summary": "A short dance video of two people performing in a mall corridor at night, with a caption announcing that \"Mzala\" is out on all platforms and inviting viewers to tag a friend and do the Mzala challenge, tagging @blessingsithole_.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -13480,6 +13752,5 @@
       "error": false,
       "files": []
     }
-  ],
-  "last_full_read": "2026-11-17T21:53:13-05:00"
+  ]
 }

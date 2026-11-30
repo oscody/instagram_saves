@@ -639,5 +639,1093 @@
   "kind": "digest",
   "title": "4,500-hour Claude Code setup repo",
   "times": 1
+ },
+ {
+  "at": "2026-11-18T21:01:00-05:00",
+  "event": "sent",
+  "id": "P7",
+  "kind": "playbook",
+  "title": "Workflow-rules CLAUDE.md template (plan, subagents, lessons, verify)",
+  "times": 1
+ },
+ {
+  "at": "2026-11-19T05:00:54-05:00",
+  "event": "no reply",
+  "id": "P2",
+  "kind": "playbook",
+  "title": "Claude Code first-run setup and shortcut commands",
+  "sent_at": "2026-11-15T21:01:02-05:00"
+ },
+ {
+  "at": "2026-11-19T05:00:59-05:00",
+  "event": "sent",
+  "id": "P2",
+  "kind": "playbook",
+  "title": "Claude Code first-run setup and shortcut commands",
+  "times": 3
+ },
+ {
+  "at": "2026-11-19T08:02:09-05:00",
+  "event": "sent",
+  "id": "D10",
+  "kind": "digest",
+  "title": "claude-code-templates",
+  "times": 1
+ },
+ {
+  "at": "2026-11-19T10:00:54-05:00",
+  "event": "no reply",
+  "id": "F6",
+  "kind": "focus",
+  "title": "unlazy",
+  "sent_at": "2026-11-15T10:01:09-05:00"
+ },
+ {
+  "at": "2026-11-19T10:00:59-05:00",
+  "event": "sent",
+  "id": "F6",
+  "kind": "focus",
+  "title": "unlazy",
+  "times": 2
+ },
+ {
+  "at": "2026-11-19T14:00:54-05:00",
+  "event": "no reply",
+  "id": "X5",
+  "kind": "deadend",
+  "title": "Website with anime reference sheets and palettes",
+  "sent_at": "2026-11-14T14:01:01-05:00"
+ },
+ {
+  "at": "2026-11-19T14:01:04-05:00",
+  "event": "sent",
+  "id": "X5",
+  "kind": "deadend",
+  "title": "Website with anime reference sheets and palettes",
+  "times": 2
+ },
+ {
+  "at": "2026-11-19T19:00:54-05:00",
+  "event": "no reply",
+  "id": "D4",
+  "kind": "digest",
+  "title": "Ensemble development-driven specs",
+  "sent_at": "2026-11-16T08:02:17-05:00"
+ },
+ {
+  "at": "2026-11-19T19:01:01-05:00",
+  "event": "sent",
+  "id": "D4",
+  "kind": "digest",
+  "title": "Ensemble development-driven specs",
+  "times": 3
+ },
+ {
+  "at": "2026-11-19T21:00:53-05:00",
+  "event": "no reply",
+  "id": "P3",
+  "kind": "playbook",
+  "title": "Codebase Q&A and git-history questions",
+  "sent_at": "2026-11-16T05:01:01-05:00"
+ },
+ {
+  "at": "2026-11-19T21:01:00-05:00",
+  "event": "sent",
+  "id": "P3",
+  "kind": "playbook",
+  "title": "Codebase Q&A and git-history questions",
+  "times": 3
+ },
+ {
+  "at": "2026-11-20T05:01:04-05:00",
+  "event": "sent",
+  "id": "P8",
+  "kind": "playbook",
+  "title": "Behaviour-guardrail CLAUDE.md (tell the agent what not to do)",
+  "times": 1
+ },
+ {
+  "at": "2026-11-20T08:00:53-05:00",
+  "event": "no reply",
+  "id": "D5",
+  "kind": "digest",
+  "title": "Harness engineering in 26 lines",
+  "sent_at": "2026-11-16T19:01:00-05:00"
+ },
+ {
+  "at": "2026-11-20T08:01:00-05:00",
+  "event": "sent",
+  "id": "D5",
+  "kind": "digest",
+  "title": "Harness engineering in 26 lines",
+  "times": 3
+ },
+ {
+  "at": "2026-11-20T10:00:54-05:00",
+  "event": "no reply",
+  "id": "F3",
+  "kind": "focus",
+  "title": "Read the official best practices once",
+  "sent_at": "2026-11-16T10:02:06-05:00"
+ },
+ {
+  "at": "2026-11-20T10:01:01-05:00",
+  "event": "sent",
+  "id": "F3",
+  "kind": "focus",
+  "title": "Read the official best practices once",
+  "times": 3
+ },
+ {
+  "at": "2026-11-20T14:00:54-05:00",
+  "event": "no reply",
+  "id": "X2",
+  "kind": "deadend",
+  "title": "Claude, Obsidian et NotebookLM : second cerveau",
+  "sent_at": "2026-11-15T14:01:00-05:00"
+ },
+ {
+  "at": "2026-11-20T14:01:01-05:00",
+  "event": "sent",
+  "id": "X2",
+  "kind": "deadend",
+  "title": "Claude, Obsidian et NotebookLM : second cerveau",
+  "times": 3
+ },
+ {
+  "at": "2026-11-20T19:00:54-05:00",
+  "event": "no reply",
+  "id": "D6",
+  "kind": "digest",
+  "title": "Matt Pocock skills repo",
+  "sent_at": "2026-11-17T08:01:00-05:00"
+ },
+ {
+  "at": "2026-11-20T19:01:00-05:00",
+  "event": "sent",
+  "id": "D6",
+  "kind": "digest",
+  "title": "Matt Pocock skills repo",
+  "times": 3
+ },
+ {
+  "at": "2026-11-20T21:00:54-05:00",
+  "event": "no reply",
+  "id": "P4",
+  "kind": "playbook",
+  "title": "Plan before coding, then give the agent a check it can run",
+  "sent_at": "2026-11-17T05:01:00-05:00"
+ },
+ {
+  "at": "2026-11-20T21:01:00-05:00",
+  "event": "sent",
+  "id": "P4",
+  "kind": "playbook",
+  "title": "Plan before coding, then give the agent a check it can run",
+  "times": 3
+ },
+ {
+  "at": "2026-11-21T05:00:54-05:00",
+  "event": "no reply",
+  "id": "P5",
+  "kind": "playbook",
+  "title": "Headless automation with claude -p",
+  "sent_at": "2026-11-17T21:01:01-05:00"
+ },
+ {
+  "at": "2026-11-21T05:01:00-05:00",
+  "event": "sent",
+  "id": "P5",
+  "kind": "playbook",
+  "title": "Headless automation with claude -p",
+  "times": 3
+ },
+ {
+  "at": "2026-11-21T08:00:54-05:00",
+  "event": "no reply",
+  "id": "D7",
+  "kind": "digest",
+  "title": "Cloudflare security-audit-skill",
+  "sent_at": "2026-11-17T19:01:00-05:00"
+ },
+ {
+  "at": "2026-11-21T08:01:01-05:00",
+  "event": "sent",
+  "id": "D7",
+  "kind": "digest",
+  "title": "Cloudflare security-audit-skill",
+  "times": 3
+ },
+ {
+  "at": "2026-11-21T10:00:53-05:00",
+  "event": "no reply",
+  "id": "F4",
+  "kind": "focus",
+  "title": "Ask the official setup plugin what to automate",
+  "sent_at": "2026-11-17T10:01:00-05:00"
+ },
+ {
+  "at": "2026-11-21T10:01:00-05:00",
+  "event": "sent",
+  "id": "F4",
+  "kind": "focus",
+  "title": "Ask the official setup plugin what to automate",
+  "times": 3
+ },
+ {
+  "at": "2026-11-21T14:00:54-05:00",
+  "event": "no reply",
+  "id": "X3",
+  "kind": "deadend",
+  "title": "DIY AR swim goggles version 2 showcase",
+  "sent_at": "2026-11-17T14:01:03-05:00"
+ },
+ {
+  "at": "2026-11-21T14:01:00-05:00",
+  "event": "sent",
+  "id": "X3",
+  "kind": "deadend",
+  "title": "DIY AR swim goggles version 2 showcase",
+  "times": 3
+ },
+ {
+  "at": "2026-11-21T19:00:53-05:00",
+  "event": "no reply",
+  "id": "D8",
+  "kind": "digest",
+  "title": "USB trust layer for skills and MCP",
+  "sent_at": "2026-11-18T08:01:00-05:00"
+ },
+ {
+  "at": "2026-11-21T19:01:00-05:00",
+  "event": "sent",
+  "id": "D8",
+  "kind": "digest",
+  "title": "USB trust layer for skills and MCP",
+  "times": 3
+ },
+ {
+  "at": "2026-11-21T21:00:54-05:00",
+  "event": "no reply",
+  "id": "P6",
+  "kind": "playbook",
+  "title": "Running several Claude sessions in parallel",
+  "sent_at": "2026-11-18T05:00:59-05:00"
+ },
+ {
+  "at": "2026-11-21T21:01:00-05:00",
+  "event": "sent",
+  "id": "P6",
+  "kind": "playbook",
+  "title": "Running several Claude sessions in parallel",
+  "times": 3
+ },
+ {
+  "at": "2026-11-22T05:00:54-05:00",
+  "event": "no reply",
+  "id": "P7",
+  "kind": "playbook",
+  "title": "Workflow-rules CLAUDE.md template (plan, subagents, lessons, verify)",
+  "sent_at": "2026-11-18T21:01:00-05:00"
+ },
+ {
+  "at": "2026-11-22T05:01:00-05:00",
+  "event": "sent",
+  "id": "P7",
+  "kind": "playbook",
+  "title": "Workflow-rules CLAUDE.md template (plan, subagents, lessons, verify)",
+  "times": 2
+ },
+ {
+  "at": "2026-11-22T08:00:53-05:00",
+  "event": "no reply",
+  "id": "D9",
+  "kind": "digest",
+  "title": "4,500-hour Claude Code setup repo",
+  "sent_at": "2026-11-18T19:01:00-05:00"
+ },
+ {
+  "at": "2026-11-22T08:02:05-05:00",
+  "event": "sent",
+  "id": "D9",
+  "kind": "digest",
+  "title": "4,500-hour Claude Code setup repo",
+  "times": 2
+ },
+ {
+  "at": "2026-11-22T10:00:54-05:00",
+  "event": "no reply",
+  "id": "F5",
+  "kind": "focus",
+  "title": "Try Spec Kit on your next feature",
+  "sent_at": "2026-11-18T10:00:59-05:00"
+ },
+ {
+  "at": "2026-11-22T10:01:00-05:00",
+  "event": "sent",
+  "id": "F5",
+  "kind": "focus",
+  "title": "Try Spec Kit on your next feature",
+  "times": 3
+ },
+ {
+  "at": "2026-11-22T14:01:01-05:00",
+  "event": "sent",
+  "id": "X6",
+  "kind": "deadend",
+  "title": "Export AI data and skillify repeated tasks",
+  "times": 1
+ },
+ {
+  "at": "2026-11-22T19:00:53-05:00",
+  "event": "no reply",
+  "id": "D10",
+  "kind": "digest",
+  "title": "claude-code-templates",
+  "sent_at": "2026-11-19T08:02:09-05:00"
+ },
+ {
+  "at": "2026-11-22T19:02:05-05:00",
+  "event": "sent",
+  "id": "D10",
+  "kind": "digest",
+  "title": "claude-code-templates",
+  "times": 2
+ },
+ {
+  "at": "2026-11-22T21:00:54-05:00",
+  "event": "no reply",
+  "id": "P2",
+  "kind": "playbook",
+  "title": "Claude Code first-run setup and shortcut commands",
+  "sent_at": "2026-11-19T05:00:59-05:00"
+ },
+ {
+  "at": "2026-11-22T21:00:59-05:00",
+  "event": "sent",
+  "id": "P2",
+  "kind": "playbook",
+  "title": "Claude Code first-run setup and shortcut commands",
+  "times": 4
+ },
+ {
+  "at": "2026-11-23T05:00:54-05:00",
+  "event": "no reply",
+  "id": "P3",
+  "kind": "playbook",
+  "title": "Codebase Q&A and git-history questions",
+  "sent_at": "2026-11-19T21:01:00-05:00"
+ },
+ {
+  "at": "2026-11-23T05:01:00-05:00",
+  "event": "sent",
+  "id": "P3",
+  "kind": "playbook",
+  "title": "Codebase Q&A and git-history questions",
+  "times": 4
+ },
+ {
+  "at": "2026-11-23T08:00:54-05:00",
+  "event": "no reply",
+  "id": "D4",
+  "kind": "digest",
+  "title": "Ensemble development-driven specs",
+  "sent_at": "2026-11-19T19:01:01-05:00"
+ },
+ {
+  "at": "2026-11-23T08:01:00-05:00",
+  "event": "sent",
+  "id": "D4",
+  "kind": "digest",
+  "title": "Ensemble development-driven specs",
+  "times": 4
+ },
+ {
+  "at": "2026-11-23T10:00:53-05:00",
+  "event": "no reply",
+  "id": "F6",
+  "kind": "focus",
+  "title": "unlazy",
+  "sent_at": "2026-11-19T10:00:59-05:00"
+ },
+ {
+  "at": "2026-11-23T10:01:02-05:00",
+  "event": "sent",
+  "id": "F6",
+  "kind": "focus",
+  "title": "unlazy",
+  "times": 3
+ },
+ {
+  "at": "2026-11-23T14:00:54-05:00",
+  "event": "no reply",
+  "id": "X5",
+  "kind": "deadend",
+  "title": "Website with anime reference sheets and palettes",
+  "sent_at": "2026-11-19T14:01:04-05:00"
+ },
+ {
+  "at": "2026-11-23T14:01:06-05:00",
+  "event": "sent",
+  "id": "X5",
+  "kind": "deadend",
+  "title": "Website with anime reference sheets and palettes",
+  "times": 3
+ },
+ {
+  "at": "2026-11-23T19:00:54-05:00",
+  "event": "no reply",
+  "id": "D5",
+  "kind": "digest",
+  "title": "Harness engineering in 26 lines",
+  "sent_at": "2026-11-20T08:01:00-05:00"
+ },
+ {
+  "at": "2026-11-23T19:01:01-05:00",
+  "event": "sent",
+  "id": "D5",
+  "kind": "digest",
+  "title": "Harness engineering in 26 lines",
+  "times": 4
+ },
+ {
+  "at": "2026-11-23T21:00:54-05:00",
+  "event": "no reply",
+  "id": "P8",
+  "kind": "playbook",
+  "title": "Behaviour-guardrail CLAUDE.md (tell the agent what not to do)",
+  "sent_at": "2026-11-20T05:01:04-05:00"
+ },
+ {
+  "at": "2026-11-23T21:01:00-05:00",
+  "event": "sent",
+  "id": "P8",
+  "kind": "playbook",
+  "title": "Behaviour-guardrail CLAUDE.md (tell the agent what not to do)",
+  "times": 2
+ },
+ {
+  "at": "2026-11-24T05:00:54-05:00",
+  "event": "no reply",
+  "id": "P4",
+  "kind": "playbook",
+  "title": "Plan before coding, then give the agent a check it can run",
+  "sent_at": "2026-11-20T21:01:00-05:00"
+ },
+ {
+  "at": "2026-11-24T05:01:00-05:00",
+  "event": "sent",
+  "id": "P4",
+  "kind": "playbook",
+  "title": "Plan before coding, then give the agent a check it can run",
+  "times": 4
+ },
+ {
+  "at": "2026-11-24T08:00:54-05:00",
+  "event": "no reply",
+  "id": "D6",
+  "kind": "digest",
+  "title": "Matt Pocock skills repo",
+  "sent_at": "2026-11-20T19:01:00-05:00"
+ },
+ {
+  "at": "2026-11-24T08:01:00-05:00",
+  "event": "sent",
+  "id": "D6",
+  "kind": "digest",
+  "title": "Matt Pocock skills repo",
+  "times": 4
+ },
+ {
+  "at": "2026-11-24T10:00:53-05:00",
+  "event": "no reply",
+  "id": "F3",
+  "kind": "focus",
+  "title": "Read the official best practices once",
+  "sent_at": "2026-11-20T10:01:01-05:00"
+ },
+ {
+  "at": "2026-11-24T10:01:01-05:00",
+  "event": "sent",
+  "id": "F3",
+  "kind": "focus",
+  "title": "Read the official best practices once",
+  "times": 4
+ },
+ {
+  "at": "2026-11-24T14:00:54-05:00",
+  "event": "no reply",
+  "id": "X2",
+  "kind": "deadend",
+  "title": "Claude, Obsidian et NotebookLM : second cerveau",
+  "sent_at": "2026-11-20T14:01:01-05:00"
+ },
+ {
+  "at": "2026-11-24T14:01:01-05:00",
+  "event": "sent",
+  "id": "X2",
+  "kind": "deadend",
+  "title": "Claude, Obsidian et NotebookLM : second cerveau",
+  "times": 4
+ },
+ {
+  "at": "2026-11-24T19:00:54-05:00",
+  "event": "no reply",
+  "id": "D7",
+  "kind": "digest",
+  "title": "Cloudflare security-audit-skill",
+  "sent_at": "2026-11-21T08:01:01-05:00"
+ },
+ {
+  "at": "2026-11-24T19:01:00-05:00",
+  "event": "sent",
+  "id": "D7",
+  "kind": "digest",
+  "title": "Cloudflare security-audit-skill",
+  "times": 4
+ },
+ {
+  "at": "2026-11-24T21:00:54-05:00",
+  "event": "no reply",
+  "id": "P5",
+  "kind": "playbook",
+  "title": "Headless automation with claude -p",
+  "sent_at": "2026-11-21T05:01:00-05:00"
+ },
+ {
+  "at": "2026-11-24T21:01:00-05:00",
+  "event": "sent",
+  "id": "P5",
+  "kind": "playbook",
+  "title": "Headless automation with claude -p",
+  "times": 4
+ },
+ {
+  "at": "2026-11-25T05:00:53-05:00",
+  "event": "no reply",
+  "id": "P6",
+  "kind": "playbook",
+  "title": "Running several Claude sessions in parallel",
+  "sent_at": "2026-11-21T21:01:00-05:00"
+ },
+ {
+  "at": "2026-11-25T05:01:00-05:00",
+  "event": "sent",
+  "id": "P6",
+  "kind": "playbook",
+  "title": "Running several Claude sessions in parallel",
+  "times": 4
+ },
+ {
+  "at": "2026-11-25T08:00:54-05:00",
+  "event": "no reply",
+  "id": "D8",
+  "kind": "digest",
+  "title": "USB trust layer for skills and MCP",
+  "sent_at": "2026-11-21T19:01:00-05:00"
+ },
+ {
+  "at": "2026-11-25T08:01:01-05:00",
+  "event": "sent",
+  "id": "D8",
+  "kind": "digest",
+  "title": "USB trust layer for skills and MCP",
+  "times": 4
+ },
+ {
+  "at": "2026-11-25T10:00:54-05:00",
+  "event": "no reply",
+  "id": "F4",
+  "kind": "focus",
+  "title": "Ask the official setup plugin what to automate",
+  "sent_at": "2026-11-21T10:01:00-05:00"
+ },
+ {
+  "at": "2026-11-25T10:01:01-05:00",
+  "event": "sent",
+  "id": "F4",
+  "kind": "focus",
+  "title": "Ask the official setup plugin what to automate",
+  "times": 4
+ },
+ {
+  "at": "2026-11-25T14:00:54-05:00",
+  "event": "no reply",
+  "id": "X3",
+  "kind": "deadend",
+  "title": "DIY AR swim goggles version 2 showcase",
+  "sent_at": "2026-11-21T14:01:00-05:00"
+ },
+ {
+  "at": "2026-11-25T14:01:01-05:00",
+  "event": "sent",
+  "id": "X3",
+  "kind": "deadend",
+  "title": "DIY AR swim goggles version 2 showcase",
+  "times": 4
+ },
+ {
+  "at": "2026-11-25T19:00:54-05:00",
+  "event": "no reply",
+  "id": "D9",
+  "kind": "digest",
+  "title": "4,500-hour Claude Code setup repo",
+  "sent_at": "2026-11-22T08:02:05-05:00"
+ },
+ {
+  "at": "2026-11-25T19:01:00-05:00",
+  "event": "sent",
+  "id": "D9",
+  "kind": "digest",
+  "title": "4,500-hour Claude Code setup repo",
+  "times": 3
+ },
+ {
+  "at": "2026-11-25T21:00:54-05:00",
+  "event": "no reply",
+  "id": "P7",
+  "kind": "playbook",
+  "title": "Workflow-rules CLAUDE.md template (plan, subagents, lessons, verify)",
+  "sent_at": "2026-11-22T05:01:00-05:00"
+ },
+ {
+  "at": "2026-11-25T21:01:01-05:00",
+  "event": "sent",
+  "id": "P7",
+  "kind": "playbook",
+  "title": "Workflow-rules CLAUDE.md template (plan, subagents, lessons, verify)",
+  "times": 3
+ },
+ {
+  "at": "2026-11-26T05:00:54-05:00",
+  "event": "no reply",
+  "id": "P2",
+  "kind": "playbook",
+  "title": "Claude Code first-run setup and shortcut commands",
+  "sent_at": "2026-11-22T21:00:59-05:00"
+ },
+ {
+  "at": "2026-11-26T05:01:00-05:00",
+  "event": "sent",
+  "id": "P2",
+  "kind": "playbook",
+  "title": "Claude Code first-run setup and shortcut commands",
+  "times": 5
+ },
+ {
+  "at": "2026-11-26T08:00:53-05:00",
+  "event": "no reply",
+  "id": "D10",
+  "kind": "digest",
+  "title": "claude-code-templates",
+  "sent_at": "2026-11-22T19:02:05-05:00"
+ },
+ {
+  "at": "2026-11-26T08:01:00-05:00",
+  "event": "sent",
+  "id": "D10",
+  "kind": "digest",
+  "title": "claude-code-templates",
+  "times": 3
+ },
+ {
+  "at": "2026-11-26T10:00:54-05:00",
+  "event": "no reply",
+  "id": "F5",
+  "kind": "focus",
+  "title": "Try Spec Kit on your next feature",
+  "sent_at": "2026-11-22T10:01:00-05:00"
+ },
+ {
+  "at": "2026-11-26T10:01:03-05:00",
+  "event": "sent",
+  "id": "F5",
+  "kind": "focus",
+  "title": "Try Spec Kit on your next feature",
+  "times": 4
+ },
+ {
+  "at": "2026-11-26T14:00:54-05:00",
+  "event": "no reply",
+  "id": "X6",
+  "kind": "deadend",
+  "title": "Export AI data and skillify repeated tasks",
+  "sent_at": "2026-11-22T14:01:01-05:00"
+ },
+ {
+  "at": "2026-11-26T14:01:01-05:00",
+  "event": "sent",
+  "id": "X6",
+  "kind": "deadend",
+  "title": "Export AI data and skillify repeated tasks",
+  "times": 2
+ },
+ {
+  "at": "2026-11-26T19:00:54-05:00",
+  "event": "no reply",
+  "id": "D4",
+  "kind": "digest",
+  "title": "Ensemble development-driven specs",
+  "sent_at": "2026-11-23T08:01:00-05:00"
+ },
+ {
+  "at": "2026-11-26T19:01:00-05:00",
+  "event": "sent",
+  "id": "D4",
+  "kind": "digest",
+  "title": "Ensemble development-driven specs",
+  "times": 5
+ },
+ {
+  "at": "2026-11-26T21:00:53-05:00",
+  "event": "no reply",
+  "id": "P3",
+  "kind": "playbook",
+  "title": "Codebase Q&A and git-history questions",
+  "sent_at": "2026-11-23T05:01:00-05:00"
+ },
+ {
+  "at": "2026-11-26T21:01:00-05:00",
+  "event": "sent",
+  "id": "P3",
+  "kind": "playbook",
+  "title": "Codebase Q&A and git-history questions",
+  "times": 5
+ },
+ {
+  "at": "2026-11-27T05:00:54-05:00",
+  "event": "no reply",
+  "id": "P8",
+  "kind": "playbook",
+  "title": "Behaviour-guardrail CLAUDE.md (tell the agent what not to do)",
+  "sent_at": "2026-11-23T21:01:00-05:00"
+ },
+ {
+  "at": "2026-11-27T05:01:01-05:00",
+  "event": "sent",
+  "id": "P8",
+  "kind": "playbook",
+  "title": "Behaviour-guardrail CLAUDE.md (tell the agent what not to do)",
+  "times": 3
+ },
+ {
+  "at": "2026-11-27T08:00:54-05:00",
+  "event": "no reply",
+  "id": "D5",
+  "kind": "digest",
+  "title": "Harness engineering in 26 lines",
+  "sent_at": "2026-11-23T19:01:01-05:00"
+ },
+ {
+  "at": "2026-11-27T08:01:02-05:00",
+  "event": "sent",
+  "id": "D5",
+  "kind": "digest",
+  "title": "Harness engineering in 26 lines",
+  "times": 5
+ },
+ {
+  "at": "2026-11-27T10:00:54-05:00",
+  "event": "no reply",
+  "id": "F6",
+  "kind": "focus",
+  "title": "unlazy",
+  "sent_at": "2026-11-23T10:01:02-05:00"
+ },
+ {
+  "at": "2026-11-27T10:01:02-05:00",
+  "event": "sent",
+  "id": "F6",
+  "kind": "focus",
+  "title": "unlazy",
+  "times": 4
+ },
+ {
+  "at": "2026-11-27T14:00:53-05:00",
+  "event": "no reply",
+  "id": "X5",
+  "kind": "deadend",
+  "title": "Website with anime reference sheets and palettes",
+  "sent_at": "2026-11-23T14:01:06-05:00"
+ },
+ {
+  "at": "2026-11-27T14:01:01-05:00",
+  "event": "sent",
+  "id": "X5",
+  "kind": "deadend",
+  "title": "Website with anime reference sheets and palettes",
+  "times": 4
+ },
+ {
+  "at": "2026-11-27T19:00:54-05:00",
+  "event": "no reply",
+  "id": "D6",
+  "kind": "digest",
+  "title": "Matt Pocock skills repo",
+  "sent_at": "2026-11-24T08:01:00-05:00"
+ },
+ {
+  "at": "2026-11-27T19:01:02-05:00",
+  "event": "sent",
+  "id": "D6",
+  "kind": "digest",
+  "title": "Matt Pocock skills repo",
+  "times": 5
+ },
+ {
+  "at": "2026-11-27T21:00:54-05:00",
+  "event": "no reply",
+  "id": "P4",
+  "kind": "playbook",
+  "title": "Plan before coding, then give the agent a check it can run",
+  "sent_at": "2026-11-24T05:01:00-05:00"
+ },
+ {
+  "at": "2026-11-27T21:01:01-05:00",
+  "event": "sent",
+  "id": "P4",
+  "kind": "playbook",
+  "title": "Plan before coding, then give the agent a check it can run",
+  "times": 5
+ },
+ {
+  "at": "2026-11-28T05:00:54-05:00",
+  "event": "no reply",
+  "id": "P5",
+  "kind": "playbook",
+  "title": "Headless automation with claude -p",
+  "sent_at": "2026-11-24T21:01:00-05:00"
+ },
+ {
+  "at": "2026-11-28T05:01:00-05:00",
+  "event": "sent",
+  "id": "P5",
+  "kind": "playbook",
+  "title": "Headless automation with claude -p",
+  "times": 5
+ },
+ {
+  "at": "2026-11-28T08:00:54-05:00",
+  "event": "no reply",
+  "id": "D7",
+  "kind": "digest",
+  "title": "Cloudflare security-audit-skill",
+  "sent_at": "2026-11-24T19:01:00-05:00"
+ },
+ {
+  "at": "2026-11-28T08:01:00-05:00",
+  "event": "sent",
+  "id": "D7",
+  "kind": "digest",
+  "title": "Cloudflare security-audit-skill",
+  "times": 5
+ },
+ {
+  "at": "2026-11-28T10:00:54-05:00",
+  "event": "no reply",
+  "id": "F3",
+  "kind": "focus",
+  "title": "Read the official best practices once",
+  "sent_at": "2026-11-24T10:01:01-05:00"
+ },
+ {
+  "at": "2026-11-28T10:01:01-05:00",
+  "event": "sent",
+  "id": "F3",
+  "kind": "focus",
+  "title": "Read the official best practices once",
+  "times": 5
+ },
+ {
+  "at": "2026-11-28T14:00:53-05:00",
+  "event": "no reply",
+  "id": "X2",
+  "kind": "deadend",
+  "title": "Claude, Obsidian et NotebookLM : second cerveau",
+  "sent_at": "2026-11-24T14:01:01-05:00"
+ },
+ {
+  "at": "2026-11-28T14:01:00-05:00",
+  "event": "sent",
+  "id": "X2",
+  "kind": "deadend",
+  "title": "Claude, Obsidian et NotebookLM : second cerveau",
+  "times": 5
+ },
+ {
+  "at": "2026-11-28T19:00:53-05:00",
+  "event": "no reply",
+  "id": "D8",
+  "kind": "digest",
+  "title": "USB trust layer for skills and MCP",
+  "sent_at": "2026-11-25T08:01:01-05:00"
+ },
+ {
+  "at": "2026-11-28T19:01:00-05:00",
+  "event": "sent",
+  "id": "D8",
+  "kind": "digest",
+  "title": "USB trust layer for skills and MCP",
+  "times": 5
+ },
+ {
+  "at": "2026-11-28T21:00:53-05:00",
+  "event": "no reply",
+  "id": "P6",
+  "kind": "playbook",
+  "title": "Running several Claude sessions in parallel",
+  "sent_at": "2026-11-25T05:01:00-05:00"
+ },
+ {
+  "at": "2026-11-28T21:00:59-05:00",
+  "event": "sent",
+  "id": "P6",
+  "kind": "playbook",
+  "title": "Running several Claude sessions in parallel",
+  "times": 5
+ },
+ {
+  "at": "2026-11-29T05:00:53-05:00",
+  "event": "no reply",
+  "id": "P7",
+  "kind": "playbook",
+  "title": "Workflow-rules CLAUDE.md template (plan, subagents, lessons, verify)",
+  "sent_at": "2026-11-25T21:01:01-05:00"
+ },
+ {
+  "at": "2026-11-29T05:02:04-05:00",
+  "event": "sent",
+  "id": "P7",
+  "kind": "playbook",
+  "title": "Workflow-rules CLAUDE.md template (plan, subagents, lessons, verify)",
+  "times": 4
+ },
+ {
+  "at": "2026-11-29T08:00:54-05:00",
+  "event": "no reply",
+  "id": "D9",
+  "kind": "digest",
+  "title": "4,500-hour Claude Code setup repo",
+  "sent_at": "2026-11-25T19:01:00-05:00"
+ },
+ {
+  "at": "2026-11-29T08:01:00-05:00",
+  "event": "sent",
+  "id": "D9",
+  "kind": "digest",
+  "title": "4,500-hour Claude Code setup repo",
+  "times": 4
+ },
+ {
+  "at": "2026-11-29T10:00:54-05:00",
+  "event": "no reply",
+  "id": "F4",
+  "kind": "focus",
+  "title": "Ask the official setup plugin what to automate",
+  "sent_at": "2026-11-25T10:01:01-05:00"
+ },
+ {
+  "at": "2026-11-29T10:01:00-05:00",
+  "event": "sent",
+  "id": "F4",
+  "kind": "focus",
+  "title": "Ask the official setup plugin what to automate",
+  "times": 5
+ },
+ {
+  "at": "2026-11-29T14:00:53-05:00",
+  "event": "no reply",
+  "id": "X3",
+  "kind": "deadend",
+  "title": "DIY AR swim goggles version 2 showcase",
+  "sent_at": "2026-11-25T14:01:01-05:00"
+ },
+ {
+  "at": "2026-11-29T14:01:00-05:00",
+  "event": "sent",
+  "id": "X3",
+  "kind": "deadend",
+  "title": "DIY AR swim goggles version 2 showcase",
+  "times": 5
+ },
+ {
+  "at": "2026-11-29T19:00:54-05:00",
+  "event": "no reply",
+  "id": "D10",
+  "kind": "digest",
+  "title": "claude-code-templates",
+  "sent_at": "2026-11-26T08:01:00-05:00"
+ },
+ {
+  "at": "2026-11-29T19:01:00-05:00",
+  "event": "sent",
+  "id": "D10",
+  "kind": "digest",
+  "title": "claude-code-templates",
+  "times": 4
+ },
+ {
+  "at": "2026-11-29T21:00:54-05:00",
+  "event": "no reply",
+  "id": "P2",
+  "kind": "playbook",
+  "title": "Claude Code first-run setup and shortcut commands",
+  "sent_at": "2026-11-26T05:01:00-05:00"
+ },
+ {
+  "at": "2026-11-29T21:01:00-05:00",
+  "event": "sent",
+  "id": "P2",
+  "kind": "playbook",
+  "title": "Claude Code first-run setup and shortcut commands",
+  "times": 6
+ },
+ {
+  "at": "2026-11-30T05:00:54-05:00",
+  "event": "no reply",
+  "id": "P3",
+  "kind": "playbook",
+  "title": "Codebase Q&A and git-history questions",
+  "sent_at": "2026-11-26T21:01:00-05:00"
+ },
+ {
+  "at": "2026-11-30T05:01:00-05:00",
+  "event": "sent",
+  "id": "P3",
+  "kind": "playbook",
+  "title": "Codebase Q&A and git-history questions",
+  "times": 6
+ },
+ {
+  "at": "2026-11-30T08:00:53-05:00",
+  "event": "no reply",
+  "id": "D4",
+  "kind": "digest",
+  "title": "Ensemble development-driven specs",
+  "sent_at": "2026-11-26T19:01:00-05:00"
+ },
+ {
+  "at": "2026-11-30T08:01:00-05:00",
+  "event": "sent",
+  "id": "D4",
+  "kind": "digest",
+  "title": "Ensemble development-driven specs",
+  "times": 6
+ },
+ {
+  "at": "2026-11-30T10:00:43-05:00",
+  "event": "no reply",
+  "id": "F5",
+  "kind": "focus",
+  "title": "Try Spec Kit on your next feature",
+  "sent_at": "2026-11-26T10:01:03-05:00"
+ },
+ {
+  "at": "2026-11-30T10:00:48-05:00",
+  "event": "sent",
+  "id": "F5",
+  "kind": "focus",
+  "title": "Try Spec Kit on your next feature",
+  "times": 5
  }
 ]

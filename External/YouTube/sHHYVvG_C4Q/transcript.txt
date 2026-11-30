@@ -1,0 +1,931 @@
+[00:00] We can easily give up skills to the AI, and we may never get those skills back.
+[00:04] This is Ethan Mollick, one of Time's 100 most influential people in AI.
+[00:09] He leads the Generative AI Labs at Wharton.
+[00:12] When everybody has Claude advising on the strategy, how do you avoid sounding just like everyone else?
+[00:18] You don't want the AI making those choices, even if they're good ones.
+[00:20] You want to be inserted into that process.
+[00:22] I'm deciding when to insert my own agency into the system rather than just sending off agents that do work.
+[00:27] The adaption piece has to happen from scratch.
+[00:30] Every two weeks. That's what I'm feeling.
+[00:32] So we have to purposely add friction to our lives in certain key areas so we maintain an advantage.
+[00:36] So you will never delegate generating ideas to AI.
+[00:39] I wouldn't say never delegate.
+[00:42] Ethan, welcome.
+[00:44] You teach entrepreneurship and innovation at Wharton.
+[00:48] Time named you one of 100 most influential people in AI.
+[00:53] About half a million people read your sub stack, One Useful Thing, and your new book, Coexistence.
+[01:00] just came out. Welcome to the show. When you teach your students, you also ask them to start
+[01:06] companies while they're in class and you tell them to work on the most ambitious ideas.
+[01:11] How do you teach ambition? That is always a hard question, right? Ambition looks like,
+[01:16] we call this entrepreneurial efficacy in the entrepreneurship world, right? Same kind of
+[01:20] thing, agency. And it's actually quite tough to sort of do. We don't have like a playbook for it,
+[01:25] But I actually find that people create barriers that you can kind of help them overcome by getting them to, by just asking them to be more ambitious and being in a room where peers are more ambitious.
+[01:36] So a lot of what I just ask, it's really easy now, is like, what could you do more than that?
+[01:40] And that was a hard question before AI because you stopped because you had the ability to only get so much done.
+[01:45] And now as the frontier moves out, pushing for ambitions is a much bigger deal.
+[01:50] What are the coolest ideas that you've seen in your class?
+[01:53] So it's funny because like the last version I taught was six months ago.
+[01:57] And so already that was like the beginning of a Gendic work.
+[02:01] My next semester starts in January.
+[02:03] So I actually, when after ChatGPT came out, I had been following, you know, obviously models for a while.
+[02:09] But after DaVinci, which came out right a couple days before ChatGPT, and ChatGPT came out.
+[02:14] And then a couple days later, I had a class.
+[02:16] And I basically just dropped the entire class and said, I'm going to show you how to use ChatGPT.
+[02:19] And by the end of the class, one of my students had actually stopped paying attention and coded up his entire project for the semester during the class period.
+[02:27] So and showed me the results at the end. And so every year since then, the ambition level has gone up further and further.
+[02:33] What was most interesting this time was all of these people who are subject matter experts.
+[02:36] I've got surgeons and I have biomedical device people and I've got finance people and I have, you know, NGO and humanitarian people, soldiers all in this class.
+[02:45] And suddenly they were all building real stuff. Right.
+[02:47] Like, you know, and so there were really interesting ideas.
+[02:50] How do we track our entire supply chain?
+[02:52] Because a lot of companies don't actually know their entire supply chain.
+[02:54] And how do we figure out where's the financial weakness in that chain that we might have to watch out for?
+[02:58] Really interesting set of ideas.
+[03:00] There was a bunch of really interesting stuff around, like, specific problems in medicine,
+[03:05] about how do you actually give information to patients in ways they understand as opposed to just forms.
+[03:10] So, I mean, just really interesting but very narrow, right, focused on something people know.
+[03:14] And part of what is interesting is like software can be many things.
+[03:18] And if you're trying to think about solving a problem that you have deep experience in,
+[03:21] suddenly there's a lot of capabilities there that are really exciting.
+[03:24] Are there any problems that you're telling them to avoid solving?
+[03:27] Among those of us who teach entrepreneurship at some of the leading business schools,
+[03:31] we used to exchange notes about the topics we see people address over and over again
+[03:36] that we know will never work out.
+[03:37] But like we're always conflicted.
+[03:38] Should we tell them it's not going to work out or let them try and figure it out for themselves?
+[03:41] So there's a few that are sort of standard problems that are actually kind of a good example of where technology hits the limit.
+[03:48] One of the most common is we are going to replace brokers for houses, right?
+[03:52] It seems like you're paying a couple percent to these people who are doing increasingly less work for you.
+[03:57] This is obviously a case of disintermediation.
+[04:00] And every time the idea fails, because it turns out there's a deep social integration of political integration and legal integration of brokers into the process that you just can't dislodge.
+[04:10] So sometimes the reality of the world is quite different than what people think.
+[04:14] And then the other is students thinking too narrowly about their student problems.
+[04:17] So everyone always wants better ways to get homemade food to them or better ways to hold stuff between semesters that probably aren't as universal once you're out of college.
+[04:28] This is so interesting.
+[04:29] You're mentioning these ideas, and then I can draw parallels to businesses that actually worked.
+[04:33] Like DoorDash was solving the problem of delivering food on campus.
+[04:36] and then when you talked about real estate, like Airbnb, right?
+[04:40] We would have thought like, oh, who would have rent an apartment from strangers?
+[04:45] And like, yes, there's a social element of trust, but then Airbnb took over and now we trust Airbnb.
+[04:50] How do you know your idea is not going to survive?
+[04:52] Well, I don't know.
+[04:54] You just try, right?
+[04:54] That's why you don't tell people, right?
+[04:55] Like these are the highest failure rate ideas, but obviously because they want to do it, right?
+[04:59] Because they keep coming up, they're not bad ideas.
+[05:01] The whole idea is you can't filter them out initially.
+[05:03] Like there should be a better way to buy and sell a house, right?
+[05:06] And people do want home-cooked meals more easily than a meal delivery service, which is sort of what they're asking for now.
+[05:11] It's like, how do I have my mother cook a meal for me?
+[05:13] It's essentially what they're asking.
+[05:15] And so there should be a way to crack this.
+[05:16] There's demand for it.
+[05:17] But there are harder problems than people think.
+[05:19] And in some ways, AI makes it more ambitious, right, because it's no longer the technical piece.
+[05:23] But the numbers look really good, and then they just hit a point where it's like, oh, there is a challenge here.
+[05:27] So whoever cracks it makes a lot of money.
+[05:29] But it is also an idea that we've seen people throw themselves against over and over again.
+[05:33] And so maybe some people who are watching or listening will be the ones to break the real estate broker experience.
+[05:39] But it's not as easy as it appears.
+[05:41] Exactly.
+[05:41] It's like, when do you give up?
+[05:42] Because there are so many shiny things around you and you can build things in a day, right?
+[05:46] It's so hard to focus on a problem when you hit the wall.
+[05:49] Do you agree with this phrase?
+[05:51] It is as easy to work on a big problem as a small problem.
+[05:54] So basically, the amount of effort that you put into building a small business versus large business is the same because you're going to have the same headache hiring, firing people.
+[06:02] Do you agree with that?
+[06:03] In general, I think if you're trying to build a business from scratch, aim big because you may not get there anyway.
+[06:11] And also ambition helps motivate people.
+[06:14] It gets you the best people to work for you.
+[06:15] It creates a real self-fulfilling prophecy.
+[06:18] But I also think that there are phases to a business.
+[06:21] So that initial phase might be difficult no matter what.
+[06:24] Scaling presents its own challenges versus running a small business.
+[06:27] So they're not quite equivalent.
+[06:28] Like trying to get to the next level.
+[06:30] If you're going to raise a Series B and a Series C, that's very different than you're running a local business of some sort, right?
+[06:38] Different skill sets.
+[06:40] Yeah, yeah.
+[06:40] I mean, if you start from a blank slate and you want to take over the world, go fully ambitious.
+[06:45] But also, by the way, I think that we keep talking about ideas.
+[06:47] I think people aren't being ambitious enough about the kinds of ideas they pursue partially because they're sort of in a Silicon Valley mindset about software, right?
+[06:54] And I think a lot about it.
+[06:56] I study the history of technology, among other things, and I've done work on it.
+[06:59] And if you look at who got really rich during the industrial revolution, it wasn't people selling steam engines.
+[07:05] Even though this keeps being the analogy in Silicon Valley, it's like, I want to sell picks and shovels.
+[07:08] You don't want to sell picks and shovels.
+[07:10] You want to dig a gold mine with new gold mine technology.
+[07:12] And I feel like we're kind of missing that point here.
+[07:14] If you can make a business more efficient, just do it yourself right now.
+[07:18] Overcome those barriers directly.
+[07:19] What is going to happen to software companies when you think about entrepreneurship?
+[07:24] Is it really worth starting a software company these days?
+[07:27] So I think, you know, it's good news for entrepreneurship overall.
+[07:30] Like the early data looks really good and you can understand why it's a really good idea.
+[07:34] I think everyone's a little too like SaaS brained at this point, right?
+[07:37] Which is like, what do you do to make money?
+[07:39] Software service.
+[07:40] And I think that that is under threat, right?
+[07:42] Like it's a different sort of environment than it was before.
+[07:45] I spend a lot of time with big companies now as well as entrepreneurs.
+[07:47] And there are people getting it.
+[07:49] There's a lot of conflict over what the future of software looks like.
+[07:51] At the other hand, I think software is increasingly becoming something that's table stakes for doing a lot of other interesting work.
+[07:56] So I kind of would love to see more entrepreneurs branch out from software being the thing they sell to actually making or doing something because there's ever been a better time to do that.
+[08:06] What do you think is the future of SaaS?
+[08:08] Because we're seeing all these companies like copy AI, right, that has started a few years ago, but now I think their revenue is going down significantly because of AI because it's basically the new models are replacing what they were doing.
+[08:20] So it's kind of interesting, right?
+[08:21] You have a bunch of stuff happening at once.
+[08:23] On one hand, everybody's a coder now.
+[08:25] I mean, and that's not just a theoretical thing, right?
+[08:27] So there's this great set of studies out of Anthropics suggesting that actually managers now write better code than coders, at least in first passes, right?
+[08:34] Because it's about giving clear instructions more than being great at code.
+[08:37] And things are transforming quite quickly, right?
+[08:39] You've got 100 times more productive people.
+[08:42] So companies are also completely in a mess as a result.
+[08:44] But they all have their targets on, you know, SaaS vendors, right?
+[08:48] There's not a large company out there that doesn't want to think about how do we become more independent, how do we build our own tools.
+[08:53] And so it'll be a while before they get that all right.
+[08:56] And a lot of them are still very happy.
+[08:58] I mean, as far as I know, both OpenAI and Anthropics
+[09:01] still use Slack from Salesforce.
+[09:03] They still probably use Workday.
+[09:05] So there'll be more choices being made
+[09:07] about what kind of software vendor to go with.
+[09:08] But I think the more interesting thing is
+[09:11] that companies are realizing that a lot of these startups
+[09:14] that were selling them stuff are just selling them
+[09:15] the things they could build already, right?
+[09:17] They don't have their own LLMs,
+[09:19] so they're selling LLM capabilities
+[09:21] to them that they already have.
+[09:22] And that's creating a really interesting dynamic.
+[09:24] So what do you think is going to happen in a couple of years?
+[09:26] Because I already see myself, like, for example, we're using the software, but because we're
+[09:30] getting to the limit of the number of subscribers and the price can raise.
+[09:34] I'm like, can we just try and vibe code this and like connect Amazon services for like the
+[09:38] newsletter stuff, right?
+[09:39] I don't know.
+[09:40] Like, what do you think is going to happen in a couple of years?
+[09:43] I think that software will be democratized, right?
+[09:46] So the whole thing, I teach at Wharton, I teach MBA students, right?
+[09:50] and I teach undergrads, and a lot of the MBA students aren't technical.
+[09:53] So the key to success for the last 10 years has been find a technical person who can code for you.
+[09:58] I think it's incredibly freeing to view this like other kinds of fields where you can get
+[10:03] approached in different kinds of ways, right?
+[10:05] There'll be software-heavy companies where you really need top engineers working with AI to succeed,
+[10:10] and then there's going to be software as a toolkit that we get things done.
+[10:13] And I think democratizing that's incredibly helpful, right?
+[10:15] I mean, you don't want to be a software company.
+[10:17] You want to make your newsletter.
+[10:18] or you want to make your videos.
+[10:20] And there were things standing your way.
+[10:21] And software, by the way, is one of them, right?
+[10:23] It was also you needed to be able to do your own finance.
+[10:25] I mean, when I did my first startup company,
+[10:27] I did not realize it was late 90s, first internet bubble.
+[10:29] But I did not realize that you could pay somebody
+[10:32] a couple cents a pay period to handle taxes for your employees.
+[10:36] So I would calculate taxes in Excel every week
+[10:39] for the first few weeks, not realize you could just do that.
+[10:41] So even just advice, all of the kind of pieces you get,
+[10:44] like make this much easier now than it ever was.
+[10:46] This part of the episode is sponsored by MongoDB. Companies want AI agents to do real work, but a lot of them get stuck right before launch. The agent forgets important details and giving it access to all your company's data, like customer records and internal emails, feels risky. Nobody knows what the agent will see or who's responsible if it makes a mistake.
+[11:07] MongoDB just launched Atlas Agent Engine to help with this.
+[11:11] It's one place to build, deploy, and govern your agents.
+[11:14] Before the agent does anything, the system checks if it's allowed to do it.
+[11:18] Each agent runs in its own separate space.
+[11:21] Rules set by the company can't be changed by an employee or by another agent,
+[11:25] and every action is saved together with the name of the person or agent who allowed it.
+[11:30] The agent also has memory.
+[11:31] It remembers what it learned last time,
+[11:34] so it doesn't start from zero and doesn't spend tokens rereading the same things.
+[11:38] That means it gets more accurate over time and you pay less.
+[11:42] And it doesn't need you to move your data.
+[11:44] It can reach into Salesforce, Snowflake, S3, or your own internal systems
+[11:49] and use the data where it already lives.
+[11:52] You can use AI models from OpenAI, Anthropic, or Google
+[11:55] and change them later without starting over.
+[11:57] It runs on Atlas, the same platform that more than 75% of Fortune 100 companies
+[12:02] already trust in 130 regions. The link is in the description. Using AI in the process of it,
+[12:09] I really like the study that you mentioned, the Kenya entrepreneurs, where people had experience
+[12:14] in business, they used AI and it helped improve their strategy versus people who did not have
+[12:18] experience. Can you talk about that when everyone is using AI to strategize a lot? Yeah, so it was
+[12:24] interesting study. It was GPT-4, right? Long obsolete system. There's now 180 models better
+[12:29] than GPT-4, 19 of which can run on your phone.
+[12:32] So, you know, big difference.
+[12:33] And it was only giving advice.
+[12:35] So the fact that I think the number was 18% profit increase for the best entrepreneurs,
+[12:39] like that's a crazy number.
+[12:40] Like we do studies all the time.
+[12:41] We try and move the needle in entrepreneurship.
+[12:43] That is a crazy number.
+[12:45] But it only helped entrepreneurs who are already being successful because it helped them expand
+[12:48] in the sort of way that you're talking about.
+[12:50] Entrepreneurs who are already failing couldn't implement the advice.
+[12:52] They were already going down the hole and there was no way to kind of pull back.
+[12:55] So we know this stuff can be effective.
+[12:58] That was before coding, right?
+[13:00] That was literally, what should I do now?
+[13:02] And entrepreneurship, it turns out, by the way, about 50% of Americans have had a good
+[13:06] idea, or they think they have had a good idea for business in the last five years, and almost
+[13:10] nobody pursues it because of all these barriers.
+[13:12] So even just the advice to overcome those barriers is a really golden age for entrepreneurship
+[13:16] compared to what we've had before.
+[13:18] How do you know when to trust it?
+[13:19] You mentioned newer models Do you think the study will no longer apply because newer models are so much better or you still need to have this judgment I talk about this in the new book but I think there are sort of four things you need to use AI successfully and that deep knowledge
+[13:33] right? Some expertise in something. And that's, by the way, like entrepreneurship is all about
+[13:37] getting disciplined expertise, right? You go to an industry area, you interview people,
+[13:41] you know, you learn about the industry, you test ideas out. I mean, that is building expertise,
+[13:45] and I think that's every bit as important as it was, right? Otherwise, you're just sharing
+[13:48] and clawed ideas, and clawed ideas look all very similar to each other.
+[13:52] Second is wide knowledge.
+[13:53] Increasingly important for entrepreneurship is knowing a little bit about the fields you're not in.
+[13:57] So if you're in software, you should know a little bit about design and a little bit about accounting
+[14:01] because that helps you apply the AI more widely.
+[14:04] And then agency, which we've been discussing a little bit here.
+[14:07] And then finally, some sense of taste, like selecting good ideas out of the slop pile is also really helpful.
+[14:13] So I think that what we're seeing with the more agentic systems is they can run longer periods of time.
+[14:18] right? When GPT-4 could do four minutes of work independently with 50% success rate,
+[14:22] now we're up well over 17 hours of work. But you still need to be able to have some guidance in
+[14:27] these systems. And even as they get really good, it turns out the human touch actually does matter
+[14:31] because variation is what makes entrepreneurs successful. Yeah. And that's the whole challenge,
+[14:35] right? When everybody has Claude and Claude is advising or Chad GPT, whatever they're using,
+[14:40] advising on the strategy, how do you avoid sounding just like everyone else?
+[14:44] Yeah, I mean, it's kind of funny because you realize that people are more important than we thought or that some people thought, right?
+[14:50] So everybody who was early on to using Claude is a good writer back, you know, when, you know, Opus 4, 5 or whatever.
+[14:57] They wrote really well.
+[14:58] And for a while, nobody knew what Claude writing sounded like.
+[15:01] And now if you open like LinkedIn or X, it's just like nauseating, right?
+[15:04] It's like what's carrying the weight?
+[15:05] What is it?
+[15:05] Right.
+[15:06] It's just all the same stuff.
+[15:07] And even not just the little phrases, like the way it approaches things, the kind of language it uses.
+[15:11] and you're like, well, if you didn't hire a marketer,
+[15:15] you're probably making a mistake.
+[15:16] Now, the marketer can do a lot more work than they could do before,
+[15:18] but their human variation actually matters quite a bit.
+[15:21] And I think we're seeing that in a lot of other cases,
+[15:23] which is the AI pushes people towards a sort of a consensus strategy or view.
+[15:27] We have some experiments where we found that we can make the ideas
+[15:30] almost as diverse as a group of people.
+[15:31] But if you map the ideas that the AIs come up with
+[15:34] and map the ideas that a group of humans come up with,
+[15:36] the AI still doesn't cover the full range of human ideas,
+[15:39] even if you're pushing it really hard.
+[15:41] So this variation piece is going to become increasingly important.
+[15:44] Like, what are you adding to the system to guide or steer it so you're not just clodding about everything?
+[15:49] And that would be okay.
+[15:50] Like, it's okay if you're using clod for finance and that's not your competitive advantage.
+[15:54] But in the area where you are narrowly aiming, you need to stand out.
+[15:57] You need a differentiator.
+[15:58] You need a moat that has to be human to some extent, even as the models get incredibly capable.
+[16:03] Yeah.
+[16:03] You mentioned taste, and this is a question I ask a lot of my guests.
+[16:07] How do you work on taste?
+[16:08] What do you tell your students?
+[16:09] We know a little about teaching people taste, right?
+[16:11] Like, you need to see good or bad examples of things.
+[16:14] So, like, you want people to explain to you how to pull something apart.
+[16:18] So I bring in an art professor, actually, in my classes now who talks about sort of thinking about, like, how does a designer see the world, right?
+[16:28] So you get this kind of perspective, like, what makes a font good or bad?
+[16:31] What makes an image interesting or not?
+[16:33] And so I think we need language to discuss things for taste, right?
+[16:36] If you talk to somebody who really understands movies, they have a taste for movies that's individual, but they can probably talk widely about that.
+[16:42] In the same way, like venture capitalism, like venture capitalists are all about taste, right?
+[16:46] They develop a sense of taste for a particular kind of problem space or not.
+[16:50] So I think that seeing a lot of variation is really important.
+[16:53] Learning to be disciplined about this is another example of why I think education has some value here.
+[16:58] Being exposed to lots of options, I mean, those help give you a sense of taste that you need.
+[17:02] How is it different from judgment? Because AI is doing a lot of judgment calls. Like you present
+[17:07] the data and analyzes it, tells you like this is a better decision. How is it different when you
+[17:13] approach it from the taste perspective? I don't like the idea of judgment per se,
+[17:17] because AI is obviously doing judgment. You can't do a 17-hour task without the AI making judgment
+[17:22] calls. Just like we don't have creativity in the list because the AI is obviously making creative
+[17:25] decisions. The question is whether they match the kind of judgment and creative decisions you would
+[17:29] make, right? So we can call that under taste or knowledge, but it's kind of a different question,
+[17:34] right? So judgment is this hard thing. We don't really know how to teach and we don't really have
+[17:38] a good example of it, but some people, you know, what context is that judgment happening? It becomes
+[17:43] a question. So it's a hard thing to ask, right? It's like, what is judgment? And so the AI is
+[17:48] exercising some kind. There's obviously a human judgment element that's different, but we haven't
+[17:53] had to build the language around differentiating these things. I kind of think about what's
+[17:56] happening in math right now, right, which is this sort of explosion of proofs generated by AI.
+[18:01] And one of the things mathematicians will tell you when you talk to them is a bunch of revelations
+[18:05] about their field or maybe clarifications about their field that outsiders didn't know, right?
+[18:09] There's an aesthetic element to math that actually matters, right, to a mathematician,
+[18:14] that if the proof doesn't help teach you something beautiful or interesting, there's no value in it
+[18:19] for the field of math. Even if we've solved this problem, who cares? And like, so we're starting
+[18:23] to differentiate things that we didn't have to differentiate before because the only kind of
+[18:27] judgment intelligence we have is human. So we didn't have to come with a different category.
+[18:31] And it's so interesting when I think about elegance and taste and judgment, it feels like
+[18:34] people who have experience in the field are better positioned to learn that versus someone who's just
+[18:39] starting out. Instead of getting time to learn basic things, they need to go straight into
+[18:44] judgment, straight into taste. Is that how the market is progressing with AI?
+[18:48] There's a couple of things happening at one time, sort of when you think about markets and education,
+[18:52] Right. So first of all, we are temporarily in a crisis in universities.
+[18:57] I mean, we're always in a crisis in universities, so this is not new.
+[19:00] Anyone who's been in education knows this, but we are in a temporary AI crisis.
+[19:02] Right. And we already kind of know the outlines of that solution, which is AI is incredibly good tutor when used as a tutor.
+[19:08] And it's very bad if you're just cheating and getting answers from it, even if you think you're learning, you're not.
+[19:13] Right. So eventually we'll have AI tools outside of class. Inside of class, we'll do more action learning.
+[19:17] I mean, if you've been to a business school, law school, you've already done these kind of case studies and discussions.
+[19:21] and activities and, you know, we'll do in-class tests.
+[19:25] We'll figure it out.
+[19:26] The real problem is where people actually have developed taste and judgment is in the world, right?
+[19:32] And we had this great deal for the last few thousand years, which I would send you, you know,
+[19:35] a newly trained recruit who didn't know anything.
+[19:38] And we had apprenticeship, right?
+[19:39] That's how the last 4,000 years of white-collar training have operated.
+[19:42] So you'd get a really junior person who is desperate to show you they were good.
+[19:45] They work for cheap because they wanted to move up the rungs.
+[19:49] And they would do the work that a middle manager didn't want to do.
+[19:51] And in return, they would get a little bit of pay, they'd get to show off their stuff, and they'd learn the ropes.
+[19:56] And the middle manager would get their work passed off to somebody who could at least do some of the work for them and make their lives easier.
+[20:01] And that's how they moved up the management chain.
+[20:04] And that all broke.
+[20:05] Because your incentives as an intern or as a first-year associate or whatever you are, your incentives are 100% deliver the best product you can.
+[20:13] Who's better than you?
+[20:14] Claude or ChatGPT or Gemini.
+[20:15] So you will deliver Claude or ChatGPT or Gemini answers.
+[20:18] And this is not like being digitally native because you don't know what you're delivering.
+[20:21] You're just handing stuff over.
+[20:23] And every real manager has realized, why would I give feedback to a human who takes a lot of time to do the work?
+[20:27] I could just have clawed to it myself.
+[20:28] So we've just broken the entire system that forms professional taste and judgment, and we haven't figured out a full replacement yet.
+[20:35] What are your thoughts?
+[20:36] What are you telling your students?
+[20:37] So I think that there are a couple things.
+[20:39] One is at the individual level, we now have to start being really disciplined about when we're going through cognitive surrender, when we're giving stuff up to AI.
+[20:47] And that's really hard to do.
+[20:48] First of all, entrepreneurship, which is what I teach, right, and what we've been talking about here, that's about trying to make your life as easy as possible so you can focus on the hard stuff, right?
+[20:59] But then you learn nothing as a result of that.
+[21:01] But it's also true in every other aspect of life.
+[21:03] We can easily give up skills to the AI, and I think we all feel tempted every day to do this, and we may never get those skills back.
+[21:10] So we have to purposely add friction to our lives in certain key areas so we maintain an advantage, but we're not incentivized to do so.
+[21:16] So the individual level, it's going to be making choices at the organizational level.
+[21:20] Companies are going to do one of two things. They're going to either follow the easy path or hard path.
+[21:24] And I worry about the easy path, which is only hire senior people. And we're seeing some signs of that.
+[21:29] I know you've had some economists on talk about this. There's early signals that junior jobs might be threatened.
+[21:34] We're not 100 percent sure yet as you, you know, or the other option, the harder option is that we actually make training a serious part of jobs.
+[21:42] Right. So you actually have to give people time to be inefficient and learn on the job.
+[21:47] And we rather than learning be sort of an accidental thing, we'll have to teach them.
+[21:50] Maybe you have to actually add an extra year to universities that we teach you to be, you know, a Google person or a McKinsey person or whatever it is.
+[21:58] And there's a year of customized training for you to teach you because we know how to teach and assess people in classrooms that we don't know how to do in the real world anymore.
+[22:05] This is such a tough problem. And then I'm thinking about a professional who even completed that step and they graduate being good enough, but not exceptional. And the models keep improving. What is happening to these good enough people?
+[22:19] So everything is too early to tell anything yet.
+[22:21] I know, but do you ever like when I think about like where are we headed?
+[22:24] Yeah, I mean, but also how long is good enough good enough, right?
+[22:28] Like the issue is, right, like, I mean, that's progressing too.
+[22:31] So, you know, this concept that we developed in our first paper where we examined this,
+[22:35] we call it the jagged frontier, that AI is good at some stuff you wouldn't expect
+[22:37] and bad at some stuff you wouldn't expect.
+[22:39] And it's hard to know in advance what that is.
+[22:41] As long as the frontier remains pretty jagged,
+[22:43] there are always bottlenecks that humans kind of need to fill in.
+[22:47] And those can be really weird ones.
+[22:48] Like if you think about like AI replaces a lawyer,
+[22:50] well, it turns out a lawyer does lots of things with friction in the world
+[22:53] that the AI can't necessarily do,
+[22:55] even if you had a robot doing the work, right?
+[22:57] Because there's human systems they interact with.
+[22:59] There's legal requirements they interact with.
+[23:01] Some people want to talk to a human.
+[23:02] So it creates these bottlenecks
+[23:04] that actually reward different talents than before.
+[23:06] You see this happening in coding too, right?
+[23:08] Like what makes a good coder now
+[23:10] is completely different than three years ago
+[23:12] because you're not writing code anymore.
+[23:13] So I think one thing I would say is good enough
+[23:16] is a bundle of skills.
+[23:17] And it may very well be the people
+[23:18] who are like mediocre coders,
+[23:20] but really good at the vision about building software.
+[23:22] Or communication.
+[23:23] Yeah, or communication.
+[23:24] And those will change too over time, right?
+[23:26] I'm not going to say the AI will never do that task.
+[23:28] It probably will.
+[23:29] So I think we're going to see ourselves ping-ponging across what skills are valuable in a really rapid way without an easy answer.
+[23:36] Yeah, and I really like the Jagged Frontier study, and I was getting thoughts.
+[23:39] Maybe it's us who don't understand the models good enough.
+[23:43] Because sometimes you reprompt, and you get the result that you wanted.
+[23:47] Well, one of my favorite phenomena is watching people who know nothing about a field getting the AI to do, like, impossible things.
+[23:52] And you're like, wait, how'd you do that?
+[23:53] You're like, I just asked.
+[23:54] You're like, you can't ask the AI for that.
+[23:56] And they did, and it works.
+[23:57] And you're like, oh, great.
+[23:58] What are we doing here?
+[23:59] So there is this sort of weird phenomenon.
+[24:02] There's two things that we know make you better at AI.
+[24:05] It used to be AI was mostly a leveler.
+[24:07] If you're a bad performer, you've got a boost.
+[24:09] It still is that way.
+[24:10] But what we're increasingly seeing, and there's some nice results of Anthropic as well,
+[24:13] some other studies that suggest that the people who have the most expertise get the most gains from AI at this stage.
+[24:19] And that wasn't true until agents kind of came around in the last year or so.
+[24:23] But the other thing we know is that there's some AI whispering ability that is like knowing how the AI thinks that might be sort of theory of mind.
+[24:31] Like if I know people really well and I get to know the mind of Claude or Chachiputi or Gemini or whatever I'm using, I become more effective in working with it.
+[24:38] And so those are sort of two different skill sets.
+[24:41] And then there's like a mysterious third category, which is like some people seem to be good at this in ways we don't know.
+[24:45] There's this great study by Alex Emis and a few others.
+[24:48] He's now at Chicago now.
+[24:50] He's at DeepMind.
+[24:51] But they measured people creating agents for negotiation.
+[24:54] And a couple of interesting things.
+[24:55] One thing they found is your skill multiplier becomes much higher because the agent engages in many negotiations.
+[25:01] So a small difference in skills in creating good agents has a huge impact on bottom line.
+[25:06] The second thing they found was that the people who are good at creating agents are not only people who would be the best negotiators in real life.
+[25:12] I mean, there was even a gender divide.
+[25:14] So one of the things that we find repeatedly in studies for a wide variety of reasons is that women tend to outperform in negotiate, underperform in negotiation.
+[25:24] And there's been a lot of work on this.
+[25:25] It's been a big topic of concern.
+[25:27] But women made much better negotiation agents than men did.
+[25:30] And, you know, and again, we don't actually know, like, I don't even know how to teach you how to do that necessarily.
+[25:35] Is that management skill?
+[25:36] I mean, there is a management skill.
+[25:38] There's a theory of mind skill.
+[25:39] There's an expertise piece.
+[25:40] But things are happening so quickly that, again, we can't pull them apart that easily.
+[25:46] I just had Felix from Anthropic in the studio, and he was talking about how it's very important to try and understand your workflow,
+[25:54] like what's going on in your head when you create a perfect text or when you go through a perfect negotiation.
+[26:02] What was your thinking like?
+[26:04] So you can translate that onto AI, and this is how you build a workflow.
+[26:07] I feel like that's kind of made up.
+[26:09] I mean, it might be true.
+[26:09] To me, the analogy that makes the most sense to somebody who's run organizations and manage people is like thinking of AI like a team I'm delegating work to.
+[26:17] And if I can do a good job delegating to a team and realizing where a team goes wrong, which is very different than knowing my own process.
+[26:23] Right. The AI will not replicate my process.
+[26:25] And part of what I try and do is like preserve stuff for me that way also.
+[26:28] Right. Like I write, you know, it might seem crazy since I do sub stack and X.
+[26:32] I write all my own stuff. Right. I write first drafts of everything on my own.
+[26:35] I mean, yeah, I type it all out, right?
+[26:37] Because if I don't do that, the AI is very seductive and will absolutely like dominate what I'm thinking in any direction.
+[26:43] And then you just going to read like clawed results filtered through me Do you use voice at all I use voice sometimes for this I find just typing on a computer is easier for a lot of this stuff
+[26:55] But yeah, voice and you get good at how you generate ideas.
+[26:59] For me, weirdly, I come up with my best ideas during soul cycling,
+[27:03] which I think I'm the only guy and the oldest person in the room.
+[27:06] But somehow being in a loud room where I'm biking
+[27:08] and people are yelling at me about achieving my goals,
+[27:11] I tune it all out and I come up with good ideas.
+[27:13] I don't know why.
+[27:14] But everyone learns their own way of thinking.
+[27:16] I've talked to another scientist who's like, I need to be extremely overtired one day a week, and then I come with my best ideas.
+[27:21] So you figure stuff out in that kind of front, but you also have to preserve parts of what you do that are very human.
+[27:27] I don't think it's necessarily about replicating my human process.
+[27:30] It's about preserving a human process and then delegating work the way I would to a team.
+[27:34] Like, I have a really good idea.
+[27:36] Here's how I want you to execute on that idea.
+[27:37] So you will never delegate generating ideas to AI?
+[27:40] Is that what you're saying?
+[27:41] I wouldn't say never delegate, but you have to be careful.
+[27:43] I mean, we actually have old evidence on this.
+[27:45] Brainstorming was invented, I think, 1955.
+[27:47] And by 1957, we knew it was a bad idea.
+[27:49] Because basically, anytime you do a group ideation process, your ideas become fixated on whoever says the first idea out the gate.
+[27:56] And then there's a judgment process.
+[27:58] And so anchor on other people's ideas.
+[28:01] So you lose natural variation.
+[28:02] So the way you should do brainstorming before any group process is everyone writes down ideas individually and then only start generating ideas as a group once you've done individual idea generation.
+[28:10] And you end up with much better ideas with higher diversity, right?
+[28:14] Same thing with AI.
+[28:15] You should absolutely use AI for idea generation,
+[28:16] but only after you've generated ideas for yourself.
+[28:19] So here's what happens after a single podcast.
+[28:21] When I learn something new about AI,
+[28:24] I go ahead and change some processes in my company.
+[28:27] See if it works.
+[28:28] See if the models are really powerful enough
+[28:31] to handle that thing that I just delegated.
+[28:33] And then I write about it.
+[28:35] I don't type my emails like Ethan does.
+[28:38] I actually talk to my AI and then edit them.
+[28:41] and I also have a person helping me with that.
+[28:43] But it's basically a summary of what we tried with AI,
+[28:47] what worked and what didn't.
+[28:48] And of course, a lot of strategic stuff,
+[28:50] how I navigate this media career
+[28:52] and building businesses as a mom,
+[28:55] as a woman, as an immigrant.
+[28:56] So if you want to get a closer look at my process,
+[28:59] subscribe to my free newsletter, Future Proof,
+[29:01] and let's grow together.
+[29:03] And you talked about this effortful thinking
+[29:05] and having AI as companion.
+[29:07] Can you describe that process?
+[29:08] Yeah, I mean, I think that what you want to do is,
+[29:11] you're kind of trying to mentally sweat while doing this.
+[29:14] Like if you're not kind of, if it's not uncomfortable,
+[29:16] you're probably not doing enough learning or thinking.
+[29:19] Like it works just like exercise or anything else, right?
+[29:21] And so in learning, we call this desirable difficulties.
+[29:24] Like if you're not encountering difficulties, you're not learning.
+[29:26] And so there's certain mental processes like ideation
+[29:29] that can't be streamlined that much, right?
+[29:31] And it's very tempting to do that.
+[29:33] And we don't recognize, we've learned to recognize the cost of like,
+[29:35] we never walk around or, you know, we never, you know, we never exercise.
+[29:39] We haven't learned the same kind of thing with our brains because there was no alternative, right?
+[29:43] You know, you could Google something, but that was not the same kind of thing as AI do my thinking for me.
+[29:48] So I think that we have to be recognizing that we're doing that kind of effortful work.
+[29:51] So interesting because I got to thinking that maybe like the way I get ideas could be a workflow.
+[29:58] Like maybe there is something that's happening in my life that leads me towards a certain idea and maybe AI can help me pinpoint.
+[30:05] It can.
+[30:06] I mean, I just think you have to be careful.
+[30:07] And by the way, there is a, in ideation, there's something called the equal odds rule that turns out to be true, which is that some people generate both more ideas and those people who generate more ideas generate better ideas than most other people.
+[30:19] And it's not necessarily deeply correlated with intelligence.
+[30:22] Creativity is a trait.
+[30:23] Some people are just more creative.
+[30:24] So if you're less creative, I think we don't need to hold creativity on a pedestal, right?
+[30:28] Then maybe AI is helping you out more, right, generating ideas.
+[30:31] If it's an area that you have competitive advantage, kind of going back to where we were before, or writing or whatever it is, or podcasting, right, we can generate an AI podcast.
+[30:39] It will not be as good as an expert having done this a lot and thinking through this.
+[30:43] So at least for now, that human edge, right, is a real one.
+[30:46] And that's where you want to make sure you're not really giving stuff up, right?
+[30:49] I worry less.
+[30:50] I mean, ideation is just one of many traits.
+[30:52] Like most people don't have good ideas.
+[30:53] That is okay.
+[30:54] We lionize ideas too much, right?
+[30:56] Execution, you know, emotional connection.
+[30:58] There's lots of other great things people could do.
+[31:00] And so you want to be strategic about when you're using these systems.
+[31:03] I really like what you said about people who generate more ideas tend to generate more good ideas.
+[31:07] And I think we just need to be learning how to constantly generate things and like maybe write them down or test them out because it's so easy to test out ideas.
+[31:15] Yeah, I think that that ideas that don't do anything aren't that useful.
+[31:20] The whole discipline of entrepreneurship before AI, right, was built around this idea, especially Silicon Valley entrepreneurship and the lean startup and all the other dominant methods,
+[31:29] strategies that we teach people to become good entrepreneurs, all of those strategies come from
+[31:35] this idea of learning at the cheapest cost you can, right? So it was all about like, don't just
+[31:40] come with a beautiful idea in the building, right? As the cost of software development dropped,
+[31:44] the goal was get out there and talk to people, show them your product, right? Do customer interviews,
+[31:49] create minimum viable products and learn quickly. And then all the VCs sort of reorient around this
+[31:54] too, right? It was originally built around giving you a giant check to scale your idea. And it became
+[31:58] How do we give you seed rounds and pre-seed rounds and Y Combinator?
+[32:02] Basically, the entire evolution of entrepreneurship was based around the idea that it got cheaper and cheaper to test ideas over time.
+[32:08] And so now we really hit rock bottom cheapness, right?
+[32:13] AI is not a customer when you simulate customers, but it's a pretty good first pass at being a simulated customer.
+[32:19] There's no longer an excuse to not at least push your ideas a little bit.
+[32:23] Yeah.
+[32:23] Do you think a good idea is worth more now versus five years ago?
+[32:27] I think a good idea is worth more when combined with execution, right?
+[32:32] I think that an idea alone has never been worth that much.
+[32:37] I mean, it's great.
+[32:38] But, you know, one of the conflicts that typically happens in entrepreneurship classes everywhere is the person who came up with an idea wants all the credit for the idea.
+[32:45] And one of the things you see is, you know, as sort of a semester goes on and then a lot of startups out of Wharton turn into real businesses and raise lots of money and end up being very successful.
+[32:53] but you kind of see the process of like,
+[32:56] oh, everyone, the person who came with the idea
+[32:58] is like that was the amazing thing.
+[32:59] And then by the time we're six months in,
+[33:01] the idea has changed.
+[33:02] It's rarely the idea that has made everything successful, right?
+[33:05] It's a set of explorations of everything else.
+[33:07] So I think ideas have always been sort of a dime a dozen
+[33:10] and the AI can generate those ideas now
+[33:12] better than anyone else.
+[33:13] But if you actually execute on them,
+[33:15] there's real value there.
+[33:16] I agree 100%.
+[33:17] And when executing ideas,
+[33:18] you become a manager either of people or agents.
+[33:21] And there are so many people who are now not forced, but they have to manage agents because of their work.
+[33:27] What are the tips that you will give them, the management tips that they should be deploying?
+[33:31] It's the revenge of the MBAs, right?
+[33:33] Like I teach at, you know, I teach at a business school.
+[33:38] So it's like very, it's gratifying to be like, ha ha, everyone has to be a manager now.
+[33:42] All my business people were looking for technical people.
+[33:45] And now all the people in management skills.
+[33:46] But actually, those management skills do apply, right?
+[33:48] So what you need to, it turns out, I mean, we've been doing a lot of experiments with that at the Generative AI Lab at Wharton, which is what I lead.
+[33:56] And a lot of the experiments basically show, you know, look, techniques that work on people work on AI.
+[34:00] And so I think what you need to be thinking about is how do you manage a process?
+[34:06] Because one of the dangers of the cost of an AI system is assigning a lot of work, not even the token cost, just the effort cost of monitoring work is quite high.
+[34:15] So we built all these systems for doing that, right?
+[34:17] So if I'm specifying things for an agent, I will specify things like, here are the points I want you to check in with me on about the work.
+[34:24] Here's what I want you to give me diverse examples that I can select from so I make a choice.
+[34:28] I'm deciding when to insert my own agency into the system rather than just sending off agents that do work.
+[34:33] I am making sure to specify what good and bad looks like in really kind of clear ways.
+[34:37] And I'm watching really early on in the process to see whether or not there's a failure in my ability to communicate to the agent.
+[34:43] Right. Oftentimes they'll head off in a direction that sort of like, you know, Claude has his own obsessions.
+[34:49] Right. They'll head off in those directions unless you intervene quite early on and often.
+[34:54] So, you know, those management skills about thinking about, am I clearly specifying what I need?
+[34:58] Am I, you know, am I establishing a feedback loop? Right.
+[35:01] Am I dealing with, you know, reducing uncertainty over the course of a project?
+[35:05] Those things end up really applying here.
+[35:07] Interesting. What is the biggest mistake that you think people are making when they're managing those agents?
+[35:11] I think they're trusting the agents too much. You'll get an amazing result. I do a lot of single prompt, like this is awesome kind of stuff. But the guidance process is incredibly important. And I think that it can be very disempowering, both because the agent knows things you don't, but also because the interfaces we have to work with AI now are increasingly hostile to augmentation and embracing automation.
+[35:36] right? They hide the chain of thought, right? And even the chain of thought summaries no longer
+[35:40] appear. It's supposed to feel more like magic. And that's disastrous for being a human in the loop.
+[35:45] I don't think we can be in the loop anymore, but managers are not really in the loop. They
+[35:48] assign work and they have people check in on them. So we have to now create forced positions
+[35:52] for the AI to report back to us. Otherwise, they will try and do magic for you. And you don't want
+[35:56] that. Can you describe a process in your own workflow where you can show us how you create
+[36:03] this result and how we create the feedback loop so that people can learn?
+[36:06] Sure.
+[36:07] Like I was exploring a sort of random topic that interests me in the humanities, which
+[36:11] is, and I've done this for entrepreneurial pitching as well, which is there is a lot
+[36:14] of research that stories have shapes, right?
+[36:17] And so there is, and so like there's a rise and fall stories and, you know, and like the
+[36:22] Cinderella stories.
+[36:23] And this is like a longstanding question.
+[36:24] I actually did some research before with primitive LLMs about whether or not we could take
+[36:30] entrepreneurial pitches and find the shape of a good pitch. So it's a topic that's really
+[36:34] interested me for a long time. And as agents have gotten better, one of the things I've had them do
+[36:38] is assign them to explore this topic, right? And so there's a few things there. One of them is,
+[36:44] you know, I was assigned them to kind of generate a bunch of ideas on how to do this. And then I,
+[36:48] but I didn't have it then execute its favorite idea because that would have been bad. So I had
+[36:52] to give it feedback part way through. So give me a bunch of ways that you might approach this,
+[36:56] figure out what the shape of story research is real. And then, you know, it's like,
+[36:59] Now, speculate for me, just like I would for a student.
+[37:01] Give me some thoughts about how you might approach this.
+[37:04] Give it feedback again.
+[37:05] Great.
+[37:06] Why don't you execute one, two, three, and four, first draft of all of them.
+[37:09] Show me the results, and then let's pick which example works better from this.
+[37:12] Great.
+[37:12] I really like what you're doing with three here, but number two has this really nice feature.
+[37:16] Let's talk about how we combine those together, right?
+[37:18] Why, you know, can you show me where the, you know, this looks wrong.
+[37:23] Can you show me why you think this went wrong?
+[37:24] So it's almost like a Socratic method kind of thing of me guiding the AI and give myself lots of choice points where the really tedious, annoying work, figure out what 5,000 stories are, build the semantic coding tools.
+[37:37] I let the AI do.
+[37:38] So I get the interesting work for myself.
+[37:40] And if there's one message of sort of the latest book where I'm most desperate to try and communicate with corporate America, it's like we have an automation world that will be bad for everybody in a lot of ways.
+[37:50] But an augmentation world is like the dream of work, right?
+[37:53] You do the interesting stuff and the AI does the crap stuff and you get to just direct an organization.
+[37:58] And it's really fun.
+[37:59] Before we keep going, I'd love to get to know you a little better.
+[38:03] I share a lot about my work here and I'm curious about yours.
+[38:06] What do you do and what you'd like more help with?
+[38:09] We've put together a little survey.
+[38:11] Your answers will help me decide what to cover in future conversations and what resources to put together for you.
+[38:17] I'll leave the link in the description.
+[38:18] please, please, please take a couple of minutes and tell me about you, about your business,
+[38:22] about your ambition, so I can make better content for you. I really, really appreciate you. Thank you
+[38:28] so much for doing this. The problem with this that I see is that the models progress so fast.
+[38:34] So you build a workflow, you describe things, and then, I don't know, the new model comes out and
+[38:38] they tell you it's better to not give it a workflow because it's so good at understanding
+[38:42] what data to use for a particular workflow. And sometimes it thinks about things that you didn't
+[38:46] think about and it can make a better workflow. How often do you have to rewrite the whole thing?
+[38:51] So that's not a workflow I was giving you, right? That wasn't step one, I do this and step two,
+[38:55] I do this. This was the way I would manage a researcher team or a startup team.
+[38:59] So it's a one-off thing.
+[39:01] Everything's an interaction where I'm learning from what the system does. I don't know in advance
+[39:05] what's going to be good or bad. If you're trying to launch a startup company, have a deeper
+[39:08] conversation, reach some sort of conclusion, come with a marketing plan, do financial analysis. All
+[39:13] All of these involve lots of choices.
+[39:14] You don't want the AI making those choices,
+[39:16] even if they're good ones.
+[39:17] You want to be inserted into that process.
+[39:19] So it's sort of a meta process, right?
+[39:21] The idea is like, assume you have a really smart person
+[39:24] or a really incredible team doing work,
+[39:26] but you still want it to be your work.
+[39:28] When should you talk to the AI about this, right?
+[39:30] You still want that visibly into the system.
+[39:32] Otherwise, it's just clawed.
+[39:34] Even if it's brighter than you,
+[39:35] you're inserting nothing into the process anymore.
+[39:37] And so anyone can type the same sentence
+[39:38] and get the same result.
+[39:40] What are the skills, I know you wrote about it,
+[39:42] What are the skills that you're just delegating to AI and you said you can't wait to delegate a few skills?
+[39:49] Basically, everything having to do with – so fact-checking is great.
+[39:53] And it's really good at it now.
+[39:55] It's really good.
+[39:55] Actually, it's kind of – it's creating a kind of crisis on how good it is.
+[39:58] So with my latest book, when I delegated to the AI to fact-check it, right, and I had human fact-checkers.
+[40:05] It's a big release, right?
+[40:06] But not only did the AI spot errors that I made but even more often it spotted errors in the stuff I was citing So it like table two in this really complicated academic paper has an error And I like what do I do with this Like do I like what you know we have a whole method of correct like correction in science that doesn make any sense anymore
+[40:23] because it's, but it found an error in an AP story I was citing that it was cited the wrong city.
+[40:30] An event took place in like, it's like meta fact correction, right? So like superhuman fact
+[40:34] checking. And I've been fact checked by the New Yorker and other things like this was pretty
+[40:38] amazing. And then there's just like a lot of like busy work, right, that the AI does really well,
+[40:42] like, never fill out another student form for your child, if you can avoid it, right? Like
+[40:46] immunization forms, it does really well. So, you know, and, you know, then there's the tempting
+[40:51] line of like, Oh, should I have it do all my mandatory training for me? And the answer is like,
+[40:54] not yet, I think. But so I think that when I talk about de-skilling myself, like I cannot wait to
+[40:59] de-skill myself on a whole bunch of useless things I had to be good at doing, filling out forms,
+[41:03] There's particular kinds of legal documents, signing NDAs.
+[41:07] I wanted to be able to handle those things because I think it's well within the range of what the AI can do.
+[41:11] That worries me a little because I had this thing a couple of days ago.
+[41:14] I was on an airplane, so the Wi-Fi was really shitty, and I had to fill in the form.
+[41:18] So I asked my dot to fill it in for me, but I just had to fill it in.
+[41:22] But what it did, it sent it.
+[41:24] And I only realized in the morning, and I'm like, oh, my God.
+[41:27] And my team was texting me, this doesn't sound like you.
+[41:30] And I'm like, oops.
+[41:31] But then I realized how convenient that was, because it completely took it off my to-do list.
+[41:37] And it kind of scares me, because dot drafts all the replies, and I just correct maybe 10% of it, but it's so good.
+[41:43] And I'm like, what's going to happen?
+[41:45] So I had to set a line where I have a dot, and I also have codex-scheduled tasks going a couple times a day,
+[41:51] summarizing stuff and giving me what's happening in my world.
+[41:53] And I won't send drafts to anyone who I like.
+[41:57] I write stuff to myself, to people who I have any kind of connection with or I feel bad doing it.
+[42:03] Right. So that's another line I'm trying to do.
+[42:04] It drafts a lot of nice rejections for people aren't students yet questions about my class.
+[42:08] But I mean, I had the same thing where the I emailed my dean about something, you know, when I was like, don't do this.
+[42:14] And so but this is part of why also they sort of YOLO, no, you know, trusting everything.
+[42:19] Like you do have to build a set of trust with this, just like with people.
+[42:22] And once you build that, you're like, okay, I know why it fired off that message, right?
+[42:26] Dot is a little too proactive.
+[42:28] I mean, again, though, hiding stuff, right?
+[42:29] Like when I have a scheduled task running in codex, I have a system prompt, right?
+[42:34] And I understand the context it's in, and I've been tweaking that prompt for it over time to make it good
+[42:40] and using it for low stakes before higher stakes.
+[42:43] And Dot just encourages you like, oh, yeah, just ask the questions.
+[42:45] But we don't know it's system prompts.
+[42:47] We don't know.
+[42:48] There's no place to change the instructions about how proactive it should be.
+[42:50] And that's a little more ominous.
+[42:52] I think you could.
+[42:53] It's just when things are moving so fast, it's so hard for me to find time and reprogram my whole system because there's this new thing that just came out.
+[43:01] But I actually also think that part of what makes Dot and Muse do what they do is they're much more magical.
+[43:05] Like there are less opportunities to get yourself deep into what they do.
+[43:09] And in some cases, that's great, right?
+[43:10] Who wants to worry about it?
+[43:11] And the other, I don't know the behavior I'm expecting.
+[43:13] So my trust has to go after experience, right?
+[43:16] And there is a little bit of danger of, like, we're taking too much stuff off our plate too quickly, not because writing an NDA and signing it back is useful.
+[43:23] I trust that the AI will do a good job spotting errors in an NDA, right?
+[43:27] In fact, my gut feeling would be it would be too nervous about signing NDAs, right, which are, like, not that important or, like, you know, but, like, it would be too nervous about it.
+[43:36] So, like, the question becomes how do you start to work with that?
+[43:38] And, look, I've had to build human teams many times over my life, and there's a trust-building process.
+[43:43] and what I worry a little bit is being taken out of the loop of not the AI doing the work,
+[43:47] but the trust-building process of understanding what the AI wants to do.
+[43:50] If you're used to models, the model families feel fairly similar to each other.
+[43:54] So I had a good feeling for the 4-series and the GPT-5 series, right?
+[44:01] But then you have a new kind of pre-trainer, a new model comes along,
+[44:04] and suddenly Opus 5-5 doesn't feel quite like an Opus 4-6, and you don't trust the same way.
+[44:10] So there is this issue, and I mean, by the way,
+[44:13] if you're having this problem personally,
+[44:14] can you imagine what's happening at companies right now?
+[44:16] Like organizations, they're being forcibly updated
+[44:19] to everything and like you show up
+[44:22] and like your cloud code just updated overnight
+[44:24] and you did training for 500 people.
+[44:27] And now this is like,
+[44:28] they've decided everything has different names now.
+[44:30] What are you telling managers of those organizations?
+[44:33] So what most of them are doing is it turns out like,
+[44:36] the thing is LLMs are so unreasonably effective at everything
+[44:40] that almost all their sins are forgiven, right?
+[44:42] So they don't have a choice.
+[44:44] And most of them adapt.
+[44:46] I mean, I think muddling through is underestimated as the default for humanity.
+[44:51] And I often point out to organizations, like, look, if you had told me in advance before COVID that every organization on the planet would have to leave their office with no notice and not come back for a year and a half with no contingency, no planning, if you had predicted advance, you would say, like, about 20% of companies will go under as a result of this.
+[45:11] right? As far as I can tell, not one of the 5,000 biggest companies in the United States
+[45:15] went under as a result of COVID. We adapted. And I think that people are better adapted than we
+[45:19] think. We have a whole bunch of systems that are built around normal times and normal technology
+[45:23] that are all absolutely breaking right now. But I think people are proving to be more durable than
+[45:27] we think. Not everyone, not every organization, but more than you think. Yeah. It's just making
+[45:31] some of us upset. Yeah. I mean, well, it is upsetting. Coordination is really hard, right?
+[45:36] And I get used to something and it gets updated. It's not even the model. It's as much as the
+[45:41] interface is changing. Like when do I trust? That's changing all the time. It's your intimate
+[45:44] personal assistant and they're giving a brain surgery every day with no notice.
+[45:48] You know what was upsetting for me last week? So I had this whole process of coming up with
+[45:52] questions for the podcast, selecting titles and thumbnails, and I have all the data from
+[45:57] my previous podcast. And then I just asked the new Gemini's model, I'm interviewing this person,
+[46:04] come up with questions, just that, without giving any context. And it went like it gathered all the
+[46:10] amazing data. And then what was striking for me, it went into my granola, found out that two months
+[46:14] ago, I had a conversation with a YouTube strategist, and they pinpointed something about that type of
+[46:20] guests that I don't remember. And it was never in my strategy, just because, you know, we just
+[46:24] talked and that's it. And I mentioned that and it created the whole workflow based on that. And I'm
+[46:29] like, oh, so now I realize there's so much data that I haven't included in my process, which makes
+[46:36] it probably not the best process in the world because argon is so powerful now at identifying
+[46:41] those things have you had anything well i mean this is all of academia right now like we are
+[46:46] we we you know you talk to lots of academics and we've been doing science roughly the same way you
+[46:52] know for a hundred years or so and there's all of this stuff that is like improvised and jury
+[46:57] rigged and limited by what humans we are and we like we don't know what to do like forget like
+[47:02] the obvious stuff, floods of junk papers coming after every academic, like, you know, that,
+[47:06] like, and the first wave of trivial but true papers, right, that we had to deal with now,
+[47:11] now we're like starting to get AI doing really good research. And then also just like to get
+[47:15] really nitty on the, it's gritty on the science side. Like, there's also this kind of crazy thing,
+[47:19] which is like, you kind of realize that all of science is p-hacking to some degree, because we're
+[47:23] humans, we have to select topics that interest us. So we're pre-selecting topics that we think are
+[47:28] interesting, right? And that we think will result in a paper. And now the AI doesn't care about any
+[47:32] of that. So it can generate an infinite number of topics and papers. And like, how do we fit that
+[47:36] into a science that was human driven? So that's a long wind way of saying like, yes, all the time,
+[47:41] right? All the time. I'm like, I put my book in. It's like, oh, have you thought about this?
+[47:44] It's starting to be like deep contradictions. Like chapters five, seven, and nine have raised
+[47:49] a question you don't really address. You're like, oh, wow, actually it did. Like, and I've had lots
+[47:52] of human readers and it's not going to bother any of them. I know I've written lots of books,
+[47:56] But I'm like, oh, that's a really profound point that I was like, you know, and so what do I do with that?
+[48:01] Right. And then the level goes up. It's a little like little nitpicky points of like, oh, chapter four, you're vague about this.
+[48:06] It's now like, oh, yeah, that is a really deep question about human autonomy.
+[48:11] And like compared to the AI's ability to get things done, that's really difficult.
+[48:16] Like, you know, it cannot write my book yet. Right. For a variety of reasons.
+[48:20] But wow, it has some profound things to say. And like my obligate to incorporate that.
+[48:25] What would be your advice to people who are, again, we talked about people who are upset
+[48:30] with the process changing all the time.
+[48:32] What is the mindset hack that they should be adopting to just go through it and thrive
+[48:35] with it?
+[48:36] I think you have to have a little bit of excitement and curiosity.
+[48:39] I think there's a mindset of like, I think we all are nervous and a little resentful.
+[48:44] And I'm a very enthusiastic person for all sorts of stuff.
+[48:47] And there is no doubt that that is real, right?
+[48:50] And I think it's okay to acknowledge that.
+[48:52] It's also okay to acknowledge that you have imposter syndrome because we all do.
+[48:54] Like, I'm as up to speed as anyone, you are too.
+[48:57] Everyone's making this up.
+[48:58] You've had Anthropic and OpenAI people in this chair,
+[49:00] they're making it up, right?
+[49:01] We're all figuring this out as we go along.
+[49:03] So I think it's okay to feel nervous,
+[49:05] like leaving aside existential anxiety.
+[49:06] I think it's okay to feel nervous.
+[49:07] It's okay to feel a little resentful.
+[49:09] I think that there's also a positive side.
+[49:11] And I think that's kind of how I view the,
+[49:12] like, but suddenly you're able to do so much more.
+[49:14] So part of what I do is focus on the more you can do
+[49:17] and with a sense of play and experimentation,
+[49:20] and that can help you get into better mindset.
+[49:22] And just acknowledge the resentment's real.
+[49:24] Like it is annoying and like the labs are not doing us any favors.
+[49:27] Like they are having unreasonably good technology and then they just keep doing new stuff with
+[49:31] it.
+[49:32] And sometimes it works, sometimes it doesn't.
+[49:33] Sometimes they'll just cancel a whole thing that you can't depend on for a while.
+[49:36] Like when you interview professors, like half of them want to quit.
+[49:39] And the other half thinks it's the most exciting time they've ever worked.
+[49:41] And I think you see the same thing with executives, even entrepreneurs, right?
+[49:44] There's like half it's like, I didn't sign up for this, right?
+[49:46] Like I didn't want to do it this way.
+[49:48] It is what it is.
+[49:50] I had a question about local models.
+[49:52] When do you think they're applicable for individual users?
+[49:56] Because I tried a few of them, and I don't think I'm ready to delegate stuff to local models
+[50:00] because there are a few steps behind the frontier.
+[50:02] But at the same time, with this all progressing so fast,
+[50:05] we're going to have, you know, Argon or Astra on our phones in a few years.
+[50:10] What happens to an average user?
+[50:11] Do you think we're going to use local models more?
+[50:13] And what happens to those large companies?
+[50:15] What do you think is going to happen in, like, say, five years?
+[50:17] Because I think there's a research that says by 2030,
+[50:19] 50% of enterprise tasks are going to be run locally.
+[50:23] Do you think?
+[50:24] I think that's a made up number that has no basis in reality.
+[50:26] I mean, first of all, when I talk to enterprises, right, a lot of them don't want to run local inference.
+[50:31] And they certainly don't want you having a local, like, they don't want every machine running a model, right?
+[50:35] Like, they've been using SaaS vendors for years.
+[50:38] It's not that weird.
+[50:39] You know, the token costs are an issue and they're thinking about that.
+[50:41] But, like, I think a lot of people, so this is a meta point about AI, which is people keep fixing on the problems of today and assuming they'll last forever.
+[50:49] Exactly.
+[50:49] You know, all the legal stuff that we had to do to be like, is it, you know, can this do NDAs?
+[50:54] We need specialized legal AIs.
+[50:55] No, it's just better models.
+[50:57] So I think it's a little easy to get fixated and not ride the exponential.
+[51:01] Is there an overarching thing that we should be thinking about when thinking about the progress with AI?
+[51:06] I think continually being more ambitious and trying to aim to have at least a couple of things that don't work yet.
+[51:11] Unsaturated personal benchmarks that you're kind of aiming for or business ideas.
+[51:14] So I can still not get a high taste academic paper from scratch out of these systems.
+[51:20] So I can get academic papers that are true and correctly written, but they're not interesting.
+[51:26] And they're not telling us anything fundamentally new.
+[51:28] So that's a big one for me as an academic who studies this stuff.
+[51:30] I mean, you can't vibe code a true startup from scratch at this stage.
+[51:33] Like you can't take an idea and say execute.
+[51:35] I mean, that's a big gap, right, between that and reality.
+[51:38] You know, I do a lot of work in game development.
+[51:40] That's been a topic I wrote about.
+[51:41] I've done stuff in.
+[51:41] And we're getting closer, but like the game development from scratch, there's still lots of interactions.
+[51:47] Writing a good story that I actually want to read, right, that's coherent.
+[51:50] So there's a lot of them out there when you kind of, all of these would have seemed ridiculous as even possibilities, you know, two years ago.
+[51:56] But we're close.
+[51:57] That's exactly what can be fascinating and frightening because the overarching thing of, you know, a good game, good research is taste again, right?
+[52:08] What if in two years AI learns taste?
+[52:11] I know we talked about not projecting the problems too far into the future,
+[52:15] but what do you think the future is going to look like when AI learns the taste?
+[52:19] I still think, so I mean, we can speculate at any point that AI just does all human stuff better,
+[52:24] right? And at that point, I don't have anything useful to say, right, in some ways, because it's
+[52:27] like, it just does stuff. I think that the jaggedness is underestimated continuously.
+[52:31] And I think the nature of what taste is gets underestimated as well, which is that when we
+[52:35] talk about tastes, right, we mean your tastes. And that universal, like, there's still going to be
+[52:42] some similarness to the AI systems for the foreseeable future that will become tiring
+[52:49] for most people under most circumstances. Claude ideas, you know, Claude websites. And you can get
+[52:54] to do incredible stuff with your taste added in. So there still remains jaggedness at the outside
+[52:59] edges. When that goes away, I mean, what do we do? We shrug and say, then, you know,
+[53:03] I don't have an answer at that stage.
+[53:05] I don't know.
+[53:05] Buy stocks of these corporations.
+[53:07] They're about to IPO.
+[53:09] I guess that's a pillar, a safety pillar.
+[53:11] Thank you so much, Ethan.
+[53:13] That was very interesting, very entertaining.
+[53:15] And thank you for sharing your workflows.
+[53:18] And please read Ethan's new book.
+[53:19] And I really, really like your sub stack.
+[53:22] Thank you so much.
+[53:22] And this is a real pleasure.
+[53:24] Awesome.
+[53:24] If AI makes it easier to build things,
+[53:26] how do you decide what's actually worth building?
+[53:29] Watch my conversation.
+[53:30] By the way, one of my most favorite conversations
+[53:32] on this channel with Brian Chesky. We talk about how he comes up with ideas
+[53:36] and thinks about what people need. Click here to watch.

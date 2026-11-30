@@ -1,0 +1,1325 @@
+[00:00:00] Would you say that anyone needs to learn a specific programming language right now? Nah.
+[00:00:04] I think that software engineering has always been easier than people think it [music] is,
+[00:00:08] right? Coding has always been easier than people think. I would have relatives coming
+[00:00:12] to me and say, "Yo, you must be so smart. You're a coder. You know, you know how
+[00:00:14] all that stuff fits [music] together." You know, but you just learn it. I do not have
+[00:00:18] a software development background. Yet, I can now do it all. If I ask AI to code something,
+[00:00:22] it can code it all day. But I can feel the limitations and I think everyone else does.
+[00:00:26] Engineers tend to produce better products than non-engineers right now because they have the
+[00:00:32] domain expertise. They [music] know what to ask for. They have the right language. Let's
+[00:00:37] take a high school kid. They want to become a software developer. And in this day and age,
+[00:00:41] it's like what does that mean? Should they? What I [music] would say is
+[00:00:54] first of all, thank you for making the time to do this. No worries. I know you've been busy.
+[00:00:58] Like you just launched your new uh AI crash course and your new skills like was it 1.3
+[00:01:03] you released? That's right. Yep. That's awesome. Y congrats. I've got a I've got a baby coming in
+[00:01:10] uh late November and I'm trying to get a course out before then. It's unusual. I have this hard
+[00:01:16] of a deadline, you know, but the baby is coming. Let's go ahead and get started. So, first for
+[00:01:22] people who don't know who you are, which I'll kind of give you an intro. We can just kind of
+[00:01:25] cold start here. Um you are Matt PCO and the where I've heard about you was initially your skills,
+[00:01:30] which I think is what most people um that's their gateway drug to Matt PCO and um everyone uses
+[00:01:36] them. It's like the de facto thing to use for AI coding now. But everyone just kind of adopts
+[00:01:42] your skills to their own workflow without exactly looking at everything you do. I think that's kind
+[00:01:47] of my my that that was kind of my approach. But then I saw that you had a course and I'm like I'm
+[00:01:52] going to buy the course. So I bought your course and it's awesome. Um but it's also challenging and
+[00:01:58] which is why I wanted to have this conversation with you. So um real quick, if there's anything
+[00:02:01] I missed about you, can you go ahead and tell the audience who you are and what you're about? No, I
+[00:02:05] mean I right now I'm the AI guy. I suppose I'm the skills guy. Um I've not always been this person.
+[00:02:10] Uh before I was the TypeScript person actually. So I was a hu influencer in the TypeScript space.
+[00:02:17] I was teaching Typescript courses and that came out from uh working in open source on very very
+[00:02:22] very challenging TypeScript projects like XATE. I don't know if you've heard of Xate. It's a tiny
+[00:02:26] little library. Well, not actually that tiny but it's about state machines and state charts
+[00:02:31] in Typescript. And I was trying to make that type safe and that was a blooming nightmare. Uh taught
+[00:02:36] me a lot about TypeScript and I released a course about that and went full-time teaching based on
+[00:02:40] that course which was called total typescript and that meant that when a AI came around I was
+[00:02:46] looking for my next project. Basically I didn't know what I was going to do and AI came and I
+[00:02:51] realized ah this seems interesting. took me a while to get there because I was pretty skeptical,
+[00:02:56] but I have risen through my skepticism and now yeah, I'm definitely one of the skills people
+[00:03:04] pushing their skills out there and just trying to write down interesting processes I find and things
+[00:03:09] that work and shipping them as markdown files. So, the reason I'm so excited to talk with you
+[00:03:16] is I think I'm in a place of a lot of other people where I I have now been given a magic wand. I can
+[00:03:23] do whatever I want, but I need to go to Hogwarts to learn how to use this thing. [laughter] And I
+[00:03:31] uh I I'm coding like crazy. I'm probably coding as we speak. I I I'm sure I have an agent doing
+[00:03:36] something, but I know I'm not doing it well. And I know there's a way to do it well. And and
+[00:03:42] and where I'm really curious, and I think we're going to end up talking about this at some point,
+[00:03:46] is where is coding sitting right now? how much can we give away to the agent and trust it versus how
+[00:03:53] and I think you the term you use is putting agents in a straight jacket which I love that because
+[00:03:56] it's like they do go off the rails and they do get kind of crazy. So that's why I'm excited. I think
+[00:04:01] a lot of people in my audience are in the same boat. Like I do not have a software development
+[00:04:05] background yet I can now do it all. I don't have to know how to write any code but I can feel the
+[00:04:11] limitations and I think everyone else does. Like I made this app but it's on my computer. How do
+[00:04:16] I get other people to use it? I don't know what's the best way to do it. let me ask my AI agent and
+[00:04:20] then they spin up Versell or they do something random and it's it's their opinion and it's not
+[00:04:24] good. So what I would love to know and we I guess we can just go ahead and jump into this. Can you
+[00:04:30] tell me what actually you tell me what what is the best way to approach software development
+[00:04:36] right now with AI coding? Cuz like you you teach the course, you're the master. How can how can
+[00:04:41] we step into this? I don't like this framing. I don't like the framing of me being the guru and
+[00:04:46] you guys being the students. You know what I mean? Like that's that's it's that's not what I'm going
+[00:04:49] for at all. Like I you know I've got a bald head, right? I live near Oxford. I've got glasses. That
+[00:04:53] doesn't make me smart. Doesn't make me smarter than you. Right. And I've got the British accent
+[00:04:57] too which helps. But it it helps so much. You have no idea. So much right. [laughter] So okay,
+[00:05:04] Johnow in his book a philosophy of software design talks about the difference between tactical and
+[00:05:10] strategic programming. Right? Tactical versus strategic. Tactical is like the on the ground
+[00:05:15] sergeant trying to win the battle and the strategic stuff is the general trying to win
+[00:05:21] the war, right? The long view. And whenever, you know, preai, whenever you were working,
+[00:05:26] you would try to be working with a bit of tactical and a bit of strategic all the time, right? You'd
+[00:05:32] be thinking about, okay, how does this change make a difference in the long term? And also,
+[00:05:37] how does this change like how does it accomplish my short-term goals? How does it help me win
+[00:05:41] the battle of today? Now AI is really good at tactical programming and terrible at strategic
+[00:05:48] programming. It's just garbage at it. It because of the way it's trained and because of the way
+[00:05:53] like you think about an AI in a benchmark, right? It has a task to fulfill and it's being judged on
+[00:06:00] that specific task. In other words, its focus is 100% tactical. Whereas it's not you're not
+[00:06:06] going to get better scores on the benchmark by thinking long term and thinking strategically.
+[00:06:10] And even how would you grade that, you know, it's very difficult to grade that because your
+[00:06:15] strategic mistakes don't usually come back at you until like 9 months down the line,
+[00:06:19] you know. So to in order to get good at working with AI, you need to get good at the strategic
+[00:06:26] stuff because AI can take the tactical stuff, can eat it for you, but unless you're careful,
+[00:06:32] it'll just focus on the stuff for now and won't care about the stuff long term. Okay. And I I do
+[00:06:39] feel that because you're right, like if I if I ask AI to code something, it can code it all day and
+[00:06:45] it it will even go in a very bad direction because it just wants to be that agreeable assistant for
+[00:06:50] me. But strategy is where it's weak. Um would you say that's the the biggest weakness you see right
+[00:06:56] now with people jumping into vibe coding? Totally. I mean with vibe coding is a people have like
+[00:07:04] there's this term called semantic diffusion where like words stop meaning the thing they originally
+[00:07:08] meant right and so vibe coding is a stupid um term that now means all sorts of different things
+[00:07:13] I take the original definition which is coding without looking at the code without thinking about
+[00:07:18] the code with considering that the code is just like a an artifact we don't care about now vibe
+[00:07:23] coding I don't think has ever worked if it's the only thing you do right if you're only vibe coding
+[00:07:30] It means that your code will slowly get worse and worse and worse because again this tactical agent
+[00:07:35] is just thinking about how to solve the current problem. It's not thinking about the long term and
+[00:07:39] it gets worse and worse and worse. And because the code is the environment your agent operates in,
+[00:07:46] the environment your agent operates in slowly gets worse. It's like the dog meme of the house
+[00:07:50] burning around them, right? And the dog is just sort of sat there going, "Oh, okay." Right? the
+[00:07:54] agent just just watching the house fall down as they're trying to get their jobs done. So, you
+[00:08:00] need someone to keep the house in order and that person is probably at the moment you. I do think
+[00:08:05] that agents might be getting better at this, but they still need to be prompted and told to think
+[00:08:12] about strategy, to care about strategy long term, and right now they just don't. So, you you don't
+[00:08:20] call your course a a vibe coding course. And I and I see why you would steer away from that because
+[00:08:24] that that vibe coding definition still has that negative connotation even though everyone is kind
+[00:08:29] of vibe coding if you if you um if you call it AI assisted vibe coding. Vibe coding has a negative
+[00:08:36] connotation. Uh do you think that developers right now all of them should be using AI? Like are they
+[00:08:45] foolish to not use AI? Yeah, it's ridiculous not to use AI because so much of our job before was
+[00:08:52] tactical programming, right? It was it was just mostly tactical and you would get these nice uh
+[00:08:57] relaxing breaks where you could just focus on the tactical stuff, just solve the problem today. Oh,
+[00:09:01] I get to kind of just go into a nice flow state and just solve it. But now you can pay less than
+[00:09:06] minimum wage for someone else to do it, right? It's unreasonable for you to be spending your
+[00:09:10] time doing that. And to be honest, the stuff that always interested me most as you know a developer,
+[00:09:16] as someone who's interested in increasing velocity on our team, increasing the um just the quality
+[00:09:23] of code that we're putting out, the in quality of features for people. The strategic stuff was
+[00:09:27] always the most interesting stuff for me. Anyway, so I I mean I love this new age. I don't mind that
+[00:09:32] tactical programming is dead. I'm fine with it. You know, just get me thinking about the long
+[00:09:36] view. let me just sort of cook and create this beautiful um environment for my agents to operate
+[00:09:41] in. I find that stuff really exciting. M okay. So that's that's where I want to live and I'm hoping
+[00:09:47] that throughout this conversation you will give me and the audience a direction on where we can
+[00:09:52] start actually becoming I guess becoming software engineers in a way cuz like right now I I don't
+[00:09:58] see a place where I'm going to actually go out and hire a software engineer. Like I know I can
+[00:10:02] do it myself. I just know there's a few things I'm missing, a few gaps I need to fill in. Um would
+[00:10:07] you say that's where where people can be right now? Like can we just become software engineers
+[00:10:11] with a few like a course that you produce? I think that um software engineering has always been
+[00:10:17] easier than people think it is, right? Coding has always been easier than people think, you know?
+[00:10:21] Uh you know, I would have relatives coming to me and say, you must be so smart. You're a coder. You
+[00:10:26] know, you know how all that stuff fits together, you know? But like it's just you just learn it,
+[00:10:30] right? you know, you just spend like a couple of weeks learning it and you get better over time and
+[00:10:34] you make mistakes and you know, and you've got all these tools to help you out and now agents
+[00:10:38] can help you too. And it's always been easier than it looks. And strategic programming is really just
+[00:10:45] starting to think and care about different things than you're used to caring about. And honestly,
+[00:10:51] so much of strategic programming is just caring a bit more than the person next to you,
+[00:10:57] right? is caring about the quality of the thing you're producing, of the code, the environment or
+[00:11:02] the agent operates in. And so so much of that like I could always tell which of the my team
+[00:11:09] members were strategic programmers that had that long-term view because they just cared more. And
+[00:11:14] I think honestly if you're just interested in it, if you want to produce better code and you want
+[00:11:19] your agents to do it, then that's the first place to start. It's just, you know, can I can I swear
+[00:11:24] on this? I'm not sure. Can I curse? Yeah. Yeah. Go ahead. Yeah. Okay, you have to give a you know
+[00:11:27] what I mean? You just got to give a [ __ ] And so that's the first place to start. Hey, time for a
+[00:11:32] coffee break. And this coffee break is sponsored by Threat Lucker and their learning event Zero
+[00:11:36] Trust World. Did you know about this? It's a thing and it's kind of sick. It's happening February
+[00:11:40] 17th through 19th, 2027. Gosh, is it really already 2027 coming up? At Zero Trust World,
+[00:11:45] you're going to get access to hands-on hacking labs where you get firstirhand experience hacking
+[00:11:49] stuff. And it's okay if you're new to hacking. They have every skill level. They're also going
+[00:11:53] to have mainstage talks, breakout sessions, and technical deep dives. These are experts
+[00:11:57] in the field sharing their knowledge with you. And speaking of experts, you're going to be around a
+[00:12:01] bunch of them at this event. Networking is one of the main reasons you want to go to any type
+[00:12:04] of learning event. You'll be spending time with people who are dealing with the same threats that
+[00:12:07] you are. And it's people who are practitioners and also executives. You're going to be making
+[00:12:11] some connections and those sessions you take can be continuing education credits. This event has so
+[00:12:16] much and it grows every year. And the afterparty, I heard, is something you don't want to miss. Why?
+[00:12:20] You got to go and find out. So now I know you want to go. I got a link below. You'll get $200
+[00:12:24] off or use the code ZTW networkchuck 27. So go to ztw.com and use the code ZTW networkchuck 27. And
+[00:12:32] thank you to Threat Locker for sponsoring this podcast and thank you for taking a coffee break
+[00:12:35] with me. Okay. So I I know I didn't prep you for this um and you can say no, but would you be able
+[00:12:41] to walk me through an example of how you approach a coding problem and with with your skills? Yeah,
+[00:12:47] totally. So what you want me to screenshot? Yeah. Yeah, that'd be great. Yeah. I think that's that's
+[00:12:52] the one thing I think most people are missing. Anyone can jump into Codex now and go make me this
+[00:12:57] thing. And Codex will start doing lots of things using lots of words people have never seen before.
+[00:13:01] They assume it knows what it's doing. And then they spit out some code and you're like that's
+[00:13:05] cool, but it's not strategic. And I want people to kind of feel what that feels. Oh yeah. See
+[00:13:11] what that feels like as you do this. Totally. So essentially my skills have evolved into a process,
+[00:13:18] right? And that process is different depending on the kind of task that I'm trying to do. And uh I
+[00:13:27] think to answer your question is how am I thinking strategically is that the strategic thinking is
+[00:13:32] sort of blended into every stage of the process. It's not just what am I solving today. It's how
+[00:13:37] my how is the thing I'm solving going to be um uh you know going to benefit this project long term.
+[00:13:45] So one I'm I'm inside a repo right now which is I have a sort of course video manager repo which
+[00:13:52] is essentially this huge great big project which is like a video editor. It's an AI writer. It is
+[00:13:59] um essentially where I produce all of my videos, all of my content. And the first place to start is
+[00:14:05] by thinking very very carefully about the language you use when you're working with agents. Now,
+[00:14:12] this comes from a software practice called domain driven design. Right? I've actually literally I've
+[00:14:16] been filming this part of my course today. So, I've got the book next to me. This is Eric Evans
+[00:14:20] domain driven design. Absolutely. Um it's a bit of a tome, right? But is the first couple of chapters
+[00:14:25] that talk about the importance of language in development is so so cool. And so with a couple of
+[00:14:31] my skills, I've got a skill called uh grill with docs, let's say. and grill with docs. What it does
+[00:14:37] is it essentially quizzes you, grills you about the thing that you're about to build. You might
+[00:14:42] have heard of my grill me skill, which is like my sort of most famous skill. Um, which is a sort
+[00:14:47] of simpler version of this. So, let's say I go in with Grill with Docs. I'm going to say, I need to
+[00:14:52] improve the teleprompter part of my video editor. I think it's just gotten a little bit cluttered
+[00:14:57] and I think there's some stuff I no longer use in there. Can you help me out? So, I'm just going to
+[00:15:02] give it a vague prompt. Basically, I'm going to send this off and it's going to do a couple of
+[00:15:05] things. It's going to first of all explore the codebase and figure out what we're even dealing
+[00:15:11] with and what we're looking at. And it's going to look in this glossery here for stuff that
+[00:15:15] I've defined in terms of what is actually in my application and what the entities are. So inside
+[00:15:21] here, you can see there's language, there's course structure, right? So I have a course and then
+[00:15:26] we have sections inside courses. We have course versions, right? because courses change over time
+[00:15:31] and I keep track of them. And then lessons are single learning units within a section. We have
+[00:15:37] uh draft versions, whether it has changes, pending versions, and all of this stuff is language that
+[00:15:42] I've developed with the agent over time. And that pays off because it means, you know, like
+[00:15:47] how Opus 5 was just garbage to talk to, right? I didn't have that much of a problem with it because
+[00:15:53] it was using the terms in these this glossery, right? It was using terms that I'd already agreed
+[00:15:58] on. It wasn't that verbose because it was talking the language of my application already. And so,
+[00:16:05] and by the way, are you using Whisper Flow right now? I'm using Whisper Flow. Yeah. Exactly. Okay.
+[00:16:10] Love Whisper Flow. I use it all the time. Yeah. I'm a huge dictation fan. Like, um,
+[00:16:13] if you're not dictating, you're just going way too slow, basically. So, it's got a sub agent
+[00:16:19] sort of like looking in the background and sort of peeking at stuff. And then what it's doing is it's
+[00:16:24] quizzing me about the thing we're about to build, right? So, this is essentially a grilling session.
+[00:16:28] and it's going what does the teleprompter read from? When you film today, what's on screen? Now,
+[00:16:32] this stuff is actually it's probably better if I just wait for the explore to finish because it's
+[00:16:36] kind of asking me stuff that it can figure out in the code. When do I use it? What's on screen at
+[00:16:41] once while you're reading? What clutter have you noticed? So, it's asking me sort of like vague
+[00:16:45] questions that I can provide answers to. And we're sort of slowly getting aligned here. So,
+[00:16:50] this is actually more tactical, right? This is about how do you get the agent to do what you want
+[00:16:55] it to do? How do you align with the agent before you begin? Because I think what most people do is
+[00:17:00] they just prompt the agent. And they don't they underestimate that there's a communication gap,
+[00:17:07] right, between you and the agent. The agent is just like a developer that you're hiring
+[00:17:12] in order to get the work done. And they've been dropped into this world like the guy from Momento,
+[00:17:17] right, with no memory whatsoever. Just totally blank slate. How the hell am I going to like
+[00:17:22] uh figure out what I need? So it immediately dives into the codebase and asks in in this case asks
+[00:17:27] you good questions because usually what they'll do is they'll just kind of their way through and
+[00:17:33] they'll just sort of say oh yeah sure that sounds good and I'll build something like what you want.
+[00:17:37] Whereas if you force it to ask you questions if you try to get over that communication barrier
+[00:17:42] it's much more effective and you're going to get the result that you want instead of the
+[00:17:46] result that you sort of hope for. And I I feel that often. um I I won't be thorough enough in
+[00:17:53] the initial ask and I'll get the result of it. Actually, just before this meeting, I I have I
+[00:17:59] built a a tool to help me do interviews and keep track of my documents and I noticed the feature. I
+[00:18:05] didn't ask it to build. It's just there. And I'm like, I kind of like that, but it wasn't in the
+[00:18:08] original design. It just made the choice for me, which I'm like, uh I'm not sure if I like that it
+[00:18:14] did that. [laughter] Exactly. Yeah. And you have this sort of when you're communicating something,
+[00:18:19] you have this like you kind of know some parts of what you want, but maybe you don't know everything
+[00:18:24] you want, right? And maybe it feels clear to you, but it probably isn't that clear to an agent,
+[00:18:30] right? I've been a teacher for uh since I was 21 years old. So, well, that that's 14 years I've
+[00:18:37] been a teacher. I'm quite good at knowing when someone understands what I'm saying or not. Right?
+[00:18:44] But even me, I will try to prompt something. I will get complacent and it will just build me
+[00:18:50] something out of scope or like won't build the thing that I wanted. You know what I mean? So
+[00:18:54] there's always that communication gap and that's not going to go away if the model gets smarter,
+[00:18:58] right? That's just always there because it's the human that's the in the wrong essentially.
+[00:19:02] So what we've got now is we've got our grillings come back and it's quizzing me on all of these
+[00:19:07] sources and it's saying, "Okay, it's using my language." So we've got beats and scripts and
+[00:19:13] animatics. Does the script still autoscroll? Is the status area at the top end space etc. So this
+[00:19:19] is kind of like to answer your original question. This is the tactical stuff coming through. We are
+[00:19:24] fixing the problem and it's benefiting from this nice glossery that I've been building and working
+[00:19:29] on as I've been working on this app over the last 6 months. So when you say grill with docs because
+[00:19:35] I'm very familiar with grill me. I use the grill me skill. I'm not familiar with grill with docs.
+[00:19:39] So you're saying the docs part is this document that you've created or is there more docs that
+[00:19:44] we're not seeing? I'll show you. So this is my skills repo and if we take a look at the grill
+[00:19:51] me skill. So if we take a look at the grill me skill, it's essentially very short now. It's just
+[00:19:58] call the skill tool with grilling. So it's going to find you this grilling skill and call it. And
+[00:20:04] this is the grilling part of the grill with docs and grill me. Now what grill with docs looks like
+[00:20:13] is it looks like this. It says use grilling but also use this second skill called domain
+[00:20:18] modeling. And domain modeling is this extra docs. It's this glossery and also this extra
+[00:20:24] little line about architectural decision records as well which is something I've added in here.
+[00:20:29] ADRs what they do is they essentially document the stuff that you can't document in code. You know,
+[00:20:36] code is like the current view of all of the decisions that went into building this product,
+[00:20:42] right? But it's only the present. It doesn't tell you about the past. And if you don't have
+[00:20:47] like a small record about the past, then the agent will just continually make the
+[00:20:51] same mistakes over and over. And so these ADRs, this little list of markdown files,
+[00:20:56] essentially they're quite small. I don't know if I've got any in in this repo. Docs ADR. Yeah,
+[00:21:02] here we go. So these ones here. Uh yeah, I've got what 31 ADRs just knocking about in the repo.
+[00:21:09] And these essentially just track the important decisions I've made that are hard to reverse,
+[00:21:14] expensive to take back. And it means that the agent just has a lot richer context when it goes
+[00:21:19] to build features and grills me. Okay. So when you're grilling or when it's grilling you, it will
+[00:21:24] go through those it's instructed to go through those ADRs. It'll go through your glossery. Um,
+[00:21:29] is that something that you had to like within that skill you you have it written in there go to the
+[00:21:34] ADRs, go to the glossery. Is that built into the skill or is that something you added custom for
+[00:21:38] you and this one repo? Um, this is built into the skill and it's also it's basically in every skill
+[00:21:44] I have it says reference the glossery. Use the glossery when you're building specifications. Use
+[00:21:49] it when you're building modules too. So the code will actually be using the same language as when
+[00:21:54] I speak about the code, right? That makes the repo incredibly easy to navigate because everything it
+[00:22:00] just pulls up everything about a course version and the database is aligned. The uh uh codebase,
+[00:22:05] the front-end codebase is aligned, everything just reads properly. And it's amazing how many repos
+[00:22:12] you'll see and that I've worked with in my career where the front end will call, let's say we have a
+[00:22:18] refund or something, the front end will call it a reversal. the email that sends will call it a
+[00:22:24] pending chargeback and the code will say something completely different, right? Code will call it a
+[00:22:30] refund in the database. This sort of language, it just makes the app so much harder to understand,
+[00:22:35] so much harder to work on for you and for the agent. And I think we underestimate again these
+[00:22:41] communication barriers between you and the agent. And if you use a shared language, it just feels
+[00:22:46] like the agent is in your brain. You know what I mean? It's just a totally different experience.
+[00:22:50] So when you let's say you initially started this project and you're starting from scratch,
+[00:22:56] are you by hand typing out or are you dictating the glossery and telling it what to make or are
+[00:23:02] you kind of just giving the agent a general idea and letting it create the glossery for you. So the
+[00:23:09] cool thing about this is you really like if you're thinking, okay, I want to use this on my project,
+[00:23:14] but I don't I I don't want to have to go through the whole rigma roll of having to set all this up,
+[00:23:18] right? That sounds like a pain in the ass. What you can do is you can just start grilling and it
+[00:23:23] will mint the terms and quiz you about the right terms as you go. And that way you can just sort of
+[00:23:29] slowly build it outwards just focused on the hot spots that you're actually working on. And then
+[00:23:34] it will say, "Okay, would you like to update the code so that it matches the glossery?" And slowly
+[00:23:38] slowly it's like you're peeling like a little window of sanity in your vibe coded slot base,
+[00:23:43] right? It's just beautiful. And like as as you do it, it just feels like magic because you just
+[00:23:49] realize, God, I understand what's happening in my project now. Everything reads as if it's like
+[00:23:55] as if I wrote it. So, it's hard to describe without actually walking through and doing it
+[00:24:00] and seeing how this benefits you long term, but it's the first strategic thing that I'd
+[00:24:04] recommend folks do. So, for anyone just like watching this now, and just like by the way,
+[00:24:09] what you said, I'm sure someone's like, "Oh, that sounds awesome. and that's what I need right now
+[00:24:13] for this mess I'm coding. What's the quickest way to apply that? Is it just to go out to your skill
+[00:24:20] repo and just say install or use it? Point your agent in that direction. What's the best way to
+[00:24:25] do it? Yep. You just go to aihero uh.dev/skills and I've got the um essentially a full set of uh
+[00:24:33] documentation on all of these skills. And for your next feature, just use grill with docs instead of
+[00:24:38] uh let me just get the screenshot so it's open. What was that? What [laughter] was that? I think
+[00:24:45] that's tracking how much time I spend on Twitter. That's what that was. And it's Guess what, guys?
+[00:24:50] The uh the verdict is not good. Um so this is Grill with Docs. So essentially, you just install
+[00:24:56] the skill and you get started with the skill. Okay. Okay. That's that's pretty simple. Okay.
+[00:25:02] That's awesome. Um and by the way, I had the same problem with Twitter. I had to um uninstall it
+[00:25:08] from my phone and I'm now coding a thing that will keep me off Twitter but keep me up to date. So,
+[00:25:13] it's a thing. Anyways, it's a bad bad uh bad addiction. So, once we've once we've grilled and
+[00:25:21] we get to that point where the the AI understands what we want and it understands the feature,
+[00:25:26] what's next? So, you've really got two choices. It depends if the thing you're building is massive.
+[00:25:33] If the thing you're building is uh relatively small and you think it can fit inside the same
+[00:25:39] context window as in the grilling, then you go to the implement skill. And the implement skill is
+[00:25:45] essentially you turn the idea that you've just grilled about into code. Now when I talk about
+[00:25:51] context window, I'm sort of talking about I'm not really talking about the 1 million token context
+[00:25:56] window that Opus has. I consider there to be a smart zone and a dumb zone inside these context
+[00:26:03] windows which is as you add tokens to the context window. The model makes uh dumber and dumber
+[00:26:10] decisions sort of happens slowly as essentially you add tokens and the relationships between the
+[00:26:17] tokens increase quadratically. you get this sort of crazy attention degradation where it's having
+[00:26:22] to hold all this information in its head but also listen to the most important stuff in a
+[00:26:27] room that's getting full of people right it's very very difficult task and I don't models are
+[00:26:34] getting better at it but they're still not great at it so I get start getting nervous around 150k
+[00:26:39] tokens right really that's early very early right because I I want the good stuff right I want my
+[00:26:45] models making smart decisions and I don't want them like if I like ask a follow-up question,
+[00:26:51] I don't want to be paying again for the um you know 300,000 tokens that I've got in my context
+[00:26:57] window, right? I really like optimizing for small context windows. It keeps things very nimble,
+[00:27:02] keeps things very fast as well because actually latency increases the more tokens you add,
+[00:27:07] you know. So for me, it just feels like a general principle of health keeping my agent in the smart
+[00:27:12] zone and keeping it very very early. Now the actual number I think doesn't matter. It's more
+[00:27:17] about the instinct of context paranoia of keeping things small, keeping the agent uh smart. And so
+[00:27:24] if you feel like your thing you're building is going to be bigger than 150,000 tokens, then you
+[00:27:32] create a spec. So you take the conversation that you've just had in Grillwood docs and you turn
+[00:27:37] it into a specification. And this specification lives either in a markdown file or it lives in
+[00:27:42] your GitHub repo as an issue. And then that spec sort of defines where you're going, right? And
+[00:27:48] from there once you've figured out where you're going and you can kind of go, okay, I can check
+[00:27:52] the final product against this specification, then you turn that spec into tickets. And those
+[00:27:59] tickets are the thing that the agent is going to walk through and actually implement one by one.
+[00:28:04] So each ticket is going to be a session. So each ticket gets implements on it and then you can use
+[00:28:11] my code review to do a sort of adversarial review on the thing that was built to check that it
+[00:28:15] matches up against that spec. So that is the whole flow, right? So you've got two choices. Either you
+[00:28:21] go down this spec and tickets route or you just implement the thing that you grilled. Okay. Um I
+[00:28:28] have a few questions on context. How do you what what are your tactics to manage like sometimes
+[00:28:36] when you when you're doing a grill me I can imagine is if you have a big code base it could
+[00:28:41] fill up that context window very quickly. So how do you have sub agents doing I mean we saw a bit
+[00:28:48] the sub agent was doing explorations are using sub agents to do a lot of that to manage the context.
+[00:28:52] So yes, I think I think there there so there's like four things there, right? The first thing
+[00:28:59] is I think people equate big code bases as big code bases always use more context, right,
+[00:29:05] to explore. I don't think that's true. I think that hard to navigate, poorly organized code bases
+[00:29:12] are harder to explore. And you can have a small codebase that's actually hard to navigate, right?
+[00:29:17] And you can have large code bases that are easy to navigate. And so we can talk later about how
+[00:29:22] to improve navigability of your codebase because that's again something that we've got here. Well,
+[00:29:26] you said there were four things that you do to manage the or some tactics to manage context. Yes.
+[00:29:32] And I can't remember what they were. [laughter] Oh no, you compacted your context. Oh no, I've
+[00:29:39] compacted at the wrong [laughter] moment. Damn it. Damn it. What is going on with me? Um I've been
+[00:29:46] filming all day and my brain is mushed. That's That's why I completely understand that. That is,
+[00:29:50] by the way, thank you for taking the time to do this interview after filming all day. I know that
+[00:29:54] you spend all your tokens in that those moments. Um, now I did have another question on that. So,
+[00:30:00] when you're doing Grill Me, uh, which agent are you using? Are you using Fable? Are you using
+[00:30:05] Opus 5.5? What do you trust with that? Yeah, I'm using Opus 5.5. And I think I remember one of the
+[00:30:13] points I wanted to make which was I think there's an epidemic of people using too high an effort
+[00:30:19] right I think most folks are using way too high effort either like high x high or max whatever
+[00:30:26] and what that means is when they do an exploration the agent like if you think about effort an effort
+[00:30:33] like producing um let's say a painting right or a animation you know you get opus 5.5 five and you
+[00:30:40] maybe want it on like a higher effort because it's going to put more effort in and produce a
+[00:30:45] better painting or produce a better animation. But if you think about the task of exploration like
+[00:30:51] like is is more effort going to get you a better exploration, you know what I mean? Sure, it might
+[00:30:56] sort of look in more files, but does more files it really just needs to read the right files,
+[00:31:01] you know, like and find the right information and give you that information back. So I think
+[00:31:06] people are using way too high efforts to explore their code bases when mostly what I just use for
+[00:31:11] pretty much everything is Opus 5.5 median, right? That's just really Yeah. So for me, I'm like and
+[00:31:17] I I think there's still massive confusion on this because I think effort well I want my AI model to
+[00:31:22] do his best every time. I that's that's what what I would expect from a human like do your best
+[00:31:28] always explore that with 110%. Um so I keep mine on extra high. Yeah. And I think I think that is
+[00:31:35] a big mistake because what you're doing there is you're just telling it to spend tokens on tasks
+[00:31:39] where it doesn't need to spend tokens and so you end up getting into the dumb zone faster because
+[00:31:44] it's just and and it's going to perform worse because it spent all of its effort on too early
+[00:31:49] a stage. So yeah, Opus 5.5 medium is what I'm on and I'm even thinking of dropping that right to
+[00:31:55] low genuinely. Wow. So, are there any moments when you're specking something out that you feel the
+[00:32:02] need to go to a higher reasoning or higher model? Not particularly. I think maybe research tasks are
+[00:32:07] interesting one, especially when it's the web, right? Because the web is very hard to navigate.
+[00:32:12] It's hard to find information in. And so, I think probably high XI is a good example of that.
+[00:32:18] when I'm doing performance testing, I think, or maybe debugging where it needs to try lots and
+[00:32:24] lots of different things, I don't want it to stop early, that's when I might go to a higher effort
+[00:32:29] level. But in practice, usually I just default to medium bis because I I'm thinking about other
+[00:32:34] things and it's not something I'm constantly twiddling or tweaking. Gosh, that is crazy. And
+[00:32:40] I'm I'm probably going to switch to medium after this just to see how it feels. Um, and I imagine
+[00:32:45] it's a lot faster and more token efficient. That would be that would be fun. So Opus 5.5 is rapid
+[00:32:51] as well. Like it's fast anyway. And so when you reduce the it's it's a very good model,
+[00:32:56] guys. It's a really good model. Do you switch back and forth between uh Anthropic and OpenAI? I've
+[00:33:02] got an anthropic subscription and I I just haven't really picked up a codeex model or like I haven't
+[00:33:09] had a fiddle around with it. I tend not to minmax between models that much. I tend to think like I I
+[00:33:16] feel I think this is a little bit sort of I I like holding contrary opinions, right? It's it's fun to
+[00:33:23] hold an opinion that most people don't hold. I tend to think that if you keep the model static
+[00:33:27] and you stop the room around you from burning down, you're going to get much better results. In
+[00:33:33] other words, if you fix the environment your agent operates in, there's often so much lowhanging
+[00:33:37] fruit there that people just underestimate basically and they think, "Ah, the new model
+[00:33:42] will fix all my problems, right? Or if I crank it up another effort level, then I'll get better
+[00:33:46] results." And sometimes you will, but you'll probably just burn a ton of tokens there. I think
+[00:33:50] instead of waiting for the next model to fix all your problems, why not just fix all your problems?
+[00:33:55] That's my take. Interesting. Okay. saying you're saying that going through a method like you have a
+[00:34:01] methodology with your skills and getting your code base organized that will probably fix the problems
+[00:34:06] that you're hoping a new agent that's smart enough to just do that for you would do. Yeah, exactly.
+[00:34:11] And we can touch on a skill that does specifically that if you like. Yeah. And if you want to keep
+[00:34:17] keep on context. Yeah, let's let's stay on context before we um start a new session. We're just using
+[00:34:22] a bunch of AI stuff. It's I'm so AI pilled. That's how I think now. I'm like, hold on, we start a new
+[00:34:28] session because this context is already full. And it's so funny how humans are kind of like that.
+[00:34:32] Um, so we we've done we we can take a large idea. If it's a large idea, it'll put it into tickets,
+[00:34:38] which I imagine at that point you're having one orchestrator agent divvy that up between sub
+[00:34:44] aents and they're working that in like work trees. Is that is that what's happening? Yeah, exactly.
+[00:34:48] Um there is a skill here called implement spec which basically you pass in the spec that you've
+[00:34:53] just created in a new session and it goes and implements it all with parallel sub aents doing
+[00:34:58] it in work trees merging all back together until you get one mega PR ready for you to implement or
+[00:35:03] ready for you to review. Wow. Okay. That's I like that. And I just can't get over the fact that you
+[00:35:09] um you don't AI max [laughter] because like I do you only have one anthropic subscription because
+[00:35:16] that would surprise me. Just one. That is crazy. 200x. Yep. My goodness. Um, well,
+[00:35:23] I don't I'm not token efficient, so I have three of those bad boys. And I also have probably a
+[00:35:28] couple uh codeex ones, too. But I'm just always testing stuff. But the way you approach this,
+[00:35:34] how simple. Well, it's it's not exactly simple, but it's just very straightforward.
+[00:35:38] It's refreshing. Yeah. I'm I think that again it's this sort of slightly wanting to have a different
+[00:35:46] view than everyone else. I was just sort of surprised by how well this works and by how
+[00:35:52] token efficient it is actually. Um I think a lot of people would say it's not token efficient you
+[00:35:57] know like uh sure implementing sub aent like people have different appetites for how many
+[00:36:01] tokens they want to spend and that's fine. Um, but yeah, I think just keeping it relatively simple,
+[00:36:08] having a clear coherent philosophy about the way you want to use AI is important. And I find the
+[00:36:14] smart zone dumb zone thing has been very helpful in clarifying my decision-m and understanding. And
+[00:36:19] this is not my idea, by the way. This is Dex Hy um came up with this who you should have on actually.
+[00:36:24] He's very very clever with this stuff. And um yeah, just having that as like a guiding principle
+[00:36:30] has been really nice just to clarify my thinking about how to use it. Now, with um with creating
+[00:36:38] those tickets, I'm sure the agent is smart enough to divvy up those tickets to where they're small
+[00:36:43] enough that the sub agent itself won't get into the dumb zone. Correct. Yes. They're not amazing
+[00:36:49] at it, but yeah, they do a good enough job. Um, and I think of it as having like if you imagine
+[00:36:54] each ticket should be around 150,000 tokens, then that's about right. Okay. How do you keep track of
+[00:37:02] the tickets that's created? I guess it creates it inside the repo, right? So, it creates worked on
+[00:37:08] just as GitHub issues basically. So, you can just go on the [clears throat] GitHub issues. They're
+[00:37:11] tracked as sub issues underneath each spec. And so, then you can just see the spec being
+[00:37:16] um completed as it's being worked through. Okay. So then after after it all completes and the
+[00:37:22] work trees are finished and it's it's merging all the code, what's next? Yeah. So I do two things.
+[00:37:28] So what we do is we go on a code review. So the implement spec actually calls code review on your
+[00:37:35] um the code that it's done. And here two things happen. So it does a standards review and a spec
+[00:37:42] review. So spec review is it compares the code against the original spec and it checks whether
+[00:37:48] it did the right thing right did it build the thing that I wanted or has it gone over scope
+[00:37:53] or under scope and then with standards it reads the standards files that you have in your repo so
+[00:37:59] let's say you have a a codingstandards.mmd file and I can pull one up for you if you like these
+[00:38:05] coding standards.mmd this is full of information on how I want my applications to be built right
+[00:38:11] so I use effect which is a very cool TypeScript library and it has a ton of stuff in here for
+[00:38:18] all the information I want to review. So every any in Typescript is a leak. Uh specific stuff
+[00:38:24] about course versions, you know, this is really dense stuff. I think a lot of people would have
+[00:38:30] this in their agents.mmd file, right? I imagine maybe is this something you do as well? You know
+[00:38:38] what's funny is I don't even pay attention to that. I trust the agent with it. Yep. Right.
+[00:38:45] You just think, okay, I'm not worrying about these steering files or not worrying about what
+[00:38:49] the agent is reading or thinking about the agent's environment. Yeah. I'm more like I I I definitely
+[00:38:53] tell my agent, I want to have a standard, but I want you to create the standard for me and I don't
+[00:38:58] want to have to look at it. Got you. Yeah. I think that's um I would probably describe that as vibe
+[00:39:05] coding. I think I think that's vibe coding, right? Because it's not really caring about, you know,
+[00:39:10] I want you to be good, but I don't care how you're good, you know? [laughter] Yeah. It's it's like
+[00:39:15] that that meme I or some kind of Tik Tok I saw a while back. It's just like think faster. Deep
+[00:39:20] research. Do it. Do just be smart. Make it happen. Like it's just making wishes and and um yeah,
+[00:39:26] ultra ultra think you know um ultra think ultra think do it right until you're um you know or
+[00:39:31] I'll fire you or something. You know what I mean? Just like so that is what we're that's the second
+[00:39:36] axis that we're comparing on. Is it built correct according to my coding standards? because I sort
+[00:39:41] of assume that when my agents implement something, they're going to get stuff wrong. And for me,
+[00:39:46] that's fine because I've got a code review step that goes again and does this adversarial review
+[00:39:51] and checks it against the standards. And so once that's done, then I'll go and human review,
+[00:39:58] right? And I don't do this for everything. I do it for some things, for very important work. And if I
+[00:40:03] was like being professionally paid to like build an application, then I would probably do it for
+[00:40:07] most things really. So describe to me what the human review looks like. Is it you actually in
+[00:40:13] the code looking at I mean is it line by line? Is it just like an overview or using an agent
+[00:40:18] to help you look at it? Yeah. So what I do is I have a PR skill which is I think in reference
+[00:40:25] skills here which basically builds me a PR body that does a couple of things. It's this is a nice
+[00:40:31] skill by the way because you can just install this and the agent will call it. It's unlike
+[00:40:35] my other skills. has just sort of improved your PRs and it does a few things. It gives me like a
+[00:40:40] sort of visual summary of the thing that's being built. It gives me evidence that it's working. So,
+[00:40:46] it has to take like a screenshot or have like execution based evidence. And then it tells me
+[00:40:52] the merge danger. What is the danger of me merging this? Whether it's a one-way door or a two-way
+[00:40:57] door. So, if it's a one-way door, then it's a door we can't walk back through, right? we merge it and
+[00:41:02] then there's data loss or like you know an email gets sent out to 100,000 people where if it's a
+[00:41:08] two-way door then we can merge it and come back and then also it's blast radius too so whether
+[00:41:14] um whether if it goes wrong it's going to be a big bad thing or a small thing and so I use
+[00:41:20] this merge danger as basically like do I need to review this because if it's a small blast radius
+[00:41:25] and it's a two-way door then I probably don't need to like review it that hard you know what I mean
+[00:41:29] I can probably just like test it in production So, wherever if it's a one-way door with a big
+[00:41:34] blast radius, you better believe I'm reviewing not necessarily line by line, but I'm looking at
+[00:41:39] um I'm trying to break it. So, that's kind of what I do for human review. And I like human
+[00:41:45] review because it's not only a chance to make sure the stuff I'm shipping is high quality, but I then
+[00:41:52] take the stuff that I'm saying in human review and I pull that back into my coding standards into my
+[00:41:59] uh environments that my agents in. Right? So I start thinking, how can I improve my environment
+[00:42:05] so I never have to write this comment again? And that's what I'm thinking when I'm reviewing. Now
+[00:42:10] is that like an automatic thing? So when you're so let's say you're reviewing it human review you're
+[00:42:16] looking at the code what is your method for giving so I imagine you're not going to fix it yourself
+[00:42:21] you'd probably just tell the agent to fix it so it has that context um is it automatic to take
+[00:42:26] what you're saying and add that to your your your coding standards or do you have to tell it that
+[00:42:31] to actually initiate the skill there is a skill for that so we have a retro skill so this looks
+[00:42:37] back on a session looks back on a PR and suggests improvement ments based on what the agent did,
+[00:42:43] right? So, it's another look back on the agent session, on your review comments, on everything
+[00:42:48] that just happened. Let's improve it next time. M okay. Okay. And I'm sure we'll get to this
+[00:42:54] because it's more of an architectural and design question, but like your coding standards, is that
+[00:43:00] just something that you as a software engineer with that background just know what you want to
+[00:43:05] have? And how would someone who doesn't have that background even go about doing that? Yeah. Um,
+[00:43:11] this is this is where the strategic stuff comes in, right? Because this is I don't want this to
+[00:43:16] happen next time. I'm thinking about the long view. And you need to be able to recognize what
+[00:43:20] good code bases and bad code bases look like. And that's really hard. I like I'm I'm we want to dive
+[00:43:28] into that now because we totally can. Um, let's wait a moment because I and I'm like I'm like yes,
+[00:43:35] but also no because I know we we probably want to keep going through this the different skills
+[00:43:39] we have as we're adding features because I I do have a question like once we once we review it
+[00:43:45] and it looks good. Let's say it's a two-way door. Blast radius is small. It's it's an easy thing
+[00:43:50] to deploy. Um, what's next? Do do you deploy it? Does your agent deploy it? What's your approach? I
+[00:43:58] mean what's next is I press merge or I say okay if there's a bunch of them I just say okay guys merge
+[00:44:04] all these five PRs or something and you figure out the right order you merge them in together
+[00:44:08] and then we're kind of done right you know we've done the loop and now we're back to wanting to um
+[00:44:12] ship some more features either do another grilling session or just like plain ship something. Um,
+[00:44:18] so that is the loop. We've covered the entirety of the main flow where you grill with something,
+[00:44:22] you either then to spec and tickets, implement it, code review, and then retro so that it's better
+[00:44:27] next time. So I think that that's probably the the part where most people stop cuz anyone can
+[00:44:34] go Matt PCO's a smart dude. He's got skills that will make my agent smarter. I'm just going to copy
+[00:44:40] paste and go. But the next part we're going to talk about is the actual thing the thinking that
+[00:44:45] needs us to understand architecture design and a little bit of coding. So walk me through that.
+[00:44:52] Okay. So before we think about we like we've got the tactical stuff kind of done right. We now know
+[00:45:00] how day-to-day we're going to be um shipping code. But how do you then take the long view and think
+[00:45:06] how do I um improve this over time and get my agents to a point where I can trust them? And the
+[00:45:12] point of this is that uh Lauren Tan um who goes by Potato, who works at Grockbot, who's uh kind of
+[00:45:19] famous now for shipping like 2,500 PRs a month or something, she talks about how do you essentially
+[00:45:25] scale up your trust in your agents? Because the more you can trust your agents, you sort of walk
+[00:45:32] up this trust ladder. And if you don't really trust your agents, then you're never going to
+[00:45:37] be able to scale beyond like four agents at once, you know, because you're [clears throat] going to
+[00:45:41] be watching them everything they do, checking all of their work, human reviewing every part
+[00:45:45] of it. And even if you walk through this whole flow, you're still going to be doing that, right?
+[00:45:49] So her question is, if you can go up the trust ladder and you can trust maybe some PRs to be
+[00:45:56] merged without human review, you know, the two-way doors, how are you going to get your agents to
+[00:46:01] show you evidence that they've done their work? How are you going to constrain them so that they
+[00:46:06] do better work every time? And if you've got essentially a really great environment for those
+[00:46:12] agents to operate in, then you can start trusting them to levels where you can have hundreds of
+[00:46:16] agents operating at the same time comfortably. and trust that they're doing good work. And so
+[00:46:22] all of this is about trust. And what you need is a codebase that's a good codebase. And if you read
+[00:46:30] like the classics that I've got on my shelf, they tend to converge around one definition of a good
+[00:46:35] codebase, which is a codebase that's easy to make changes in. A codebase where if you make a change,
+[00:46:41] it's probably not going to screw anything up. And that's really hard to do actually because
+[00:46:47] or actually I don't know if it's necessarily hard to do but you have to care about that in
+[00:46:51] order to make your codebase easy to change. And so what that means for me is that you need a ton of
+[00:46:59] feedback loops so that the agent can grade its own work and can verify that what it has done
+[00:47:05] is good. And you asked me before about effort. I would say that the point where I really want
+[00:47:11] a high effort level is when it's verifying its own work. When it's checking that what it's done
+[00:47:16] actually functions and it's clicking around a real application where it's running like performance
+[00:47:23] traces on its code to make sure it hasn't degraded anything, that's where I want it because if I can
+[00:47:28] trust that the agent has done that work and has verified its own stuff and that the codebase is
+[00:47:32] easy to make changes in, then that is stuff I can just like merge without thinking about it. I can
+[00:47:37] just go, "Oh yeah, that looks good. merge it. You know, I don't have to worry about the code.
+[00:47:42] Are you there? Like, do you trust your agents right now? I'm in an environment where I can,
+[00:47:48] right? I can absolutely because I'm not working on a medical application. I'm not
+[00:47:53] working on a finance application. My domain is I'm building personal software for myself, right? So,
+[00:47:58] I have been in those situations before. I've worked on, you know, banking finance applications.
+[00:48:02] And in those situations, I would not or or I would be looking very very carefully at at certainly the
+[00:48:11] one-way doors, right? I would probably be asking my agents to verify everything from a security
+[00:48:16] point of view really heavily as well. I would be burning a lot of tokens on verification so that
+[00:48:21] I could get to the point where I trusted them. [clears throat] So, what are some examples of
+[00:48:27] feedback loops you have right now that build your trust in your agents? Great question. So there are
+[00:48:33] a ton of them. And by the way, um I have this really cool resource. It's called the AI coding
+[00:48:38] dictionary. I've not really talked about it very much. And it's essentially every term that I use
+[00:48:42] is somewhere on this graph, right? So we have uh model providers, context windows, and all of them
+[00:48:49] have a definition associated with them. We have uh somewhere in here will be automated checks.
+[00:48:57] And so automated checks are essentially what I'm about to talk about which is strict typing um you
+[00:49:04] know a fast test suite and a bunch of other stuff. So the main automated and this is this is free by
+[00:49:10] the way you just you know access it there's a GitHub repo if you want to point your agents
+[00:49:12] at it. Very useful for just like this is kind of like the glossery that I showed you earlier but
+[00:49:18] applied to AI coding right this is where I got obsessed with it. So all of my resources use the
+[00:49:23] same language. Now, automated checks essentially you want strong types. So, you want to be using
+[00:49:29] things like TypeScript and not JavaScript because types tell your agent um very very quickly that
+[00:49:36] it's made a mistake. Then you want tests. So, you want actual runtime tests that verify that
+[00:49:43] it's doing what it thinks it should be doing at runtime and that you don't break anything.
+[00:49:48] You want things like llinters as well that uh for those who don't know a llinter is essentially a
+[00:49:55] program that checks your code to make sure that it looks right that you can do all sorts of things
+[00:50:00] with it like check that you're using the right functions check that you're importing from the
+[00:50:03] right modules that you're not using bad patterns that the authors of the framework know are bad and
+[00:50:09] are trying to protect you against. So llinters are very important too and what you want is to
+[00:50:15] get the most value out of those you can. So you want to use like types really effectively. This
+[00:50:21] is why I have let's say a this little rule inside my coding standards here says don't
+[00:50:28] use the any type in Typescript because I know as a developer that if you use the any type
+[00:50:34] it's actually a cheat. So it's trying to cheat around the type system and it's going to reduce
+[00:50:38] the quality of my type checking further down. So I am trying to improve those automated checks so
+[00:50:46] that they work better and catch more errors next time. Interesting. Okay. Now these all these
+[00:50:53] automated checks the llinter the um the CI the testing is this something that anyone can easily
+[00:51:00] implement? What's the process for that? You just you just have to care, right? You just tell your
+[00:51:05] agent about them. You say, "I want to constrain my application more. I want you to find harsh lint
+[00:51:11] rules." And this is something that retro does as well. So what retro will do is it will say,
+[00:51:17] "Okay, we we found like a comment in um the PR um and it tries to find ways that it can prevent
+[00:51:24] it deterministically with an automated check next time." So every time it sort of ratchets
+[00:51:29] up the power of these automated checks every time you run retro or find something. And so
+[00:51:35] eventually you get to the point where the agent is so boxed in. They're in their straight jacket,
+[00:51:40] right? They literally cannot make a mistake. And what you worry about then is of course improving
+[00:51:46] the speed of those checks to make sure that you can still ship work. But agents are really good
+[00:51:49] at that as well. So all of these individual parts agents are good at. They're good at finding lint
+[00:51:54] rules to constrain themselves. They're good at um making those tests run really quickly. It's
+[00:52:00] just you have to care. You have to tell them to do that. And if they if they don't know to do it,
+[00:52:05] then they won't care about it either. Is that a skill you have? I'm thinking about building
+[00:52:11] a skill in this direction. Actually, I do have a skill um which we can talk about in a minute
+[00:52:17] that sort of prompts the agent to improve its own environment a bit. But essentially, this is
+[00:52:23] retro. That's what retro does is the more often you run retro, the more sessions you run it on,
+[00:52:28] um, the better your codebase is going to be. Okay. Okay. So, let's say let's say we've got the
+[00:52:37] average Joe. They have an idea for an application. Let's say it's a website that, I don't know,
+[00:52:41] makes ordering coffee and tea better and easier. You can find the cheapest tea and coffee in the
+[00:52:45] world. Doesn't matter what the idea is. How would they approach that idea? So, obviously,
+[00:52:51] Cloud Code is your favorite. I think it's it's very good too. It's one of the best harnesses.
+[00:52:55] So cloud code. Um would you say they need something like VS Code or can they just stay in
+[00:52:59] the terminal? What's your what's your preference on that? I would recommend VS Code. It's nice to
+[00:53:05] be able to easily access the code. I don't always use it to like read code or think about code.
+[00:53:10] I would say that what what my stack is and it's very approachable like it's free is GitHub is VS
+[00:53:18] Code is Git obviously and Claude code or whatever agent you like it doesn't really matter what the
+[00:53:24] agent is to be honest as long as it can use skills and it can use um uh my skills u then you're good
+[00:53:30] to go and pretty much every harness out there is you know can use skills because they're a common
+[00:53:37] standard. Okay. So, doesn't matter what the what the harness is really. Um, and I think most of
+[00:53:42] them use sub agents. Like everything's kind of the same now. They've all copied each other. Uh,
+[00:53:46] so once they have that set up, what are the things they have? So, when we get to the
+[00:53:52] strategic thinking, when they're building their app, obviously they'll they'll start talking with
+[00:53:56] their AI. Do you have skills that ensure that they do that? Is that what the grill me is for? Like,
+[00:54:02] is that does that ensure they have that strategic thinking they need, or is there something more
+[00:54:06] they need to know? So it is baked into different parts of the process. So let's say when you call
+[00:54:12] to spec, it's going to ask you sort of what shape of modules you want, which might be a little too
+[00:54:18] technical for some people, but just sort of keeps you in the code a little bit. I don't necessarily
+[00:54:23] think you need like a like full awareness all the time of everything that's happening,
+[00:54:29] right? You can people talk about like software factories and they talk about a dark factory,
+[00:54:35] right? which is kind of like, you know, you have your factory, your agents are working in there,
+[00:54:38] and you never turn the lights on, right? You have no idea what's going on. I don't like the
+[00:54:41] dark factory. I do think you need to look in there and care, but you can have little dimmer switches,
+[00:54:47] right, for different rooms and stuff. There are rooms in your codebase that you never really need
+[00:54:51] to walk into, right? You can just sort of have a little peek in there. And I think one thing we
+[00:54:57] should talk about before we like go here is that there is another skill that I think really helps.
+[00:55:03] So, I sort of talked earlier about um wanting to get the most out of your automated checks.
+[00:55:09] Mhm. And [clears throat] when you one thing that I think people really underestimate is that when you
+[00:55:15] write tests for your application, so specifically the things that test your application at runtime
+[00:55:21] that actually run parts of your code and like verify that they work. Tests are really hard.
+[00:55:26] They're really hard to get right. And this is this has been true, you know, before AI.
+[00:55:31] The reason tests are hard is it's really easy to write a test that really doesn't verify very
+[00:55:36] much. It can like, you know, you look at like a line of code and it just says um the the amount
+[00:55:45] of characters you can have in a tweet is 240 or something. I can't remember what the actual number
+[00:55:49] is, but let's say 240. And then you'll have a test that just checks that number and checks that that
+[00:55:56] number is 240. Right? The test is just repeating the implementation. It's not actually like what
+[00:56:02] you want from your tests is you want a big chunk of code that I'm going to call a module and you
+[00:56:07] want that module to basically be hidden from the tests. The stuff inside the module is hidden from
+[00:56:12] the tests because that means it can just test it via a very narrow little um sort of entry point
+[00:56:19] to that module. And it means that you can change everything inside that module without needing to
+[00:56:24] alter the tests. [snorts] Because if I like have a single line of code that's tied to a single test,
+[00:56:29] then every time I change that line of code or I restructure it or do something with it,
+[00:56:33] then that test will have to change as well. And it's just sort of endless crappy churn.
+[00:56:37] Whereas if I have these big what I call deep, what what John Asterout calls deep modules,
+[00:56:42] then you can actually sort of turn the lights off inside that module. You don't have to care
+[00:56:47] about what's in there. As long as the tests happen from outside and everything sort of seems to work,
+[00:56:52] then it's probably going to be fine. And I have a skill that can basically turn your codebase
+[00:56:59] into this shape. It's called improve codebase architecture. So you can fire this off at any
+[00:57:05] repo and it will give you a visual report on the bad stuff that it finds and it will suggest
+[00:57:13] improvements for making it better and then you can take the result of that and turn that into a spare
+[00:57:18] tickets and run it through the normal loop. Ah, so using this skill, it will it obviously
+[00:57:23] will show you the the holes and the errors and all the bad things inside your your codebase,
+[00:57:27] but it'll also help you build those those tests. And are we talking about unit tests? Is that the
+[00:57:32] same thing? Yeah, unit tests. Exactly. Okay. Which I I as I was learning coding before AI,
+[00:57:37] I never got to that point, but I heard it was always the worst part of coding,
+[00:57:41] just creating really good tests. Totally. It's really really hard. But agents agents
+[00:57:46] make it easy to type out tests, but they don't necessarily think about structuring the codebase
+[00:57:51] so that it's easy to change, right? So that those tests actually catch things that are important.
+[00:57:57] It's very easy to write tiny tiny little tests when what you need are tests that actually like
+[00:58:03] take out huge chunks of the application and put it all under test at once. So that's what this skill
+[00:58:08] does. Okay. Okay. And that I think that would be a massive help for a lot of people. I mean,
+[00:58:14] I'm going to run this skill on a few of my code bases right after this interview just to see what
+[00:58:18] happens. Um, okay. So, we we've we can produce good tests and that's a good place for us to go to
+[00:58:26] um to make sure our code base is is healthy and and it's um it's and you said it was we could be
+[00:58:33] able to dim the the lights or turn lights off on a module as long as the tests are really good,
+[00:58:38] right? Yep, that's right. you have like this feeling of um I don't know when when
+[00:58:45] you work on a codebase that's been vibe coded I always feel this terror right this I don't know
+[00:58:51] what's in there all right and I think it's bad and what you start to feel is right how will I
+[00:59:00] know if something goes wrong right will I have to eventually like look at this code and review this
+[00:59:03] code like how am I going to get to that whereas if you have this if you have improved codebase
+[00:59:09] architecture and your codebase starting to be put into these big beautiful modules. You can go,
+[00:59:14] okay, I understand the shape of this and my app understands how to use these modules as well,
+[00:59:19] how to like um leverage them and how to call their functions and things like this. And you have these
+[00:59:25] lovely big chunks of stuff that you don't need to review that's all using your domain language,
+[00:59:30] all using your glossery terms and stuff. So, you know exactly what's going on in there. and you
+[00:59:34] realize, okay, I can start thinking of my app's codebase in these big chunks, right? In like,
+[00:59:41] okay, that's the bit where we do authentication, that's the bit where we do um transcripts,
+[00:59:46] that's the bit where like the whole video editor interaction lives in one big chunk and it's all
+[00:59:51] testable. So, when once you have that, you start realizing, okay, cool. I don't need to worry that
+[00:59:56] much about this codebase because it's structured in a way where it's more robust. Hey, real quick,
+[01:00:01] let's take a coffee break, you and me. [snorts] This coffee break is sponsored by Coveron. Look
+[01:00:06] at Zach. We talk a lot about AI on this channel. I mean, everyone's talking a lot about AI. And
+[01:00:11] while AI has made you pretty good at your job, you know who else has made pretty good at their
+[01:00:14] jobs? Scammers. They can clone a voice, write a perfect fishing email, spin up a fake fake
+[01:00:19] website in minutes, actually maybe seconds. And they can do that at scale. And they're not
+[01:00:23] just coming after you. They're coming after your family, your parents, your kids, everybody. And
+[01:00:26] that's where Coveron comes in. Their family plan watches the dark web for you because that's where
+[01:00:30] all that stuff ends up. So, they're watching the dark web and they will alert you when you
+[01:00:34] or anyone in your family has like a new account set up. And if something does slip through, you
+[01:00:38] got real people you can contact for help. They'll help you clean it up. Plus, up to $2 million for
+[01:00:43] identity theft and up to 100 grand for online fraud, cyber extortion, and home title fraud. One
+[01:00:48] scam can cost you everything and they're moving fast. Protect yourself right now. Get 71% off this
+[01:00:54] Black Friday deal. Coveron.com/chuckoveron. That's coveron.com/chuckcoveron.
+[01:01:01] Okay. So, do you think we're at a place now where we can get to the how do you structure
+[01:01:05] your codebase? How do you structure your project? Yes. I think like there's no one like genius way
+[01:01:15] to do it. Essentially, you use these deep modules. You if you have I what I I really want to actually
+[01:01:23] just run this and um because it's very very easy to run, right? because we can just literally go
+[01:01:28] claude and then I'm just going to run improve codebase architecture. And what this does is it's
+[01:01:34] going to um pull in the codebase design skill which sort of um if you want to just read that
+[01:01:39] that's got all of my uh like how I like to design code bases in there and it's finding the hotspots.
+[01:01:45] So it's going to find my recent commits and look inside the repo to uh explore that and explore
+[01:01:51] what might need to be improved. And then we're gonna get a HTML report back of the things that
+[01:01:57] it wants to change. So once this is done, I'll be able to like exactly tell you how to do it. There
+[01:02:04] is I think what people need to get is there's no one perfect codebase, right? All you can do is
+[01:02:10] just improve it over time and get it better over time. And what I do is I have a cron job that runs
+[01:02:16] on each of my repos where once a day it will run improve codebase architecture and it will give
+[01:02:21] me a top suggestion back and then it will go and make a pull request based on improving that thing.
+[01:02:27] And because those are two-way doors then I don't really need to worry about it. I just know that
+[01:02:31] it's making decent improvements and slowly pulling the code into where it needs to be. And so you're
+[01:02:37] essentially just trying to fight back against the wave of slop, right? because agents will
+[01:02:42] make tactical mistakes and strategic mistakes and you just need to constantly be pushing it to this
+[01:02:47] position where they use these deep modules. Uh when you have these cron jobs running,
+[01:02:55] do you trust it enough just to fix things without your approval? Yeah, I what I do is I do sampling,
+[01:03:03] right? I will just sort of check in every five PRs or so. And this this works for my application
+[01:03:08] because it's again not finance, not medical. So I will do sampling. I will just sort of check
+[01:03:14] that the thing is running. I will occasionally um retro it. So just say retro look at the last five
+[01:03:20] of these and see if they're actually reasonable. See if they make sense. See how we can improve
+[01:03:23] them next time. And so yeah, basically I do. Hm. Interesting. Now do you do you use like the
+[01:03:31] Cloud Code app on your phone? Do you do you do things remotely? Do you text it? Use Telegram?
+[01:03:36] What what's your stack for that? So, I have been like in all sorts of like I've tried all sorts
+[01:03:43] of setups basically. I've like my recent one is I liter I literally tore it down today which I built
+[01:03:48] a uh a custom Discord bot for myself. Kind of like my own Hermes basically. I put it up in the cloud.
+[01:03:53] I was like texting from my phone and stuff. I think phones are cigarettes basically. Phones are
+[01:03:57] poison. Um so I tried to make my phone as boring as possible. So I'd sort of go away from that. I
+[01:04:01] didn't want to do it anymore. So right now, as of now, I'm just using claude code and using um
+[01:04:06] GitHub actions for some scheduled jobs as well. So this is an open source repo. GitHub actions allow
+[01:04:12] you to run cron jobs and I just run claude inside the GitHub action and it updates and creates pull
+[01:04:18] requests for me. And agents know GitHub actions really well. It's actually free for open source
+[01:04:24] repositories and so it's a really good option for me. Okay. I I love what you said that phones are
+[01:04:30] poison. And what's funny is I I um I have it to where I can use iMessage for my agent right
+[01:04:36] now and it's I was just thinking this morning as I was on my walk. I'm like this is so fun
+[01:04:41] just being able to text my agent to do whatever I wanted to do and it it does feel freeing. So I I
+[01:04:46] find it interesting that you're like the opposite. You're like no phones are poison. I want to make
+[01:04:50] my phone as boring as possible. Why? Well, because I had that too, right? I would have Whisper Flow
+[01:04:57] running on my phone. I would be chatting to it on Discord as I sort of went, you know, for my
+[01:05:01] walk and stuff. Um, but this is more, this is just a personal thing really. Like I think we'll look
+[01:05:07] back on this generation and think of it in the way that we thought about cigarettes in the 50s, you
+[01:05:11] know, like you know, we're giving, you know, like phones to 13-year-old kids and stuff, you know,
+[01:05:15] like it's it's miserable. Like these kids like I it's just, you know, life is there to be lived,
+[01:05:24] you I I I I just I don't having this constant access to information and uh especially the social
+[01:05:32] side of it as well and this constant hankering of people wanting to pull you in and scroll basically
+[01:05:39] just scroll scroll scroll scroll a bit more. I just hate it. I'm with you there. And I I I
+[01:05:45] I like the idea of keeping my agents close to me, being able to text them. But like I said,
+[01:05:50] like just this past weekend, I deleted Twitter. I deleted or X I deleted Tik Tok and YouTube and
+[01:05:55] everything off my phone because it was sucking that that time away and it's and it's so funny
+[01:06:00] when you take that stuff away you notice you kind of have that itch like I'm bored for these
+[01:06:05] 3 seconds I have to wait let me go check no I don't I can't I don't have it and you you feel
+[01:06:09] that urge start to like it's and it's nasty. I've even gone further which is I've uh removed the web
+[01:06:14] browser and I've removed the email from my phone as well which is apparently something you can do
+[01:06:19] on Android and so it is as boring as possible. And what I noticed was I would hope that or I
+[01:06:25] hoped that when I did that I would get all this extra inspiration. I'd feel so much more energy.
+[01:06:30] I would like become this whole new person and then nothing happened. Right? Essentially
+[01:06:36] nothing h nothing rushed in to fill that gap. You know what I mean? It turns out that yeah,
+[01:06:40] these things are really addictive and you you know I've been trying to read more books, I guess,
+[01:06:46] but it nothing is as good or feels as good as checking Tik Tok, right? Or checking Twitter. So,
+[01:06:54] you just have to kind of live with that. [laughter] It's like a you're you're talking like
+[01:06:59] a former addict or something like I'm always a drug addict and there's nothing better than that,
+[01:07:02] but it's ruining my life. [laughter] Absolutely. Uh so, what is this? Well, this is the report
+[01:07:08] that we just got back from uh improved codebase architecture. So, what we're essentially seeing
+[01:07:14] here is a before and after of each of the um modules. So, what we have is a problem. Submit and
+[01:07:22] duplicate course contain 150 near identical lines. So, there's some duplicated code inside our repo.
+[01:07:29] And what it's basically proposing is instead of this horrible sort of setup where we have a bunch
+[01:07:34] of shallow thin modules on the left hand side, we say, okay, all of these different parts of
+[01:07:39] our application are all going to rely on a single deep module and we can then test that module. And
+[01:07:45] so this one feels like a like a total win for me. So this is cool, but honestly I think and I speak
+[01:07:53] for myself as well as probably my audience and many people watching. I'm like, um, I see that I
+[01:07:59] found stuff and it's very interesting, but also I probably have to ask AI about a lot of these
+[01:08:03] things. Like, what does that mean? What does that mean? Why did you show me that? What is this? No,
+[01:08:07] absolutely. Absolutely. So, this kind of maybe goes into another section of our our conversation,
+[01:08:13] but um I'll ask it now and maybe you can tell me where we should ask or answer it. But for
+[01:08:20] people who are wanting to get into this world and what it means to be a software developer,
+[01:08:25] what is that knowledge that you still need to learn? What's the thing? Because obviously it's
+[01:08:29] not it's not tactical coding anymore, but I look at this and I'm like, I don't know this, so I
+[01:08:34] probably should learn this. What What is it? So, there's a skill for that. Um, [laughter] so, uh,
+[01:08:42] do you have a t-shirt with that? Like, that should be a t-shirt. [laughter] I have a teach skill,
+[01:08:46] right? I'm a teacher. I was bored on the tube one day and I like I thought, why don't I just
+[01:08:51] write down everything that I know about teaching um, and turn that into a skill. And what I would
+[01:08:56] say is that let's say you have improved codebase architecture. You get a report and you look at
+[01:09:00] the report and you think, I can't read that. I don't understand what's going on there. I don't
+[01:09:04] understand the terms it's using. Um, I've thought very carefully about the terms that I've I've used
+[01:09:09] in the skill so that they point out to um books and they point out to well-known methodologies.
+[01:09:15] For instance, let me just I've got a big pile of books next to me. This is one of the books that
+[01:09:20] I recommend called uh working effectively with legacy code by Michael Feathers. Um, wonderful
+[01:09:26] wonderful book. Teaches a lot of this stuff. And what teach can do is it you basically just say you
+[01:09:32] pass it the report you've just received. you say, "I don't understand this. Teach me about this."
+[01:09:36] And it goes and finds a like a workspace on its own. It keeps track of what you know and then it
+[01:09:43] quizzes you and builds these again HTML lessons so that you learn things slowly. So it's essentially
+[01:09:49] a build your own course for uh whatever you want. So it taught me how to um do a Rubik's cube
+[01:09:56] actually. So this was how I tested it and uh I can now do a Rubik's cube which is wonderful. Um,
+[01:10:02] but you can also I've tried it out by teaching strategic programming as well and it's really
+[01:10:06] really good at it because my um these reviews here they're basically like they use a common language.
+[01:10:13] So they talk about locality. So you probably have no idea what locality is. A lot of software
+[01:10:18] developers don't know what locality is. It means how if I make a change to a piece of code, how
+[01:10:25] likely am I that all of the changes are going to be in the same location? In other words, are all
+[01:10:29] of the related pieces of code together in one file or in a couple of files? So, locality is good. You
+[01:10:35] want locality? And yeah, like you just basically give it this and you say, I want to understand
+[01:10:43] this. Teach me about it. And then it's going to do a great job. So, you're saying, which by the way,
+[01:10:48] that teach me skill is such a fun idea. I love that. So, you're saying that it's important for
+[01:10:54] us to know all this. um at what point is it not important for us to know this? Like are the models
+[01:11:01] going to get so good to where it doesn't matter? So it comes down to caring again, right? And all
+[01:11:14] you need to know is you need to know enough strategic programming to be dangerous and to
+[01:11:18] know that it's effective and that improves things over time, right? because the models are still not
+[01:11:24] going to care about it, right? I maybe there's a world in which they are um prompted to do this.
+[01:11:31] And I I've been thinking about this myself as well, but for now it seems to me that people who
+[01:11:37] are really good at something are going to be able to get models to be really good at that thing,
+[01:11:43] right? M so engineers tend to produce better um products than non-engineers right now because
+[01:11:51] they have the domain expertise they know what to ask for they have the right language right um you
+[01:11:58] know you might say uh what's a good example let's say that you have a problem in your application
+[01:12:05] where the you have some sort of flashing stuff coming in when you load the app right it sort
+[01:12:10] of shifts around in terms of layouts right and I know what would cause that. I would say um fix the
+[01:12:18] hydration error on the homepage, right? Or fix the uh layout shift on the homepage. Whereas someone
+[01:12:25] else might need to say, okay, the when I load the layout page or the homepage, um it loads and then
+[01:12:31] it shifts everything around. It just allows me to communicate more effectively and prompt the agent
+[01:12:36] in a better way because I know the domain language because I'm an expert in it and I've seen that
+[01:12:41] kind of thing before and I can communicate what I want much much better. H that does make sense.
+[01:12:49] Um and I'm sure I'm sure you've seen this term uh the bitter pill engineering idea. Uh bitter
+[01:12:56] lesson or bitter lesson. Yeah, I I forget it's it's then been used interchangeably, but the idea
+[01:13:01] that all this all the um architecture, all the the the straight jacketing we're doing um will
+[01:13:08] be replaced by better, smarter models and we just need to kind of get out of their way because they
+[01:13:13] might know better than us how to architecture a given thing. But you're saying that it's it's the
+[01:13:17] caring that matters the most. It's the caring, right? And I always say like I'm not a pundit,
+[01:13:23] right? I have no idea where things are going. you know, I'm just in ox like rural Oxfordshire. I'm
+[01:13:28] not in Silicon Valley. I don't know anything. Um I'm my job is not to predict the future. My
+[01:13:33] job is to tell you how to get these things working now. And they're very effective now. Um but yeah,
+[01:13:40] I and I think there probably is some sort of harness, some way of doing this that will make the
+[01:13:47] agents care, right? Because you can get the agents to care. It's just you need to care yourself. So,
+[01:13:53] that's something I've been thinking about and working on too is how do you get agents
+[01:13:56] to think strategically? And I think that probably is something you can do in the harness, just not
+[01:14:02] um it doesn't have to be in the model. But for now, this is what I consider the state-of-the-art
+[01:14:08] way to do this. Okay. [clears throat] And then once you've I think what a lot of people don't
+[01:14:16] understand how to do right now is they don't understand the architecture or rather the
+[01:14:22] infrastructure like where to actually put this app they're building um do they use a database
+[01:14:28] what type of database um do they put it on AWS or Google cloud like all these things are big things
+[01:14:35] that normally are done by DevOps engineers or or software engineers who have that background.
+[01:14:40] Now, how should someone approach that? Especially if it's someone who like only has done vibe
+[01:14:46] coding. Let's say they they're watching your course and they're coming into it. Do they
+[01:14:50] need to learn all that stuff or can they just ask the agent to do it? And do you have skills
+[01:14:54] that help with that? I don't have skills that help with that. And I would say we don't really
+[01:14:59] need skills to help with that. What's a little bit of a history lesson which is over the last 10 or
+[01:15:04] 20 years DevOps has moved from need like being something that you needed a degree in to like
+[01:15:12] figure out how to do you know like uh hosting uh self-hosting your own Linux box or something and
+[01:15:17] doing really complicated stuff or stuff that could really go wrong and really bite you into a set of
+[01:15:22] products that have been built by Google cloud by AWS um especially you know serverless platforms
+[01:15:27] if you want to do some googling that really take a lot of that stress away from you and has resulted
+[01:15:33] in products like Versel for instance who I used to work for and um Netlefi and all this stuff that
+[01:15:40] basically take all the pain away from you right and what you really need to do is just figure
+[01:15:46] out where your data is going to live whether it's going to be in a database you should probably just
+[01:15:51] use like a Postgress database if you don't know what you're doing and once you've got that and
+[01:15:55] there are many services that will host and manage your Postgress database for you planet scale
+[01:16:00] Superbase. Once you've got your data, you can basically deploy your app anywhere. You know,
+[01:16:06] just Netleify, Versel, whatever you want, and it'll be fine. You know, like this has
+[01:16:12] gotten so much easier that an agent really can just do it for you and it will be good. So,
+[01:16:18] as long as you're running some security checks and you're doing relatively regular security reviews,
+[01:16:23] which agents are also pretty good at, you'll be fine. It's a lot easier, just like coding. It's
+[01:16:29] a lot easier than most people think it is. Yeah. And I can speak to that. Like I I'm very much a
+[01:16:36] home labber. I've got Proxmox and all kinds of things in my environment. But as soon as
+[01:16:41] I felt comfortable enough to give the keys over to my agent, I can simply text him and go, "Hey,
+[01:16:45] I want to deploy this app, make a new VM, make it happen, just do all the things. Give it an IP
+[01:16:50] address, give it a domain name, and boom, it just does it." And it's magic. It feels like magic. But
+[01:16:56] I did need to have a bit of that domain expertise to even know how to tell it to do that and to give
+[01:17:02] it those keys. Um, but you're saying that a lot of the DevOps things um, so things like databases
+[01:17:10] and and and Versell hosting now they've abstracted that away to where you don't really have to know
+[01:17:14] it. Your agent can do it. Do you is that where you host your stuff? Is it is it Versel? Yeah,
+[01:17:19] I'm on Versell. Yeah. M like I would say just use the thing that's easiest to use basically
+[01:17:27] especially when you're getting started. I wouldn't worry about you know like going into AWS manually
+[01:17:32] or figuring out all that stuff. There's stuff you can like there's foot guns there right which is
+[01:17:36] why these companies like Versel exist. So like they just sort of make that easier and you don't
+[01:17:42] have to worry about you know manually deploying or anything. You just push to your GitHub repo and it
+[01:17:46] deploys for you. Um it really is very very simple. Um, you can even use something like GitHub pages
+[01:17:51] or something. And all of this stuff is even when it comes to like domains and um, uh, DNS records
+[01:17:58] and things like that. All of that is really easy for agents to figure out information on. And often
+[01:18:03] um, these sites like, you know, Cloudflare as well. Um, you know, again, it's just something you
+[01:18:09] have to care about. You just basically say to your agent, make this deploy as good as possible. Um,
+[01:18:14] give me everything I might need in terms of security. um uh distributed denial of service
+[01:18:19] attacks, DOS attacks. Um try to make it secure and just give me the basic level of what I need.
+[01:18:24] And agents are really good at that. Time for a quick coffee break. I want to talk to you about
+[01:18:27] something. You've probably seen one of these before. A video of a celebrity or a CEO giving
+[01:18:31] away some kind of scammy thing. Actually, I just saw that with the Roadster announcement. You know,
+[01:18:36] Elon's flying car. I was trying to find the live stream and I actually just found
+[01:18:40] a scammer live stream that had a fake Elon sitting there talking. To me, it looked fake,
+[01:18:45] but for many people, it would not. And there were like 30,000 people watching that stream,
+[01:18:48] and he was pumping some crypto scam, but it looks stinking real. Voice, face, everything. Like,
+[01:18:53] I was showing it to my family. They're like, "Oh, are you sure? Are you sure it's not him?" It's
+[01:18:57] a deep fake. Scammers are literally using them all the time. And in a survey of 7,000 people,
+[01:19:01] that's their biggest concern. Deep fake scams are so bad now, and one in seven have claimed they've
+[01:19:06] fallen for one. So, here are some red flags you should look for. when the lips are a little bit
+[01:19:09] off from the words. They have some weird blinking and an offer that's like too urgent or too true.
+[01:19:14] I mean, come on. Most of these announcements we see from founders are like pre-order in 3
+[01:19:18] months. They're not like buy this right now. So, when you see that, pause, don't click,
+[01:19:21] don't send any money, don't share it, and then check it cuz Bit Defender has a free app called
+[01:19:27] Real Check. You can drop in a link from Tik Tok, YouTube, Instagram, Facebook X, upload the clip,
+[01:19:32] and it tells you if the video looks altered and how likely it is to be a scam. And honestly,
+[01:19:36] not every AI video is a scam. Real Check will help you discern which ones are. Now, you may
+[01:19:41] be thinking, "Well, Chuck, I don't get fooled by these scams." Well, what about your mom and your
+[01:19:45] grandma and your dad and your brother and your sister? Do they know enough to spot these things?
+[01:19:48] Give them a tool that will help them do it. Run suspicious clips through Bit Defender Realcheck to
+[01:19:52] see if it's a deep fake meant to scam you before you click or send money or share it. Links in the
+[01:19:57] description. Bitdefend.me/realchecknc. That's bitdefend.me/realchecknc.
+[01:20:04] And it's free. So like what do you have to lose? Just try it. What do you do for security? Um
+[01:20:10] because I know that that's one thing everyone actually most people don't think about but
+[01:20:14] they should is all these AI agents are just making things very quickly. They want to make it work and
+[01:20:19] that's the primary objective. But then security is a whole realm. Do you have skills for security?
+[01:20:23] No. I'm the wrong person to ask because um no the project the projects I work on are personal
+[01:20:28] software essentially and I have a platform team that handles my site where we might have some
+[01:20:32] security concerns. Uh so no I don't don't think about it that much but I know it's a concern.
+[01:20:37] What I would recommend is if you are interested in security is to add something to code review so
+[01:20:43] that it does instead of just um to access instead of just thinking about standards and spec you also
+[01:20:50] do a security review and many harnesses have a built-in security review um skill. So that's what
+[01:20:56] I recommend. H have you had any security issues with anything you've coded specifically with? No,
+[01:21:06] but I haven't had those cons. I I I've definitely screwed up in many many ways, but I don't think
+[01:21:13] I've ever uh especially preai, but I don't think I've ever caused a security issue. I don't think.
+[01:21:22] That's good. That's good. We can trust you now. No, I'm just kidding. Um, now with your with your
+[01:21:30] skills, how do you make sure what what's your method for making sure the skills are good?
+[01:21:36] Because, you know, anyone can make a skill, but how do you test them? How do you make sure they're
+[01:21:41] they're effective? Yeah. A lot of people ask me this and especially how do you like eval your
+[01:21:46] skills, right? So for those folks who never heard of evals, they're basically benchmarks that you
+[01:21:50] run against some system by pushing a bunch of data through the system and then seeing what happens.
+[01:21:56] So you might eval coding agent by saying okay, is it better with this model or this model by running
+[01:22:02] like um a benchmark of something? You you get it to do the same task every time and you see if it
+[01:22:08] um succeeds or fails. So that could be a 0% score or 100% score on the eval. Now skills
+[01:22:15] are incredibly hard to eval incredibly hard and incredibly expensive to eval. How would I eval
+[01:22:22] my like grill with docs or something? You know, like how would you eval u domain modeling? How
+[01:22:28] do I know if I've chosen the right term? A lot of these skills are just sort of augmenting what
+[01:22:32] the model does anyway and what the harness does anyway. Trying to kind of get out of the harness's
+[01:22:37] way and just give it basically trying to get it to care about different things. How do you eval that?
+[01:22:43] And if essentially I have the fortune of having a ton of data going through my skills anyway,
+[01:22:51] right? Because I have, you know, you know, millions of users all around the world who are
+[01:22:55] using the skills and reporting issues back. I've got very active Discord where people talk about
+[01:22:59] skills all the time. So I'm sort of running evals except my evals are people, you know, they're just
+[01:23:04] So what I do is I listen to them and I react and I try to improve my skills all the time.
+[01:23:10] Um, but I don't burn tokens trying to build evals that might or might not give me good data. So
+[01:23:18] that's the decision I've chosen. If I was in a model lab and I was being paid to do this
+[01:23:22] and I had unlimited tokens, I would build evals. Okay. And which I think even those eval wouldn't
+[01:23:30] be as helpful as what you're experiencing now with people. Exactly. if I didn't like I'm very
+[01:23:35] grateful to my users because they do report stuff really really effectively and that's the actual
+[01:23:40] stuff I need right if I try to synthetically create that with evals it would be worse so
+[01:23:46] when they do give you feedback how do you go about implementing that how do you verify it how do you
+[01:23:51] test it uh I have an agent that um looks at it and looks at the issue it tries to recreate that issue
+[01:23:58] so it runs it in like a dummy repo and then it says yes this seems good and then and it creates
+[01:24:03] a PR. So I have that on a schedule running um every day I think because I get quite high volume
+[01:24:09] of issues. Um but I also get a ton of crap issues as well. So that agent also filter stuff out. Uh
+[01:24:15] did we ever talk about like what happens after the PR like do you deploy the changes yourself to your
+[01:24:21] infrastructure or do you let the agent do it? Um I use a continuous integration platform. So on let's
+[01:24:27] say Versel for instance, it will just whenever GitHub detects a change to the default branch, it
+[01:24:34] will just ping off to Versel and then Versel will redeploy my application. We'll build it. We'll put
+[01:24:40] it in the cloud. So that's something that's been solved for yonsks right before agents. And so it's
+[01:24:45] just not something I think about. And it's and it's always deterministic. So it always happens
+[01:24:50] the same way every time. And I don't burn any tokens to do it, right? It just does it by itself.
+[01:24:56] That's yeah and I didn't think about that like yeah CI/CD has already largely solved
+[01:25:00] that problem. I think so many people don't even think about CI/CD. They just think maybe
+[01:25:05] uh they think about just having their agents log in and deploy the code itself. Um so you would say
+[01:25:10] that people should think about CI/CD and implement that. Oh yeah. I mean if you have a choice between
+[01:25:14] determinism and non-determinism, why would you ever pick non-determinism, right? Why would you
+[01:25:20] do like why bother? Because determinism works the same way every time, right? your agents
+[01:25:25] can always go in and fix if things go wrong. It costs you no tokens and it just costs you CPU
+[01:25:30] cycles or something, you know, just costs you this resource which is incredibly cheap. So, always
+[01:25:34] pick determinism. And this is this is true too when you're doing like a retro or something when
+[01:25:39] you think, should I change this into like a rule where my agent is going to code review against it
+[01:25:44] or should I change it into a lint rule that is deterministic and runs the same way every time.
+[01:25:50] always always choose determinism when you have a choice and most people don't realize they have
+[01:25:55] that choice. Yeah, I I don't think they do. And and even just me recently, I just started doing
+[01:26:01] some CI/CD. I I um host I self-host Git Git T or Gideia, I'm not even sure how to say it. Um and I
+[01:26:08] I use some of their CI and action functions, which is it's great. Um, now for you right now, I take
+[01:26:16] it you mainly probably do mostly teaching, but you do also do some of your own development. Do
+[01:26:22] you have any other projects that you're constantly working on that you're maybe going to sell or make
+[01:26:26] public, make it a SAS? Nah, I'm not a big SAS guy. Basically, I'm like I'm in this teaching
+[01:26:31] thing as like a lifestyle choice basically. Um, I have a young son and I want to spend as much
+[01:26:36] time with him as possible. Um, being at home here, like getting to choose my own projects,
+[01:26:42] choose what I care about and choose my own time is incredibly important to me. As as you can imagine,
+[01:26:48] I've been approached by a fair few organizations saying, "We would love to hire you and come work
+[01:26:52] for us." But I'm basically unhirable at the moment. like until my like uh my son and I've
+[01:26:58] got another one coming uh go to school then like and I have a maybe a bit more time you know until
+[01:27:05] that happens I'm going to stick exactly where I am so I'm I'm not doing the SAS thing but I am a bit
+[01:27:10] of an open source boy so I have a project called S castle which is a kind of effort to um do agent
+[01:27:18] orchestration in Typescript using essentially allows you to drop in any agent and run them
+[01:27:25] in sandboxes. So like in Docker sandboxes or uh Podman or Versell or actually whatever you want.
+[01:27:31] And then I've got another one which is sort of falling a bit by the wayside at the moment which
+[01:27:35] is called Everlight. And Everite is actually an eval framework amazingly. So I I worked on
+[01:27:40] this like a year and a bit ago I think. Yeah, it's really um fallen by the wayside to be honest. But
+[01:27:46] essentially it's like a a visual eval framework that you can run locally and so yeah it's um it's
+[01:27:52] open source for me and kind of that's that's where the bulk of my work is going and also into this
+[01:27:59] video editor that I've been building and that I use for everything. I'm fascinated by that because
+[01:28:04] I also build lots of video editing workflows for myself, you know, because we make videos. Um,
+[01:28:10] we should chat about that in a separate discussion because I'm sure we can go get very nerdy very
+[01:28:14] quickly and not many people are going to care about it. Oh yeah. Um, now with your open source,
+[01:28:18] I love that you called yourself an open source boy. And I I think for many people, they would
+[01:28:23] love to not only start their own open source projects, but contribute to open source, but they
+[01:28:27] don't know how. And they never could until really now. But how do you do that? Well, like could they
+[01:28:34] take your skills and start to contribute or even start their own open source project and what would
+[01:28:39] they need to like what would they need to be aware of that isn't already like what we haven't already
+[01:28:44] discussed? Yeah, I mean what I'd say is that this was a different conversation about 18 months ago
+[01:28:51] than it is now because now we are living in a world where it's incredibly easy for anyone to
+[01:28:58] just ping up a slot PR to a repo, right? to just say I want this change made here's a slot PR and
+[01:29:05] very popular projects are now closing their PRs to new contributors so for instance uh if we look at
+[01:29:14] uh HonoJS I think they just did this the other day um Hono is one of the most popular kind of
+[01:29:20] like server frameworks in JavaScript and you can no longer create PRs against Hono unless you're
+[01:29:26] a collaborator right because of just the level and I've closed uh PRs on my skills for instance
+[01:29:31] as well because I want my skills to be very carefully curated and it's a rather popular
+[01:29:36] repo. It's nearly up to 300,000 stars now and that is, you know, people just pinging crap
+[01:29:40] into it all the time and I just didn't want to be notified about it. So, open source now
+[01:29:46] is all about providing issues and providing good evidence, right? Because it's so cheap now to turn
+[01:29:52] those issues into pull requests and to just get an agent to work through them and to figure it out.
+[01:29:57] So the higher quality uh repros that you can do is great and like that will teach you a lot about how
+[01:30:05] to communicate to people working open source and how to communicate to other developers and how to
+[01:30:09] communicate to AI. But of course you can build your own thing, right? And the cool thing about
+[01:30:16] having all of this code available to you is that your agent can read it. You know your agent can
+[01:30:21] just like take a look inside this codebase. You can say for slashte me about the Hono codebase.
+[01:30:26] What can I learn based on what I've told you about my experience already? What is cool
+[01:30:31] about this codebase? What are they getting right strategically? How are they deploying
+[01:30:34] their infrastructure? What infrastructure do they have? What do they need? You know, and all of this
+[01:30:39] stuff, you should just look at these cool projects and just point your agent at them and say, "Teach
+[01:30:43] me about this." And then like again, open source is a lot um it's a lot simpler than people think
+[01:30:49] it is, you know? It's really just like deploying something to uh npm or something, you know. So,
+[01:30:56] npm you can just use uh like a um a change set manager to just sort of do versioning and things
+[01:31:04] like this. Very very easy to learn, very simple to get um to get right, you can just do it within
+[01:31:09] GitHub actions, make it nice and secure and you go and agents know how to do it. So, if you want
+[01:31:14] to build an open source um piece of software, you can and agents will enable you to do it.
+[01:31:22] It's interesting that you you mentioned that people are closing their PRs to only verify
+[01:31:27] contributors. Um, do you think that they'll go even further and just cut off contributors because
+[01:31:33] you can just have AI do everything for you now? Why even bother with the messiness of humans? I
+[01:31:39] think um some projects do need teams behind them. You know, you still need teams of people like
+[01:31:45] making decisions and um some you know, some more managing triage and contributing and that kind of
+[01:31:50] stuff. But I think yeah essentially what you're saying when you cut off PRs is only these five
+[01:31:57] 12 two people can contribute to this project using their agents and we are sort of and I think that's
+[01:32:05] sort of always been true like anyone who's done um any long-term open source will have encountered
+[01:32:13] the everyone who's contributed to open source has met a BDFL a benevolent dictator for which is the
+[01:32:21] person in charge of the open source project who is wants it to succeed but they also only want
+[01:32:27] their point of view in the repo and they are the one who is the the gatekeeper for stuff entering
+[01:32:33] it. So contributing to open source has always been weird, always been political, always been a hard
+[01:32:39] thing to do well. Um, it's why I have a huge amount of respect for people that I know who
+[01:32:44] are amazing at it and who contribute to all sorts of open source projects, but I think it's harder
+[01:32:49] to get into than it's ever been. H so what what do you think is the and actually I think we're going
+[01:32:56] to get into some of the last things I wanted to ask you here but uh I think before the benefit of
+[01:33:04] contributing to open source was that it would show it would be a free place to uh get experience and
+[01:33:09] show off what you can do in order to help you land a job and actually make money from that
+[01:33:13] because obviously open source there's no money in that. Is that still valuable to to be able
+[01:33:18] to show off what you can do now that it's mostly AI doing that? AI has eaten tactical programming,
+[01:33:24] but it can't do strategic programming. So, you need to show evidence that you can program
+[01:33:28] strategically. You need to show evidence that you can um manipulate infrastructure, that you can
+[01:33:34] build a beautiful repository, right? That you can improve your agents environment, that you
+[01:33:39] can steer it properly. And I think that strategic programming skill is actually more valuable than
+[01:33:45] it's ever been. You know, I I genuinely think that I think it's like because now you have a fleet of
+[01:33:51] agents, tactical agents that can just go off and do whatever you want them to do. And so if you're
+[01:33:57] able to raise their level and care about improving them, then it's honestly a rid like it's so much
+[01:34:04] better than when you were working with humans. I've always cared about this, right? Even when
+[01:34:08] I was working with um with people, I've always wanted to make the project better and make us
+[01:34:12] all work faster. I've always cared about that, I think, more than maybe my colleagues had who
+[01:34:16] just wanted to clock in and go home. So, not all of them, of course, but like just being able to
+[01:34:24] have those skills has just felt like a ridiculous uplift in the amount I'm able to trust my agents.
+[01:34:30] And I think that is an incredibly valuable skill because that can take you from a you know 5x agent
+[01:34:36] user into a 100x 200 200x agent user you know okay so for someone who let's let's take the let's take
+[01:34:46] a high school kid they want to become a software developer and in this day and age it's like what
+[01:34:52] does that mean? Uh what what advice would you give them? How could they become a software developer?
+[01:34:58] Should they? and what do they have to learn? So, I'm not I don't again I'm not I can't predict
+[01:35:05] the future. I've not been on the job market for yonsks, right, since 20 or something maybe. Um,
+[01:35:12] so I don't know what it's like out there. So, your mileage may vary in this advice, but what I would
+[01:35:19] say is demonstrate that you care and that you care about the strategic stuff. you might not even need
+[01:35:26] like great expertise in it. But if you're using language like deep modules, if you're thinking
+[01:35:32] about okay, how am I going to improve things next time? If you're constantly thinking about not only
+[01:35:37] improving the code, but improving the next code that comes through, then I think that is enough
+[01:35:43] to start de and you demonstrate that through projects, right? That you're actually shipping
+[01:35:48] stuff that may be assisting you in your own job hunts. You know, that's the classic one. um you
+[01:35:52] know, you build a little uh CRM for yourself or something and you make it as beautiful as you can.
+[01:35:56] You make it as performant as you can. You really care about it and you deploy it somewhere that
+[01:36:00] people can click through it and actually view it and and fiddle around with it and go, "Wow,
+[01:36:04] okay, this this kid knows what he's doing and he's doing it all with agents." That is what I'd say.
+[01:36:10] And it is very possible to demonstrate that and demonstrate huge amounts of work. You just have
+[01:36:15] to care about the strategic layout. Okay. So you would say would you say that anyone needs to learn
+[01:36:24] a specific programming language right now? Nah. Uh programming languages like you know that's
+[01:36:30] tactical stuff right you know actually getting good at a programming language you know that's
+[01:36:36] you know it's it's important to be able to read it to understand what module boundaries are but you
+[01:36:42] can just get agents to just teach you about it and to teach you about it in pseudo code. What I would
+[01:36:47] recommend is start um start working through some of these classic books, you know, like a Michael
+[01:36:52] Feathers book or something. Actually buy the book and start obviously it's going to be pretty dense,
+[01:37:00] right? There's going to be words in there that you don't understand, but then use the teach skill or
+[01:37:04] something. So, it pulls that down information for you so you can start actually going, "Oh,
+[01:37:08] I see how I would apply this in real life." You know, this book is from 2003 and I I think it
+[01:37:13] was wrapped in plastic in on my like bookshelf or something and I just thought, oh, like I've
+[01:37:19] been prompting agents to design good code bases, but this guy was doing that before there were even
+[01:37:24] agents, right? He's been writing how to what a good codebase is. And so I pulled it down and I
+[01:37:30] just I couldn't believe what I was reading because it just felt so relevant to what I was looking at.
+[01:37:36] and I was he was able to put into words the stuff that I sort of felt and I just started plugging
+[01:37:44] that stuff into agents and that's how improved codebase architecture came about. Um so care about
+[01:37:52] it read books about it use the teach skill to get your way there and that's how to do it. What other
+[01:38:00] books should people read? Philosophy of Software Design by John Asterout. Pragmatic Programmer by
+[01:38:06] David Thomas and Andrew Hunt. Um Michael Feathers is good. Refactoring by um what's his name? Martin
+[01:38:14] Fowler. Uh Extreme Programming by Kemp Beck. Those are probably the big ones. Wow. And so would you
+[01:38:20] say that people should read these to become effective at AI programming? Yeah. Uh if you
+[01:38:27] actually do the reading, it puts you way ahead of everybody else in the field. genuinely like
+[01:38:33] um so yeah definitely I I think I do think that experience is the only way to you know get there
+[01:38:39] but it really helps when you have the experience and you have the words to explain that experience
+[01:38:45] because I think like just understanding the language and the categories of things and like
+[01:38:51] okay this is more important than this is that's what strategic programming is all about. It's all
+[01:38:57] about finding balance between lots of different things that are all competing. You know, like,
+[01:39:02] okay, I want my agents to ship features really well, and so I'm going to write 4,000 tests
+[01:39:07] for them. Oh, but those 4,000 tests are actually slowing things down because they actually make the
+[01:39:12] agent run really slowly. How do we winnow those down? How do we put those in a CI so that it can
+[01:39:16] rely on them later? How do we shard them so that they've got, you know, running in four different
+[01:39:21] um nodes instead of just one? You know, all of that that might sound confusing and complicated,
+[01:39:26] but all of those are just words and you just learn the words and then you prompt the agent and then
+[01:39:31] the agent can care about it. So, what you're doing is you're just giving the agent permission
+[01:39:35] to care about the strategic layer and you're learning the words in order to do that. Okay,
+[01:39:41] that makes sense. And it makes me wonder and I know you don't you're not in the job market,
+[01:39:46] you can't really look into the future, but how effective right now are computer science degrees?
+[01:39:51] I would ask how effective have they ever been actually [laughter] because I I didn't get a CS
+[01:39:57] degree, right? I got a drama degree, you know, I was a voice coach for six years and I just taught
+[01:40:00] myself this stuff in like 2015 and started moving over. Wow. Um so yeah, I don't know. I don't know
+[01:40:06] if that they've ever been that effective. Um the the issue is people who care and people who don't.
+[01:40:13] That's interesting. And I I'm sure many people will be watching this and they're in a computer
+[01:40:17] science degree. Um, what would you tell them? Care, you know, just just care about the the
+[01:40:27] stuff you're shipping. Care about your users, care about the other devs on your team, even
+[01:40:31] though they're agents, and care to learn more, care to be curious, and yeah, uh, enjoy because
+[01:40:40] it is fun. [laughter] And this is so fascinating because like it's fun to talk with someone who I
+[01:40:46] didn't know you didn't have a competi degree because that's that's even more interesting.
+[01:40:49] You're selftaught and I I think that's been the best way to learn anything for a while now. AI
+[01:40:54] has made that even more obvious. Um for you if you were to hire a developer to join your team, should
+[01:41:03] you need one? Actually, that's probably a two-part question. What would make you need one? Why would
+[01:41:08] you need one? And what would you look for? what would they what skills would they need to have
+[01:41:12] that would impress you? Um I mean I I hate to harp on this again but it is it is that strategic
+[01:41:19] thinking right it is the environment it is the all of that and using the right language and caring
+[01:41:23] about the right things. Um, for me, I do think there are bottlenecks all over the process still,
+[01:41:30] right? This is not just um, you can't just infinitely accelerate and just like, you know,
+[01:41:36] one person can ship 2,500 PRs a month, but if you have two people doing that, that's still 5,000
+[01:41:42] PRs a month. You know what I mean? That's still doubling the amount of work as long as both of
+[01:41:46] them are enabled and both of them can work on cool stuff. And honestly, the the thing that really
+[01:41:53] differentiates good products these days is not the amount of tokens that have been spent on them,
+[01:41:58] but the amount of attention that has been given to the product, the amount of use that it's had,
+[01:42:03] and the the smart things people observe about the product in order to make it better. So, it's the
+[01:42:08] testing and the QA and the planning and figuring out strategically what needs to be done next to
+[01:42:13] improve the product. How and noticing problems and and essentially product management and product
+[01:42:19] design and that is something you need a human for, you know, or you need a human at least to
+[01:42:26] tell an agent to care about it, you know. So yeah, that's what I'd say is that people now are all
+[01:42:32] about directing agents and using their attention and their care to make the agents care about the
+[01:42:39] right things. Okay. And it sounds the word care about a thousand times and I wasn't planning to.
+[01:42:45] I think I've just found a new word that I like. So yeah. Yeah. I think uh [laughter] and I think that
+[01:42:50] is important because as we've kind of noticed uh through this, you can't just go in and just
+[01:42:56] write code. You can't just go in and go, I'm going to make this thing work. You have to really care
+[01:43:00] about what it's going to be. You have to think about it's it's like thinking about a child,
+[01:43:06] like what do I want you to be? What how what can I expose you to? What are the standards I'm going to
+[01:43:09] set for you? What's the rules for life I'm going to give you? Um that's interesting. Uh now I'm
+[01:43:15] curious how much of this strategic programming um how to use AI agents and I'm going to allow you to
+[01:43:23] shill your course a bit here because I I I love your course. How much of that is in the courses
+[01:43:27] you create right now? Yeah, that's like I'm saying all this stuff matters and as I'm saying it,
+[01:43:33] I'm trying to find ways to teach people about it. You know, I'm saying software fundamentals
+[01:43:38] still matter and so people's follow-up is okay, what software fundamentals, how do I learn them,
+[01:43:43] how do I apply them? And so I've got a course coming out in November. Um I haven't released
+[01:43:48] this information, but it's coming out November 9th. is like a two-week cohort course that's just
+[01:43:53] timed perfectly so that um I go on paternity leave like right afterwards and uh so stressing trying
+[01:44:00] to get it done and all of that is about using my skills sure but skills are essentially just
+[01:44:06] pointers to a process and the process I'm trying to teach is that you need to understand how to
+[01:44:12] improve your agents environment. It's essentially the the end point is where you create a software
+[01:44:17] factory that does a lot of this stuff for you. So a lot of the caring is sort of automated in these
+[01:44:23] cron jobs in these routines that automatically try to make your agent and its environment better. As
+[01:44:29] I was saying it's sort of like you know ideally the harness would improve the environment as you
+[01:44:35] go and that's what we're trying to get to by the end of the course. Interesting. And I I've I just
+[01:44:41] heard the term software factory for the first time last week and I know it's been thrown around for a
+[01:44:45] minute. What exactly is that? Well, on the AI coding dictionary, we have a definition for a
+[01:44:51] software [laughter] factory. There is a definition for that. Um, and it's essentially I I won't pull
+[01:44:57] it up, but what it does is if you imagine that producing work involves several points at which
+[01:45:07] the human needs to interact with the work as it's being done. So, it might be that you need to tell
+[01:45:14] the agent to do something. That's the first point. Then you might do a grilling session
+[01:45:19] and you might um approve the plan. That's the next point. Then it might go all the way through until
+[01:45:24] the work needs to be merged. Now what a software factory does is it tries to take the human out of
+[01:45:30] more points in that process. So it might be that instead of you um needing to uh initiate the work,
+[01:45:39] it might be that there's some trigger that happens. Let's say a new issue is created
+[01:45:43] on your repo that pings down to an agent and the agent decides whether to initiate some work based
+[01:45:48] on that. Or it might be there's a slow database warning in your um in your service that checks
+[01:45:54] your database that again goes down to an agent. The agent decides whether to um proceed with that.
+[01:46:00] And then you might have ones where okay that might not even need a human in there all the way up to
+[01:46:05] human review. But maybe you don't do human review for things. Maybe you use that oneway two-way
+[01:46:10] door thing and actually only one-way doors need a human review and the agent just goes and merges it
+[01:46:17] itself. So the software factory is basically just taking humans out of more points so that you can
+[01:46:23] accelerate the development of software more. And the issue with that is that the more you
+[01:46:29] accelerate it, you need breaks as well. You need to be able to pull the software factory back so
+[01:46:33] it doesn't just become a slob cannon. which again is where the strategic layer, the thinking about
+[01:46:38] the environment really makes a big difference. Okay. And that that sounds great. Um but it also
+[01:46:46] sounds really hard to do. Yeah. Yeah, I think so. I think um there are you're basically having
+[01:46:53] to plug together a bunch of services in order to do it. I think as um the tools and the harnesses
+[01:47:00] improve and make those things easier then you know you know like people are obsessed with like loop
+[01:47:06] engineering like um few months ago or whatever this is basically loop engineering what you're
+[01:47:11] doing is you know a loop is one way to do it where you just schedule the agent to just like pull the
+[01:47:16] GitHub issues and just sort of initiate work on its own. Um but you can have multiple different
+[01:47:20] ways of doing it essentially. So this is just loop engineering by another name essentially and it's
+[01:47:25] it's very exciting and it means that you can churn out a ton of work and really improve the quality
+[01:47:30] of what you're working on. Uh and that's what software factory is. Interesting. Okay. And then
+[01:47:36] you I'm curious about how you approach so like for like right right now if I went to your course
+[01:47:43] website is that a platform or is that something you guys designed? Yeah, that's something we
+[01:47:47] built from scratch. Um I work with a team called badass.dev. dev and they work with a few course
+[01:47:54] creators and they uh build this uh course platform from scratch basically. Oh dang, that's pretty
+[01:47:59] cool. So you're not you're not running the AI coding for that right now? Uh no. What are some
+[01:48:05] do you have any projects you're working on right now? Uh the open source stuff? No, just S castle.
+[01:48:12] just um trying to get this course built and trying to uh yeah ship this video editor that's uh always
+[01:48:19] always constantly improving. Okay. Okay. I can't resist. Tell me about this video editor. I I've
+[01:48:26] seen you post about it a few times and I'm like that looks interesting. Okay. He's he's having
+[01:48:30] it create demos for him before he records it. That's interesting. So what is this thing? Oh,
+[01:48:36] it's it's outrageous. So it's [laughter] uh it is it is outrageous. It's uh uh what it is. It came
+[01:48:44] down to this idea that I hate editing video. And so what I wanted was I wanted to as I recorded,
+[01:48:50] I would essentially leave a little gap and then it would cut that and that would go be transcribed
+[01:48:57] automatically and just appear as a clip in the finished editor essentially. So there's
+[01:49:02] no editing. So I edit as I record. And from there that developed into, okay, I need like a I use a
+[01:49:09] lot of diagrams in my setup. I'm going to build like a custom diagram playground as well that
+[01:49:13] links to the clip so I can see from the clip which diagram I was viewing that so I can go
+[01:49:17] back in time and just edit it and stuff. And then maybe I Oh, yeah, Elgato teleprompter looks quite
+[01:49:22] nice. Maybe I need a teleprompter, too. Um, oh, maybe I can customize the teleprompter based on
+[01:49:26] what I'm seeing. Oh, maybe I can get an agent to write scripts. Maybe I can get an agent to write
+[01:49:30] animatics as well. Opus 5.5 looks really good with actually building out um custom videos for you. So
+[01:49:36] why don't I watch the video I'm about to record before I record the video. That seems good. And
+[01:49:40] then from there I you know it just grows and grows and grows and like and now like every edit I make
+[01:49:45] get automatically synced to my course platform. Um I have you know version history. I have linting. I
+[01:49:51] have uh AI writing. Like it's just a a ridiculous wonderful project. And it's it's open source too.
+[01:49:57] So, it's in course video manager. We're 2,500 commits deep now. Um, and it's just all in here,
+[01:50:03] you know. So, if you want to uh use this as like I I don't take um pull requests and um like I don't
+[01:50:10] even take issues on this actually. Uh but if you want to just have a look at it, it's there. Yeah,
+[01:50:14] I'll take a look. And I I I do something not quite as streamlined as you, but I do
+[01:50:19] um have it to where when I finish recording, my AI has been trained enough back and forth with me to
+[01:50:26] where it knows how to edit me. It knows what kind of cuts I like. It knows that when I cuz I I I've
+[01:50:31] been doing this for a long time. I used to edit my own stuff. Now I have editors. So like when
+[01:50:34] I say something, I'll freeze so I can remember what to say again and we don't have to do a weird
+[01:50:39] cut and then I'll keep talking. Um so it knows to watch for that. So when I finish recording,
+[01:50:44] I'll just tell, hey, go go go to the place we where we have our files recorded, offload it,
+[01:50:50] ingest it, and what that means is it will um transcribe it. It'll use the Gemini video API to
+[01:50:56] watch it so we know exactly what's happening. And then um it will start to actually produce an edit,
+[01:51:02] and it will edit it to like a very clean draft. We coded our own frame to IO. I'll watch it to make
+[01:51:08] sure the story is right and type and then it will export an XML for Adobe Premiere where my editors
+[01:51:14] just open up and there's the draft ready to go and they can make it look pretty. Um, it's it's very
+[01:51:19] cool, but I want to get some more where you are. That sounds very interesting. Uh, it's just so
+[01:51:24] great. It's so great. Um, yeah. I mean, it's, you know, it's there if you want to have a have a play
+[01:51:29] around with it. Um I I just wanted a project that I knew that I would constantly use and constantly
+[01:51:36] update and like so it's just always in the back of my head that okay I'm going to work on this going
+[01:51:39] to work on this and I've you know I've got agents right now like playing around with it improving
+[01:51:43] the environments that the code operates in. This is my main playground really for trying out my
+[01:51:47] ideas. Now you you mentioned that you have AI scripting. How do you feel about that? Do do
+[01:51:54] you do you uh speak word for word from what the AI scripts for you? No, I mean I did a drama degree,
+[01:52:01] right? So like I'm good at improvising words and I just use the script as like a
+[01:52:07] uh it has like commands that I can copy and paste in order to set up the environment and stuff and
+[01:52:11] like go to the right commit in the the history for the project I'm working on. Um so mostly it's just
+[01:52:17] a guide essentially. So I'm always improvising what I'm saying. Interesting. So I I mean I create
+[01:52:23] courses as well. So I'm I'm I'm very curious about your process. Uh is AI pretty much part of every
+[01:52:29] process of your course creation from like ideation to to episode or um video management and all that?
+[01:52:36] So, well, one thing I do and one thing uh that I I actually recommend to anyone who has an audience,
+[01:52:42] who has people pinging them all the time is I have a a personal wiki which is for my audience.
+[01:52:49] And every 3 hours or so, I have a chron job that um looks at all my tweets people have sent me,
+[01:52:56] all my mentions, uh all my Discord messages, all my Slack messages, my Gmail, basically every sort
+[01:53:01] of input I can find and then writes that or sort of ingests it into uh Carpathy style LLM wiki.
+[01:53:09] So that means that I can go into this, it's just a repository, it's private obviously,
+[01:53:13] and I can just ask it, hey, what is my audience interested in? Right? what um questions do they
+[01:53:19] have about these skills? And from there, I can create learning goals from that. So, things that
+[01:53:25] people are interested in learning. From there, I have to actually get off AI. I can't use it for
+[01:53:30] this next bit because it's too hard. I print off those learning goals onto these little car bits
+[01:53:35] of card, right? Oh, I love And I I like rearrange them physically in space until I realize, okay,
+[01:53:41] this feels like a lesson. This feels like a lesson. This feels like a lesson. figure out
+[01:53:45] that can take a couple of hours actually just off computer off AI um just for one section
+[01:53:51] and my courses often have eight sections. So and from there I go back and plug that back in so it
+[01:53:57] turns into lessons and turns into videos and then I start writing the scripts and getting agents to
+[01:54:04] dry run it as well. I create these animatics and then I'm ready to record. So you know it it can
+[01:54:10] be months planning a course. It really can. It's very very slow. That's fascinating. So, I mean,
+[01:54:15] two things that just jump out at me. First, the the wiki idea is such a good idea. Um,
+[01:54:19] I'll probably steal that. Uh, the second one is uh that you have to go off offline to do
+[01:54:25] this kind of thinking, which like I've got pen and paper and this is I find the best thinking happens
+[01:54:31] with this. And I do use AI quite a bit to bounce ideas off of and like try to form an idea more,
+[01:54:37] but it's it's those very human moments where I'm disconnected that things the magic happens. So
+[01:54:44] I'm curious how often do you do you go back to that kind of thing where you're disconnected?
+[01:54:49] It's mostly on tasks where there is a lot of information and I need to keep it all in my head
+[01:54:54] at the same time because if I'm like planning if I am like talking to an agent and we're having a
+[01:55:02] back and forth about a plan and maybe shaping the plan in certain ways then it is going to write a
+[01:55:08] ton of stuff right in response to me and I lose so much time by trying to get over that communication
+[01:55:14] gap right constantly trying to go okay what do you mean And and in doing that, I lose context,
+[01:55:22] right? I lose information that I could if I just slowed down and I just kept everything in my head
+[01:55:29] at a speed that works for me. L, you know, writing stuff on pen and paper. It sort of slows you
+[01:55:34] down so that you can consider things at the right speed. It's it's me paced, right? It's paced at a
+[01:55:39] human speed. Whereas agents just work too fast for that. So for specifically planning, that's what I
+[01:55:47] have to do. And I've not found a better way to do that with agents. That it's it's interesting you
+[01:55:51] mentioned it that way. When you're talking to an agent, you're like trying to bounce an idea off of
+[01:55:55] it or just like try to do anything. It does feel too fast and you're it'll say a bunch of stuff
+[01:56:01] and it's so dense you're like or too slow as well, right? Or you're just waiting for a response for
+[01:56:06] like 2 minutes and you think, "Oh, I just check Twitter." And then half an hour later you go, "Oh,
+[01:56:09] what did the agent say?" You know? Right. Oh, yeah. Yeah. Like like 7 7 o'clock at night and
+[01:56:14] you're like, "Oh, I would did ask that question earlier. at night and I don't even care about that
+[01:56:19] anymore. Exactly. You just got to get out of the conversation. Just keep it in your own head for
+[01:56:22] a while and then I usually just brain dump it back to the agent. Um just, you know, use whisper flow,
+[01:56:27] dictate out a ton of stuff and then um then it just pulls it into its own structure and its own
+[01:56:33] data and then I just usually chuck the cards away because I don't don't need to go back to paper
+[01:56:37] there because for small edits, for little stuff, once you've got the main structure, AI is really
+[01:56:42] good. Do you use AI in a way to where because I know we've been looking at coding agents and and
+[01:56:49] getting the coding agents to know your repos and your code, but do you use anything for your life?
+[01:56:54] Do you have like a Hermes agent or any kind of agent that like has the context of you? Um, yes.
+[01:56:59] This audience wiki has is sort of a bit of a blend of like me plus my audience, right? Because those
+[01:57:04] things are often closer than you think. And so, yeah, I I have that repo sort of serves as like my
+[01:57:10] home base for all of my agents. And so I have like a daily standup with my agents where I say, "Okay,
+[01:57:15] what tasks need to be done today?" Um, I have a like a pixel watch that I dictate stuff into and
+[01:57:22] that goes on my to-do like an agent triage to-do list and the agent then pulls it into um it was
+[01:57:29] like uh deciding every minute of the day for me like scheduling out all that stuff. And I have
+[01:57:34] like a little um little thing in front of me. This is called a terminal that basically Yeah, they're
+[01:57:39] kind of they're all right. I don't know if they're any good, but I've got two of them actually,
+[01:57:43] one downstairs and one upstairs. And uh I was just sort of ignoring it. So, I'm I'm still trying to
+[01:57:48] find the right uh interface for the agent to help me run my life, you know, but it's a it's a me
+[01:57:54] problem, not not an agent problem. The agents are really good at it. I find the same thing. I'm I'm
+[01:57:59] trying to figure out the best way to like like help me schedule my day or help me do this and
+[01:58:03] help me work with my team and help it's it's I don't think anyone's quite solved it yet. Well,
+[01:58:08] it's really hard to figure out. No. And I think it's actually much harder than coding. Actually
+[01:58:13] using it for knowledge work is much harder than coding because coding is so verifiable, right?
+[01:58:18] You can use these automated checks to actually make sure that the thing you're doing is correct,
+[01:58:23] that you have high quality on the output. But with knowledge work, with planning a course, how
+[01:58:29] do you how do you know that you've built a better course than you did two months ago? You know, it's
+[01:58:33] really hard. There's no way to verify that. How do you know that this video script is better than
+[01:58:39] um your previous one? So, yeah, I think knowledge work is really difficult, way harder than people
+[01:58:45] think it is. And I think we're going to be hitting that over the next few years as we try to force
+[01:58:50] AI into all of these holes. And I love that this entire call you everything coding related you're
+[01:58:57] like it's easier than you think with knowledge work you're like it's actually harder than people
+[01:59:02] realize. [laughter] Yeah, maybe I'm wrong there today. Maybe it's just because I know coding more
+[01:59:07] than knowledge work. Maybe. No, I think I think you're right though. It's that very very distinct
+[01:59:10] point you made is that coding is verifiable and that you can learn it and it's it's deterministic
+[01:59:16] and you can test it and like you you know it's good, it works or I mean that's that's why agents
+[01:59:21] are amazing at math problems and can solve math problems way better than humans because every
+[01:59:27] part of it is verifiable. All the inputs are text and all the outputs are text. But it's also why
+[01:59:32] they still can't draw hands, right? Because like it's just different inputs than they're used to,
+[01:59:39] right? They can't write a convincing tweet that we don't know is is AI, right? Because that is just
+[01:59:44] a much harder job because it's so so much less verifiable. And it's something I don't even really
+[01:59:49] care the AI can do. I think there's there's human things that I want to keep human that just make us
+[01:59:53] who we are. And communication is like one of those things that make us who we are. Absolutely. Yeah.
+[01:59:57] I play a ton of board games. Um keep agents out of my board games. I don't want to see any AI art. I
+[02:00:03] don't want to hear any AI music. I don't want to uh I get a thousand AI tweets a day and I hate
+[02:00:08] them, you know. [laughter] Yeah. Yeah. I think we feel the same way. Yes. Absolutely. Well, we are
+[02:00:14] near the Actually, no, we are at the end of time. Um tell me where can people find you and with your
+[02:00:20] courses where should they start? Go to aihero.dev. It's the place. Um find my skills. Uh install my
+[02:00:27] skills, enjoy them. Um, if you have any questions, go to the Discord, find me on Twitter. Um,
+[02:00:31] you know, I'm pretty active in all those places and I'm on YouTube as well. Um, recently crossed
+[02:00:35] 400,000 subscribers, which I'm very pleased about. Congrats. And, uh, yeah, look me up. I'm there. Do
+[02:00:41] you uh do you have like a wait list for your new course? Uh, there's a newsletter. Um, but yeah,
+[02:00:47] sign up and I'll see you there. Cool. Awesome. Well, Matt, this has been so fun and informative
+[02:00:53] and you've given me so many ideas. Thank you for taking the time to not only teach me but my
+[02:00:58] audience. This has been very very cool. Appreciate it, pal. Hey, made it to the end of the podcast.
+[02:01:03] At the end of my videos, I like to pray for you, my audience. Kind of weird, I know, but just go
+[02:01:08] with it. You're not here for um I mean, you are here for a reason. It's not an accident. And yeah,
+[02:01:15] let's just go with it. Uh I put it at the end, so you have the option to just, you know, duck out.
+[02:01:19] The information has already been given, but if you want to chill out and stay here with me right now,
+[02:01:23] I'd like to pray for you and your life and your family. Ready? 1 2 3 pray. Uh God, I thank you for
+[02:01:28] the person on the other side of this screen, this camera. I thank you for them, who they are. And
+[02:01:34] um I thank you that they stuck to the end of this and that they are learning about coding and and um
+[02:01:40] technology and just all this AI stuff, which can be stressful, but also is very life-giving if we
+[02:01:45] approach it the right way. So God, I ask in your name that you shift any anxiety, any stress uh
+[02:01:52] about AI or the future, about jobs. I I ask that you would just flip that switch in their brain to
+[02:01:59] be joyful and excited and let them be at peace about it and just give them energy and and give
+[02:02:06] them ideas and a path forward. If they're looking for a job right now, I pray you provide that job.
+[02:02:11] If they're looking to start a company, give them that idea and the and the steps forward. Bless
+[02:02:15] them right now. Bless them and their family. Watch over their families. Um give them peace and joy in
+[02:02:23] their lives right now. And help them to take the knowledge from this video and apply it well. I
+[02:02:29] ask this in your name, Jesus. Amen. Thank you for letting me do that. I'll catch you guys next time.
