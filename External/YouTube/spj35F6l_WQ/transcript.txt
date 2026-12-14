@@ -1,0 +1,84 @@
+Machine-generated transcript (Groq Whisper large-v3-turbo). Names and technical terms may be inaccurate.
+
+[00:00] For the past few weeks, or even months, developers have been in this state of doomerism.
+[00:05] More accurately, AI doomerism. Back in the day, we used to laugh at the idea that AI would replace
+[00:11] developers. We thought it was just hype or nonsense because most of the people saying it
+[00:16] weren't even in tech. They didn't understand how difficult coding actually was. But as AI got better
+[00:22] with the release of Claude, Fable, Codex, and increasingly advanced models, things started to
+[00:27] change. Some developers began to feel like their value was shrinking. Because as soon as we stepped
+[00:32] into the era of agentic coding, where AI agents could build increasingly large parts of our
+[00:38] software, we started asking ourselves some uncomfortable questions. If AI can build the
+[00:42] things I've spent the past 10 years studying and grinding for, and create websites and software in
+[00:48] under an hour, then what's my value? What am I even doing here? Am I still needed? And that's
+[00:53] what I'd call AI Doomerism. You see, when a person starts believing that their skills are becoming
+[00:59] worthless, they begin to look at everything through that lens. Every new AI model becomes
+[01:04] another threat. Every new coding benchmark becomes another reason to panic. Every time someone posts
+[01:10] a video of an AI agent building an entire application, it feels like another reminder
+[01:15] that maybe the career they've been working toward isn't going to exist in a few years.
+[01:19] And honestly, I get it.
+[01:21] Because if you've spent years learning JavaScript, understanding React,
+[01:25] debugging obscure errors, and figuring out how the internet actually works,
+[01:30] watching an AI do something similar in a fraction of the time can feel pretty discouraging.
+[01:34] But here where I think we getting it wrong We confusing the value of writing code with the value of being a developer And those two things aren the same Think about it Ten years ago building a website meant writing code connecting APIs and spending hours fixing bugs Today AI can do much of that for you
+[01:53] But building software isn't just about writing code. You still need to understand what you're building, how everything works together, and whether it actually solves a problem. And that's why I think developers could become much more valuable in the future.
+[02:06] Let's play out a scenario. Imagine a world where almost anyone, even someone with absolutely zero coding experience, can build their own website or software using AI.
+[02:17] You don't need to spend years learning JavaScript. You don't need to understand React. You don't even need to know how a database works.
+[02:24] You just describe what you want, and AI builds it for you. Sounds great, right? But let's say something goes wrong.
+[02:30] Your website suddenly stops working. Your database starts returning the wrong data. Your payment system breaks. Or maybe your AI-generated application has a security vulnerability that you don't even know exists. So, you go back to your AI coding agent and ask it to fix the problem. It tries one solution. That doesn't work. Then it tries another. Still broken.
+[02:51] Before you know it, you've burned through hundreds of thousands of tokens, spent a ridiculous amount of money, and you're still staring at the same error.
+[02:59] So what do you do?
+[03:01] You look for someone who actually understands what's going on.
+[03:04] You look for a developer.
+[03:05] And here's the interesting part.
+[03:07] The person who built that application might not even be a developer.
+[03:10] They might be a business owner a marketer or someone who just had an idea they wanted to turn into a product They can use AI to build the initial version but when things get complicated they need someone who knows how to diagnose the problem understand the underlying system and fix it properly And that creates an entirely new
+[03:29] opportunity for developers. Because when more people can build software, you don't necessarily
+[03:34] get fewer software problems. You might actually get more software being built, more systems that
+[03:40] that need maintenance, and more people who need technical help.
+[03:43] Think about it.
+[03:44] If AI makes building an application 10 times easier,
+[03:47] we might end up with far more applications than we have today.
+[03:51] And those applications will still need
+[03:52] to be maintained, secured, integrated, and improved.
+[03:57] Of course, AI will get better at debugging too.
+[04:00] So I'm not saying developers will automatically
+[04:02] benefit from every single one of these changes.
+[04:05] But I do think there's a real opportunity
+[04:07] for developers who can do more than just generate code.
+[04:10] Because the easier it becomes to create software, the more important it can become to understand what happens when that software doesn't work.
+[04:17] And this isn't just hypothetical. We're already seeing it happen.
+[04:20] According to Upwork, jobs to fix, improve, or finish AI-generated work increased by 70% year over year.
+[04:28] In software development, they grew more than eightfold since 2023.
+[04:32] And people are already paying developers to fix apps they built with AI.
+[04:36] For example, SlopFix charges up to $10,000 a week
+[04:40] to clean up AI-generated code.
+[04:42] Some founders are also hiring developers
+[04:44] after getting stuck trying to fix their own AI-built apps.
+[04:48] Think about that.
+[04:49] AI makes it easier to build software,
+[04:51] but when things break, not everyone knows how to fix them.
+[04:54] And that an opportunity for developers Maybe we won need to write as much code in the future but we still need people who understand how software works and can fix it when something goes wrong
+[05:05] The easier it gets to build software,
+[05:07] the more valuable it could be to know how to fix it.
+[05:10] So maybe the future isn't about competing with AI.
+[05:13] Maybe it's about realizing that everything you've spent years learning
+[05:17] is now more powerful than ever before.
+[05:19] You spent years learning how to build software.
+[05:22] Now, you have tools that let you build things you couldn't have imagined doing alone.
+[05:26] So don't spend all your time worrying about whether AI will make you irrelevant.
+[05:31] Spend that time becoming someone who can do something extraordinary with it.
+[05:35] Because in a world where almost anyone can build software,
+[05:38] the real question isn't who can write the code.
+[05:41] It's who has the vision to build something worth using.
+[05:44] Hey, just a quick plug.
+[05:46] If you're working on a website, building a SaaS,
+[05:48] or trying to get more people to discover your projects,
+[05:51] you should check out SEMrush. It's a pretty useful tool for figuring out what people are
+[05:55] actually searching for, researching keywords, and even seeing what strategies your competitors
+[06:00] are using to drive traffic. You can also discover gaps in the market that could help you validate
+[06:05] your next SaaS idea. So instead of just publishing content or building something in an already
+[06:10] saturated market and hoping people find it, you can make smarter decisions based on real search
+[06:16] data. You can check out SEMrush through the link in the description and get a free one-week trial.
+[06:20] And that's it for this video. If you found it helpful, leave a like and subscribe for more
+[06:24] videos on web development, AI, and the latest developer tools.
+[06:27] Thanks for watching, and I'll see you in the next one.

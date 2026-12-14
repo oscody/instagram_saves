@@ -21,14 +21,29 @@ Like and follow if you enjoyed the content!
 
 ## Research
 
-* Verdict: Unresolved. I found no public copy of the code or a write-up of this reverse engineering. The snippets come from a decompiled app, so the post is plausible, but I couldn't confirm it.
-* Checked: 2026-11-13 by claude-sonnet-5-5
+* Verdict: Partly valid. A separate teardown of Duolingo Android 6.106.5 reports the churn folder, the daily return probability, hashed Wi-Fi network tracking and silent-mode logging. It does not show that Wi-Fi is used to tell you are at home, I did not confirm that the re-enable pitch is personalised as described, and nothing was tested on a live device.
+* Checked: 2026-12-03 by claude-sonnet-5-5
 
 ### Resources
 
-* [How does Duolingo monetize? I decompiled the Android app v6.79.5 (DEV Community) (dev.to)](https://dev.to/orange_black_1c98182920bb/how-does-duolingo-monetize-i-decompiled-the-android-app-v6795-5bmn): page, found by search, not opened, low confidence. It is a separate decompile of Duolingo's Android app, but it covers ads and billing, not churn or notifications. It shows decompiling is feasible but is not the post's source.
-* [Duolingo notifications system summary (andymakes.read.cv) (andymakes.read.cv)](https://andymakes.read.cv/duolingo-notifications): page, found by search, not opened, low confidence. Secondhand description of the notification system as a multi-armed bandit over templates. It gives no code and doesn't mention the churn folder.
+* [I decompiled Duolingo. It knew I'd come back. (Anika Beri, Substack, 28 Nov 2026) (berispills.substack.com)](https://berispills.substack.com/p/i-decompiled-duolingo-it-knew-id): page, found by search, verified, high confidence. Reports the same `churn` folder, today's and yesterday's return-tomorrow probability, hashed Wi-Fi history and silent-mode logging; it is by a different author and is not the reel's own source.
+* [edubizh/notification-rea (github.com)](https://github.com/edubizh/notification-rea): repo, found by search, verified, medium confidence. Evidence-labelled reverse engineering of Duolingo's notifications (Android 6.106.7), whose catalog cites a predicted probability of returning tomorrow and streak freeze notifications; its notification catalog does not mention Wi-Fi.
+* [A Sleeping, Recovering Bandit Algorithm for Optimizing Recurring Notifications (Yancey & Settles, KDD 2020) (research.duolingo.com)](https://research.duolingo.com/papers/yancey.kdd20.pdf): paper, found by search, not opened, medium confidence. Duolingo's own paper on choosing reminder notifications; the PDF text could not be read, and it is background rather than proof of the reel's code claims.
+
+### Already in the vault
+
+* Vault: `ZAIHub/repo - rea Reverse engineer anything.md`: Setup for REA, a reverse-engineering tool; it notes that Android APK analysis needs a JADX provider. Nothing on Duolingo's churn or notification code came from this note.
+
+### Already in IG saves
+
+* Similar: Web: [Claimed TikTok on-device models and recommendation scores (instagram.com)](https://instagram.com/p/DfSPrkdxygK/) (`DfSPrkdxygK`). Same creator (ayoships) doing the same kind of app teardown, on TikTok's recommendation scores and device signals.
+
+### Key steps
+
+1. Read Beri's teardown first. It labels findings as [Code], [Not yet tested] or [My read], and many features are A/B experiments that not every user sees.
+2. For per-notification triggers and timing, open findings/catalog/notifications.yaml in edubizh/notification-rea.
+3. To run that repo's checks and simulator: `make setup`, `make check`, then `uv run nrea sim run lapsed`.
 
 ### Not found
 
-The code from the post, a public write-up of it, and any evidence for the "latest_tomorrow_prob" churn calculation, Wi-Fi fingerprinting or silent-mode tracking. I did not open any search result. The vault has no notes on this post.
+I found no code or write-up published by ayoships. Neither source I read confirms the reel's list of inputs to the probability (open source, lessons done, crashes), though the teardown mentions logging wrong answers. I did not inspect the APK, check the 50 million figure, or read the 2020 paper's text.

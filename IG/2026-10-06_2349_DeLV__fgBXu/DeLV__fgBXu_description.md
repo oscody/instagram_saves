@@ -17,14 +17,22 @@ Written by claude-haiku-5-5.
 
 ## Research
 
-* Verdict: Unresolved. I found no public project called "GroundedSLAM" in the vault, the saved posts or three web searches. The post's claim of more accurate 3D mapping can't be checked without a source.
-* Checked: 2026-11-13 by claude-sonnet-5-5
+* Verdict: Unresolved. I found no paper, repo or page that matches the post's "GroundedSLAM". Its claim of more accurate 3D mapping and navigation can't be checked without the source.
+* Checked: 2026-12-03 by claude-sonnet-5-5
+
+### Resources
+
+* [Go-SLAM: Grounded Object Segmentation and Localization with Gaussian Splatting SLAM (arxiv.org)](https://arxiv.org/abs/2409.16944): paper, found by search, not opened, low confidence. A related idea (grounded 3D mapping with robot path planning), but I opened the abstract page and it does not use the name GroundedSLAM or mention an ego view, so it is probably not the post's work.
 
 ### Already in the vault
 
-* Vault: `ZAIHub/Vault knowledge library/deadends/IG dead ends - other.md`: Lists this post as a dead end: no GroundedSLAM paper, repo or page found.
-* Vault: `ZAIHub/search - competition ideas by claude.md`: Mentions the creator aiproductlabs (SpatialLM 1.1), not GroundedSLAM.
+* Vault: `ZAIHub/Vault knowledge library/deadends/IG dead ends - other.md`: Lists this post as not found, last retried 2026-11-13, with the next automatic retry on 2026-12-03; no link.
+* Vault: `ZAIHub/search - competition ideas by claude.md`: Mentions the creator aiproductlabs for SpatialLM 1.1, not GroundedSLAM.
+
+### Already in IG saves
+
+* Similar: Web: [Phone videos to 3D worlds with depth-anything.cpp (instagram.com)](https://instagram.com/p/Da6tDoqDeve/) (`Da6tDoqDeve`). depth-anything.cpp builds a navigable 3D point cloud from phone video using SLAM techniques, so it covers the mapping part, not robot navigation.
 
 ### Not found
 
-No paper, repo or page named GroundedSLAM turned up. Standard and extended searches returned only unrelated work (EgoNav, SceneVGGT, EgoExo++). The post's own text is OCR noise and the audio ("Don't do it, don't give up") says nothing. The post's comments or the aiproductlabs profile might give the real name. I did not run the GitHub API search.
+The source of "GroundedSLAM" was not found. Web searches and two GitHub repository searches (the first only partly read, top results) showed no match. GroundSLAM (sair-lab, ground-texture SLAM for warehouse robots) is a different system. I did not check the post's comments or the creator's profile, which may give the real paper name.

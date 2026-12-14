@@ -31,18 +31,41 @@ Music: “Resonance” by Scott Buckley, CC BY 4.0. Edited excerpt. Www.scottbuc
 
 ## Research
 
-* Verdict: Unresolved. The post is a project update with no public files, link or write-up that I could find. The 40% figure matches the on-screen chart (271 lb vs 164 lb is about 39.5% lower), but it's the creator's own calculation and I couldn't check it.
-* Checked: 2026-11-13 by claude-sonnet-5-5
+* Verdict: Partly valid. The 40% figure fits the stated geometry: (12 × 22.5) / (16 × 28) = 0.60 at the same RPM and magnet mass. It is a calculated sum of per-magnet forces, not a net or measured load; each magnet's load falls only about 20%, and the post shows no effect on lift. The creator's site is now found, but its build files are not released.
+* Checked: 2026-12-03 by claude-sonnet-5-5
 
 ### Resources
 
-* [Hackaday: hoverboard rides on eddy currents (Ripulse) (hackaday.com)](https://hackaday.com/2023/05/22/hoverboard-rides-on-eddy-currents): page, found by search, not opened, low confidence. A different project with the same spinning-magnet eddy-current lift principle. I only saw it in search results and did not open it. It is background, not the creator's work.
+* [Aprotohype: Jake Rogers' hoverboard project site (aprotohype.com)](https://aprotohype.com/): page, found by search, verified, high confidence. The site name matches the handle and documents Jake Rogers' conductive-surface hoverboard with N52 cube magnets; it lists a planned $49 DIY build pack whose files are still in preparation.
+* [Part One video (Jake Rogers hoverboard) (youtube.com)](https://www.youtube.com/watch?v=LDp9qqaX-sU): video, found by search, not opened, medium confidence. Linked from the creator's site and from the CircuitDigest article about the build; the video itself was not opened.
+* [Part Two video: Can a Tech Deck Actually Hover? (youtube.com)](https://www.youtube.com/watch?v=AlNOkjLD1tc): video, found by search, not opened, medium confidence. Linked from the creator's site; only the title loaded, so its content is unchecked.
+* [Circuit.rocks write-up: DIY magnet hoverboard (blog.circuit.rocks)](https://blog.circuit.rocks/diy-magnet-hoverboard-esp32-rotors-float-over-a-copper-plate): guide, found by search, verified, medium confidence. Third-party summary of Rogers' build with 12 N52 magnets per rotor in a Halbach ring and a parts list; it has no design files.
 
 ### Already in the vault
 
-* Vault: `ZAIHub/Vault knowledge library/deadends/IG dead ends - other.md`: Lists this post as a dead end: no creator files, STLs or write-up found.
-* Vault: `ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md`: Has a checklist entry for the eddy-current hoverboard rotor (12 magnets instead of 16).
+* Vault: `ZAIHub/Vault knowledge library/deadends/IG dead ends - other.md`: Lists this post as 'Not found yet' (STL files, calculations, write-up), with a retry due 2026-12-03. The creator site aprotohype.com is new information for it.
+* Vault: `ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md`: Has only a one-line checklist title for the 12-magnet rotor post.
+
+### Already in IG saves
+
+* Same: Web: [AI engineer roadmap in eight sections (instagram.com)](https://instagram.com/p/DRyb55XDe_a/) (`DRyb55XDe_a`). Same link: Part Two video: Can a Tech Deck Actually Hover?.
+* Same: Web: [Google's guide to building a financial analyst assistant (instagram.com)](https://instagram.com/p/DSawWiYEwNN/) (`DSawWiYEwNN`). Same link: Part Two video: Can a Tech Deck Actually Hover?.
+* Same: Web: [Breaking news: free 4-hour business funding course (instagram.com)](https://instagram.com/p/DVe-JoniaEz/) (`DVe-JoniaEz`). Same link: Part Two video: Can a Tech Deck Actually Hover?.
+* Same: Web: [12 Videos to Master Character Arcs Faster (instagram.com)](https://instagram.com/p/DYuoAY-MVZZ/) (`DYuoAY-MVZZ`). Same link: Part Two video: Can a Tech Deck Actually Hover?.
+* Same: Web: [Diagram for learning any skill (instagram.com)](https://instagram.com/p/DZ36x_YA2op/) (`DZ36x_YA2op`). Same link: Part Two video: Can a Tech Deck Actually Hover?.
+* Same: Web: [Coding is logic building, not syntax (instagram.com)](https://instagram.com/p/DZalExDujId/) (`DZalExDujId`). Same link: Part Two video: Can a Tech Deck Actually Hover?.
+* Same: Web: [Storytelling resources to study in two hours (instagram.com)](https://instagram.com/p/DZpLH93RBgo/) (`DZpLH93RBgo`). Same link: Part Two video: Can a Tech Deck Actually Hover?.
+* Same: Web: [Free six-hour Claude certification course pitch (instagram.com)](https://instagram.com/p/DbRpu01gzLI/) (`DbRpu01gzLI`). Same link: Part Two video: Can a Tech Deck Actually Hover?.
+
+### Key steps
+
+1. Files: the DIY build pack on aprotohype.com is planned at $49 (hardware not included) and has no download yet. Join the free waitlist if you want it.
+2. Parts per the Circuit.rocks summary: two brushless outrunner motors with ESCs, 24 N52 magnets (12 per rotor, Halbach arrangement), an ESP32, an MPU-6050-type IMU, a 22 V to 5 V buck converter and two 3S LiPo packs. Magnet size is not given.
+3. Use a copper plate at least 6 mm thick (Rogers used 6.35 mm). It will not hover over an ordinary floor.
+4. Spin the two rotors in opposite directions to cancel reaction torque; swap any two of a motor's three phase wires to reverse it.
+5. Reference figure reported for the build: about 4.3 N of lift at 4,000 RPM with an 8 mm gap.
+6. Before copying the rotor, treat high RPM as a burst hazard (my advice, not from the source): check magnet retention per magnet and spin-test behind a shield. The post's 8,000 RPM loads are calculated only.
 
 ### Not found
 
-The creator's (aprotohype) STL files, calculations or write-up. A web search for the handle returned nothing. I did not check the creator's Instagram profile or bio link.
+No public STL or CAD files, firmware, load calculations or magnet dimensions. GitHub repo search for "hoverboard halbach" returned nothing. Ko-fi returned a 403, and the Instagram profile was not checked.
