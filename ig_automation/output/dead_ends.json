@@ -2041,114 +2041,6 @@
   "received_link": "https://brochbuilds.com/physical"
  },
  {
-  "shortcode": "DeUlQTQxv5O",
-  "list": "other",
-  "stage": "research",
-  "type": "not_found",
-  "status": "retrying",
-  "reason": "The code from the post, a public write-up of it, and any evidence for the \"latest_tomorrow_prob\" churn calculation, Wi-Fi fingerprinting or silent-mode tracking. I did not open any search result. The vault has no notes on this post.",
-  "keyword": null,
-  "focus": false,
-  "url": "https://instagram.com/reel/DeUlQTQxv5O/",
-  "author": "ayoships",
-  "title": "Duolingo's churn and notification tracking, per code",
-  "covered_by": [],
-  "next_retry": "2026-12-03",
-  "attempts": [
-   {
-    "at": "2026-11-13T10:02:06-05:00",
-    "kind": "retry",
-    "verdict": "unresolved",
-    "model": "claude-sonnet-5-5",
-    "cost_usd": 0.0508045
-   }
-  ],
-  "added_at": "2026-11-10T18:38:31-05:00",
-  "updated_at": "2026-11-13T10:02:06-05:00",
-  "history": [
-   {
-    "at": "2026-11-10T18:38:31-05:00",
-    "event": "added: not_found"
-   },
-   {
-    "at": "2026-11-13T10:02:06-05:00",
-    "event": "retry 1: still unresolved, next retry 2026-12-03"
-   }
-  ]
- },
- {
-  "shortcode": "DeUegPrBLP8",
-  "list": "other",
-  "stage": "research",
-  "type": "not_found",
-  "status": "retrying",
-  "reason": "The creator's (aprotohype) STL files, calculations or write-up. A web search for the handle returned nothing. I did not check the creator's Instagram profile or bio link.",
-  "keyword": null,
-  "focus": false,
-  "url": "https://instagram.com/reel/DeUegPrBLP8/",
-  "author": "aprotohype",
-  "title": "Hoverboard rotor: 12 magnets cut loading 40%",
-  "covered_by": [],
-  "next_retry": "2026-12-03",
-  "attempts": [
-   {
-    "at": "2026-11-13T10:02:34-05:00",
-    "kind": "retry",
-    "verdict": "unresolved",
-    "model": "claude-sonnet-5-5",
-    "cost_usd": 0.0485685
-   }
-  ],
-  "added_at": "2026-11-10T18:38:31-05:00",
-  "updated_at": "2026-11-13T10:02:34-05:00",
-  "history": [
-   {
-    "at": "2026-11-10T18:38:31-05:00",
-    "event": "added: not_found"
-   },
-   {
-    "at": "2026-11-13T10:02:34-05:00",
-    "event": "retry 1: still unresolved, next retry 2026-12-03"
-   }
-  ]
- },
- {
-  "shortcode": "DeLV__fgBXu",
-  "list": "other",
-  "stage": "research",
-  "type": "not_found",
-  "status": "retrying",
-  "reason": "No paper, repo or page named GroundedSLAM turned up. Standard and extended searches returned only unrelated work (EgoNav, SceneVGGT, EgoExo++). The post's own text is OCR noise and the audio (\"Don't do it, don't give up\") says nothing. The post's comments or the aiproductlabs profile might give the real name. I did not run the GitHub API search.",
-  "keyword": null,
-  "focus": false,
-  "url": "https://instagram.com/reel/DeLV__fgBXu/",
-  "author": "aiproductlabs",
-  "title": "GroundedSLAM for more accurate 3D robot mapping",
-  "covered_by": [],
-  "next_retry": "2026-12-03",
-  "attempts": [
-   {
-    "at": "2026-11-13T12:17:04-05:00",
-    "kind": "retry",
-    "verdict": "unresolved",
-    "model": "claude-sonnet-5-5",
-    "cost_usd": 0.0587656
-   }
-  ],
-  "added_at": "2026-11-10T18:38:31-05:00",
-  "updated_at": "2026-11-13T12:17:04-05:00",
-  "history": [
-   {
-    "at": "2026-11-10T18:38:31-05:00",
-    "event": "added: not_found"
-   },
-   {
-    "at": "2026-11-13T12:17:04-05:00",
-    "event": "retry 1: still unresolved, next retry 2026-12-03"
-   }
-  ]
- },
- {
   "shortcode": "Dd5rZgdjpzJ",
   "list": "other",
   "stage": "research",
@@ -2369,78 +2261,6 @@
   ]
  },
  {
-  "shortcode": "DaVce_zMZNx",
-  "list": "other",
-  "stage": "research",
-  "type": "not_found",
-  "status": "retrying",
-  "reason": "momjustreby.com gave a DNS error. momjustremember.com also failed. Web search found no site called \"Mom, just remember\" and no link to Cursor. The claim that he built it with Cursor, Composer and cloud agents can't be checked. Remento (remento.co) and FamilySearch Memories do similar work (collecting family stories by text or email), but nothing ties them to this post.",
-  "keyword": null,
-  "focus": false,
-  "url": "https://instagram.com/reel/DaVce_zMZNx/",
-  "author": "trycursor",
-  "title": "Using AI tools to build a family memory site",
-  "covered_by": [],
-  "next_retry": "2026-12-03",
-  "attempts": [
-   {
-    "at": "2026-11-13T20:13:51-05:00",
-    "kind": "retry",
-    "verdict": "unresolved",
-    "model": "claude-sonnet-5-5",
-    "cost_usd": 0.043178400000000006
-   }
-  ],
-  "added_at": "2026-11-10T18:38:32-05:00",
-  "updated_at": "2026-11-13T20:13:51-05:00",
-  "history": [
-   {
-    "at": "2026-11-10T18:38:32-05:00",
-    "event": "added: not_found"
-   },
-   {
-    "at": "2026-11-13T20:13:51-05:00",
-    "event": "retry 1: still unresolved, next retry 2026-12-03"
-   }
-  ]
- },
- {
-  "shortcode": "DQMG1SKAY3y",
-  "list": "other",
-  "stage": "research",
-  "type": "not_found",
-  "status": "retrying",
-  "reason": "No public Neuroflix app, repo or tutorial found. The AI Tinkerers team page returned 403, so I couldn't check it. The AOL/Business Insider article doesn't mention a corporate-training winner. The win is plausible, because the Straits Times snippet describes a similar project, but it is not confirmed by name. The creator's promised \"vibe coding tutorial\" is not linked in the post.",
-  "keyword": null,
-  "focus": false,
-  "url": "https://instagram.com/reel/DQMG1SKAY3y/",
-  "author": "aantoinelee",
-  "title": "Hackathon-winning corporate learning app demo",
-  "covered_by": [],
-  "next_retry": "2026-12-04",
-  "attempts": [
-   {
-    "at": "2026-11-14T10:27:23-05:00",
-    "kind": "retry",
-    "verdict": "unresolved",
-    "model": "claude-sonnet-5-5",
-    "cost_usd": 0.0529946
-   }
-  ],
-  "added_at": "2026-11-10T18:38:32-05:00",
-  "updated_at": "2026-11-14T10:27:23-05:00",
-  "history": [
-   {
-    "at": "2026-11-10T18:38:32-05:00",
-    "event": "added: not_found"
-   },
-   {
-    "at": "2026-11-14T10:27:23-05:00",
-    "event": "retry 1: still unresolved, next retry 2026-12-04"
-   }
-  ]
- },
- {
   "shortcode": "DMx6F-iOd3z",
   "list": "other",
   "stage": "research",
@@ -2461,42 +2281,6 @@
    {
     "at": "2026-11-10T18:38:32-05:00",
     "event": "added: link_in_bio"
-   }
-  ]
- },
- {
-  "shortcode": "DfSPrkdxygK",
-  "list": "other",
-  "stage": "research",
-  "type": "not_found",
-  "status": "retrying",
-  "reason": "The creator's own write-up or code for the rec_skip, rec_finish and rec_like_model_score fields could not be found. The claims about 25+ models, emergency batches, live-video insertion and unsent-message collection are unchecked. The vault has no note on this post. The two search hits I opened (PromptZone, Zeli) cover a different TikTok reverse-engineering project, a signing-library scraper, and d",
-  "keyword": null,
-  "focus": false,
-  "url": "https://instagram.com/reel/DfSPrkdxygK/",
-  "author": "ayoships",
-  "title": "Claimed TikTok on-device models and recommendation scores",
-  "covered_by": [],
-  "next_retry": "2026-12-04",
-  "attempts": [
-   {
-    "at": "2026-11-14T10:27:49-05:00",
-    "kind": "retry",
-    "verdict": "unresolved",
-    "model": "claude-sonnet-5-5",
-    "cost_usd": 0.0733063
-   }
-  ],
-  "added_at": "2026-11-10T18:38:32-05:00",
-  "updated_at": "2026-11-14T10:27:49-05:00",
-  "history": [
-   {
-    "at": "2026-11-10T18:38:32-05:00",
-    "event": "added: not_found"
-   },
-   {
-    "at": "2026-11-14T10:27:49-05:00",
-    "event": "retry 1: still unresolved, next retry 2026-12-04"
    }
   ]
  },
@@ -2530,51 +2314,6 @@
    {
     "at": "2026-11-10T18:38:32-05:00",
     "event": "added: link_in_bio"
-   }
-  ]
- },
- {
-  "shortcode": "DCC7AljS_kS",
-  "list": "other",
-  "stage": "research",
-  "type": "not_found",
-  "status": "retrying",
-  "reason": "hire.dev did not load (connection refused). Web search found nothing on the site or on Anthony Sistilli's tool. The 75% figure is unsourced and I didn't check it. The steps above come from the reel's transcript, not from the site.",
-  "keyword": null,
-  "focus": false,
-  "url": "https://instagram.com/reel/DCC7AljS_kS/",
-  "author": "asistilli",
-  "title": "Demo of hire.dev ATS resume generator",
-  "covered_by": [
-   {
-    "shortcode": "DTTz2HvDNQe",
-    "relation": "similar"
-   },
-   {
-    "shortcode": "DXAYA7Gii95",
-    "relation": "similar"
-   }
-  ],
-  "next_retry": "2026-12-04",
-  "attempts": [
-   {
-    "at": "2026-11-14T12:07:49-05:00",
-    "kind": "retry",
-    "verdict": "unresolved",
-    "model": "claude-sonnet-5-5",
-    "cost_usd": 0.04883280000000001
-   }
-  ],
-  "added_at": "2026-11-10T18:38:32-05:00",
-  "updated_at": "2026-11-14T12:07:49-05:00",
-  "history": [
-   {
-    "at": "2026-11-10T18:38:32-05:00",
-    "event": "added: not_found"
-   },
-   {
-    "at": "2026-11-14T12:07:49-05:00",
-    "event": "retry 1: still unresolved, next retry 2026-12-04"
    }
   ]
  },
@@ -2647,6 +2386,160 @@
    {
     "at": "2026-11-17T16:15:03-05:00",
     "event": "added: download_failed"
+   }
+  ]
+ },
+ {
+  "shortcode": "DeLV__fgBXu",
+  "list": "other",
+  "stage": "research",
+  "type": "not_found",
+  "status": "closed",
+  "reason": "The source of \"GroundedSLAM\" was not found. Web searches and two GitHub repository searches (the first only partly read, top results) showed no match. GroundSLAM (sair-lab, ground-texture SLAM for warehouse robots) is a different system. I did not check the post's comments or the creator's profile, which may give the real paper name.",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/reel/DeLV__fgBXu/",
+  "author": "aiproductlabs",
+  "title": "GroundedSLAM for more accurate 3D robot mapping",
+  "covered_by": [
+   {
+    "shortcode": "Da6tDoqDeve",
+    "relation": "similar"
+   }
+  ],
+  "next_retry": null,
+  "attempts": [
+   {
+    "at": "2026-11-13T12:17:04-05:00",
+    "kind": "retry",
+    "verdict": "unresolved",
+    "model": "claude-sonnet-5-5",
+    "cost_usd": 0.0587656
+   },
+   {
+    "at": "2026-12-03T10:11:34-05:00",
+    "kind": "retry",
+    "verdict": "unresolved",
+    "model": "claude-sonnet-5-5",
+    "cost_usd": 0.14129150000000001
+   }
+  ],
+  "added_at": "2026-11-10T18:38:31-05:00",
+  "updated_at": "2026-12-03T10:11:34-05:00",
+  "history": [
+   {
+    "at": "2026-11-10T18:38:31-05:00",
+    "event": "added: not_found"
+   },
+   {
+    "at": "2026-11-13T12:17:04-05:00",
+    "event": "retry 1: still unresolved, next retry 2026-12-03"
+   },
+   {
+    "at": "2026-12-03T10:11:34-05:00",
+    "event": "retry 2: still unresolved, closed: not available"
+   }
+  ]
+ },
+ {
+  "shortcode": "DeUegPrBLP8",
+  "list": "other",
+  "stage": "research",
+  "type": "not_found",
+  "status": "resolved",
+  "reason": "The creator's (aprotohype) STL files, calculations or write-up. A web search for the handle returned nothing. I did not check the creator's Instagram profile or bio link.",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/reel/DeUegPrBLP8/",
+  "author": "aprotohype",
+  "title": "Hoverboard rotor: 12 magnets cut loading 40%",
+  "covered_by": [],
+  "next_retry": null,
+  "attempts": [
+   {
+    "at": "2026-11-13T10:02:34-05:00",
+    "kind": "retry",
+    "verdict": "unresolved",
+    "model": "claude-sonnet-5-5",
+    "cost_usd": 0.0485685
+   },
+   {
+    "at": "2026-12-03T08:08:41-05:00",
+    "kind": "retry",
+    "verdict": "partly_valid",
+    "model": "claude-sonnet-5-5",
+    "cost_usd": 0.1134992
+   }
+  ],
+  "added_at": "2026-11-10T18:38:31-05:00",
+  "updated_at": "2026-12-03T08:08:41-05:00",
+  "history": [
+   {
+    "at": "2026-11-10T18:38:31-05:00",
+    "event": "added: not_found"
+   },
+   {
+    "at": "2026-11-13T10:02:34-05:00",
+    "event": "retry 1: still unresolved, next retry 2026-12-03"
+   },
+   {
+    "at": "2026-12-03T08:08:40-05:00",
+    "event": "resolved: verdict partly_valid"
+   },
+   {
+    "at": "2026-12-03T08:08:41-05:00",
+    "event": "retry 2: partly_valid"
+   }
+  ]
+ },
+ {
+  "shortcode": "DeUlQTQxv5O",
+  "list": "other",
+  "stage": "research",
+  "type": "not_found",
+  "status": "resolved",
+  "reason": "The code from the post, a public write-up of it, and any evidence for the \"latest_tomorrow_prob\" churn calculation, Wi-Fi fingerprinting or silent-mode tracking. I did not open any search result. The vault has no notes on this post.",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/reel/DeUlQTQxv5O/",
+  "author": "ayoships",
+  "title": "Duolingo's churn and notification tracking, per code",
+  "covered_by": [],
+  "next_retry": null,
+  "attempts": [
+   {
+    "at": "2026-11-13T10:02:06-05:00",
+    "kind": "retry",
+    "verdict": "unresolved",
+    "model": "claude-sonnet-5-5",
+    "cost_usd": 0.0508045
+   },
+   {
+    "at": "2026-12-03T08:07:47-05:00",
+    "kind": "retry",
+    "verdict": "partly_valid",
+    "model": "claude-sonnet-5-5",
+    "cost_usd": 0.23443709999999998
+   }
+  ],
+  "added_at": "2026-11-10T18:38:31-05:00",
+  "updated_at": "2026-12-03T08:07:47-05:00",
+  "history": [
+   {
+    "at": "2026-11-10T18:38:31-05:00",
+    "event": "added: not_found"
+   },
+   {
+    "at": "2026-11-13T10:02:06-05:00",
+    "event": "retry 1: still unresolved, next retry 2026-12-03"
+   },
+   {
+    "at": "2026-12-03T08:07:47-05:00",
+    "event": "resolved: verdict partly_valid"
+   },
+   {
+    "at": "2026-12-03T08:07:47-05:00",
+    "event": "retry 2: partly_valid"
    }
   ]
  },
@@ -2958,6 +2851,220 @@
    {
     "at": "2026-11-10T18:52:45-05:00",
     "event": "second look: valid"
+   }
+  ]
+ },
+ {
+  "shortcode": "DCC7AljS_kS",
+  "list": "other",
+  "stage": "research",
+  "type": "not_found",
+  "status": "resolved",
+  "reason": "hire.dev did not load (connection refused). Web search found nothing on the site or on Anthony Sistilli's tool. The 75% figure is unsourced and I didn't check it. The steps above come from the reel's transcript, not from the site.",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/reel/DCC7AljS_kS/",
+  "author": "asistilli",
+  "title": "Demo of hire.dev ATS resume generator",
+  "covered_by": [
+   {
+    "shortcode": "DTTz2HvDNQe",
+    "relation": "similar"
+   },
+   {
+    "shortcode": "DXAYA7Gii95",
+    "relation": "similar"
+   }
+  ],
+  "next_retry": null,
+  "attempts": [
+   {
+    "at": "2026-11-14T12:07:49-05:00",
+    "kind": "retry",
+    "verdict": "unresolved",
+    "model": "claude-sonnet-5-5",
+    "cost_usd": 0.04883280000000001
+   },
+   {
+    "at": "2026-12-04T10:15:56-05:00",
+    "kind": "retry",
+    "verdict": "partly_valid",
+    "model": "claude-sonnet-5-5",
+    "cost_usd": 0.2546247
+   }
+  ],
+  "added_at": "2026-11-10T18:38:32-05:00",
+  "updated_at": "2026-12-04T10:15:56-05:00",
+  "history": [
+   {
+    "at": "2026-11-10T18:38:32-05:00",
+    "event": "added: not_found"
+   },
+   {
+    "at": "2026-11-14T12:07:49-05:00",
+    "event": "retry 1: still unresolved, next retry 2026-12-04"
+   },
+   {
+    "at": "2026-12-04T10:15:55-05:00",
+    "event": "resolved: verdict partly_valid"
+   },
+   {
+    "at": "2026-12-04T10:15:56-05:00",
+    "event": "retry 2: partly_valid"
+   }
+  ]
+ },
+ {
+  "shortcode": "DfSPrkdxygK",
+  "list": "other",
+  "stage": "research",
+  "type": "not_found",
+  "status": "closed",
+  "reason": "No public code or full write-up for the rec_* fields, the 25+ models, the emergency batches, live-video insertion, sleep or next-open prediction, or unsent-message collection. I found no TikTok confirmation or denial. The X post could not be opened (HTTP 402).",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/reel/DfSPrkdxygK/",
+  "author": "ayoships",
+  "title": "Claimed TikTok on-device models and recommendation scores",
+  "covered_by": [
+   {
+    "shortcode": "DeUlQTQxv5O",
+    "relation": "similar"
+   }
+  ],
+  "next_retry": null,
+  "attempts": [
+   {
+    "at": "2026-11-14T10:27:49-05:00",
+    "kind": "retry",
+    "verdict": "unresolved",
+    "model": "claude-sonnet-5-5",
+    "cost_usd": 0.0733063
+   },
+   {
+    "at": "2026-12-04T08:14:41-05:00",
+    "kind": "retry",
+    "verdict": "unresolved",
+    "model": "claude-sonnet-5-5",
+    "cost_usd": 0.19907819999999998
+   }
+  ],
+  "added_at": "2026-11-10T18:38:32-05:00",
+  "updated_at": "2026-12-04T08:14:41-05:00",
+  "history": [
+   {
+    "at": "2026-11-10T18:38:32-05:00",
+    "event": "added: not_found"
+   },
+   {
+    "at": "2026-11-14T10:27:49-05:00",
+    "event": "retry 1: still unresolved, next retry 2026-12-04"
+   },
+   {
+    "at": "2026-12-04T08:14:41-05:00",
+    "event": "retry 2: still unresolved, closed: not available"
+   }
+  ]
+ },
+ {
+  "shortcode": "DQMG1SKAY3y",
+  "list": "other",
+  "stage": "research",
+  "type": "not_found",
+  "status": "resolved",
+  "reason": "No public Neuroflix app, repo or tutorial found. The AI Tinkerers team page returned 403, so I couldn't check it. The AOL/Business Insider article doesn't mention a corporate-training winner. The win is plausible, because the Straits Times snippet describes a similar project, but it is not confirmed by name. The creator's promised \"vibe coding tutorial\" is not linked in the post.",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/reel/DQMG1SKAY3y/",
+  "author": "aantoinelee",
+  "title": "Hackathon-winning corporate learning app demo",
+  "covered_by": [],
+  "next_retry": null,
+  "attempts": [
+   {
+    "at": "2026-11-14T10:27:23-05:00",
+    "kind": "retry",
+    "verdict": "unresolved",
+    "model": "claude-sonnet-5-5",
+    "cost_usd": 0.0529946
+   },
+   {
+    "at": "2026-12-04T08:13:43-05:00",
+    "kind": "retry",
+    "verdict": "valid",
+    "model": "claude-sonnet-5-5",
+    "cost_usd": 0.19289150000000002
+   }
+  ],
+  "added_at": "2026-11-10T18:38:32-05:00",
+  "updated_at": "2026-12-04T08:13:43-05:00",
+  "history": [
+   {
+    "at": "2026-11-10T18:38:32-05:00",
+    "event": "added: not_found"
+   },
+   {
+    "at": "2026-11-14T10:27:23-05:00",
+    "event": "retry 1: still unresolved, next retry 2026-12-04"
+   },
+   {
+    "at": "2026-12-04T08:13:43-05:00",
+    "event": "resolved: verdict valid"
+   },
+   {
+    "at": "2026-12-04T08:13:43-05:00",
+    "event": "retry 2: valid"
+   }
+  ]
+ },
+ {
+  "shortcode": "DaVce_zMZNx",
+  "list": "other",
+  "stage": "research",
+  "type": "not_found",
+  "status": "resolved",
+  "reason": "momjustreby.com gave a DNS error. momjustremember.com also failed. Web search found no site called \"Mom, just remember\" and no link to Cursor. The claim that he built it with Cursor, Composer and cloud agents can't be checked. Remento (remento.co) and FamilySearch Memories do similar work (collecting family stories by text or email), but nothing ties them to this post.",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/reel/DaVce_zMZNx/",
+  "author": "trycursor",
+  "title": "Using AI tools to build a family memory site",
+  "covered_by": [],
+  "next_retry": null,
+  "attempts": [
+   {
+    "at": "2026-11-13T20:13:51-05:00",
+    "kind": "retry",
+    "verdict": "unresolved",
+    "model": "claude-sonnet-5-5",
+    "cost_usd": 0.043178400000000006
+   },
+   {
+    "at": "2026-12-03T10:12:24-05:00",
+    "kind": "retry",
+    "verdict": "partly_valid",
+    "model": "claude-sonnet-5-5",
+    "cost_usd": 0.148699
+   }
+  ],
+  "added_at": "2026-11-10T18:38:32-05:00",
+  "updated_at": "2026-12-03T10:12:24-05:00",
+  "history": [
+   {
+    "at": "2026-11-10T18:38:32-05:00",
+    "event": "added: not_found"
+   },
+   {
+    "at": "2026-11-13T20:13:51-05:00",
+    "event": "retry 1: still unresolved, next retry 2026-12-03"
+   },
+   {
+    "at": "2026-12-03T10:12:24-05:00",
+    "event": "resolved: verdict partly_valid"
+   },
+   {
+    "at": "2026-12-03T10:12:24-05:00",
+    "event": "retry 2: partly_valid"
    }
   ]
  },

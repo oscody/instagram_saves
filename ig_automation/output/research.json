@@ -2125,35 +2125,59 @@
   "note": "2026-10-11_1747_DeUJQHRgO0A/DeUJQHRgO0A_description.md"
  },
  "DeUlQTQxv5O": {
-  "verdict": "unresolved",
-  "verdict_reason": "I found no public copy of the code or a write-up of this reverse engineering. The snippets come from a decompiled app, so the post is plausible, but I couldn't confirm it.",
+  "verdict": "partly_valid",
+  "verdict_reason": "A separate teardown of Duolingo Android 6.106.5 reports the churn folder, the daily return probability, hashed Wi-Fi network tracking and silent-mode logging. It does not show that Wi-Fi is used to tell you are at home, I did not confirm that the re-enable pitch is personalised as described, and nothing was tested on a live device.",
   "resources": [
    {
-    "name": "How does Duolingo monetize? I decompiled the Android app v6.79.5 (DEV Community)",
-    "url": "https://dev.to/orange_black_1c98182920bb/how-does-duolingo-monetize-i-decompiled-the-android-app-v6795-5bmn",
+    "name": "I decompiled Duolingo. It knew I'd come back. (Anika Beri, Substack, 28 Nov 2026)",
+    "url": "https://berispills.substack.com/p/i-decompiled-duolingo-it-knew-id",
     "kind": "page",
     "found_via": "search",
-    "verified": false,
-    "confidence": "low",
-    "evidence": "It is a separate decompile of Duolingo's Android app, but it covers ads and billing, not churn or notifications. It shows decompiling is feasible but is not the post's source."
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Reports the same `churn` folder, today's and yesterday's return-tomorrow probability, hashed Wi-Fi history and silent-mode logging; it is by a different author and is not the reel's own source."
    },
    {
-    "name": "Duolingo notifications system summary (andymakes.read.cv)",
-    "url": "https://andymakes.read.cv/duolingo-notifications",
-    "kind": "page",
+    "name": "edubizh/notification-rea",
+    "url": "https://github.com/edubizh/notification-rea",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Evidence-labelled reverse engineering of Duolingo's notifications (Android 6.106.7), whose catalog cites a predicted probability of returning tomorrow and streak freeze notifications; its notification catalog does not mention Wi-Fi."
+   },
+   {
+    "name": "A Sleeping, Recovering Bandit Algorithm for Optimizing Recurring Notifications (Yancey & Settles, KDD 2020)",
+    "url": "https://research.duolingo.com/papers/yancey.kdd20.pdf",
+    "kind": "paper",
     "found_via": "search",
     "verified": false,
-    "confidence": "low",
-    "evidence": "Secondhand description of the notification system as a multi-armed bandit over templates. It gives no code and doesn't mention the churn folder."
+    "confidence": "medium",
+    "evidence": "Duolingo's own paper on choosing reminder notifications; the PDF text could not be read, and it is background rather than proof of the reel's code claims."
    }
   ],
-  "vault_notes": [],
-  "ig_posts": [],
-  "steps": [],
-  "not_found": "The code from the post, a public write-up of it, and any evidence for the \"latest_tomorrow_prob\" churn calculation, Wi-Fi fingerprinting or silent-mode tracking. I did not open any search result. The vault has no notes on this post.",
+  "vault_notes": [
+   {
+    "path": "ZAIHub/repo - rea Reverse engineer anything.md",
+    "covers": "Setup for REA, a reverse-engineering tool; it notes that Android APK analysis needs a JADX provider. Nothing on Duolingo's churn or notification code came from this note."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DfSPrkdxygK",
+    "relation": "similar",
+    "why": "Same creator (ayoships) doing the same kind of app teardown, on TikTok's recommendation scores and device signals."
+   }
+  ],
+  "steps": [
+   "Read Beri's teardown first. It labels findings as [Code], [Not yet tested] or [My read], and many features are A/B experiments that not every user sees.",
+   "For per-notification triggers and timing, open findings/catalog/notifications.yaml in edubizh/notification-rea.",
+   "To run that repo's checks and simulator: `make setup`, `make check`, then `uv run nrea sim run lapsed`."
+  ],
+  "not_found": "I found no code or write-up published by ayoships. Neither source I read confirms the reel's list of inputs to the probability (open source, lessons done, crashes), though the teardown mentions logging wrong answers. I did not inspect the APK, check the 50 million figure, or read the 2020 paper's text.",
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.0508045,
-  "checked_at": "2026-11-13",
+  "cost_usd": 0.23443709999999998,
+  "checked_at": "2026-12-03",
   "note": "2026-10-11_1745_DeUlQTQxv5O/DeUlQTQxv5O_description.md"
  },
  "DeXQK2FMABm": {
@@ -2215,35 +2239,110 @@
   "note": "2026-10-11_1738_DeTGYkqEQ2P/DeTGYkqEQ2P - tonjakjohnson In the REVERSE sundown town_description.md"
  },
  "DeUegPrBLP8": {
-  "verdict": "unresolved",
-  "verdict_reason": "The post is a project update with no public files, link or write-up that I could find. The 40% figure matches the on-screen chart (271 lb vs 164 lb is about 39.5% lower), but it's the creator's own calculation and I couldn't check it.",
+  "verdict": "partly_valid",
+  "verdict_reason": "The 40% figure fits the stated geometry: (12 × 22.5) / (16 × 28) = 0.60 at the same RPM and magnet mass. It is a calculated sum of per-magnet forces, not a net or measured load; each magnet's load falls only about 20%, and the post shows no effect on lift. The creator's site is now found, but its build files are not released.",
   "resources": [
    {
-    "name": "Hackaday: hoverboard rides on eddy currents (Ripulse)",
-    "url": "https://hackaday.com/2023/05/22/hoverboard-rides-on-eddy-currents",
+    "name": "Aprotohype: Jake Rogers' hoverboard project site",
+    "url": "https://aprotohype.com/",
     "kind": "page",
     "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The site name matches the handle and documents Jake Rogers' conductive-surface hoverboard with N52 cube magnets; it lists a planned $49 DIY build pack whose files are still in preparation."
+   },
+   {
+    "name": "Part One video (Jake Rogers hoverboard)",
+    "url": "https://www.youtube.com/watch?v=LDp9qqaX-sU",
+    "kind": "video",
+    "found_via": "search",
     "verified": false,
-    "confidence": "low",
-    "evidence": "A different project with the same spinning-magnet eddy-current lift principle. I only saw it in search results and did not open it. It is background, not the creator's work."
+    "confidence": "medium",
+    "evidence": "Linked from the creator's site and from the CircuitDigest article about the build; the video itself was not opened."
+   },
+   {
+    "name": "Part Two video: Can a Tech Deck Actually Hover?",
+    "url": "https://www.youtube.com/watch?v=AlNOkjLD1tc",
+    "kind": "video",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Linked from the creator's site; only the title loaded, so its content is unchecked."
+   },
+   {
+    "name": "Circuit.rocks write-up: DIY magnet hoverboard",
+    "url": "https://blog.circuit.rocks/diy-magnet-hoverboard-esp32-rotors-float-over-a-copper-plate",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Third-party summary of Rogers' build with 12 N52 magnets per rotor in a Halbach ring and a parts list; it has no design files."
    }
   ],
   "vault_notes": [
    {
     "path": "ZAIHub/Vault knowledge library/deadends/IG dead ends - other.md",
-    "covers": "Lists this post as a dead end: no creator files, STLs or write-up found."
+    "covers": "Lists this post as 'Not found yet' (STL files, calculations, write-up), with a retry due 2026-12-03. The creator site aprotohype.com is new information for it."
    },
    {
     "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
-    "covers": "Has a checklist entry for the eddy-current hoverboard rotor (12 magnets instead of 16)."
+    "covers": "Has only a one-line checklist title for the 12-magnet rotor post."
    }
   ],
-  "ig_posts": [],
-  "steps": [],
-  "not_found": "The creator's (aprotohype) STL files, calculations or write-up. A web search for the handle returned nothing. I did not check the creator's Instagram profile or bio link.",
+  "ig_posts": [
+   {
+    "shortcode": "DRyb55XDe_a",
+    "relation": "same",
+    "why": "Same link: Part Two video: Can a Tech Deck Actually Hover?."
+   },
+   {
+    "shortcode": "DSawWiYEwNN",
+    "relation": "same",
+    "why": "Same link: Part Two video: Can a Tech Deck Actually Hover?."
+   },
+   {
+    "shortcode": "DVe-JoniaEz",
+    "relation": "same",
+    "why": "Same link: Part Two video: Can a Tech Deck Actually Hover?."
+   },
+   {
+    "shortcode": "DYuoAY-MVZZ",
+    "relation": "same",
+    "why": "Same link: Part Two video: Can a Tech Deck Actually Hover?."
+   },
+   {
+    "shortcode": "DZ36x_YA2op",
+    "relation": "same",
+    "why": "Same link: Part Two video: Can a Tech Deck Actually Hover?."
+   },
+   {
+    "shortcode": "DZalExDujId",
+    "relation": "same",
+    "why": "Same link: Part Two video: Can a Tech Deck Actually Hover?."
+   },
+   {
+    "shortcode": "DZpLH93RBgo",
+    "relation": "same",
+    "why": "Same link: Part Two video: Can a Tech Deck Actually Hover?."
+   },
+   {
+    "shortcode": "DbRpu01gzLI",
+    "relation": "same",
+    "why": "Same link: Part Two video: Can a Tech Deck Actually Hover?."
+   }
+  ],
+  "steps": [
+   "Files: the DIY build pack on aprotohype.com is planned at $49 (hardware not included) and has no download yet. Join the free waitlist if you want it.",
+   "Parts per the Circuit.rocks summary: two brushless outrunner motors with ESCs, 24 N52 magnets (12 per rotor, Halbach arrangement), an ESP32, an MPU-6050-type IMU, a 22 V to 5 V buck converter and two 3S LiPo packs. Magnet size is not given.",
+   "Use a copper plate at least 6 mm thick (Rogers used 6.35 mm). It will not hover over an ordinary floor.",
+   "Spin the two rotors in opposite directions to cancel reaction torque; swap any two of a motor's three phase wires to reverse it.",
+   "Reference figure reported for the build: about 4.3 N of lift at 4,000 RPM with an 8 mm gap.",
+   "Before copying the rotor, treat high RPM as a burst hazard (my advice, not from the source): check magnet retention per magnet and spin-test behind a shield. The post's 8,000 RPM loads are calculated only."
+  ],
+  "not_found": "No public STL or CAD files, firmware, load calculations or magnet dimensions. GitHub repo search for \"hoverboard halbach\" returned nothing. Ko-fi returned a 403, and the Instagram profile was not checked.",
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.0485685,
-  "checked_at": "2026-11-13",
+  "cost_usd": 0.1134992,
+  "checked_at": "2026-12-03",
   "note": "2026-10-11_1734_DeUegPrBLP8/DeUegPrBLP8_description.md"
  },
  "DeQCdSgEtc9": {
@@ -3527,24 +3626,40 @@
  },
  "DeLV__fgBXu": {
   "verdict": "unresolved",
-  "verdict_reason": "I found no public project called \"GroundedSLAM\" in the vault, the saved posts or three web searches. The post's claim of more accurate 3D mapping can't be checked without a source.",
-  "resources": [],
+  "verdict_reason": "I found no paper, repo or page that matches the post's \"GroundedSLAM\". Its claim of more accurate 3D mapping and navigation can't be checked without the source.",
+  "resources": [
+   {
+    "name": "Go-SLAM: Grounded Object Segmentation and Localization with Gaussian Splatting SLAM",
+    "url": "https://arxiv.org/abs/2409.16944",
+    "kind": "paper",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "A related idea (grounded 3D mapping with robot path planning), but I opened the abstract page and it does not use the name GroundedSLAM or mention an ego view, so it is probably not the post's work."
+   }
+  ],
   "vault_notes": [
    {
     "path": "ZAIHub/Vault knowledge library/deadends/IG dead ends - other.md",
-    "covers": "Lists this post as a dead end: no GroundedSLAM paper, repo or page found."
+    "covers": "Lists this post as not found, last retried 2026-11-13, with the next automatic retry on 2026-12-03; no link."
    },
    {
     "path": "ZAIHub/search - competition ideas by claude.md",
-    "covers": "Mentions the creator aiproductlabs (SpatialLM 1.1), not GroundedSLAM."
+    "covers": "Mentions the creator aiproductlabs for SpatialLM 1.1, not GroundedSLAM."
    }
   ],
-  "ig_posts": [],
+  "ig_posts": [
+   {
+    "shortcode": "Da6tDoqDeve",
+    "relation": "similar",
+    "why": "depth-anything.cpp builds a navigable 3D point cloud from phone video using SLAM techniques, so it covers the mapping part, not robot navigation."
+   }
+  ],
   "steps": [],
-  "not_found": "No paper, repo or page named GroundedSLAM turned up. Standard and extended searches returned only unrelated work (EgoNav, SceneVGGT, EgoExo++). The post's own text is OCR noise and the audio (\"Don't do it, don't give up\") says nothing. The post's comments or the aiproductlabs profile might give the real name. I did not run the GitHub API search.",
+  "not_found": "The source of \"GroundedSLAM\" was not found. Web searches and two GitHub repository searches (the first only partly read, top results) showed no match. GroundSLAM (sair-lab, ground-texture SLAM for warehouse robots) is a different system. I did not check the post's comments or the creator's profile, which may give the real paper name.",
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.0587656,
-  "checked_at": "2026-11-13",
+  "cost_usd": 0.14129150000000001,
+  "checked_at": "2026-12-03",
   "note": "2026-10-06_2349_DeLV__fgBXu/DeLV__fgBXu_description.md"
  },
  "DeArCx4K4x6": {
@@ -13683,21 +13798,47 @@
   "note": "2026-07-19_1317_Da6KuOsTei5/Da6KuOsTei5 - How to Connect With Billionaires_description.md"
  },
  "DaVce_zMZNx": {
-  "verdict": "unresolved",
-  "verdict_reason": "The reel is a Cursor promo for a family-memory site the creator is building. The domain in the transcript (momjustreby.com) doesn't resolve, and I found no matching product. It was probably misheard.",
-  "resources": [],
+  "verdict": "partly_valid",
+  "verdict_reason": "The site is live at momjustreply.com (\"Mom Just Reply\"; the transcript's \"momjustreby\" was a mishearing) and does collect a mother's stories, but the page I read offers email with typed or voice replies, not text messaging. That it was built with Cursor can't be checked from the site, and the reel on Cursor's own account works as a promo.",
+  "resources": [
+   {
+    "name": "Mom Just Reply",
+    "url": "https://momjustreply.com",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Found by trying spelling variants of the misheard domain; the name and family-story purpose match, and the page says \"Created by a son for his mom\", though it names no founder and doesn't mention Cursor."
+   },
+   {
+    "name": "Cursor Cloud Agents documentation",
+    "url": "https://docs.grok.com/build/agents-window/cloud-agent",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Reached by redirect from cursor.com/docs/cloud-agent; it covers the background cloud agents the speaker says he uses, including starting them from a phone."
+   }
+  ],
   "vault_notes": [
    {
     "path": "ZAIHub/Vault knowledge library/deadends/IG dead ends - other.md",
-    "covers": "Mentions momjustreby, probably as an already-logged dead end. I only saw the grep hit and didn't read the note."
+    "covers": "Lists this post as \"Not found yet\" because momjustreby.com gave a DNS error, with a retry due 2026-12-03; it has no link, so momjustreply.com fills that gap."
    }
   ],
   "ig_posts": [],
-  "steps": [],
-  "not_found": "momjustreby.com gave a DNS error. momjustremember.com also failed. Web search found no site called \"Mom, just remember\" and no link to Cursor. The claim that he built it with Cursor, Composer and cloud agents can't be checked. Remento (remento.co) and FamilySearch Memories do similar work (collecting family stories by text or email), but nothing ties them to this post.",
+  "steps": [
+   "To use the service, go to momjustreply.com and choose \"Start her plan\" or \"Build her story plan\" (/start). The page says it takes 1 minute with no account needed to start.",
+   "Each Sunday your mom gets one question by email, and she replies by typing or recording her voice. No SMS option is mentioned.",
+   "Replies are saved in a private, searchable family archive that up to five family members can share. It can be exported and passed to a designated successor.",
+   "Price as listed on 2026-12-03: $8.99 a month or $49.99 a year, with a 30-day refund. A 50% off sale banner was also showing, and no free trial is listed.",
+   "To copy the build workflow, start a Cursor cloud agent at cursor.com/agents (any device), in the iOS app, or by choosing Cloud in the desktop app. Connect your repository first if the agent is to work on one.",
+   "Cloud agents need a paid plan (the docs say Free and Plus don't include them) and ask you to set a spend limit on first use."
+  ],
+  "not_found": "The speaker's name, any public statement linking Mom Just Reply to Cursor or Composer, and text-message support. His claim that it was cheaper and faster to build can't be checked. No saved post with the same or a similar service turned up in my keyword searches.",
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.043178400000000006,
-  "checked_at": "2026-11-13",
+  "cost_usd": 0.148699,
+  "checked_at": "2026-12-03",
   "note": "2026-07-19_1231_DaVce_zMZNx/DaVce_zMZNx_description.md"
  },
  "DZRDP6Qkoot": {
@@ -26236,40 +26377,65 @@
   "note": "2025-11-05_1050_DQhJC9qDYe-/DQhJC9qDYe- - You are the 5 people you hang out with most and in_description.md"
  },
  "DQMG1SKAY3y": {
-  "verdict": "unresolved",
-  "verdict_reason": "The hackathon is real and press coverage mentions a winning corporate-training video generator, but I found no public Neuroflix site, repo or demo. The creator's tutorial is promised but not linked.",
+  "verdict": "valid",
+  "verdict_reason": "The win checks out: 65labs lists Neuroflix (Justin Baird, Antoine Lee, Sharon Li) as 3rd place overall and 1st in the Gemini track. The product has a public site, but it is early access with a waitlist, and I found no code or tutorial.",
   "resources": [
    {
-    "name": "Straits Times: Over 400 compete in 24-hour hackathon backed by AI giants (Magzter)",
-    "url": "https://www.magzter.com/en/stories/newspaper/The-Straits-Times/OVER-400-COMPETE-IN-24HOUR-HACKATHON-BACKED-BY-AI-GIANTS",
-    "kind": "page",
+    "name": "Neuroflix",
+    "url": "https://www.neuroflix.sg/",
+    "kind": "product",
     "found_via": "search",
-    "verified": false,
-    "confidence": "medium",
-    "evidence": "The search snippet says a winning project was a video generator making corporate training feel like a Netflix show, at the Oct 18 Cursor hackathon at SUTD. I did not open the page, and the snippet doesn't name Neuroflix."
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Same name and features as the reel: documents or PDFs become Netflix-style training videos, with team members' photos as cast and assessments."
    },
    {
-    "name": "Cursor Singapore hackathon (Luma)",
-    "url": "https://luma.com/cursor-hack-sg",
+    "name": "65labs: Cursor Hackathon Singapore 2025 winners",
+    "url": "https://www.65labs.org/newsroom/cursor-hackathon-2025-400k-support-singapore",
     "kind": "page",
     "found_via": "search",
-    "verified": false,
-    "confidence": "low",
-    "evidence": "The event page for the hackathon. I saw it only in search results, and it may not list winners."
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Lists Neuroflix with Antoine Lee as 3rd overall and 1st in the Gemini track, described as a video generator for corporate onboarding content."
+   },
+   {
+    "name": "Neuroflix Terms of Service",
+    "url": "https://www.neuroflix.sg/terms-of-service",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Names Justin Baird, Sharon Li and Antoine Lee as operators, which ties the site to the creator; effective November 9, 2025."
+   },
+   {
+    "name": "Justin Baird: Neuroflix project page",
+    "url": "https://justinbaird.com/projects/neuroflix",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "A teammate's page for the same product; it says Neuroflix won first place at the Google Gemini Hackathon Singapore and does not name Antoine Lee."
    }
   ],
   "vault_notes": [
    {
     "path": "ZAIHub/Vault knowledge library/deadends/IG dead ends - other.md",
-    "covers": "Mentions Neuroflix or the creator, apparently as a dead end with no resource."
+    "covers": "Lists this post as 'Not found yet' (retried 2026-11-14, next retry 2026-12-04), with no link. It can now be closed with neuroflix.sg and the 65labs winners page."
    }
   ],
   "ig_posts": [],
-  "steps": [],
-  "not_found": "No public Neuroflix app, repo or tutorial found. The AI Tinkerers team page returned 403, so I couldn't check it. The AOL/Business Insider article doesn't mention a corporate-training winner. The win is plausible, because the Straits Times snippet describes a similar project, but it is not confirmed by name. The creator's promised \"vibe coding tutorial\" is not linked in the post.",
+  "steps": [
+   "Go to https://www.neuroflix.sg/ and join the waitlist (the product is in early access).",
+   "According to the site, upload a document, slide deck or raw notes.",
+   "Optionally add team members' photos to cast them in the episodes.",
+   "Generate the video module and its storyboard. The site also describes turning a PDF into a course, then each lesson into a video.",
+   "Deploy it with the AI assessments, which the site says measure retention.",
+   "Check the output before using it for compliance: the terms, as summarised by search, say it does not replace professional or legal advice."
+  ],
+  "not_found": "No public repo for the team's app and no sign of the promised vibe coding tutorial (one web search). The AI Tinkerers team page and the Straits Times copy on Magzter both returned 403. I saw no pricing on the homepage. The site's claim of 95% retention for video versus 10% for text is given without support in what I read, and I did not check it.",
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.0529946,
-  "checked_at": "2026-11-14",
+  "cost_usd": 0.19289150000000002,
+  "checked_at": "2026-12-04",
   "note": "2025-11-04_1935_DQMG1SKAY3y/DQMG1SKAY3y - my team was one of the winners of the cursor ai_description.md"
  },
  "DPb9W1sD02j": {
@@ -29944,34 +30110,76 @@
  },
  "DfSPrkdxygK": {
   "verdict": "unresolved",
-  "verdict_reason": "The post is a claim with no linked resource. I found no public write-up of the rec_* scores, the \"25 models\" or the emergency-batch and live-video behavior. Only the general idea of on-device ML in TikTok is supported.",
+  "verdict_reason": "The source is ayoships' own teardown (Ayo Omolewa), but he has published no code or full write-up that I could find, so the rec_* scores, motion and battery signals, emergency batches and sleep model are unconfirmed. Independent research supports only that TikTok runs some on-device models (face age and sex), not these feed behaviours.",
   "resources": [
    {
-    "name": "Developer Claims TikTok Secretly Rates How Attractive You Are (Bro Bible)",
-    "url": "https://brobible.com/culture/article/developer-claims-tiktok-rates-users-attractiveness/",
+    "name": "ayoships: TikTok runs 25+ AI models right on your phone",
+    "url": "https://ayoships.com/work/tiktok",
     "kind": "page",
     "found_via": "search",
-    "verified": false,
-    "confidence": "low",
-    "evidence": "The search snippet names Ayoships (Ayo Omolewa) as having extracted TikTok's on-device models. That was about face, age and mood analysis, not the rec_* scores. I did not open the page."
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The creator's own page, dated Nov 3, 2026, for this video; it is only a teaser and says full breakdowns with code go to his email list first."
    },
    {
-    "name": "TikTok on-device model analysis (arXiv 2403.19717)",
+    "name": "What TikTok sees (ayoships browser face tool)",
+    "url": "https://ayoships.com/tools/tiktok-face",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Same creator's follow-up tool estimating attractiveness, age, gender and mood from a photo; it does not cover the feed scores in this reel."
+   },
+   {
+    "name": "TikTok Runs 25+ AI Models Just to Pick Your Next Video (MayhemCode)",
+    "url": "https://www.mayhemcode.com/2026/11/tiktok-runs-25-ai-models-just-to-pick.html",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Summarises the same claims and says there is no full technical write-up or TikTok confirmation, and that the unsent-message claim has no traceable source."
+   },
+   {
+    "name": "arXiv 2403.19717: on-device model analysis including TikTok",
     "url": "https://arxiv.org/html/2403.19717v1",
     "kind": "paper",
-    "found_via": "search",
+    "found_via": "post",
     "verified": false,
-    "confidence": "low",
-    "evidence": "The search summary says TikTok runs local face, age and gender models on camera frames. It is independent support for on-device models but says nothing on recommendation scores. I did not open it."
+    "confidence": "medium",
+    "evidence": "Independently reports a TikTok on-device camera model estimating age and sex (first 100,000 characters read); it was already listed in this post's earlier research notes and does not cover feed signals."
+   },
+   {
+    "name": "How TikTok recommends videos #ForYou (TikTok newsroom, 2020)",
+    "url": "https://newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Official list of interactions, video information and device or account settings (lower weight); it does not mention motion, battery or sleep detection."
    }
   ],
-  "vault_notes": [],
-  "ig_posts": [],
-  "steps": [],
-  "not_found": "The creator's own write-up or code for the rec_skip, rec_finish and rec_like_model_score fields could not be found. The claims about 25+ models, emergency batches, live-video insertion and unsent-message collection are unchecked. The vault has no note on this post. The two search hits I opened (PromptZone, Zeli) cover a different TikTok reverse-engineering project, a signing-library scraper, and don't mention these fields.",
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/deadends/IG dead ends - other.md",
+    "covers": "Lists this post as an open dead end; no resource or steps seen in the matching line."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DeUlQTQxv5O",
+    "relation": "similar",
+    "why": "Same creator doing the same kind of app teardown, on Duolingo's churn and notification code."
+   }
+  ],
+  "steps": [
+   "Read ayoships.com/work/tiktok; to get the code he describes, join the email list there (not tested, and no public copy found).",
+   "Optionally try ayoships.com/tools/tiktok-face with the sample photo or your own; the page says the photo stays on your device.",
+   "Treat the feed claims as one developer's unverified findings: collecting a signal does not show it is used for ranking."
+  ],
+  "not_found": "No public code or full write-up for the rec_* fields, the 25+ models, the emergency batches, live-video insertion, sleep or next-open prediction, or unsent-message collection. I found no TikTok confirmation or denial. The X post could not be opened (HTTP 402).",
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.0733063,
-  "checked_at": "2026-11-14",
+  "cost_usd": 0.19907819999999998,
+  "checked_at": "2026-12-04",
   "note": "2026-11-03_1725_DfSPrkdxygK/DfSPrkdxygK_description.md"
  },
  "DeMO_acsQwF": {
@@ -34939,44 +35147,85 @@
   "note": "2025-03-03_0758_DGGk1iThYHS/DGGk1iThYHS - Ask THIS Question on Your Next Date_description.md"
  },
  "DCC7AljS_kS": {
-  "verdict": "unresolved",
-  "verdict_reason": "The reel names hire.dev as a live beta tool, but the site wouldn't load and search found nothing about it or its creator. The 75% claim has no source in the post.",
+  "verdict": "partly_valid",
+  "verdict_reason": "The tool exists, but it is Hyrd.dev, not \"hire.dev\", which showed a Namecheap parking page. The \"75% of resumes never reach a human\" claim is unsupported: it is widely traced to an undocumented 2012 sales pitch by Preptel, a resume-optimization company.",
   "resources": [
    {
-    "name": "hire.dev",
-    "url": "https://hire.dev",
+    "name": "Hyrd.dev",
+    "url": "https://www.hyrd.dev/",
     "kind": "tool",
-    "found_via": "post",
-    "verified": false,
-    "confidence": "low",
-    "evidence": "The reel names it as the live beta site, but the fetch failed with connection refused, so I couldn't check it."
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Its headline \"Bypass ATS & Land More Coding Interviews\" matches the garbled on-screen text, the name sounds like the spoken \"hire.dev\", and it offers one-click ATS resumes, free during beta; no creator name is listed and I did not test the generator."
+   },
+   {
+    "name": "The ATS Resume Rejection Myth (The Interview Guys)",
+    "url": "https://blog.theinterviewguys.com/?p=1967",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Checks the post's 75% claim, tracing it to Preptel with no published method and noting that automatic rejection mostly comes from recruiter-set knockout questions."
    }
   ],
-  "vault_notes": [],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/ATS tips - Key insights resume structure.md",
+    "covers": "How to tailor a resume for ATS: job-description keywords, skills section, format and quantified results. It does not mention Hyrd.dev."
+   },
+   {
+    "path": "ZAIHub/Open Source Job Application Workflow - Medium and LinkedIn writeup.md",
+    "covers": "The user's own reusable AI prompt (public gist) that takes a job URL and produces an ATS-tailored resume, fit score and outreach messages."
+   }
+  ],
   "ig_posts": [
    {
     "shortcode": "DTTz2HvDNQe",
     "relation": "similar",
-    "why": "Walkthrough for making an ATS resume with Claude prompts and LaTeX in Overleaf, a different route to the same result."
+    "why": "Makes an ATS resume with Claude prompts and LaTeX in Overleaf."
+   },
+   {
+    "shortcode": "DUk9zjvjNty",
+    "relation": "similar",
+    "why": "Three-prompt ChatGPT method for tailoring a resume to pass ATS."
+   },
+   {
+    "shortcode": "DW5bfmLt4bS",
+    "relation": "similar",
+    "why": "Career-Ops, an open-source Claude Code tool that creates job-specific resume PDFs."
    },
    {
     "shortcode": "DXAYA7Gii95",
     "relation": "similar",
-    "why": "career-ops tool that generates an ATS-optimized CV from a job posting."
+    "why": "Also Career-Ops, which scores job listings and makes ATS-optimized CVs."
+   },
+   {
+    "shortcode": "DYXVTzkuD-n",
+    "relation": "similar",
+    "why": "JustHireMe, an open-source app that turns a job URL into a tailored resume and cover letter."
+   },
+   {
+    "shortcode": "DelSdCDmd2I",
+    "relation": "similar",
+    "why": "A Claude Code job search framework that drafts a tailored CV and cover letter."
+   },
+   {
+    "shortcode": "DfAYKU-EwIK",
+    "relation": "similar",
+    "why": "Dossier, a self-hosted tool that tailors resumes to job descriptions."
    }
   ],
   "steps": [
+   "Go to hyrd.dev, not hire.dev. The page says it is free during beta, which may have changed.",
    "Copy the full job description from LinkedIn or another job site.",
-   "Open hire.dev, where your resume is already uploaded.",
-   "Click Custom job generation.",
-   "Paste the job description.",
-   "Click Generate ATS resume and wait about 10 seconds.",
-   "Review the list of changes, then download the PDF."
+   "With your resume uploaded, choose custom job generation, paste the text and click Generate ATS Resume (as shown in the reel).",
+   "Review the list of changes and remove anything untrue before downloading the PDF."
   ],
-  "not_found": "hire.dev did not load (connection refused). Web search found nothing on the site or on Anthony Sistilli's tool. The 75% figure is unsourced and I didn't check it. The steps above come from the reel's transcript, not from the site.",
+  "not_found": "No page naming the creator (Anthony Sisti) as the maker of Hyrd.dev was found. The site's FAQ answers did not load, and the resume generator itself was not tested.",
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.04883280000000001,
-  "checked_at": "2026-11-14",
+  "cost_usd": 0.2546247,
+  "checked_at": "2026-12-04",
   "note": "2025-03-03_0757_DCC7AljS_kS/DCC7AljS_kS - 75 of resumes never even get read_description.md"
  },
  "DCOxShmAOSX": {
@@ -42973,5 +43222,1600 @@
   "cost_usd": 0.06666440000000001,
   "checked_at": "2026-11-25",
   "note": "2024-06-29_0850_CdNjTSeIzud/CdNjTSeIzud - Use this audio for your reels_description.md"
+ },
+ "DgX8Vc-B_pj": {
+  "verdict": "partly_valid",
+  "verdict_reason": "LearnHarness is real, open source (AGPL-3.0), and its site and README describe the probe, plan, teach and knowledge-graph features in the reel. \"Completely free\" is overstated: the app costs nothing, but you pay for the AI model through an API key or subscription, or point it at your own endpoint.",
+  "resources": [
+   {
+    "name": "amosblomqvist/learnharness",
+    "url": "https://github.com/amosblomqvist/learnharness",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Linked from learnharness.ai; the README matches the reel's flow (measure what you know, plan, teach step by step, persistent knowledge graph) and showed about 13.9k stars."
+   },
+   {
+    "name": "LearnHarness website and download",
+    "url": "https://learnharness.ai",
+    "kind": "tool",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The address is given in the post, and the page describes the same free open-source desktop tutor."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/repo - mattpocock - skills.md",
+    "covers": "Not LearnHarness. It records an installed `teach` skill (`/teach the topic`) that teaches over several sessions and saves lessons, notes and progress in a folder."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/Mollick - AI Updated tutoring prompt v2.md",
+    "covers": "Not LearnHarness. A tutoring prompt that asks your level and prior knowledge, then guides you one question at a time."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DWwLNehlmoy",
+    "relation": "similar",
+    "why": "Includes a Socratic tutor prompt for Claude that asks what you already know, guides you step by step and re-tests you."
+   },
+   {
+    "shortcode": "Db6SuH6jDiq",
+    "relation": "similar",
+    "why": "Copy-ready Claude prompts that act as a step-by-step personal tutor."
+   },
+   {
+    "shortcode": "DfpeHL1NMHT",
+    "relation": "similar",
+    "why": "Builds an AI curriculum with NotebookLM modules where you must pass quizzes before moving on."
+   }
+  ],
+  "steps": [
+   "Download the app from learnharness.ai or GitHub Releases: macOS (Apple Silicon), Windows x64, or Linux x64 (AppImage or .deb). The README lists no ARM Linux build, so don't expect it to run on a Raspberry Pi.",
+   "On Windows, expect an \"unknown publisher\" or SmartScreen warning, because the installer is unsigned.",
+   "Connect a model: a provider API key, a ChatGPT, GitHub Copilot or Grok subscription, an installed Claude Code CLI, or a custom OpenAI-compatible endpoint (including a local server).",
+   "Pick your models and start a session with your learning goal. You can attach PDFs, photos or other files.",
+   "Answer the probing questions so it can find where your understanding ends, then follow the lesson map it builds.",
+   "At each step, predict or explain your reasoning in your own words before reading its explanation, then do the practice.",
+   "Come back later to build on the local knowledge graph, which can also be filled by importing your notes.",
+   "Watch costs: the built-in meter only estimates known API charges, not subscription, CLI or custom-endpoint use. Dictation and web search need separate keys."
+  ],
+  "not_found": "No need to comment \"free\": the link is public. I did not install or test the app, so how well it teaches or remembers is unchecked.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.2621225,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-30_1338_DgX8Vc-B_pj/DgX8Vc-B_pj_description.md"
+ },
+ "DgXtyvOsO14": {
+  "verdict": "promo",
+  "verdict_reason": "This is a promotional reel for a real product: Tencent's WorkBuddy, whose official changelog lists a Library for storing and publishing work. I found nothing official confirming the demo's calendar update, or team comments leading the agent to update the same published page.",
+  "resources": [
+   {
+    "name": "WorkBuddy (official site)",
+    "url": "https://www.workbuddy.ai",
+    "kind": "product",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The link in the caption opens a page titled 'WorkBuddy - AI Agent for Everyday Office Work'; only the title was readable, and the docs on the same domain describe a Tencent desktop agent."
+   },
+   {
+    "name": "WorkBuddy changelog (Library entries)",
+    "url": "https://www.workbuddy.ai/docs/workbuddy/Changelog",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Lists 'Library launched for centralized artifact management and publishing' (5.7.6) and direct uploads from tasks to Library (5.8.4); it does not mention comments or calendars."
+   },
+   {
+    "name": "WorkBuddy overview docs",
+    "url": "https://www.workbuddy.ai/docs/workbuddy/Overview",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Describes a Tencent desktop agent that carries out office tasks and works with local folders you authorize."
+   },
+   {
+    "name": "WorkBuddy pricing",
+    "url": "https://www.workbuddy.ai/docs/workbuddy/pricing",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Official plans: Free at $0 with 100 credits a month, Pro at $10 a month or $96 a year; Library limits are not mentioned."
+   },
+   {
+    "name": "News: WorkBuddy knowledge base adds HTML publishing and comments",
+    "url": "https://completeaitraining.com/news/workbuddy-updates-knowledge-base-with-html-support-for-ai/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Third-party article (August 2026) reporting publish-to-link with reader comments, close to the reel's publish step, though it calls the feature a knowledge base and says nothing about the agent updating the page from comments."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DdRCQVVSIHT",
+    "relation": "similar",
+    "why": "Describes agents working from a shared live knowledge base (Notion) and writing results back to it."
+   },
+   {
+    "shortcode": "DeKfTg5vIZz",
+    "relation": "similar",
+    "why": "Keeps your voice, audience and business context as text files an AI agent reads, so you don't paste it into each chat."
+   },
+   {
+    "shortcode": "DfTRiosCq6u",
+    "relation": "similar",
+    "why": "Claude Obsidian is a different tool that also keeps your material in a persistent, linked store an AI works from."
+   }
+  ],
+  "steps": [
+   "Go to https://www.workbuddy.ai and get WorkBuddy. A third-party review says the international version runs on Mac, Windows and web, with Linux builds listed only on the China site.",
+   "Register an account, open the app and click Login. It needs a network connection.",
+   "Check credits before relying on it: Free is $0 with 100 credits a month, Pro is $10 a month or $96 a year.",
+   "Put your briefs, scripts and notes in the Library. The changelog says files can be uploaded to it directly from tasks (5.8.4 and later).",
+   "Ask the reel's question: \"What do I need to deliver this week?\" Check the answer against your own files.",
+   "To follow the demo, ask it to move a deliverable's date on the existing calendar, then publish and share the link. Confirm for yourself that it edits the same page rather than making a new one."
+  ],
+  "not_found": "No official documentation for how to use the Library, its comments, calendar updates, storage limits or which plans include it. The product home page returned only its title, and I did not install or test the app, so the demo is unchecked.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.2698418,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-30_1336_DgXtyvOsO14/DgXtyvOsO14_description.md"
+ },
+ "DfFsY3aA91z": {
+  "verdict": "promo",
+  "verdict_reason": "This is a partner ad (#grokbotpartner), and the creator's Florian, Lego and Squash template is offered only by commenting \"Bot\"; I found no public copy. Grok Bot is real, and official docs support cloud work with the laptop closed and delegation to Cursor Cloud Agents, but I found nothing confirming the tester's self-recorded videos.",
+  "resources": [
+   {
+    "name": "Grok Bot documentation",
+    "url": "https://docs.grok.com/grok-bot",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened via the redirect from docs.x.ai; it describes the Grok Bot agents with cloud computers that the post uses, though not the creator's own bots."
+   },
+   {
+    "name": "Grok Bot FAQ (plans, laptop closed, template sharing)",
+    "url": "https://docs.grok.com/grok-bot/faq",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "States that closing the laptop does not stop a background turn or routine, and lists the plans that include Grok Bot."
+   },
+   {
+    "name": "Grok Bot for teams and enterprises (Cursor Cloud Agent delegation)",
+    "url": "https://docs.grok.com/grok-bot/teams-and-enterprises",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Says Grok Bot can delegate coding tasks to Cursor Cloud Agents, which is what the post says Lego does."
+   },
+   {
+    "name": "Templates for Grok Bot guide",
+    "url": "https://grok.com/guides/bot/templates-for-grok-bot",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Explains how to share and add Bot templates; it does not include the creator's template."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DKPYNExAzlV",
+    "relation": "similar",
+    "why": "Atoms (formerly MGX) uses a named AI agent team with product, architect and engineer roles to build software."
+   },
+   {
+    "shortcode": "Dd1_GC-sJVz",
+    "relation": "similar",
+    "why": "Another comment-gated Grok Bot partner promo showing a set of named bots, each with one job, though for personal tasks."
+   },
+   {
+    "shortcode": "Dd6YHdsjf7C",
+    "relation": "similar",
+    "why": "Agent Tincan handles handoffs between agents, including Grok Bot, Claude Code and Codex."
+   },
+   {
+    "shortcode": "DejwNU7sKwd",
+    "relation": "similar",
+    "why": "Tips for running a Claude Code agent team with roles, handoffs and overnight work on software."
+   }
+  ],
+  "steps": [
+   "Check your plan: the FAQ says Grok Bot comes with Premium, Super and Ultra (not Plus or Free), and with paid individual and Teams plans on legacy Cursor pricing.",
+   "To get the creator's template, comment \"Bot\" on the reel. If you receive a link, open it, choose Add to Grok Bot, and review the included context and integrations before adding.",
+   "Or build your own three bots (designer, coder, tester). Give each a job description that says what it owns and what work it refuses.",
+   "Connect the accounts each bot needs. Reinstall plugins and set up any MCP servers, scripts or API keys yourself, as templates don't carry all of these.",
+   "For the coder bot, make sure Cursor Cloud Agents are enabled and have access to your repository and a test environment.",
+   "Define the handoffs (design to code to test) and which actions need your approval first.",
+   "Add routines for recurring work. The FAQ says background turns and routines keep running with your laptop closed.",
+   "Before sharing your own bot, remove secrets from its configuration, then publish it as a template and copy the link."
+  ],
+  "not_found": "The creator's template and the prompts for Florian, Lego and Squash: no public copy turned up in web searches or the awesome-grokbot README (its full catalog was not searched). The tester bot sending videos of itself is not confirmed by the pages I opened. The @thepolymathapp app's own site was not identified or checked.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.21345570000000005,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-30_1334_DfFsY3aA91z/DfFsY3aA91z - andrewcodesmith Im building an app with Grok Bot_description.md"
+ },
+ "Df-6rIvhstl": {
+  "verdict": "not_valid",
+  "verdict_reason": "I found no source for the DARPA/ATIS Virginia pilot, the 200-person test zone or the 12 Hz voice pitch drop, and the only page carrying the script gives no verifiable evidence. 6G sensing research does discuss inferring gait and heart-rate data as a privacy risk, but that is not a deployed system, and the post ends in a comment-for-protocol spike detox pitch with no scientific support.",
+  "resources": [
+   {
+    "name": "6G: You Are the Interface (Forbidden Knowledge TV)",
+    "url": "https://forbiddenknowledgetv.net/6g-you-are-the-interface/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Carries the same script and figures as the reel, credits an earlier Instagram post by @1kingofthestreet (June 11), and gives no document or data for the pilot."
+   },
+   {
+    "name": "ISAC Privacy: Challenges and Solutions for 6G (Günlü et al.)",
+    "url": "https://arxiv.org/abs/2605.28325",
+    "kind": "paper",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The real basis for the concern: it says 6G sensing could profile movement and in advanced cases expose breathing or heart-rate data, and that this needs privacy controls."
+   },
+   {
+    "name": "NYU Abu Dhabi: e& and NYUAD 145 Gbps 6G terahertz trial",
+    "url": "https://nyuad.nyu.edu/en/news/latest-news/science-and-technology/2025/october/nyuad-researchers-achieve-6g-breakthrough.html",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Confirms the on-screen UAE 145 Gbps headline (October 2025), which is a throughput trial and says nothing about the reel's biometric claims."
+   },
+   {
+    "name": "Daily Beast: Trump's 6G remark at a White House roundtable",
+    "url": "https://www.thedailybeast.com/grandpa-trump-79-struggles-to-get-his-head-around-6g-at-roundtable-with-business-leaders",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Confirms the 'deeper view into somebody's skin' remark from December 2025, which the article presents as confusion about the technology."
+   },
+   {
+    "name": "PolitiFact: spike protein 'detox' claim rated False",
+    "url": "https://www.politifact.com/factchecks/2023/aug/02/instagram-posts/ditch-the-detox-the-spike-proteins-produced-from-c",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Rates as False the idea that vaccinated people can detox from spike protein, which bears on the protocol the caption offers."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The creator's 'spike cells detox protocol' is offered only to people who comment FREQUENCY, and a search for it under the creator's name found no public copy. I found no DARPA/ATIS pilot or 'Defense Communications Futures Report', but did not search DARPA's or ATIS's own archives. I did not check the Samsung white paper or Hexa-X deliverables, and did not separately check the nanobot claim.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.20859519999999998,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-30_1331_Df-6rIvhstl/Df-6rIvhstl_description.md"
+ },
+ "DgX9Wp8oJaZ": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a recap of a past NYC dancehall class by l.a.s_dancers, thanking attendees and crediting the videographer. It offers no resource, tutorial or checkable claim; the choreography and warm-up are mentioned but not taught or linked.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No web, vault or saved-post searches were run, as there is no resource to look for. The vault lookup supplied with the post found no notes by name or link.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.013408699999999999,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-30_1328_DgX9Wp8oJaZ/DgX9Wp8oJaZ_description.md"
+ },
+ "DgXYCtoAGM5": {
+  "verdict": "partly_valid",
+  "verdict_reason": "/visualnotes, /summary and /chaptermap aren't in the OpenAI slash-command reference I checked, so they appear to be informal prompt shorthand rather than secret codes. ChatGPT can act on them as plain instructions, but a cover photo gives it no book text, so results rest on what the model already knows; I did not test them.",
+  "resources": [
+   {
+    "name": "MavGPT newsletter page describing the book codes",
+    "url": "https://mavgpt.ai/newsletter/you-can-now-claim-your-business-in-chatgpt",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "It describes /visualnotes and /chaptermap as book codes; it does not mention /summary, and I can't tell whether it is the post's creator."
+   },
+   {
+    "name": "ChatGPT docs: slash commands reference",
+    "url": "https://learn.chatgpt.com/docs/reference/slash-commands.md",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The listed commands do not include the post's three, though the page does not say its list covers ChatGPT web."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
+    "covers": "Has an unchecked item on 'secret codes' as plain-text cues (godmode, L99, OODA, ghost); nothing on these book commands."
+   },
+   {
+    "path": "ZAIHub/chatgpt - Whole book summary The Obstacle Is the Way by Ryan Holiday.md",
+    "covers": "A saved ChatGPT whole-book summary of one book; it does not use these commands."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DWm2b_qDGPL",
+    "relation": "similar",
+    "why": "Another set of typed 'secret codes' used as prompt shortcuts, aimed at Claude rather than book notes."
+   },
+   {
+    "shortcode": "DWwLNehlmoy",
+    "relation": "similar",
+    "why": "Includes a prompt that summarises a named book or course into actionable lessons."
+   }
+  ],
+  "steps": [
+   "Treat the codes as shorthand and say what you want, naming the book and author.",
+   "Where you can, paste or upload the text or your own notes first, so the output isn't based only on the model's memory of the book.",
+   "Visual notes: \"/visualnotes: short visual notes for this book, one block per big idea, with headings, icons and simple diagrams.\"",
+   "Chapter map: \"/chaptermap: go chapter by chapter, giving each chapter's key point and how it fits the rest of the book.\"",
+   "Summary: \"/summary: summarise the main ideas of this book and what to do with them.\"",
+   "Check chapter names and quotes against the book before relying on them."
+  ],
+  "not_found": "No original source or official documentation for these three commands was found. The MavGPT author mentions a separate guide with 40 book codes and a setup prompt, which I did not obtain. The post's creator is unknown, the commands were not tested, and the post promises 5 codes while only 3 appear in the captured text.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.19799080000000002,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-30_1247_DgXYCtoAGM5/DgXYCtoAGM5_description.md"
+ },
+ "DgX9Z8xksCH": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The seven prompts are usable and Claude's computer use is real, but screen control alone is limited: browsers are view-only and Claude can't type in terminals. A speed test over Wi-Fi also doesn't show that your provider is at fault, so test wired before complaining.",
+  "resources": [
+   {
+    "name": "Let Claude use your computer (Claude Help Center)",
+    "url": "https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Official page for the desktop computer access the post relies on: macOS and Windows, with per-app approval, view-only browsers and no typing in terminals."
+   },
+   {
+    "name": "Schedule recurring tasks in Claude Cowork",
+    "url": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Covers the weekly Monday automation in prompt 7; tasks run remotely unless a folder is chosen."
+   },
+   {
+    "name": "Fix Slow Wi-Fi with Claude Code (NextWork)",
+    "url": "https://nextwork.ai/projects/991c3210-71aa-4e2e-a745-ea9081d0533a",
+    "kind": "guide",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "A close alternative, not the post's source, found through another saved post: measure speed, change one router setting at a time and keep only what helps (Mac, paid Claude plan, router admin access)."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/spectrum 2026.md",
+    "covers": "Your own slow-speed check from 2026-11-09 (165 Mbps down on Wi-Fi on a 1 Gig plan, 390 Mbps link), with next steps starting with a wired test before calling Spectrum."
+   },
+   {
+    "path": "2. Areas/Botstack/Pi/pi todo/plan - homePi wifi fix by claude.md",
+    "covers": "Claude's review of 7 days of homePi Wi-Fi drop logs with causes and fixes, the same job as prompt 3."
+   },
+   {
+    "path": "Scripts/wifi_band_guard_Script.md",
+    "covers": "A script that checks router, internet and DNS every 5 minutes on homePi and reconnects a dead Wi-Fi link."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DfgbDr-lO4D",
+    "relation": "same",
+    "why": "Same link: Fix Slow Wi-Fi with Claude Code (NextWork)."
+   }
+  ],
+  "steps": [
+   "The prompts are already in the note. To use screen access, update Claude Desktop (macOS or Windows; the help page says it isn't on Team or Enterprise by default) and turn on Settings > Capabilities (or System) > Enable computer use.",
+   "Keep the computer awake with the app open, approve each app when asked, and close sensitive files first, since Claude takes screenshots and there is no sandbox.",
+   "For speed tests, logs and adapter settings, use Claude Code on your own machine so commands can run there; computer use can't type into a terminal.",
+   "For router admin pages, use Claude in Chrome (computer use treats browsers as view-only) and type the router password yourself.",
+   "Before blaming your provider, run the speed test wired as well as on Wi-Fi. Your 2026-11-09 Spectrum note already lists this as the next step.",
+   "For the weekly monitor (prompt 7), choose a working folder so the task has 'Require this computer' on. Otherwise it may run remotely and not measure your home connection. The computer must be awake at 9:00 on Mondays.",
+   "Keep each prompt's rule of no changes without approval, and note the old router settings before changing anything."
+  ],
+  "not_found": "No public page or article from dominatingtech with these prompts turned up in one web search; the carousel appears to be the source. I did not test the prompts, and did not check the post's Meta AI objection-form tip, which is unrelated to Wi-Fi.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.19012369999999998,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-30_1244_DgX9Z8xksCH/DgX9Z8xksCH - dominatingtech Struggling with slow WiFi Claude_description.md"
+ },
+ "Df4rhJUIdx2": {
+  "verdict": "partly_valid",
+  "verdict_reason": "This is a career-opinion reel. The $85B figure matches one 2030 forecast seen in search results, but ARtillery forecasts only $60.4B, I found no primary source for the 75% of Fortune 500 claim, and VR headset shipments are falling while smart glasses grow.",
+  "resources": [
+   {
+    "name": "Virtual, Augmented and Mixed Reality market to reach USD 85.56 billion by 2030 (Barchart press release)",
+    "url": "https://www.barchart.com/story/news/36546882/virtual-augmented-and-mixed-reality-market-to-reach-usd-85-56-billion-by-2030-growth-driven-by-gaming-healthcare-and-enterprise-adoption",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The search result gives $20.43B in 2025 rising to $85.56B in 2030, about 4x, which fits the post; the page loaded empty and the post names no source."
+   },
+   {
+    "name": "ARtillery XR forecast (VR.org summary)",
+    "url": "https://vr.org/articles/artillery-xr-revenue-60-billion-2030-forecast-crossovers",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "A counter-forecast: XR revenue of $28.8B in 2025 rising to $60.4B in 2030, about 2.1x rather than 4x."
+   },
+   {
+    "name": "IDC: Smart glasses growth cools to 35% (Q2 2026)",
+    "url": "https://www.idc.com/resource-center/blog/smart-glasses-growth-cools-to-35-as-meta-doubles-down-on-distribution/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "XR headset and glasses shipments rose 35.3% year over year; headsets were only 15.4% of them and display-less audio glasses 70.3%."
+   },
+   {
+    "name": "Meta Wearables Device Access Toolkit",
+    "url": "https://developers.meta.com/wearables/device-access-toolkit/",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "A way to do the post's suggestion of building smart glasses apps, by connecting iOS or Android apps to Meta glasses; the post does not name it."
+   },
+   {
+    "name": "Meta Wearables developer docs: Build for Wearables",
+    "url": "https://wearables.developer.meta.com/docs/develop/",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Setup steps, supported glasses and developer mode for building glasses apps."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/VR Work/educative-AR-dev/webxr/01-paths-to-xr-development.md",
+    "covers": "Defines VR, AR, MR and XR and compares web, game engine and native development paths (read the first 40 lines)."
+   },
+   {
+    "path": "2. Areas/VR Work/XR monetization.md",
+    "covers": "A WebXR monetization blog link and two AI chat share links."
+   },
+   {
+    "path": "2. Areas/VR Work/z-xr/current state of VR.md",
+    "covers": "Loose VR links and Quest tool notes; no market figures."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/Smart glasses.md",
+    "covers": "Only a MYVU smart glasses product link."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [
+   "To build for Meta glasses, pick iOS (17.2+, Xcode 26.4+) or Android (10+, Android Studio Flamingo+, Kotlin 2.2+).",
+   "Install the Device Access Toolkit plugin for your platform in your AI coding tool, then start a new session.",
+   "Check the Version Dependencies page for the minimum Meta AI app and glasses firmware, then connect the glasses in the Meta AI app.",
+   "Turn on developer mode: in the Meta AI app, go to Settings > App Info, tap the App version number five times, enable Developer Mode and confirm.",
+   "Test with Mock Device Kit or physical glasses (Ray-Ban Meta, Meta Ray-Ban Display, Oakley Meta and others).",
+   "Before planning a release, check publishing status: a search summary of Meta's posts says public submission was still coming, with no date given."
+  ],
+  "not_found": "No primary source for \"75% of Fortune 500 companies use VR for training\"; the sites repeating it disagree on wording (use, pilot or deploy). The Barchart page loaded empty. I did not look for the creator's profile or later episodes of the series.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.2208806,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-30_1244_Df4rhJUIdx2/Df4rhJUIdx2_description.md"
+ },
+ "DgUC7izuF85": {
+  "verdict": "promo",
+  "verdict_reason": "The reel is a demo of the creator's own drone system that ends with \"Comment NRI for waitlist info\", and I found no public code, product page or independent test. The approach is technically plausible, but its performance claims rest only on the video.",
+  "resources": [
+   {
+    "name": "Elytra Systems website",
+    "url": "https://elytra.systems/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "The name matches the handle elytrasystems, but the page I opened describes balloon-launched counter-drone interceptors (plus video-based 3D mapping software, EnderEye), with no tiny whoop, indoor mapping or NRI waitlist, so it may be a different company."
+   },
+   {
+    "name": "Depth Anything V2",
+    "url": "https://github.com/DepthAnything/Depth-Anything-V2",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The reel names \"Depth Anything\" as its depth model but gives no version; this is the open depth model component, not the drone system."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
+    "covers": "Lists Depth Anything items for room reconstruction from phone photos and local video point clouds; nothing on this drone or its creator."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Dc2PyGNu9in",
+    "relation": "same",
+    "why": "Same link: Depth Anything V2."
+   },
+   {
+    "shortcode": "DXJ_FBjDs5w",
+    "relation": "similar",
+    "why": "DimOS is an open-source robot software stack that controls drones and robots using cameras and mapping, though its drone support is alpha."
+   },
+   {
+    "shortcode": "Da6tDoqDeve",
+    "relation": "similar",
+    "why": "depth-anything.cpp turns ordinary phone video into a voxel-style 3D point cloud using Depth Anything 3 and SLAM techniques, with no drone control."
+   },
+   {
+    "shortcode": "DeR1_SMgX3i",
+    "relation": "similar",
+    "why": "LingBot-Map is an open-source streaming 3D reconstruction tool that maps from video without a depth sensor."
+   },
+   {
+    "shortcode": "DeULCAPk8SW",
+    "relation": "similar",
+    "why": "SpatialLM labels doors, walls and furniture in point clouds, including ones made from single-camera video, much like the reel's labelling step."
+   },
+   {
+    "shortcode": "Df2pmnUKkLQ",
+    "relation": "similar",
+    "why": "DA3 Studio, built on depth-anything.cpp, makes a 3D point cloud from a single-camera walkthrough video."
+   }
+  ],
+  "steps": [],
+  "not_found": "No public repo, write-up or product page for this drone system turned up in web searches or a few GitHub repository searches. Waitlist details appear to be sent only after commenting \"NRI\". I did not check the creator's Instagram profile or bio. The object-labelling model, drone hardware and Depth Anything version are not named, and the 16 ms depth time and point counts are unchecked.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.2360697,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-30_0911_DgUC7izuF85/DgUC7izuF85_description.md"
+ },
+ "DgBgN8kNJOF": {
+  "verdict": "promo",
+  "verdict_reason": "This is an invited visit (\"we got invited\") promoting Connexion Spa, which is real and listed as open 24 hours at 36-18 Main St, Flushing. \"Date night at any hour\" is overstated: the rooftop pool closes at midnight, overnight visits cost $30 extra, and guests must be 18 or older.",
+  "resources": [
+   {
+    "name": "Connexion Spa official site (36-18 Main Street, Flushing)",
+    "url": "https://www.connexionspa.com/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The name matches the post's #ConnexionSpa hashtag, and the site shows a 24-hour Flushing spa with saunas, an outdoor pool, a restaurant and wristband billing."
+   },
+   {
+    "name": "Connexion Spa policies",
+    "url": "https://www.connexionspa.com/policy",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The spa's own rules give the 18+ age limit, ID and swimwear requirements, and rooftop pool hours."
+   },
+   {
+    "name": "Connexion Spa services and treatment prices",
+    "url": "https://www.connexionspa.com/services",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Same spa and address, listing massage, scrub and reflexology prices."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/deadends/IG dead ends - comment to get it.md",
+    "covers": "Lists an earlier post (DdHxfFVKdFT) about Connexion Spa as missing its address, website, prices and booking link. The address and website are now found; the admission price is still missing."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DdHxfFVKdFT",
+    "relation": "same",
+    "why": "Promotes the same Connexion Spa in Flushing; it was marked unresolved, and the official site found here answers it."
+   },
+   {
+    "shortcode": "DfDjgwrq-k1",
+    "relation": "similar",
+    "why": "Bathhouse Atlantic Ave in Brooklyn is another NYC spa-date option with a heated outdoor pool and sauna, though its listed hours are 8am to 11:30pm."
+   }
+  ],
+  "steps": [
+   "Go to Connexion Spa, 36-18 Main Street, Flushing. Call (718) 353-8086 or email info@connexionspa.com to get the current admission price before you go.",
+   "Both people must be 18 or older and bring a government-issued photo ID.",
+   "Pack swimwear for the pools (no thongs). Outside footwear, food and drinks aren't allowed, and approved slippers are sold at reception.",
+   "A day ticket covers 6 AM to 1 AM. Checking in from 1 to 6 AM, or checking out after 1 AM, costs $30 extra.",
+   "Use the rooftop and outdoor pool between 10 AM and midnight; it also closes in severe weather.",
+   "Don't leave mid-visit: leaving voids the pass.",
+   "Massages run 11 AM to midnight ($120 for 60 minutes, $180 for 90) and body scrubs 1 to 9 PM ($68 for 30 minutes). Food and treatments are charged to your wristband.",
+   "Check whether admission is separate from massage prices: the home page says it is, while the services page reading suggested it's included."
+  ],
+  "not_found": "No current general admission price. A $64.99 half-off grand-opening offer seen in search results has expired. The official pages I opened didn't mention the red light room or ice room; a Corner.inc search snippet mentions a red light room, but that page returned HTTP 429. I didn't check the spa's or creator's Instagram profiles.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.111006,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-30_0806_DgBgN8kNJOF/DgBgN8kNJOF_description.md"
+ },
+ "Df5MOyPgLEp": {
+  "verdict": "valid",
+  "verdict_reason": "\"Meat proxy\" is a real, widely discussed term, and the advice to read, check and rewrite AI output matches the original essay. The creator's full prompt list is sent only by comment and I found no public copy, but the main prompts are spoken in the reel.",
+  "resources": [
+   {
+    "name": "Don't be a meat proxy (Niklas Gruhn)",
+    "url": "https://gruhn.me/blog/2026-08-03/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: same title and argument (don't relay raw AI output; read, verify and reply in your own words). It does not contain Healey's prompts, and he does not cite it in the reel."
+   },
+   {
+    "name": "Simon Willison's link post on the essay",
+    "url": "https://simonwillison.net/2026/Aug/3/dont-be-a-meat-proxy/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: it credits Gruhn for the essay and also points to an earlier related use of the idea by Frank Allenby."
+   },
+   {
+    "name": "meat proxy (Thoughtworks Technology Radar)",
+    "url": "https://www.thoughtworks.com/radar/techniques/meat-proxy",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search results show it defines the term as passing unverified LLM output to a colleague; I did not open it."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/Prompts - Ruthless mentor.md",
+    "covers": "A one-line prompt asking the AI to stress test every idea; a related habit, not this post's list."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/prompt - 5 ChatGPT Prompts To Unlock ChatGPT’s Genius Strategic Brain.md",
+    "covers": "Includes prompts that challenge your core assumptions and suggest small experiments to test them."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DThNJczkuoz",
+    "relation": "similar",
+    "why": "Eight thinking-partner prompts, including one that surfaces unstated assumptions and asks what changes if they are wrong."
+   },
+   {
+    "shortcode": "DdCAgAOmHv9",
+    "relation": "similar",
+    "why": "A Claude custom instructions prompt that makes it challenge your assumptions and flag confidence levels."
+   },
+   {
+    "shortcode": "DfWPVu7gcmA",
+    "relation": "similar",
+    "why": "Includes a devil's advocate prompt that challenges every assumption and pushes back on your logic."
+   }
+  ],
+  "steps": [],
+  "not_found": "Healey's comment-gated prompt list: I found no public copy in the vault, the saved posts or web searches. I did not check his Instagram profile or its links directly, and did not find a website or Substack of his.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.20840329999999999,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-29_2133_Df5MOyPgLEp/Df5MOyPgLEp - eugbrandstrat Dont be a meat proxy_description.md"
+ },
+ "DgVuo85BrmP": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is an opinion reel about how \"elite thinkers\" see the world, ending in a follow request. It names no guide, tool, book or source, and offers no evidence for its claim, so no web search was done.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No resource is offered in the caption, transcript or on-screen text. Name searches of the vault found no matching notes. The overlaid diagrams were not traced to their sources.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0245716,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-29_2132_DgVuo85BrmP/DgVuo85BrmP_description.md"
+ },
+ "DgVPdSpE4tK": {
+  "verdict": "promo",
+  "verdict_reason": "The carousel borrows a remote-job clip to funnel viewers into Graystone Trading's free masterclass for a stock-market system. The \"about 40K in August 2026\" and \"works up or down\" claims are unproven, and the post's own disclosure calls such earnings figures exceptional.",
+  "resources": [
+   {
+    "name": "Built In – remote tech jobs",
+    "url": "https://builtin.com/jobs/remote",
+    "kind": "tool",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Your saved post DRlmtCpDqa4 has the same clip and transcript, and its research read a builtin.com overlay in the video; I opened the page and it lists remote tech jobs, though some are hybrid."
+   },
+   {
+    "name": "Rat Race Rebellion",
+    "url": "https://www.ratracerebellion.com/",
+    "kind": "tool",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "The research on the same clip in DRlmtCpDqa4 read this site's overlay (misspelled) in the video; I opened it and it is a work-from-home job board."
+   },
+   {
+    "name": "Graystone Trading reviews (Trustpilot)",
+    "url": "https://www.trustpilot.com/review/graystonepremium.com",
+    "kind": "page",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Linked in your options trading note; it showed 691 reviews, 91% five-star, with visible one-star complaints about sales pressure, pre-recorded 'live' content and a roughly $7k price."
+   },
+   {
+    "name": "Graystone Trading Instagram (masterclass link in bio)",
+    "url": "https://www.instagram.com/graystonetrading/",
+    "kind": "page",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The post sends viewers to the bio link on this profile to register; I did not open it."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/nians notebook/options trading.md",
+    "covers": "Graystone Instagram, sales page, Trustpilot and Reddit links, plus notes reading '6,000 for the year', coaching sessions and a contract."
+   },
+   {
+    "path": "2. Areas/Career Development/tips tools/remote jobs.md",
+    "covers": "11 remote job boards (Wellfound, RemoteOK, Remotive, FlexJobs, Working Nomads and others); Built In and Rat Race Rebellion are not listed."
+   },
+   {
+    "path": "ZAIHub/search - Make Claude interview you - instagram saves.md",
+    "covers": "Mentions another graystonetrading post (DeFevq3lA22) for its side hustle prompts; nothing on this masterclass or the job sites."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DRlmtCpDqa4",
+    "relation": "same",
+    "why": "Same link: Built In – remote tech jobs."
+   },
+   {
+    "shortcode": "DSabopxCqaN",
+    "relation": "same",
+    "why": "Same link: Built In – remote tech jobs."
+   },
+   {
+    "shortcode": "DeFevq3lA22",
+    "relation": "same",
+    "why": "Graystone post offering the free class link by message."
+   },
+   {
+    "shortcode": "DeHsTcHEzG4",
+    "relation": "same",
+    "why": "Another Graystone carousel ending in the same free live masterclass pitch."
+   },
+   {
+    "shortcode": "DeMaX4Wk2Yy",
+    "relation": "same",
+    "why": "Same link: Graystone Trading Instagram (masterclass link in bio)."
+   },
+   {
+    "shortcode": "DeSA-JPk_IV",
+    "relation": "same",
+    "why": "Same link: Graystone Trading Instagram (masterclass link in bio)."
+   },
+   {
+    "shortcode": "DeZu7d_gWdA",
+    "relation": "same",
+    "why": "Graystone carousel promoting the same free masterclass, sent after messaging CLASS."
+   },
+   {
+    "shortcode": "DFf9NKkg5cX",
+    "relation": "similar",
+    "why": "Recommends a remote-only job board instead of LinkedIn and Indeed."
+   }
+  ],
+  "steps": [
+   "Skip the masterclass if you only want the job tip; the sites come from the borrowed clip, not from Graystone's offer.",
+   "Built In: open builtin.com/jobs/remote, set the Remote/Hybrid filter to Remote, then narrow by category, experience and company size.",
+   "Built In: use Save Job Alert (needs an account) to be notified of new matches.",
+   "Rat Race Rebellion: check the daily roundups and job listings, and sign up for email updates.",
+   "Before paying Graystone anything, read the options trading note, the Trustpilot complaints and the contract terms."
+  ],
+  "not_found": "The third site in the clip is still unknown. I did not re-extract video frames; the two site names rely on the earlier research on DRlmtCpDqa4. No public masterclass registration page turned up in search, and I did not open the bio link. I found nothing that verifies the 40K claim. I did not open the Reddit thread from the vault note.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.26712490000000005,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-29_1532_DgVPdSpE4tK/DgVPdSpE4tK - graystonetrading Click the link in my bio for my_description.md"
+ },
+ "DgL9B6HGPfG": {
+  "verdict": "partly_valid",
+  "verdict_reason": "GPT-6.2 Astra is real, and OpenAI's launch page describes its 3D, Blender and simulation abilities. The carousel is a curated highlight reel, and I found no original post, code or prompt for most of the seven community demos.",
+  "resources": [
+   {
+    "name": "Introducing GPT-6.2 Astra and Sol (OpenAI)",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official launch page covers 3D web builds, a Blender and Python vehicle simulation, availability and API pricing; it does not show these community demos."
+   },
+   {
+    "name": "vibeville-remake (makerjackie), unofficial remake of the Saffron Reach village",
+    "url": "https://github.com/makerjackie/vibeville-remake",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The README credits Danny Postma's VIBEVILLE, was built with Codex gpt-6.2-astra, and includes the remake prompt covering the Saffron Reach scene on the Games slide. It is not Postma's own code."
+   },
+   {
+    "name": "Danny Postma's original VIBEVILLE post on X",
+    "url": "https://x.com/dannypostma/status/2125521082711244920",
+    "kind": "video",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The remake's README links this as the original; I did not open it."
+   },
+   {
+    "name": "Vibeville remake live demo",
+    "url": "https://vibeville.ynot.games/en/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Listed in the remake README as the English demo; I did not open this URL."
+   },
+   {
+    "name": "OpenAI Developers showcase index",
+    "url": "https://developers.openai.com/showcase/llms.txt",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Lists GPT-6.2, 3D, Three.js and Blender example projects, though none of the creators named in the carousel."
+   },
+   {
+    "name": "Forest Walks (OpenAI showcase, GPT-6.2 Astra)",
+    "url": "https://developers.openai.com/showcase/forest-walks",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "An official GPT-6.2 Astra 3D example with the first build prompt and a live link; it is a close companion, not one of the carousel demos."
+   },
+   {
+    "name": "SkalskiP basketball AI post (GPT-6 Astra plus local models)",
+    "url": "https://x.com/skalskip92/status/2098072972011442316",
+    "kind": "video",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "Same creator as the Pose estimation slide, but it describes an earlier GPT-6 Astra pipeline and may not be the demo shown."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/VR Work/blender/codex blender.md",
+    "covers": "Link to Simon Willison's note on using coding agents with Blender on macOS, local Codex blender-terminal skill paths, and a Codex launch command with full access and no approvals. It does not mention GPT-6.2 or these demos."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Dc7etjGTTCY",
+    "relation": "similar",
+    "why": "An explorable 3D Hidden Leaf Village said to be built by GPT-6 Astra."
+   },
+   {
+    "shortcode": "Dd6PzfBs21L",
+    "relation": "similar",
+    "why": "A 3D game workflow using Tripo for assets and Astra for scene building and code."
+   },
+   {
+    "shortcode": "DdJ3WtSORK9",
+    "relation": "similar",
+    "why": "A 3D game built with GPT-6 Astra code and Tripo assets, the earlier model doing the same job as the Games slide."
+   },
+   {
+    "shortcode": "DdlrfKiNiVE",
+    "relation": "similar",
+    "why": "Zork rebuilt as a 3D game with Astra."
+   },
+   {
+    "shortcode": "DfaMh4djNc1",
+    "relation": "similar",
+    "why": "A Blender and Three.js 3D browser game workflow, mainly using Claude Opus 5.5 instead of GPT."
+   }
+  ],
+  "steps": [
+   "Use GPT-6.2 Astra in ChatGPT Work or Codex (Plus, Pro, Enterprise or Edu), or through the API as `gpt-6.2-astra`.",
+   "API price per million tokens on the launch page: $8 input, $0.40 cached input, $40 output. The cheaper `gpt-6.2-sol` is $2 / $0.10 / $10.",
+   "To try the village remake: clone github.com/makerjackie/vibeville-remake and install Node.js 22.12+ and pnpm. You also need a WebGL2 browser.",
+   "In the repo root run `pnpm install --frozen-lockfile`, then `pnpm dev`, and open http://localhost:5288/.",
+   "To rebuild it yourself, give Codex the prompt in `remake-kit/oneshot.en.md` with reference images. It asks for TypeScript, Vite and Three.js, with all assets generated in code.",
+   "The same prompt asks the agent to check its work with Playwright screenshot comparisons against the references and with performance tests.",
+   "For an official starting prompt, Forest Walks asks for a sunset forest trail with thick ferns and a nearby campfire the user finds by sound, then builds on it in later steps."
+  ],
+  "not_found": "I found no original post, code or prompt for the demos by @xbh_artist, @soya_da_yoot, @AmirMushich (robot hand), @withplayground or @TokenGremlin, and no confirmed original for @skalskip92's pose demo. Danny Postma's own code was not found. I did not open any X posts, and I viewed only one still frame per slide, not the videos. The saved post DfrDI7MvsWI is also by AmirMushich but covers a different project (pixel-art games).",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.45888490000000004,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-28_1820_DgL9B6HGPfG/DgL9B6HGPfG - openaidevs GPT62 can make sense of the world_description.md"
+ },
+ "DgSe8e8EXro": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The advice is reasonable general parenting guidance, and mimamoru, amae and student cleaning are real, but presenting it all as one age-by-age Japanese tradition is unsupported. \"Rarely punished before five\" is contradicted by survey data (about 71% of 3.5-year-olds were spanked sometimes or always), and \"no janitors\" is overstated.",
+  "resources": [
+   {
+    "name": "Scott Brooks (@scotti_brooks) thread: How to Raise a Child Who Respects You Without Fearing You",
+    "url": "https://threadreaderapp.com/thread/2093374998501355977",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Same title, age bands and points (amae, mimamoru, hansei, no comparisons, open door); it cites no sources, and I could not tell whether it or the carousel came first."
+   },
+   {
+    "name": "Japanese survey study on spanking at age 3.5 (PMC7492701)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7492701",
+    "kind": "paper",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Across 70,450 families, 62.8% sometimes and 7.9% always spanked at 3.5 (lower in the 2010 birth cohort, about 62% combined), against the post's 'rarely punish before five'."
+   },
+   {
+    "name": "Hiroshima University: Japan's hands-off formula (mimamoru) in disciplining schoolchildren",
+    "url": "https://www.hiroshima-u.ac.jp/node/64967",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Confirms mimamoru is a real approach, but it describes preschool educators handling children's conflicts, rests on a small focus-group study and does not measure child outcomes."
+   },
+   {
+    "name": "NPR: Without janitors, students are in charge of keeping school shipshape",
+    "url": "https://www.npr.org/sections/ed/2015/04/04/396621542/without-janitors-students-are-in-charge-of-keeping-school-shipshape",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Covers the student-cleaning practice; other search results say schools still employ staff for maintenance and deeper cleaning."
+   },
+   {
+    "name": "Wikipedia: Amae",
+    "url": "https://en.wikipedia.org/wiki/Amae",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search results describe amae (Takeo Doi) as seeking indulgent dependence, which continues into adulthood, so it is not simply a name for ages 0-5."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DXkSg6jCD_Q",
+    "relation": "similar",
+    "why": "A parenting carousel with the same aim of keeping children feeling safe to be honest after mistakes, using five questions to ask your child."
+   }
+  ],
+  "steps": [
+   "Ages 6-10, a point in the matching thread that is missing from this note's list: apologise to your child when you are wrong, to teach accountability."
+  ],
+  "not_found": "No authoritative Japanese source for the four-stage age framework, and nothing on the \"hansei at the family table\" or \"compare only to yesterday's self\" claims being Japanese family tradition (not searched individually). The NPR and Wikipedia pages were seen only in search results. The caption's list of accounts to follow was not checked.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.2185579,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-28_1130_DgSe8e8EXro/DgSe8e8EXro - pathsofstoicism What you watch every day shapes_description.md"
+ },
+ "Dc_mVnhovy5": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The caption gives the full ingredient list and the method up to arranging the mango, but the batter, assembly and baking steps are only \"continued in the comments\". I found no public copy of those steps, and the recipe's results can't be checked beyond the video.",
+  "resources": [
+   {
+    "name": "Mango sticky rice upside-down cake (reel by crystellepereira)",
+    "url": "https://instagram.com/reel/Dc_mVnhovy5/",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The opened page shows the same ingredients and partial method ending 'Method continued in the comments', but the visible comments held no further steps."
+   },
+   {
+    "name": "Mango sticky rice blondies by Crystelle Pereira (Pinterest copy of her Instagram post; a related recipe, not this cake)",
+    "url": "https://mx.pinterest.com/pin/crystelle-pereira-on-instagram-mango-sticky-rice-blondies-full-recipe-below-the-blondie-has-gone-to-thailand-ngl-i-was-sceptical-but-oh-my-go--365565694773140045/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The search result shows the same creator using a coconut sticky rice layer in a different bake; I did not open it."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The rest of the method (batter mixing, assembly, bake time, cooling and turning out) was not found. The comments visible to me didn't include it; open the reel in Instagram, load more comments and look for the creator's own. crystellepereira.com failed to load with a certificate error, and searches found no other public copy of this recipe.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.15772170000000002,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-28_1129_Dc_mVnhovy5/Dc_mVnhovy5_description.md"
+ },
+ "DgQv_pHGD_m": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Inversion is a real heuristic, well documented through Charlie Munger (who credited the mathematician Jacobi), and negative visualization is a real Stoic-linked practice. I found no source for the cover's claim that Elon Musk is \"a big believer in inversion thinking\", and did not find or check support for the Einstein attribution.",
+  "resources": [
+   {
+    "name": "Farnam Street: Inversion",
+    "url": "https://fs.blog/inversion/",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It describes the same method of asking what would guarantee failure and avoiding it, with Munger and Jacobi; it is a matching explainer, not a source the post cites."
+   },
+   {
+    "name": "Negative visualization (premeditatio malorum), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Negative_visualization",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "It covers the Stoic exercise the carousel names, including Seneca and Marcus Aurelius, and notes that the Latin label is largely a modern coinage."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/Botstack/Openclaw hub skills v1 12-30-26.md",
+    "covers": "Lists an \"Inversion Strategist\" skill (ask how to definitely fail, then avoid those paths) and a related \"Pre-Mortem Analyst\" skill, as short descriptions with trigger phrases."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No source showing Musk uses or endorses \"inversion\" by that name; search results only showed him talking about what could go wrong with rockets, or articles asserting the link without a direct quote. The Einstein attribution, which I saw only on the cover, was not searched. The post offers no guide or download of its own, and no saved post with the same or a close method turned up in the keyword search.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.22456510000000002,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-27_1900_DgQv_pHGD_m/DgQv_pHGD_m - businessdrivendreams Sometimes the clearest path_description.md"
+ },
+ "DgPtkymiLQQ": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The \"Install as app\" feature the prompt relies on is real (beta, Mac and Windows) and the slides' permission and re-approval points match Anthropic's help article. The exact prompt text is sent only by DM, and the result is an artifact in its own window that needs you online and signed in to Claude Desktop, not a standalone program.",
+  "resources": [
+   {
+    "name": "Install an artifact as an app (Claude Help Center)",
+    "url": "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: it confirms Share > Install as app, the Default, app-permission and full-access levels, and that permissions are asked again after every edit, as phase 4 says."
+   },
+   {
+    "name": "Turn artifacts into Mac and Windows apps (claude.com)",
+    "url": "https://claude.com/resources/articles/install-as-app",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Anthropic's page on the same feature; it says no packaging or signing is needed, but it has no example prompt."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/search - Make Claude interview you - instagram saves.md",
+    "covers": "Related only: collects the \"have the AI interview you first\" prompts from other saved posts. It does not include this post, the desktop app prompt or Install as app."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DYijb3ighQ5",
+    "relation": "similar",
+    "why": "GitHub Spec Kit also writes and clarifies a spec before building and then checks the result against it, though it is for coding agents and not installable Claude artifacts."
+   }
+  ],
+  "steps": [
+   "Use Claude for Mac or Windows, version 6.28899.0 or later. The feature is in beta on Free, Pro, Max, Ultra, Team and Enterprise; Enterprise owners must enable it first.",
+   "Paste the four phases from the post into a new chat (rebuilt from the slides, as the DM text isn't public). Phase 1: numbered questions in one message, then wait. Ask about weekly repetitive tasks, paid apps used for one or two features, connected tools, and Mac or Windows.",
+   "Phase 2: get 3 app ideas with what each replaces and saves, using only your numbers or 'unknown'. Pick one and approve a one-page spec: one screen, stored data, connectors, minimal permissions and what is out of v1.",
+   "Phase 3: build one self-contained artifact with clearable sample data, keyboard use, light and dark mode, saved data (or Export and Import), no external scripts or fonts, and empty, error and offline states.",
+   "Phase 4: have Claude walk through 5 real tasks, fix failures and list each permission with the reason. Test the tasks yourself too.",
+   "Install: open the artifact in the main Claude Desktop window, then choose \"Install as app\" from the title menu, right-click menu or Share, and confirm.",
+   "Allow only the permissions the app needs and leave full computer access off. Expect to be asked again after every edit.",
+   "Manage or remove the app under File > Apps. Requests the app makes to Claude count toward your plan's usage limits."
+  ],
+  "not_found": "The exact prompt text (sent by DM after commenting \"APP\") and the post's author; one web search for a public copy of the prompt did not find it. The help article doesn't say where app data is stored, and the prompt itself was not tested.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.24909689999999998,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-27_1004_DgPtkymiLQQ/DgPtkymiLQQ_description.md"
+ },
+ "CzOlfKprEei": {
+  "verdict": "valid",
+  "verdict_reason": "All three venues exist and offer what the reel shows, based on 2026 coverage for Recreation, the official page for Beat The Bomb and a Time Out listing for Swingers. One catch for competitive couples: Beat The Bomb's two-person missions are played as a team, and its head-to-head Arcade Bomb Battle needs at least 3 players.",
+  "resources": [
+   {
+    "name": "Recreation (bar at Moxy NYC Downtown), 26 Ann St",
+    "url": "https://downtownny.com/news/bars-games-downtown-nyc/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The Downtown Alliance guide describes Recreation's indoor Half-Court plus skee-ball, shuffleboard, Connect 4 and foosball, matching the basketball court in the reel."
+   },
+   {
+    "name": "Beat The Bomb Brooklyn, 255 Water St (DUMBO)",
+    "url": "https://beatthebomb.com/brooklyn",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official page matches the @beatthebomb tag and name on screen and lists the Paint, Foam and Slime Bomb missions."
+   },
+   {
+    "name": "Swingers, The Crazy Golf Club (NoMad), 35 W 29th St",
+    "url": "https://timeout.com/newyork/things-to-do/swingers-the-crazy-golf-club",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Time Out lists the indoor mini golf club matching @swingersus; the official site returned a 403, so current hours and prices are not confirmed there."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/dating/search - Hinge chats and IG saves review.md",
+    "covers": "Lists this reel with the three spots (Recreation NYC at Moxy Downtown, Beat the Bomb, Swingers) and matches to ask; has an open to-do to check Recreation NYC is still open. No addresses or prices for these three."
+   },
+   {
+    "path": "4. Archives/Evernote/Dotnet/September to do shopping.md",
+    "covers": "An old saved link to beatthebomb.com."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [
+   "Recreation: go to 26 Ann St (Moxy NYC Downtown, Financial District) for the Half-Court, skee-ball, shuffleboard, Connect 4 and foosball. The court also hosts classes and events, so check it is free before you go.",
+   "Beat The Bomb: book at brooklyn.tickets.beatthebomb.com. The Paint, Foam and Slime missions take 2 to 6 players and last 60 minutes.",
+   "Beat The Bomb prices start at $34.95 for missions and $19.95 for Arcade Bomb Battle (3 to 12 players). The page lists it as closed Monday and Tuesday.",
+   "Beat The Bomb: code BLAST25 gives 25% off for groups of 4 or more (double date), listed as running through Tuesday, December 1.",
+   "Swingers: go to 35 W 29th St. Time Out lists $28 per person for nine holes of golf, or $55 for a two-person golf and drinks package.",
+   "Check hours, prices and age rules for Recreation and Swingers before inviting anyone."
+  ],
+  "not_found": "Swingers' official pages returned HTTP 403, so its current hours, prices and age policy are unconfirmed. I found no general opening hours or game prices for Recreation.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.1814753,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-17_2153_CzOlfKprEei/CzOlfKprEei - Activity Date Nights are top tier Sometimes you_description.md"
+ },
+ "CxyjsbxIkhB": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a short amapiano legwork dance tutorial where the video itself is the lesson. The caption only asks viewers to follow, and names no link, guide or product.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The five moves aren't written out in the note, caption or transcript, so watch the reel to learn them. I did not watch the video or search the web.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0379881,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-17_2153_CxyjsbxIkhB/CxyjsbxIkhB - Follow me for more tutorials_description.md"
+ },
+ "CxaN9-EMmwn": {
+  "verdict": "promo",
+  "verdict_reason": "The reel advertises Southside Moves' paid Wednesday Afro classes in Dublin, with a short demo of Powerblow and Azonto. The studio is real, but I couldn't confirm that the 6:30pm Mash House and 7:30pm Dance Ireland slots still run.",
+  "resources": [
+   {
+    "name": "SouthSide Moves class schedule and booking",
+    "url": "https://www.southsidemoves.com/class-schedule",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The page lists SouthSide Moves Afrodance classes with Lapree and shows Dance Ireland, Foley Street in the footer, though it showed no days or times."
+   },
+   {
+    "name": "SouthSide Moves Linktree (Lapreelala)",
+    "url": "https://linktr.ee/Lapreelala",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The profile is labelled @southsidemoves and links to the booking site and an online course."
+   },
+   {
+    "name": "SouthSide Moves pre-recorded online course",
+    "url": "https://www.southsidemoves.com/course",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Linked from the creator's Linktree; I didn't open it, so I don't know its price or whether it teaches these two moves."
+   },
+   {
+    "name": "The Gloss article mentioning SouthSide Moves",
+    "url": "https://thegloss.ie/do-something-for-yourself-and-join-a-dance-class/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "It says Lapree Lala founded SouthSide Moves in 2017 and that it teaches Afro Dance and Amapiano in Dublin at MASH House."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DbW1KA3ts5k",
+    "relation": "similar",
+    "why": "Also advertises paid beginner-friendly Afro dance classes, but live online from New York."
+   }
+  ],
+  "steps": [],
+  "not_found": "No current timetable or prices: the schedule page showed class names but no days or times. Search summaries of undated TikTok posts disagree on the later Wednesday class (7:30pm at Dance Ireland or 8:00pm at Mash House). I found no standalone Powerblow or Azonto tutorial from this creator, and the vault has no note on this post or studio.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.1722295,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-17_2153_CxaN9-EMmwn/CxaN9-EMmwn - LEARN AFRO FROM SCRATCH EVERY WEDNESDAYS_description.md"
+ },
+ "CxPsp87tZni": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a self-contained exercise demo (12 reps, 4 sets, two water bottles) that points to no external guide, product or link and makes no real claim to check. I did not search the web.",
+  "resources": [],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/nians notebook/Abs.md",
+    "covers": "An older list of saved ab workout links and routines. It does not include this reel or a water bottle drill, but it is a natural place to file it."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No name for the exercise is given in the caption or description. I did not watch the video, so the movement is known only from the written description. No vault note found by name or keyword covers this reel.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0548448,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-17_2153_CxPsp87tZni/CxPsp87tZni - SAVE AND TRY_description.md"
+ },
+ "CqwDHE-ARow": {
+  "verdict": "promo",
+  "verdict_reason": "The post is an ad for Okayplayer's NYC newsletter. Okayplayer's NYC pages do show a sign-up prompt for NYC picks, but \"best NYC newsletter\" is marketing talk, and I couldn't confirm the sign-up link or whether the email is still sent.",
+  "resources": [
+   {
+    "name": "Okayplayer: What to Do in NYC This Weekend",
+    "url": "https://www.okayplayer.com/what-to-do-in-nyc-this-weekend/723263",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "The title matches the cover headline, and the page has an \"All our NYC recs, straight to your inbox\" sign-up prompt; the article is dated August 27, 2026."
+   },
+   {
+    "name": "Okayplayer New York section",
+    "url": "https://www.okayplayer.com/new-york",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Okayplayer's NYC page lists the weekend roundup and shows the same NYC recs sign-up button."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DFdU9qzPthN",
+    "relation": "similar",
+    "why": "Also promotes the LEVELUP in NYC events newsletter."
+   },
+   {
+    "shortcode": "DIb40GiP3YC",
+    "relation": "similar",
+    "why": "Promotes the LEVELUP in NYC weekly events newsletter, focused on networking and career events."
+   },
+   {
+    "shortcode": "DaOHUa9gO3L",
+    "relation": "similar",
+    "why": "Promotes a free weekly NYC newsletter (newyorkcitynewsletter.com) with ten picks of places and events."
+   }
+  ],
+  "steps": [
+   "Open okayplayer.com/new-york.",
+   "Use the SIGN UP button under \"All our NYC recs, straight to your inbox\".",
+   "Or read the \"What to Do in NYC This Weekend\" roundup on the site without signing up."
+  ],
+  "not_found": "The direct sign-up URL did not appear in the fetched page text. I couldn't confirm how often the newsletter is sent or whether it is still active. The latest NYC article seen on the section page was dated August 27, 2026. The vault search found no relevant note.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.11763329999999998,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-17_2153_CqwDHE-ARow/CqwDHE-ARow - The best NYC Newsletter for the culture_description.md"
+ },
+ "C3HP87UtJ3q": {
+  "verdict": "partly_valid",
+  "verdict_reason": "All three sites exist, though hiring.cafe now redirects to hiringcafe.com. The creator's responses and the lower competition on StillHiring.today are unproven, and I found nothing showing that its list is still being updated.",
+  "resources": [
+   {
+    "name": "HiringCafe (formerly hiring.cafe)",
+    "url": "https://hiringcafe.com/",
+    "kind": "tool",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "hiring.cafe returned a 308 redirect to this address, which then gave a 403; third-party pages describe it as a free search engine over employer career pages, and it is not limited to startup or tech roles by that description."
+   },
+   {
+    "name": "Wellfound",
+    "url": "https://wellfound.com",
+    "kind": "tool",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The site is a startup job marketplace where creating a profile and applying is free, matching the post."
+   },
+   {
+    "name": "StillHiring.today",
+    "url": "https://stillhiring.today",
+    "kind": "tool",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The page is a community-sourced, ungated list of tech companies still hiring, by Ross Pomerantz and Adam Schoenfeld, matching the on-screen text; it shows no update dates."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/Career Development/tips tools/remote jobs.md",
+    "covers": "A list of 11 remote job boards, including Wellfound (wellfound.com/jobs). HiringCafe and StillHiring.today are not in it."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DPmrQPtkfcp",
+    "relation": "same",
+    "why": "Recommends Wellfound for startup job openings, alongside SWE List and a SimplifyJobs GitHub list."
+   },
+   {
+    "shortcode": "DTTCvyKEh-N",
+    "relation": "same",
+    "why": "A carousel of remote job boards beyond LinkedIn and Indeed that includes Wellfound."
+   },
+   {
+    "shortcode": "DFf9NKkg5cX",
+    "relation": "similar",
+    "why": "Promotes a remote job board with AI job-search tools."
+   },
+   {
+    "shortcode": "DRlmtCpDqa4",
+    "relation": "similar",
+    "why": "Advises looking for remote jobs on niche sites."
+   },
+   {
+    "shortcode": "DSabopxCqaN",
+    "relation": "similar",
+    "why": "Lists free remote job boards to use instead of LinkedIn."
+   }
+  ],
+  "steps": [
+   "HiringCafe: go to hiringcafe.com and search by role and location; no account is needed.",
+   "Results default to the past 3 months sorted by relevance. For fresh openings, sort by \"Most recent\" or set Date Posted to \"Past 24 hours\".",
+   "Use the filters (experience, salary, work setting, company size, funding stage), then apply on the employer's own career page.",
+   "Optionally create an account to save searches and track applied jobs; the email digest of saved searches is reported to be for US users.",
+   "Wellfound: create a free profile at wellfound.com and apply to startup roles.",
+   "StillHiring.today: filter or search the company list, then confirm each opening is live on the company's careers page, since the list shows no update dates."
+  ],
+  "not_found": "hiringcafe.com refused the fetch (403), so its details come from third-party pages, including a competitor's review. I could not confirm that StillHiring.today is still updated: the latest post in its Substack archive that I saw is from March 2023. Nothing public backs the creator's response results or the lower-competition claim.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.13161850000000003,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-17_2153_C3HP87UtJ3q/C3HP87UtJ3q - I wanted to share some job boards that have_description.md"
+ },
+ "C2P36ORi5ic": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The reel is itself the tutorial and no separate guide or link is offered. Its on-screen text promises three steps but lists only two (kick + drop, cross step), and the rest of the caption advertises paid 1:1 coaching. I did not watch the video to check the moves.",
+  "resources": [
+   {
+    "name": "Amapiano legwork tutorial reel by ayo_n.g",
+    "url": "https://instagram.com/reel/C2P36ORi5ic/",
+    "kind": "video",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The saved note's on-screen text shows the reel itself teaches the sequence; I did not open the reel, and one web search showed no copy or longer version elsewhere."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/Dotnet/Dancing  dance.md",
+    "covers": "Old dance links, with a 'leg work' section holding the Instagram #legworktutorial tag page and one Instagram post link; it does not mention this reel or creator."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "C7t0FZtIy5v",
+    "relation": "similar",
+    "why": "An amapiano step tutorial reel with numbered on-screen captions, shot in a subway station."
+   },
+   {
+    "shortcode": "CxyjsbxIkhB",
+    "relation": "similar",
+    "why": "Another amapiano legwork tutorial reel, billed as five easy steps."
+   }
+  ],
+  "steps": [],
+  "not_found": "No third step, written breakdown or longer version of this tutorial turned up. Coaching is booked by DM, and the post gives no price.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0825006,
+  "checked_at": "2026-11-30",
+  "note": "2026-11-17_2153_C2P36ORi5ic/C2P36ORi5ic - Amapiano legwork tutorial_description.md"
+ },
+ "DeNeW1VMHvq": {
+  "verdict": "promo",
+  "verdict_reason": "This is an ad for Thistle's prepared meal delivery, posted from the thistleco account. Thistle is a real service, but I could not check the 109g protein and 46g fiber day total item by item.",
+  "resources": [
+   {
+    "name": "Thistle prepared meal delivery",
+    "url": "https://thistle.co",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The site sells ready-to-eat meals, snacks and cold-pressed juices made without gluten and dairy, matching the post; it listed prices from $11.50 per meal or $42 per week, and the menu changes weekly."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The day's totals could not be confirmed, since the post gives figures only for breakfast (22g protein, 17g fiber) and dinner (36g protein, 8g fiber). That leaves 51g protein and 21g fiber for lunch, snacks, juice or shot and dessert. A search summary of a Thistle landing page gave the Blue Wildflower smoothie 4.2g protein and 6g fiber, but that page now redirects to the home page. I found no listing for the dragon fruit cheesecake mousse cup. The site says no added sweeteners; the page I opened did not mention refined sugar.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0951816,
+  "checked_at": "2026-12-01",
+  "note": "2026-11-30_1815_DeNeW1VMHvq/DeNeW1VMHvq - thistleco 109g of protein and 46g of fiber IN ONE_description.md"
+ },
+ "C1FSTbBA7zN": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The calendar is real and complete in the post's own slides, but it covers 2024 and is now out of date, and the second slide says dates are subject to change. I did not check the individual dates against official organizers.",
+  "resources": [
+   {
+    "name": "Fete Finders website (the creator's event discovery and ticketing platform)",
+    "url": "https://www.fetefinders.com/",
+    "kind": "page",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "The link is in a vault travel note, and the opened site is Fete Finders, a Caribbean and Carnival event platform matching the account name; the captured page did not show this calendar."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/ToDo/2023 things to do , travel , trips , vacation , party.md",
+    "covers": "Has the fetefinders.com and fetelist.com links, party and carnival accounts, and a list of 2023 carnival and event dates. It does not have this 2024 calendar."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DfH5xkwMUCC",
+    "relation": "similar",
+    "why": "A month-by-month Caribbean and worldwide carnival calendar for 2027 from travelwithladychin, so it is the more current one for planning."
+   }
+  ],
+  "steps": [
+   "Use the post's slides only as a guide to roughly when each carnival happens; the dates are for 2024. Slide 1 gives parade/mas dates for January to June, and slide 2 covers the full year.",
+   "For current events, open fetefinders.com and use Discover Events, which says it filters by location, date and category.",
+   "Confirm each carnival's dates with its official organizer before booking flights or lodging."
+  ],
+  "not_found": "No newer Fete Finder calendar turned up in searches, and the site's homepage did not load its event list, so I couldn't see current listings. The 2024 dates were not checked one by one. The creator's Instagram profile was not opened.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.15093030000000002,
+  "checked_at": "2026-12-01",
+  "note": "2026-11-17_2153_C1FSTbBA7zN/C1FSTbBA7zN - Get ready to embark on a vibrant journey as we_description.md"
+ },
+ "C0bKov_okna": {
+  "verdict": "valid",
+  "verdict_reason": "The post is a self-contained how-to: the caption lists all 10 mobility exercises it promises and makes no further claim. It gives no reps, hold times or form cues, and I found no separate guide.",
+  "resources": [
+   {
+    "name": "10-exercise morning mobility routine by tenniswithdylan (the reel itself)",
+    "url": "https://instagram.com/reel/C0bKov_okna/",
+    "kind": "video",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The saved note's caption and transcript list all 10 exercises; I read the note but did not open the reel online."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/Oneil Calisthenics Training Program.md",
+    "covers": "A calisthenics programme whose rest days say \"Follow along: Stretch and Mobility\"; the lines I read show no link or exercise list there, so this routine could fill that slot."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DXJzIWYgrbZ",
+    "relation": "similar",
+    "why": "A daily morning bodyweight routine partly aimed at loosening hips and hamstrings, though it is more of a 400-rep workout."
+   },
+   {
+    "shortcode": "DaOhS6phvpj",
+    "relation": "similar",
+    "why": "A short morning movement routine that cites mobility benefits, though it is Qigong and Tai Chi style and its guide is sent only by comment."
+   }
+  ],
+  "steps": [],
+  "not_found": "One web search for the creator and routine found no matching page or fuller guide. I did not open the reel or the creator's profile, and did not check exercise form from the video.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.10606679999999999,
+  "checked_at": "2026-12-01",
+  "note": "2026-11-17_2153_C0bKov_okna/C0bKov_okna - 10 mobility exercises_description.md"
+ },
+ "C0UD3FQrrcq": {
+  "verdict": "valid",
+  "verdict_reason": "The workout is the reel itself, a bodyweight core routine with on-screen timing, and I found no separate guide or program. The caption's \"less injury down the line\" is a general claim that the post gives no evidence for.",
+  "resources": [
+   {
+    "name": "10 Minute Core Burner (the reel itself, filmed at P.I.T. Fitness)",
+    "url": "https://instagram.com/reel/C0UD3FQrrcq/",
+    "kind": "video",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The saved frames show the routine with its \"3x45 sec on/15 sec off\" and \"1x1 minute\" labels and a P.I.T. Fitness wall logo; I checked those local frames, not the live page."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/Dotnet/Work Out.md",
+    "covers": "YouTube links to other core and standing ab routines; it does not include this workout or creator."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DTOFPmSEjvj",
+    "relation": "similar",
+    "why": "A three-round bodyweight core circuit built around plank variations, counted in reps instead of timed blocks."
+   },
+   {
+    "shortcode": "DZtAzD-sS8h",
+    "relation": "similar",
+    "why": "A four-move home core routine with no equipment, counted in reps and sets."
+   },
+   {
+    "shortcode": "DfIHVPLA4U9",
+    "relation": "similar",
+    "why": "A three-round no-equipment floor core circuit with dead bugs, glute bridges, mountain climbers and side plank."
+   }
+  ],
+  "steps": [],
+  "not_found": "A web search found nothing on the creator, this routine or a written version. The two moving exercises are not named in the saved frames or text. The two timed blocks in the post's description plus the 1-minute plank total only 7 minutes, not 10. A third 3x45/15 movement would make exactly 10, so one may have been missed; I could only view three still frames, so replay the reel to check.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.13357,
+  "checked_at": "2026-12-01",
+  "note": "2026-11-17_2153_C0UD3FQrrcq/C0UD3FQrrcq - 10 Minute Core Burner_description.md"
  }
 }
