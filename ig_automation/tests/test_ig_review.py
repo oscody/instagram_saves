@@ -168,6 +168,24 @@ class ReviewLoopTest(unittest.TestCase):
         self.assertIn("no reply", [e["event"] for e in log])
         self.assertEqual(len(self.r.focus_items()), 3)
 
+    def test_parked_after_max_sends_with_no_reply(self):
+        self.r.main(["send", "focus"])
+        q = self.queue()
+        f1 = q["items"]["focus:Run doctor"]
+        f1["sends"] = [{"at": self.r.stamp(self.r.now() - timedelta(days=10 - n))} for n in range(self.r.MAX_SENDS)]
+        self.r.save_json(self.r.QUEUE_FILE, q)
+        self.r.main(["send", "focus"])
+        q = self.queue()
+        self.assertEqual(q["items"]["focus:Run doctor"]["status"], "parked")
+        self.assertEqual(len(q["items"]["focus:Run doctor"]["sends"]), self.r.MAX_SENDS)
+        self.assertNotIn("again", self.sent.read_text().split("F1 Focus topic", 1)[-1].split("\n")[0])
+        note = self.r.QUEUE_NOTE.read_text()
+        self.assertIn("## Parked (1)", note)
+        self.assertIn("**F1**", note.split("## Parked", 1)[1])
+        # a late reply still counts
+        self.r.main(["answer", "reviewed F1"])
+        self.assertEqual(self.queue()["items"]["focus:Run doctor"]["status"], "reviewed")
+
     def test_digest_save_ticks_note_and_vault_tick_counts(self):
         self.r.main(["send", "digest"])
         self.reply("save D1 please")

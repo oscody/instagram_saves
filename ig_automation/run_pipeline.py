@@ -646,8 +646,17 @@ def main() -> int:
             schedule_cap_retry()
             report_path, snapshot = write_daily_status()
             logger.info(f"Daily status snapshot appended to {report_path}")
-            posted = post_daily_status(snapshot)
-            if posted:
+            health = load_health_state()
+            if (stop_alert() and health.get("last_status_post_result") == "sent"
+                    and health.get("last_status_post_date") == datetime.now().astimezone().strftime("%Y-%m-%d")):
+                # Stopped (logged out or blocked): every snapshot is the same, so post only the first one each day.
+                logger.info("Stopped, and today's status snapshot was already posted: not posting it again")
+                posted = None
+            else:
+                posted = post_daily_status(snapshot)
+            if posted is None:
+                pass
+            elif posted:
                 logger.info("This run's status snapshot posted to the configured Hermes chat")
             else:
                 logger.error("Could not post this run's status snapshot to Hermes; see the delivery error")

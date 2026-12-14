@@ -18,6 +18,8 @@ Replies are read from the Hermes history (~/.hermes/state.db), opened read only.
 Hermes keeps answering your messages as usual. Ticking a pick or a tip in the vault counts as reviewed too.
 
 An item sent with no reply is logged as "no reply" and comes back 3 days later; new items fill the days in between.
+After MAX_SENDS sends with no reply it is parked: it is not sent again and is listed under "Parked" in the vault
+queue note. A reply or a vault tick still counts, and `resend` brings it back.
 
 Commands:
     ig_review.py send playbook|digest|focus|deadend   check replies, then send the next item of that kind
@@ -62,6 +64,7 @@ HERMES_CHAT = os.environ.get("HERMES_REVIEW_CHAT", "-1003669321180")
 HERMES_THREAD = os.environ.get("HERMES_REVIEW_THREAD", "1792")
 
 COME_BACK_DAYS = 3
+MAX_SENDS = 3  # sends with no reply before an item is parked in the vault queue note instead of sent again
 LETTERS = {"playbook": "P", "digest": "D", "focus": "F", "deadend": "X"}
 KINDS = {v: k for k, v in LETTERS.items()}
 ICONS = {"playbook": "📘", "digest": "📰", "focus": "🎯", "deadend": "🧱"}
@@ -306,8 +309,15 @@ def pick_next(q: dict, kind: str) -> tuple[dict, dict] | None:
         item = q["items"].get(c["key"])
         if c["done_in_vault"] or not item or item["status"] not in ("sent", "later"):
             continue
-        if t - parse(item["sends"][-1]["at"]) >= timedelta(days=COME_BACK_DAYS):
-            due.append((parse(item["sends"][-1]["at"]), c, item))
+        if t - parse(item["sends"][-1]["at"]) < timedelta(days=COME_BACK_DAYS):
+            continue
+        if item["status"] == "sent" and len(item["sends"]) >= MAX_SENDS:
+            log("no reply", item, sent_at=item["sends"][-1]["at"])
+            item["status"] = "parked"
+            item["parked_at"] = stamp()
+            log("parked", item, times=len(item["sends"]))
+            continue
+        due.append((parse(item["sends"][-1]["at"]), c, item))
     if due:
         _, c, item = min(due, key=lambda d: d[0])
         if item["status"] == "sent":
@@ -617,7 +627,7 @@ def check(q: dict) -> list[str]:
     for kind in ("playbook", "digest"):
         for c in candidates(kind):
             item = q["items"].get(c["key"])
-            if c["done_in_vault"] and item and item["status"] in ("new", "sent", "later"):
+            if c["done_in_vault"] and item and item["status"] in ("new", "sent", "later", "parked"):
                 item["status"] = "reviewed"
                 item["answered_at"] = stamp()
                 item["replies"].append({"at": stamp(), "word": "ticked", "text": "", "source": "vault"})
@@ -711,6 +721,7 @@ def write_queue_note(q: dict) -> None:
         total = len(candidates(kind))
         lines.append(f"* {ICONS[kind]} {kind.capitalize()}: {sum(i['status'] == 'reviewed' for i in mine)} reviewed, "
                      f"{sum(i['status'] in ('sent', 'later') for i in mine)} waiting for a reply, "
+                     f"{sum(i['status'] == 'parked' for i in mine)} parked, "
                      f"{total - sum(i['status'] != 'new' for i in mine)} not sent yet")
     lines += ["", f"## Waiting for a reply ({len(waiting)})", "",
               "Sent and not answered yet. Each comes back 3 days after it was last sent.", ""]
@@ -722,6 +733,17 @@ def write_queue_note(q: dict) -> None:
                      f"{note}, back {back}")
         if (w := where(i)):
             lines.append(w)
+    parked = sorted((i for i in items if i["status"] == "parked"), key=lambda i: i.get("parked_at", ""), reverse=True)
+    lines += ["", f"## Parked ({len(parked)})", "",
+              f"Sent {MAX_SENDS} times with no reply, so not sent again. Reply to an old message, tick it in the vault, "
+              "or run `ig_review.py resend <id>` to bring one back.", ""]
+    for i in parked:
+        lines.append(f"* **{i['id']}** {label(i)}: sent {len(i['sends'])}x, parked "
+                     f"{parse(i['parked_at']).strftime('%b %d')}")
+        if (w := where(i)):
+            lines.append(w)
+    if not parked:
+        lines.append("* Nothing parked")
     recent = sorted((i for i in items if i["status"] == "reviewed"), key=lambda i: i.get("answered_at", ""), reverse=True)[:15]
     lines += ["", "## Reviewed lately", ""]
     for i in recent:
@@ -775,14 +797,15 @@ def main(argv=None) -> int:
                 print(f"Send failed: {error}", file=sys.stderr)
                 return 1
             item["sends"].append({"at": stamp()})
-            item["status"] = "sent" if item["status"] == "new" else item["status"]
+            item["status"] = "sent" if item["status"] in ("new", "parked") else item["status"]
             log("resent", item)
             print(f"Sent {item['id']} again")
         elif args.cmd == "status":
             for kind in LETTERS:
                 mine = [i for i in q["items"].values() if i["kind"] == kind]
                 print(f"{kind}: {len(candidates(kind))} items, {sum(i['status'] == 'reviewed' for i in mine)} reviewed, "
-                      f"{sum(i['status'] in ('sent', 'later') for i in mine)} waiting")
+                      f"{sum(i['status'] in ('sent', 'later') for i in mine)} waiting, "
+                      f"{sum(i['status'] == 'parked' for i in mine)} parked")
             return 0
         elif args.cmd == "send":
             if args.kind == "playbook" and not SHEET_NOTE.exists():
