@@ -3191,5 +3191,397 @@
   "kind": "playbook",
   "title": "Find and install skills (skills CLI, large libraries)",
   "times": 1
+ },
+ {
+  "at": "2026-12-14T05:00:52-05:00",
+  "event": "no reply",
+  "id": "P9",
+  "kind": "playbook",
+  "title": "Audit CLAUDE.md for newer models with prompt-audit",
+  "sent_at": "2026-12-10T21:01:07-05:00"
+ },
+ {
+  "at": "2026-12-14T05:00:57-05:00",
+  "event": "sent",
+  "id": "P9",
+  "kind": "playbook",
+  "title": "Audit CLAUDE.md for newer models with prompt-audit",
+  "times": 2
+ },
+ {
+  "at": "2026-12-14T08:00:52-05:00",
+  "event": "no reply",
+  "id": "D11",
+  "kind": "digest",
+  "title": "Plannotator",
+  "sent_at": "2026-12-10T19:00:58-05:00"
+ },
+ {
+  "at": "2026-12-14T08:00:57-05:00",
+  "event": "sent",
+  "id": "D11",
+  "kind": "digest",
+  "title": "Plannotator",
+  "times": 2
+ },
+ {
+  "at": "2026-12-14T10:00:52-05:00",
+  "event": "no reply",
+  "id": "F3",
+  "kind": "focus",
+  "title": "Read the official best practices once",
+  "sent_at": "2026-12-10T10:01:00-05:00"
+ },
+ {
+  "at": "2026-12-14T10:00:52-05:00",
+  "event": "parked",
+  "id": "F3",
+  "kind": "focus",
+  "title": "Read the official best practices once",
+  "times": 8
+ },
+ {
+  "at": "2026-12-14T10:01:00-05:00",
+  "event": "sent",
+  "id": "F10",
+  "kind": "focus",
+  "title": "Install find-skills",
+  "times": 1
+ },
+ {
+  "at": "2026-12-14T14:00:52-05:00",
+  "event": "no reply",
+  "id": "X7",
+  "kind": "deadend",
+  "title": "Pokémon world turned into room-scale AR",
+  "sent_at": "2026-12-10T14:00:58-05:00"
+ },
+ {
+  "at": "2026-12-14T14:00:59-05:00",
+  "event": "sent",
+  "id": "X7",
+  "kind": "deadend",
+  "title": "Pokémon world turned into room-scale AR",
+  "times": 2
+ },
+ {
+  "at": "2026-12-14T19:00:52-05:00",
+  "event": "no reply",
+  "id": "D12",
+  "kind": "digest",
+  "title": "lot-map",
+  "sent_at": "2026-12-11T08:00:57-05:00"
+ },
+ {
+  "at": "2026-12-14T19:00:58-05:00",
+  "event": "sent",
+  "id": "D12",
+  "kind": "digest",
+  "title": "lot-map",
+  "times": 2
+ },
+ {
+  "at": "2026-12-14T21:00:52-05:00",
+  "event": "no reply",
+  "id": "P10",
+  "kind": "playbook",
+  "title": "Canary instruction to detect session degradation",
+  "sent_at": "2026-12-11T05:01:00-05:00"
+ },
+ {
+  "at": "2026-12-14T21:00:58-05:00",
+  "event": "sent",
+  "id": "P10",
+  "kind": "playbook",
+  "title": "Canary instruction to detect session degradation",
+  "times": 2
+ },
+ {
+  "at": "2026-12-15T05:00:52-05:00",
+  "event": "no reply",
+  "id": "P11",
+  "kind": "playbook",
+  "title": "Cross-session memory with claude-mem",
+  "sent_at": "2026-12-11T21:01:00-05:00"
+ },
+ {
+  "at": "2026-12-15T05:00:57-05:00",
+  "event": "sent",
+  "id": "P11",
+  "kind": "playbook",
+  "title": "Cross-session memory with claude-mem",
+  "times": 2
+ },
+ {
+  "at": "2026-12-15T08:00:52-05:00",
+  "event": "no reply",
+  "id": "D13",
+  "kind": "digest",
+  "title": "Improve skill",
+  "sent_at": "2026-12-11T19:00:58-05:00"
+ },
+ {
+  "at": "2026-12-15T08:00:58-05:00",
+  "event": "sent",
+  "id": "D13",
+  "kind": "digest",
+  "title": "Improve skill",
+  "times": 2
+ },
+ {
+  "at": "2026-12-15T10:00:52-05:00",
+  "event": "no reply",
+  "id": "F7",
+  "kind": "focus",
+  "title": "Codex automations (heartbeats) for app maintenance",
+  "sent_at": "2026-12-11T10:00:59-05:00"
+ },
+ {
+  "at": "2026-12-15T10:00:58-05:00",
+  "event": "sent",
+  "id": "F7",
+  "kind": "focus",
+  "title": "Codex automations (heartbeats) for app maintenance",
+  "times": 2
+ },
+ {
+  "at": "2026-12-15T14:00:52-05:00",
+  "event": "no reply",
+  "id": "X8",
+  "kind": "deadend",
+  "title": "Starting a Book: The Why Questions",
+  "sent_at": "2026-12-11T14:00:58-05:00"
+ },
+ {
+  "at": "2026-12-15T14:00:58-05:00",
+  "event": "sent",
+  "id": "X8",
+  "kind": "deadend",
+  "title": "Starting a Book: The Why Questions",
+  "times": 2
+ },
+ {
+  "at": "2026-12-15T19:00:52-05:00",
+  "event": "no reply",
+  "id": "D14",
+  "kind": "digest",
+  "title": "aigent-os",
+  "sent_at": "2026-12-12T08:00:57-05:00"
+ },
+ {
+  "at": "2026-12-15T19:00:58-05:00",
+  "event": "sent",
+  "id": "D14",
+  "kind": "digest",
+  "title": "aigent-os",
+  "times": 2
+ },
+ {
+  "at": "2026-12-15T21:00:52-05:00",
+  "event": "no reply",
+  "id": "P12",
+  "kind": "playbook",
+  "title": "Semantic code search with Claude Context (MCP)",
+  "sent_at": "2026-12-12T05:01:13-05:00"
+ },
+ {
+  "at": "2026-12-15T21:01:00-05:00",
+  "event": "sent",
+  "id": "P12",
+  "kind": "playbook",
+  "title": "Semantic code search with Claude Context (MCP)",
+  "times": 2
+ },
+ {
+  "at": "2026-12-16T05:00:52-05:00",
+  "event": "no reply",
+  "id": "P13",
+  "kind": "playbook",
+  "title": "BASE: keyword-triggered rules from a knowledge graph",
+  "sent_at": "2026-12-12T21:01:14-05:00"
+ },
+ {
+  "at": "2026-12-16T05:00:59-05:00",
+  "event": "sent",
+  "id": "P13",
+  "kind": "playbook",
+  "title": "BASE: keyword-triggered rules from a knowledge graph",
+  "times": 2
+ },
+ {
+  "at": "2026-12-16T08:00:52-05:00",
+  "event": "no reply",
+  "id": "D15",
+  "kind": "digest",
+  "title": "Agentic OS folder",
+  "sent_at": "2026-12-12T19:00:58-05:00"
+ },
+ {
+  "at": "2026-12-16T08:00:59-05:00",
+  "event": "sent",
+  "id": "D15",
+  "kind": "digest",
+  "title": "Agentic OS folder",
+  "times": 2
+ },
+ {
+  "at": "2026-12-16T10:00:52-05:00",
+  "event": "no reply",
+  "id": "F8",
+  "kind": "focus",
+  "title": "The implementation notes prompt",
+  "sent_at": "2026-12-12T10:01:03-05:00"
+ },
+ {
+  "at": "2026-12-16T10:01:01-05:00",
+  "event": "sent",
+  "id": "F8",
+  "kind": "focus",
+  "title": "The implementation notes prompt",
+  "times": 2
+ },
+ {
+  "at": "2026-12-16T14:00:52-05:00",
+  "event": "no reply",
+  "id": "X9",
+  "kind": "deadend",
+  "title": "Dark AI web design landing page showcase",
+  "sent_at": "2026-12-12T14:00:58-05:00"
+ },
+ {
+  "at": "2026-12-16T14:00:58-05:00",
+  "event": "sent",
+  "id": "X9",
+  "kind": "deadend",
+  "title": "Dark AI web design landing page showcase",
+  "times": 2
+ },
+ {
+  "at": "2026-12-16T19:00:52-05:00",
+  "event": "no reply",
+  "id": "D16",
+  "kind": "digest",
+  "title": "last30days-skill",
+  "sent_at": "2026-12-13T08:00:57-05:00"
+ },
+ {
+  "at": "2026-12-16T19:00:57-05:00",
+  "event": "sent",
+  "id": "D16",
+  "kind": "digest",
+  "title": "last30days-skill",
+  "times": 2
+ },
+ {
+  "at": "2026-12-16T21:00:52-05:00",
+  "event": "no reply",
+  "id": "P14",
+  "kind": "playbook",
+  "title": "Author skills: one agent plus skill folders instead of many agents",
+  "sent_at": "2026-12-13T05:01:00-05:00"
+ },
+ {
+  "at": "2026-12-16T21:00:57-05:00",
+  "event": "sent",
+  "id": "P14",
+  "kind": "playbook",
+  "title": "Author skills: one agent plus skill folders instead of many agents",
+  "times": 2
+ },
+ {
+  "at": "2026-12-17T05:00:52-05:00",
+  "event": "no reply",
+  "id": "P15",
+  "kind": "playbook",
+  "title": "Find and install skills (skills CLI, large libraries)",
+  "sent_at": "2026-12-13T21:01:01-05:00"
+ },
+ {
+  "at": "2026-12-17T05:00:57-05:00",
+  "event": "sent",
+  "id": "P15",
+  "kind": "playbook",
+  "title": "Find and install skills (skills CLI, large libraries)",
+  "times": 2
+ },
+ {
+  "at": "2026-12-17T08:00:52-05:00",
+  "event": "no reply",
+  "id": "D17",
+  "kind": "digest",
+  "title": "turbo-browser-mcp",
+  "sent_at": "2026-12-13T19:00:57-05:00"
+ },
+ {
+  "at": "2026-12-17T08:00:57-05:00",
+  "event": "sent",
+  "id": "D17",
+  "kind": "digest",
+  "title": "turbo-browser-mcp",
+  "times": 2
+ },
+ {
+  "at": "2026-12-17T10:00:52-05:00",
+  "event": "no reply",
+  "id": "F9",
+  "kind": "focus",
+  "title": "Compare your vault library with Karpathy's LLM Wiki",
+  "sent_at": "2026-12-13T10:00:59-05:00"
+ },
+ {
+  "at": "2026-12-17T10:00:58-05:00",
+  "event": "sent",
+  "id": "F9",
+  "kind": "focus",
+  "title": "Compare your vault library with Karpathy's LLM Wiki",
+  "times": 2
+ },
+ {
+  "at": "2026-12-17T14:00:52-05:00",
+  "event": "no reply",
+  "id": "X10",
+  "kind": "deadend",
+  "title": "A Builder's Guide to the World: Four-Level Reading List",
+  "sent_at": "2026-12-13T14:00:57-05:00"
+ },
+ {
+  "at": "2026-12-17T14:00:58-05:00",
+  "event": "sent",
+  "id": "X10",
+  "kind": "deadend",
+  "title": "A Builder's Guide to the World: Four-Level Reading List",
+  "times": 2
+ },
+ {
+  "at": "2026-12-17T19:00:52-05:00",
+  "event": "no reply",
+  "id": "D11",
+  "kind": "digest",
+  "title": "Plannotator",
+  "sent_at": "2026-12-14T08:00:57-05:00"
+ },
+ {
+  "at": "2026-12-17T19:00:58-05:00",
+  "event": "sent",
+  "id": "D11",
+  "kind": "digest",
+  "title": "Plannotator",
+  "times": 3
+ },
+ {
+  "at": "2026-12-17T21:00:52-05:00",
+  "event": "no reply",
+  "id": "P9",
+  "kind": "playbook",
+  "title": "Audit CLAUDE.md for newer models with prompt-audit",
+  "sent_at": "2026-12-14T05:00:57-05:00"
+ },
+ {
+  "at": "2026-12-17T21:00:58-05:00",
+  "event": "sent",
+  "id": "P9",
+  "kind": "playbook",
+  "title": "Audit CLAUDE.md for newer models with prompt-audit",
+  "times": 3
  }
 ]

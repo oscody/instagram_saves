@@ -1,11 +1,11 @@
 {
   "account": "djboglemusic",
   "source": "saves",
-  "synced_at": "2026-11-30T14:18:23-05:00",
+  "synced_at": "2026-12-17T10:03:15-05:00",
   "all_posts_count": null,
   "collections_complete": true,
-  "last_full_read": "2026-11-30T14:18:23-05:00",
-  "link_count": 494,
+  "last_full_read": "2026-12-16T09:19:33-05:00",
+  "link_count": 495,
   "in_chat_count": 324,
   "collections": {
     "2113821759237338": {
@@ -16,19 +16,19 @@
     "18025214878698559": {
       "name": "Convo tips",
       "count": 70,
-      "readable": 49,
+      "readable": 46,
       "count_at_read": 70
     },
     "18001169606413288": {
       "name": "Convo Pickup game",
       "count": 17,
-      "readable": 9,
+      "readable": 8,
       "count_at_read": 17
     },
     "17881511865002618": {
       "name": "Jobs hunting",
       "count": 40,
-      "readable": 36,
+      "readable": 35,
       "count_at_read": 40
     },
     "17960501216895516": {
@@ -56,7 +56,7 @@
     "17873931825102034": {
       "name": "Dance tutorial africa",
       "count": 9,
-      "readable": 6,
+      "readable": 5,
       "count_at_read": 9
     },
     "18044964310955967": {
@@ -181,7 +181,8 @@
     "18002119816795366": {
       "name": "Amapiano",
       "count": 1,
-      "count_at_read": 1
+      "count_at_read": 1,
+      "readable": 0
     },
     "17972894843517306": {
       "name": "Guy",
@@ -237,7 +238,7 @@
     "18068272084777469": {
       "name": "Ja 2025 carnival",
       "count": 7,
-      "readable": 3,
+      "readable": 2,
       "count_at_read": 7
     },
     "18060181216634658": {
@@ -854,60 +855,6 @@
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
-      "url": "https://instagram.com/p/DbGuJPnjqI4/",
-      "shortcode": "DbGuJPnjqI4",
-      "type": "Carousel",
-      "author": "trending__teen",
-      "caption": "",
-      "source": "saves",
-      "media_id": "3947045068821406264",
-      "product_type": "carousel_container",
-      "published_at": "2026-07-22T14:21:00-04:00",
-      "first_seen": "2026-11-17",
-      "found_in": "saved_list",
-      "collection_ids": [
-        "18025214878698559"
-      ],
-      "collections": [
-        "Convo tips"
-      ],
-      "still_saved": true,
-      "in_chat": true,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
-      "error": false,
-      "files": []
-    },
-    {
-      "sent_at": "Nov 17, 2026, 09:53 PM",
-      "url": "https://instagram.com/p/Das_4C7DkVL/",
-      "shortcode": "Das_4C7DkVL",
-      "type": "Carousel",
-      "author": "trending__teen",
-      "caption": "",
-      "source": "saves",
-      "media_id": "3939804702401512779",
-      "product_type": "carousel_container",
-      "published_at": "2026-07-12T14:35:41-04:00",
-      "first_seen": "2026-11-17",
-      "found_in": "saved_list",
-      "collection_ids": [
-        "18025214878698559"
-      ],
-      "collections": [
-        "Convo tips"
-      ],
-      "still_saved": true,
-      "in_chat": true,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
-      "error": false,
-      "files": []
-    },
-    {
-      "sent_at": "Nov 17, 2026, 09:53 PM",
       "url": "https://instagram.com/reel/DaJV68zhupA/",
       "shortcode": "DaJV68zhupA",
       "type": "Reel",
@@ -948,33 +895,6 @@
       "found_in": "saved_list",
       "collection_ids": [],
       "collections": [],
-      "still_saved": true,
-      "in_chat": true,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
-      "error": false,
-      "files": []
-    },
-    {
-      "sent_at": "Nov 17, 2026, 09:53 PM",
-      "url": "https://instagram.com/p/DZiL2IvDQx1/",
-      "shortcode": "DZiL2IvDQx1",
-      "type": "Carousel",
-      "author": "trending__teen",
-      "caption": "",
-      "source": "saves",
-      "media_id": "3918746724508437621",
-      "product_type": "carousel_container",
-      "published_at": "2026-06-13T13:17:14-04:00",
-      "first_seen": "2026-11-17",
-      "found_in": "saved_list",
-      "collection_ids": [
-        "18001169606413288"
-      ],
-      "collections": [
-        "Convo Pickup game"
-      ],
       "still_saved": true,
       "in_chat": true,
       "downloaded": false,
@@ -1971,29 +1891,6 @@
       "collections": [
         "Dance tutorial africa"
       ],
-      "still_saved": true,
-      "in_chat": true,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
-      "error": false,
-      "files": []
-    },
-    {
-      "sent_at": "Nov 17, 2026, 09:53 PM",
-      "url": "https://instagram.com/reel/C_cWIkMRf75/",
-      "shortcode": "C_cWIkMRf75",
-      "type": "Reel",
-      "author": "mphacademy",
-      "caption": "Ready to level up your resume? 🚀\n\nAI can help you revamp your resume like never before—highlight your skills, tailor your experience, and make sure you stand out from the crowd. 💼✨\n\nWant the full set of prompts to get started?\n\nComment “chatgpt” below, and I’ll send you everything you need to create a resume that gets 10X the results! 💬📄\n\n#ResumeTips #AI #JobSearch #ResumeRevamp #JobHunt #CareerAdvice #chatgpt",
-      "source": "saves",
-      "media_id": "3448728760298635001",
-      "product_type": "clips",
-      "published_at": "2024-09-03T01:19:00-04:00",
-      "first_seen": "2026-11-17",
-      "found_in": "saved_list",
-      "collection_ids": [],
-      "collections": [],
       "still_saved": true,
       "in_chat": true,
       "downloaded": false,
@@ -3517,33 +3414,6 @@
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
-      "url": "https://instagram.com/reel/C4OYTFci81O/",
-      "shortcode": "C4OYTFci81O",
-      "type": "Reel",
-      "author": "alphaglowups",
-      "caption": "Do you agree?😳\n\nFollow us for Daily Dating Advice, that will help you improve your confidence and game with Women !❤️\n\nIf you are tired of women talking to you for a while and after Few week or even months they go Ghost on you, doesn’t reply to your texts or Makes up Excuses that she is Busy and you can just Sense the she isn’t the same?? \n\nWell I made a short Video about the Phycology behind why women do this and how you can Reverse it on them and make Him Fall in Love with you!\n\nClick the link in Bio to Learn all the Secrets, This is only going to available for a limited time so Hurry Before it’s gone!😳\n\nFollow: -@alphaglowups\n-@alphaglowups\n-@alphaglowups\n\nVC: @sbdating._ \n\n#dating #datingadvice #attractiontips #datingadviceformen #datingtips #mensdatingcoach #datingcoachformen #date #girlfriend #fun #conversation #selfhelp #confidence #selfimprovement #selfimprovementcoach #men  #boyfriend #confidence #rizz",
-      "source": "saves",
-      "media_id": "3318696840052591950",
-      "product_type": "clips",
-      "published_at": "2024-03-07T14:36:47-05:00",
-      "first_seen": "2026-11-17",
-      "found_in": "saved_list",
-      "collection_ids": [
-        "18025214878698559"
-      ],
-      "collections": [
-        "Convo tips"
-      ],
-      "still_saved": true,
-      "in_chat": true,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
-      "error": false,
-      "files": []
-    },
-    {
-      "sent_at": "Nov 17, 2026, 09:53 PM",
       "url": "https://instagram.com/reel/C2avi6SybMb/",
       "shortcode": "C2avi6SybMb",
       "type": "Reel",
@@ -4636,11 +4506,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CxwYKI-LDGY - Most Dates Fail Because Alot Of Men Cant Lead And.mp4",
+        "CxwYKI-LDGY - Most Dates Fail Because Alot Of Men Cant Lead And.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Four C's of a successful first date",
+      "summary": "A man presents a four-part framework for first dates (comfort, conversation, compliments, compatibility) and encourages men to travel, read, and try new things. The three frames show him in a bathroom applying grooming products, which is unrelated to the dating advice.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-16"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -4690,11 +4568,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CwkuVQ4g6Uj - I saw on tik tok and was on the plane THE NEXT DAY.mp4",
+        "CwkuVQ4g6Uj - I saw on tik tok and was on the plane THE NEXT DAY.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Freeway Seafood shrimp and crab platter review",
+      "summary": "A reviewer praises the shrimp and crab platter from Freeway Seafood in New Orleans, which she ordered after seeing it on TikTok. The reel shows the crab-leg and seafood-boil platter in a foil tray, and the reviewer eating it in a hotel room.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-16"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -4717,11 +4603,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CxsslP4A-1s - I love snapper I wanna be a snapper was just what.mp4",
+        "CxsslP4A-1s - I love snapper I wanna be a snapper was just what.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Jamaican food review at Roots 21, Portland",
+      "summary": "A reviewer shares a food haul from Roots 21 in Portland, Jamaica, praising the coconut escovitch snapper, oxtail, curry saltfish with roti, and the customer service. The post is a restaurant recommendation with ratings on screen.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-16"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -4852,11 +4746,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CxR89F2SB63 - 14 Day Workout Challenge at Home.mp4",
+        "CxR89F2SB63 - 14 Day Workout Challenge at Home.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "14-Day Workout Challenge at Home",
+      "summary": "A carousel-style reel with \"14-DAY CHALLENGE\" over before-and-after abdomen images and six frames of a person doing floor ab exercises, each panel labeled 30s. The caption is a generic hashtag list with a credit/removal note and no link.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-16"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -4879,11 +4781,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Cvr9CHzpacb - 7 days challenge belly fat exercise.mp4",
+        "Cvr9CHzpacb - 7 days challenge belly fat exercise.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "7-day belly fat exercise challenge",
+      "summary": "A reel titled \"7-DAY CHALLENGE\" with a belly diagram and a grid of a man doing a floor exercise on grass, with each position labeled 30s. The caption calls it a 7-day challenge for belly fat.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-16"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -4906,11 +4816,17 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
+      "downloaded": true,
       "transcribed": false,
-      "described": false,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CwUNEfxN3vn - 30 Days ABS Workout Challenge.mp4"
+      ],
+      "ai_title": "30 Days Ab Workout Challenge Floor Routine",
+      "summary": "A reel titled \"30 Days ABS Workout Challenge\" shows a before-and-after illustration (Day 1 vs Day 30) over six-tile grids of floor ab exercises, each labeled 30S. The caption is hashtags plus a credit/removal notice.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-16"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -4960,11 +4876,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CxtThPByjdY - Thoughts I think the math is mathing.mp4",
+        "CxtThPByjdY - Thoughts I think the math is mathing.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Proposed 50-50 dating split until comfort",
+      "summary": "The creator argues that men should not pay for early dates and that costs should be split 50-50 until two people know each other and feel comfortable. She says men can start paying for dates after that point.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-16"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -5014,11 +4938,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Cw5UBuotzDN - Whats a perfect transition.mp4",
+        "Cw5UBuotzDN - Whats a perfect transition.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "What makes a perfect DJ transition",
+      "summary": "A DJ on a controller explains that transition quality depends on mix timing. Mixing too early makes the tracks clash, and mixing too late leaves only the drums playing alone.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-16"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -5068,11 +5000,17 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
+      "downloaded": true,
       "transcribed": false,
-      "described": false,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CwayYBdAayo - SAVE SHARE.mp4"
+      ],
+      "ai_title": "Adult-only all-inclusive resorts list",
+      "summary": "A reel showing a man on a beach and a series of on-screen labels naming adult-only all-inclusive resorts across the Caribbean, Central and South America, Europe, Africa, Asia-Pacific and Australia. The caption promotes saving and sharing the post and invites viewers to DM for more on finding cheap all-inclusive trips.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-16"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -5095,17 +5033,25 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CwsmMyuxvrj - Basic DJ tip on how I run my main system power.mp4",
+        "CwsmMyuxvrj - Basic DJ tip on how I run my main system power.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Splitting power cables to run a powered speaker",
+      "summary": "A DJ shows how a Y power splitter cord lets a powered top speaker and subwoofer share one run back to the power strip, instead of each needing its own cable all the way there. The clips show the ETX powered speakers' power inlets and the splitter's plugs.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-17"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
       "url": "https://instagram.com/p/CwqqC6TtfvN/",
       "shortcode": "CwqqC6TtfvN",
-      "type": "Post",
+      "type": "Carousel",
       "author": "vegandale",
       "caption": "NYC, Vegandale is coming for ONE DAY ONLY this Sept 16th. 🎉\n✔️Get ready for 250+ food and drink vendors from across the globe! \n✔️Experience music, and larger than life art installations. \nSwipe for a preview and grab your tickets now! 👀",
       "source": "saves",
@@ -5122,11 +5068,21 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
+      "downloaded": true,
       "transcribed": false,
-      "described": false,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CwqqC6TtfvN - NYC Vegandale is coming for ONE DAY ONLY this Sept_1.jpg",
+        "CwqqC6TtfvN - NYC Vegandale is coming for ONE DAY ONLY this Sept_2.jpg",
+        "CwqqC6TtfvN - NYC Vegandale is coming for ONE DAY ONLY this Sept_3.jpg",
+        "CwqqC6TtfvN - NYC Vegandale is coming for ONE DAY ONLY this Sept_4.jpg",
+        "CwqqC6TtfvN - NYC Vegandale is coming for ONE DAY ONLY this Sept_5.jpg"
+      ],
+      "ai_title": "Vegandale NYC one-day festival promo",
+      "summary": "A promotional carousel for a one-day Vegandale festival on September 16 at Randall's Island Park in New York, advertising 250+ food and drink vendors, music, art installations, and tickets. The slides show vegan fried food, drinks, festival photos, and a cookie.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-17"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -5149,11 +5105,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CvkdGgxvz5- - Que lo que let me show yall how we party in the.mp4",
+        "CvkdGgxvz5- - Que lo que let me show yall how we party in the.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "DJ party clip from the Hamptons",
+      "summary": "A party reel from DJ Tone showing a green-lit club crowd and the DJ at the decks, with the on-screen text \"When the DJ is 15% Dominican\" and Dominican flag emoji overlays. The caption promotes the DJ's bookings and event experience.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-17"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -5176,11 +5140,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CtFq1YXgAul - DIRTY MEDICS EUREKA BRUNCH WAS A VIBE.mp4",
+        "CtFq1YXgAul - DIRTY MEDICS EUREKA BRUNCH WAS A VIBE.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Dirty Medics Eureka Brunch DJ set recap",
+      "summary": "A party recap of a DJ set at the Dirty Medics Eureka Brunch in Toronto, showing a packed crowd dancing under purple lights and a DJ working the decks. The caption tags the venue and related genres like dancehall and Caribbean music.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-17"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -5257,11 +5229,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Cv5C7w5sg5a - My 2023 wireless DJ setup.mp4",
+        "Cv5C7w5sg5a - My 2023 wireless DJ setup.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "2023 wireless DJ setup walkthrough",
+      "summary": "A DJ walks through a wireless outdoor speaker setup, showing a battery pack mounted under the speaker, a power station on the ground, and the speaker's antenna. The speaker is described as running without a power cord, with music sent from a transmitter through a receiver.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-17"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -5284,11 +5264,17 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
+      "downloaded": true,
       "transcribed": false,
-      "described": false,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CuZrRggtVUQ - Places On Earth For Adrenaline Junkies Follow for.mp4"
+      ],
+      "ai_title": "Places on Earth for Adrenaline Junkies, Pt. 5",
+      "summary": "A travel clip listing thrill destinations: a cliff jump into turquoise water, hot air balloon skydiving in Brazil ($850 on screen), and the Gelmerbahn railway in Switzerland ($40 on screen). The caption is a short \"follow for more\" line with hashtags.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-17"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -5311,11 +5297,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CtATnCDOlbk - Need to try this ASAP.mp4",
+        "CtATnCDOlbk - Need to try this ASAP.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Aqua kart ride on a water course",
+      "summary": "A reel showing a person riding an \"Aqua kart\" (a kart-style watercraft) on a red-and-white buoyed water course in front of a sports complex building, with the steering wheel and a boat ahead visible. The caption is a short \"need to try this ASAP\" reaction with summer hashtags.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-17"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -5338,11 +5332,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Cv7yKzcqmdA - Amapiano to the world Would u dance with us.mp4",
+        "Cv7yKzcqmdA - Amapiano to the world Would u dance with us.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Amapiano dance cypher on a city street",
+      "summary": "A group of dancers performs an amapiano cypher on a paved urban plaza at night, with the caption \"Amapiano to the world\" and a question inviting viewers to dance along. The transcript contains only an unrelated \"subscribe to the channel\" line.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-17"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -5365,11 +5367,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CuXpdadIvLF - Follow me for more tutorials.mp4",
+        "CuXpdadIvLF - Follow me for more tutorials.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Amapiano dance tutorial in four steps",
+      "summary": "Two people dance outdoors in a parking area under the on-screen title \"Amapiano Tutorial\" and the text \"It's just 4 easy steps,\" with a \"Step 4\" label in one frame. The caption asks viewers to follow for more tutorials.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-17"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -5508,33 +5518,6 @@
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
-      "url": "https://instagram.com/reel/CvFE1yUpU2P/",
-      "shortcode": "CvFE1yUpU2P",
-      "type": "Reel",
-      "author": "almasi_the_king",
-      "caption": "This my favourite amapiano challenge at the momment🤩",
-      "source": "saves",
-      "media_id": "3153948402394680719",
-      "product_type": "clips",
-      "published_at": "2023-07-24T08:00:24-04:00",
-      "first_seen": "2026-11-17",
-      "found_in": "saved_list",
-      "collection_ids": [
-        "18002119816795366"
-      ],
-      "collections": [
-        "Amapiano"
-      ],
-      "still_saved": true,
-      "in_chat": true,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
-      "error": false,
-      "files": []
-    },
-    {
-      "sent_at": "Nov 17, 2026, 09:53 PM",
       "url": "https://instagram.com/reel/CupVMfIp-i1/",
       "shortcode": "CupVMfIp-i1",
       "type": "Reel",
@@ -5581,11 +5564,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Cu492HsObLo - Forget just identifying stuff with it Heres how.mp4",
+        "Cu492HsObLo - Forget just identifying stuff with it Heres how.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Using Shazam charts to find DJ tracks",
+      "summary": "A DJ shows how to use Shazam's website charts, which list the most Shazamed tracks by genre and region, to download a chart as a CSV. The CSV can then be uploaded to a streaming service to build a playlist.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-17"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7122,9 +7113,9 @@
       "files": []
     },
     {
-      "sent_at": "Nov 17, 2026, 09:53 PM",
-      "url": "https://instagram.com/reel/CnSSiBPpEQ2DDxWt20xTIoOEqAaD6KYkEJI4UM0/",
-      "shortcode": "CnSSiBPpEQ2DDxWt20xTIoOEqAaD6KYkEJI4UM0",
+      "sent_at": "Dec 16, 2026, 09:11 AM",
+      "url": "https://instagram.com/reel/CnSSiBPpEQ2/",
+      "shortcode": "CnSSiBPpEQ2",
       "type": "Reel",
       "author": "ceejay_xqlusiv",
       "caption": "New York Dancehall lovers 🇺🇸🇺🇸❤️, a one time special offer as a way for me to give back and bring us all together for the love of dancehall 🇯🇲 ! All ages / Levels  welcome ! \n \n\nYou must DM @ceejay_xqlusiv to RSVP & 🔒 in and get class details ! \n 🚨 LIMITED SPOTS\n\n🚨 2 is a crowd and 3 is a party 🎉 TAG the two people you’re bringing with YOU ! ❤️\n\nLook forward to dancing together and to share the dancehall culture #streetsvibe🇯🇲🇯🇲🇯🇲\n\n#WEARUNEGRUNG\n@seanizzlemusic @nadgmusic @djgenesisremix \n\nOne love to you all and continue supporting ‼️\n#SELFISRESPECT5\n\n#nyc #dancehall #wearunegrung #nadgmusic #sir5",
@@ -7132,7 +7123,7 @@
       "media_id": "3013552603299857462",
       "product_type": "clips",
       "published_at": "2023-01-11T13:59:10-05:00",
-      "first_seen": "2026-11-17",
+      "first_seen": "2026-12-16",
       "found_in": "saved_list",
       "collection_ids": [
         "17980814455502382"
@@ -7142,11 +7133,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CnSSiBPpEQ2 - New York Dancehall lovers a one time special offer.mp4",
+        "CnSSiBPpEQ2 - New York Dancehall lovers a one time special offer.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "NYC Dancehall Workshop Event Flyer",
+      "summary": "Event flyer for \"NYC A-Run Di Grung,\" a dancehall workshop at Ripley Grier Studios in New York (520 8th Ave), dated Jan 28, 2023, 6:30–8:30. The caption asks followers to DM to RSVP and points to an Eventbrite link for tickets.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-16"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7443,41 +7442,6 @@
       "described": false,
       "error": false,
       "files": []
-    },
-    {
-      "sent_at": "Nov 22, 2026, 04:20 PM",
-      "url": "https://instagram.com/reel/CiDFKzAoPDu/",
-      "shortcode": "CiDFKzAoPDu",
-      "type": "Reel",
-      "author": "gucci.weirdo",
-      "caption": "Mzala is out on all Platforms❤️‍🔥🥷🏿\n\nTag your friend and do the Mzala challenge🔥\n@blessingsithole_ ❤️",
-      "source": "saves",
-      "media_id": "2919199715664916718",
-      "product_type": "clips",
-      "published_at": "2022-09-03T10:38:47-04:00",
-      "first_seen": "2026-11-22",
-      "found_in": "saved_list",
-      "collection_ids": [
-        "17980814455502382"
-      ],
-      "collections": [
-        "Dancers"
-      ],
-      "still_saved": true,
-      "in_chat": false,
-      "downloaded": true,
-      "transcribed": true,
-      "described": true,
-      "error": false,
-      "files": [
-        "CiDFKzAoPDu - Mzala is out on all Platforms.mp4",
-        "CiDFKzAoPDu - Mzala is out on all Platforms.mp3"
-      ],
-      "transcribed_by": "groq whisper-large-v3-turbo",
-      "ai_title": "Mzala dance challenge release announcement",
-      "summary": "A short dance video of two people performing in a mall corridor at night, with a caption announcing that \"Mzala\" is out on all platforms and inviting viewers to tag a friend and do the Mzala challenge, tagging @blessingsithole_.",
-      "described_by": "claude-haiku-5-5",
-      "described_at": "2026-11-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -9644,6 +9608,41 @@
       "files": []
     },
     {
+      "sent_at": "Nov 22, 2026, 04:20 PM",
+      "url": "https://instagram.com/reel/CiDFKzAoPDu/",
+      "shortcode": "CiDFKzAoPDu",
+      "type": "Reel",
+      "author": "gucci.weirdo",
+      "caption": "Mzala is out on all Platforms❤️‍🔥🥷🏿\n\nTag your friend and do the Mzala challenge🔥\n@blessingsithole_ ❤️",
+      "source": "saves",
+      "media_id": "2919199715664916718",
+      "product_type": "clips",
+      "published_at": "2022-09-03T10:38:47-04:00",
+      "first_seen": "2026-11-22",
+      "found_in": "saved_list",
+      "collection_ids": [
+        "17980814455502382"
+      ],
+      "collections": [
+        "Dancers"
+      ],
+      "still_saved": true,
+      "in_chat": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
+      "error": false,
+      "files": [
+        "CiDFKzAoPDu - Mzala is out on all Platforms.mp4",
+        "CiDFKzAoPDu - Mzala is out on all Platforms.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Mzala dance challenge release announcement",
+      "summary": "A short dance video of two people performing in a mall corridor at night, with a caption announcing that \"Mzala\" is out on all platforms and inviting viewers to tag a friend and do the Mzala challenge, tagging @blessingsithole_.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-23"
+    },
+    {
       "sent_at": "Nov 17, 2026, 09:53 PM",
       "url": "https://instagram.com/reel/DZ7pZrJgXpn/",
       "shortcode": "DZ7pZrJgXpn",
@@ -10005,33 +10004,6 @@
       "media_id": "3302222309402276470",
       "product_type": "clips",
       "published_at": "2024-02-13T20:53:36-05:00",
-      "first_seen": "2026-11-17",
-      "found_in": "collection",
-      "collection_ids": [
-        "17881511865002618"
-      ],
-      "collections": [
-        "Jobs hunting"
-      ],
-      "still_saved": true,
-      "in_chat": true,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
-      "error": false,
-      "files": []
-    },
-    {
-      "sent_at": "Nov 17, 2026, 09:53 PM",
-      "url": "https://instagram.com/reel/C3i9EqCiEsZ/",
-      "shortcode": "C3i9EqCiEsZ",
-      "type": "Reel",
-      "author": "mphacademy",
-      "caption": "🚀 Unlock LinkedIn's hidden gems for a job search advantage! This video reveals tips on utilizing features that help you seamlessly connect with recruiters and discover open positions. 🌐Experience the mentorship advantage—follow us for ongoing support and insights on optimizing your professional journey. Ready to supercharge your job search? Join us on this path to career success! 🤝 #LinkedInStrategies #CareerAdvantage #MentorshipJourney #FollowForSuccess",
-      "source": "saves",
-      "media_id": "3306473677298092825",
-      "product_type": "clips",
-      "published_at": "2024-02-19T17:40:27-05:00",
       "first_seen": "2026-11-17",
       "found_in": "collection",
       "collection_ids": [
@@ -10714,33 +10686,6 @@
       ],
       "collections": [
         "Love"
-      ],
-      "still_saved": true,
-      "in_chat": true,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
-      "error": false,
-      "files": []
-    },
-    {
-      "sent_at": "Nov 17, 2026, 09:53 PM",
-      "url": "https://instagram.com/reel/DHbMmVTOui0/",
-      "shortcode": "DHbMmVTOui0",
-      "type": "Reel",
-      "author": "dreadniqqa",
-      "caption": "which dance you like best ? 💬",
-      "source": "saves",
-      "media_id": "3592520538527557812",
-      "product_type": "clips",
-      "published_at": "2025-03-20T10:45:20-04:00",
-      "first_seen": "2026-11-17",
-      "found_in": "collection",
-      "collection_ids": [
-        "17873931825102034"
-      ],
-      "collections": [
-        "Dance tutorial africa"
       ],
       "still_saved": true,
       "in_chat": true,
@@ -12940,33 +12885,6 @@
       "files": []
     },
     {
-      "sent_at": "Nov 17, 2026, 09:53 PM",
-      "url": "https://instagram.com/p/C5i7TBDuMOo/",
-      "shortcode": "C5i7TBDuMOo",
-      "type": "Post",
-      "author": "yanwill.esq",
-      "caption": "No behavior 🎶🎶🎶🇯🇲",
-      "source": "saves",
-      "media_id": "3342494665012724648",
-      "product_type": "feed",
-      "published_at": "2024-04-09T11:27:16-04:00",
-      "first_seen": "2026-11-17",
-      "found_in": "collection",
-      "collection_ids": [
-        "18068272084777469"
-      ],
-      "collections": [
-        "Ja 2025 carnival"
-      ],
-      "still_saved": true,
-      "in_chat": true,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
-      "error": false,
-      "files": []
-    },
-    {
       "sent_at": "Nov 30, 2026, 02:16 PM",
       "url": "https://instagram.com/p/DEGbZweNji7/",
       "shortcode": "DEGbZweNji7",
@@ -13829,6 +13747,282 @@
       "described": false,
       "error": false,
       "files": []
+    },
+    {
+      "sent_at": "Nov 17, 2026, 09:53 PM",
+      "url": "https://instagram.com/p/DbGuJPnjqI4/",
+      "shortcode": "DbGuJPnjqI4",
+      "type": "Carousel",
+      "author": "trending__teen",
+      "caption": "",
+      "source": "saves",
+      "media_id": "3947045068821406264",
+      "product_type": "carousel_container",
+      "published_at": "2026-07-22T14:21:00-04:00",
+      "first_seen": "2026-11-17",
+      "found_in": "saved_list",
+      "collection_ids": [
+        "18025214878698559"
+      ],
+      "collections": [
+        "Convo tips"
+      ],
+      "still_saved": false,
+      "in_chat": true,
+      "downloaded": false,
+      "transcribed": false,
+      "described": false,
+      "error": false,
+      "files": [],
+      "unsaved_seen": "2026-12-16"
+    },
+    {
+      "sent_at": "Nov 17, 2026, 09:53 PM",
+      "url": "https://instagram.com/p/Das_4C7DkVL/",
+      "shortcode": "Das_4C7DkVL",
+      "type": "Carousel",
+      "author": "trending__teen",
+      "caption": "",
+      "source": "saves",
+      "media_id": "3939804702401512779",
+      "product_type": "carousel_container",
+      "published_at": "2026-07-12T14:35:41-04:00",
+      "first_seen": "2026-11-17",
+      "found_in": "saved_list",
+      "collection_ids": [
+        "18025214878698559"
+      ],
+      "collections": [
+        "Convo tips"
+      ],
+      "still_saved": false,
+      "in_chat": true,
+      "downloaded": false,
+      "transcribed": false,
+      "described": false,
+      "error": false,
+      "files": [],
+      "unsaved_seen": "2026-12-16"
+    },
+    {
+      "sent_at": "Nov 17, 2026, 09:53 PM",
+      "url": "https://instagram.com/p/DZiL2IvDQx1/",
+      "shortcode": "DZiL2IvDQx1",
+      "type": "Carousel",
+      "author": "trending__teen",
+      "caption": "",
+      "source": "saves",
+      "media_id": "3918746724508437621",
+      "product_type": "carousel_container",
+      "published_at": "2026-06-13T13:17:14-04:00",
+      "first_seen": "2026-11-17",
+      "found_in": "saved_list",
+      "collection_ids": [
+        "18001169606413288"
+      ],
+      "collections": [
+        "Convo Pickup game"
+      ],
+      "still_saved": false,
+      "in_chat": true,
+      "downloaded": false,
+      "transcribed": false,
+      "described": false,
+      "error": false,
+      "files": [],
+      "unsaved_seen": "2026-12-16"
+    },
+    {
+      "sent_at": "Nov 17, 2026, 09:53 PM",
+      "url": "https://instagram.com/reel/C_cWIkMRf75/",
+      "shortcode": "C_cWIkMRf75",
+      "type": "Reel",
+      "author": "mphacademy",
+      "caption": "Ready to level up your resume? 🚀\n\nAI can help you revamp your resume like never before—highlight your skills, tailor your experience, and make sure you stand out from the crowd. 💼✨\n\nWant the full set of prompts to get started?\n\nComment “chatgpt” below, and I’ll send you everything you need to create a resume that gets 10X the results! 💬📄\n\n#ResumeTips #AI #JobSearch #ResumeRevamp #JobHunt #CareerAdvice #chatgpt",
+      "source": "saves",
+      "media_id": "3448728760298635001",
+      "product_type": "clips",
+      "published_at": "2024-09-03T01:19:00-04:00",
+      "first_seen": "2026-11-17",
+      "found_in": "saved_list",
+      "collection_ids": [],
+      "collections": [],
+      "still_saved": false,
+      "in_chat": true,
+      "downloaded": false,
+      "transcribed": false,
+      "described": false,
+      "error": false,
+      "files": [],
+      "unsaved_seen": "2026-12-16"
+    },
+    {
+      "sent_at": "Nov 17, 2026, 09:53 PM",
+      "url": "https://instagram.com/reel/C4OYTFci81O/",
+      "shortcode": "C4OYTFci81O",
+      "type": "Reel",
+      "author": "alphaglowups",
+      "caption": "Do you agree?😳\n\nFollow us for Daily Dating Advice, that will help you improve your confidence and game with Women !❤️\n\nIf you are tired of women talking to you for a while and after Few week or even months they go Ghost on you, doesn’t reply to your texts or Makes up Excuses that she is Busy and you can just Sense the she isn’t the same?? \n\nWell I made a short Video about the Phycology behind why women do this and how you can Reverse it on them and make Him Fall in Love with you!\n\nClick the link in Bio to Learn all the Secrets, This is only going to available for a limited time so Hurry Before it’s gone!😳\n\nFollow: -@alphaglowups\n-@alphaglowups\n-@alphaglowups\n\nVC: @sbdating._ \n\n#dating #datingadvice #attractiontips #datingadviceformen #datingtips #mensdatingcoach #datingcoachformen #date #girlfriend #fun #conversation #selfhelp #confidence #selfimprovement #selfimprovementcoach #men  #boyfriend #confidence #rizz",
+      "source": "saves",
+      "media_id": "3318696840052591950",
+      "product_type": "clips",
+      "published_at": "2024-03-07T14:36:47-05:00",
+      "first_seen": "2026-11-17",
+      "found_in": "saved_list",
+      "collection_ids": [
+        "18025214878698559"
+      ],
+      "collections": [
+        "Convo tips"
+      ],
+      "still_saved": false,
+      "in_chat": true,
+      "downloaded": false,
+      "transcribed": false,
+      "described": false,
+      "error": false,
+      "files": [],
+      "unsaved_seen": "2026-12-16"
+    },
+    {
+      "sent_at": "Nov 17, 2026, 09:53 PM",
+      "url": "https://instagram.com/reel/CvFE1yUpU2P/",
+      "shortcode": "CvFE1yUpU2P",
+      "type": "Reel",
+      "author": "almasi_the_king",
+      "caption": "This my favourite amapiano challenge at the momment🤩",
+      "source": "saves",
+      "media_id": "3153948402394680719",
+      "product_type": "clips",
+      "published_at": "2023-07-24T08:00:24-04:00",
+      "first_seen": "2026-11-17",
+      "found_in": "saved_list",
+      "collection_ids": [
+        "18002119816795366"
+      ],
+      "collections": [
+        "Amapiano"
+      ],
+      "still_saved": false,
+      "in_chat": true,
+      "downloaded": false,
+      "transcribed": false,
+      "described": false,
+      "error": false,
+      "files": [],
+      "unsaved_seen": "2026-12-16"
+    },
+    {
+      "sent_at": "Nov 17, 2026, 09:53 PM",
+      "url": "https://instagram.com/reel/CnSSiBPpEQ2DDxWt20xTIoOEqAaD6KYkEJI4UM0/",
+      "shortcode": "CnSSiBPpEQ2DDxWt20xTIoOEqAaD6KYkEJI4UM0",
+      "type": "Reel",
+      "author": "ceejay_xqlusiv",
+      "caption": "New York Dancehall lovers 🇺🇸🇺🇸❤️, a one time special offer as a way for me to give back and bring us all together for the love of dancehall 🇯🇲 ! All ages / Levels  welcome ! \n \n\nYou must DM @ceejay_xqlusiv to RSVP & 🔒 in and get class details ! \n 🚨 LIMITED SPOTS\n\n🚨 2 is a crowd and 3 is a party 🎉 TAG the two people you’re bringing with YOU ! ❤️\n\nLook forward to dancing together and to share the dancehall culture #streetsvibe🇯🇲🇯🇲🇯🇲\n\n#WEARUNEGRUNG\n@seanizzlemusic @nadgmusic @djgenesisremix \n\nOne love to you all and continue supporting ‼️\n#SELFISRESPECT5\n\n#nyc #dancehall #wearunegrung #nadgmusic #sir5",
+      "source": "saves",
+      "media_id": "3013552603299857462",
+      "product_type": "clips",
+      "published_at": "2023-01-11T13:59:10-05:00",
+      "first_seen": "2026-11-17",
+      "found_in": "saved_list",
+      "collection_ids": [
+        "17980814455502382"
+      ],
+      "collections": [
+        "Dancers"
+      ],
+      "still_saved": false,
+      "in_chat": false,
+      "downloaded": false,
+      "transcribed": false,
+      "described": false,
+      "error": false,
+      "files": [],
+      "unsaved_seen": "2026-12-16"
+    },
+    {
+      "sent_at": "Nov 17, 2026, 09:53 PM",
+      "url": "https://instagram.com/reel/C3i9EqCiEsZ/",
+      "shortcode": "C3i9EqCiEsZ",
+      "type": "Reel",
+      "author": "mphacademy",
+      "caption": "🚀 Unlock LinkedIn's hidden gems for a job search advantage! This video reveals tips on utilizing features that help you seamlessly connect with recruiters and discover open positions. 🌐Experience the mentorship advantage—follow us for ongoing support and insights on optimizing your professional journey. Ready to supercharge your job search? Join us on this path to career success! 🤝 #LinkedInStrategies #CareerAdvantage #MentorshipJourney #FollowForSuccess",
+      "source": "saves",
+      "media_id": "3306473677298092825",
+      "product_type": "clips",
+      "published_at": "2024-02-19T17:40:27-05:00",
+      "first_seen": "2026-11-17",
+      "found_in": "collection",
+      "collection_ids": [
+        "17881511865002618"
+      ],
+      "collections": [
+        "Jobs hunting"
+      ],
+      "still_saved": false,
+      "in_chat": true,
+      "downloaded": false,
+      "transcribed": false,
+      "described": false,
+      "error": false,
+      "files": [],
+      "unsaved_seen": "2026-12-16"
+    },
+    {
+      "sent_at": "Nov 17, 2026, 09:53 PM",
+      "url": "https://instagram.com/reel/DHbMmVTOui0/",
+      "shortcode": "DHbMmVTOui0",
+      "type": "Reel",
+      "author": "dreadniqqa",
+      "caption": "which dance you like best ? 💬",
+      "source": "saves",
+      "media_id": "3592520538527557812",
+      "product_type": "clips",
+      "published_at": "2025-03-20T10:45:20-04:00",
+      "first_seen": "2026-11-17",
+      "found_in": "collection",
+      "collection_ids": [
+        "17873931825102034"
+      ],
+      "collections": [
+        "Dance tutorial africa"
+      ],
+      "still_saved": false,
+      "in_chat": true,
+      "downloaded": false,
+      "transcribed": false,
+      "described": false,
+      "error": false,
+      "files": [],
+      "unsaved_seen": "2026-12-16"
+    },
+    {
+      "sent_at": "Nov 17, 2026, 09:53 PM",
+      "url": "https://instagram.com/p/C5i7TBDuMOo/",
+      "shortcode": "C5i7TBDuMOo",
+      "type": "Post",
+      "author": "yanwill.esq",
+      "caption": "No behavior 🎶🎶🎶🇯🇲",
+      "source": "saves",
+      "media_id": "3342494665012724648",
+      "product_type": "feed",
+      "published_at": "2024-04-09T11:27:16-04:00",
+      "first_seen": "2026-11-17",
+      "found_in": "collection",
+      "collection_ids": [
+        "18068272084777469"
+      ],
+      "collections": [
+        "Ja 2025 carnival"
+      ],
+      "still_saved": false,
+      "in_chat": true,
+      "downloaded": false,
+      "transcribed": false,
+      "described": false,
+      "error": false,
+      "files": [],
+      "unsaved_seen": "2026-12-16"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",

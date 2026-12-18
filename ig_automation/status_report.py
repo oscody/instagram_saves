@@ -11,6 +11,7 @@ from pathlib import Path
 from describe import needs_description, written_by_hailo
 from download import (BLOCKED_FILE, DEFAULT_JSON, IG_DIR, LOGGED_OUT_FILE, SAVES_ATTEMPTS_FILE, SAVES_DAILY,
                       SAVES_JSON, blocked_until, needs_download, recent_attempts)
+from phone_download import phone_stop
 from transcribe import needs_transcript
 
 HERE = Path(__file__).resolve().parent
@@ -172,13 +173,15 @@ def write_daily_status() -> tuple[Path, str]:
     flags = []
     if LOGGED_OUT_FILE.exists():
         reason = LOGGED_OUT_FILE.read_text(errors="replace").strip()
-        flags.append(f"Instagram login expired or challenged: {reason or 'see output/LOGGED_OUT'}")
+        flags.append(f"Instagram needs you: {reason or 'see output/LOGGED_OUT'}")
     if blocked_until():
         try:
             reason = json.loads(BLOCKED_FILE.read_text()).get("reason")
         except (OSError, ValueError, AttributeError):
             reason = None
         flags.append(f"Instagram is likely blocking the account, downloads are cooling down: {reason or 'see output/BLOCKED'}")
+    if reason := phone_stop():
+        flags.append(f"Phone downloads are stopped: {reason}")
     if sync_result == "failed":
         flags.append(f"Latest chat sync attempt failed: {sync_error or 'see pipeline.log'}")
     for message, count in repeated:

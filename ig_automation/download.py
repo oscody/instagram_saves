@@ -3,10 +3,12 @@
 
 Paced so Instagram does not flag the account (it blocked it on 2026-10-08 and again on 2026-10-16): at most
 --daily-cap posts in any 24 hours (each day picks a lower cap at random, down to 60% of it), 20 to 60 seconds
-between posts, none during --quiet-hours. When Instagram logs the session out it writes output/LOGGED_OUT and
-stops; no download starts again until that file is deleted. When --max-fail-streak posts in a row fail, Instagram
-is most likely blocking the account (on 2026-10-16 every post failed with HTTP 400 for four hours before the
-logout), so it writes output/BLOCKED and no download or chat read starts for --block-hours.
+between posts, none during --quiet-hours. When Instagram logs the session out or asks for a security check it
+writes output/LOGGED_OUT and stops. run_pipeline.py tests the session again by itself (recheck_logged_out) after
+Instagram was opened in Firefox, or once a day, and removes the file when it works. When --max-fail-streak posts in
+a row fail it first checks the network and asks Instagram for a post that worked before; only when that fails too
+is it a block (on 2026-10-16 every post failed with HTTP 400 for four hours before the logout), and it writes
+output/BLOCKED so no download or chat read starts for --block-hours.
 """
 
 import argparse
@@ -14,7 +16,9 @@ import json
 import logging
 import random
 import re
+import shutil
 import socket
+import sqlite3
 import subprocess
 import sys
 import tempfile
@@ -27,12 +31,13 @@ from typing import Optional
 import requests
 
 from export_chat_links import (
+    DM_API_BASE,
     FIREFOX_PROFILE,
     HEADERS,
-    IG_API_BASE,
     OUTPUT_DIR,
     SENT_AT_FORMAT,
-    api_get,
+    dm_api_get,
+    dm_headers,
     load_firefox_cookies,
     media_to_link,
 )
@@ -165,28 +170,176 @@ def classify(error: str) -> str:
     return "post"
 
 
-def session_ok(cookies: dict, record: dict) -> tuple[bool, str]:
-    """One request without following redirects: is the Instagram session still logged in?"""
-    path = f"/media/{media_id(record['shortcode'])}/info/"
+# What a stop that needs a person is called, and what the person has to do. Both go into output/LOGGED_OUT and
+# from there into the Telegram alert.
+RESTARTS = ("Downloads start again by themselves on the next run after that (runs are every 2 hours, 8 am to 10 pm); "
+            "there is no file to delete.")
+STOP_TEXT = {
+    "login": ("Instagram logged the Pi out", f"Log in to instagram.com in Firefox on the Pi. {RESTARTS}"),
+    "challenge": ("Instagram wants a security check",
+                  f"Open instagram.com in Firefox on the Pi and complete the check it shows. {RESTARTS}"),
+}
+RECHECK_FILE = OUTPUT_DIR / "session_recheck.json"  # when the stopped session was last tested, and the answer
+RECHECK_HOURS = 24  # a stopped session is tested again this often, with one request
+RECHECK_MIN_HOURS = 3  # shortest gap between two tests, also when Instagram was opened in Firefox in between
+MAX_STREAK_PASSES = 2  # failure streaks per run that may pass as "the posts failed on their own"
+
+
+def classify_answer(status: int, text: str, location: str = "") -> tuple[str, str]:
+    """What Instagram's answer to a media info request means: (state, a short description of the answer).
+
+    States: 'ok', 'gone' (this post is deleted or private), 'login', 'challenge' (a security check), 'wait'
+    (rate limited) and 'unknown' (an answer this script does not know, such as the error page of 2026-12-16).
+    """
+    if location:
+        place = location.lower()
+        state = ("login" if "login" in place else "challenge" if "challenge" in place or "checkpoint" in place
+                 else "unknown")
+        return state, f"redirect to {location.split('?')[0]}"
     try:
-        resp = requests.get(
-            f"{IG_API_BASE}{path}", headers=HEADERS, cookies=cookies, timeout=20, allow_redirects=False
-        )
-    except requests.RequestException as exc:
-        return True, f"session check failed to connect ({short_error(exc)})"
-    if resp.is_redirect:
-        return False, f"the API redirects to {resp.headers.get('Location')}"
-    text = resp.text[:300].lower()
-    if resp.status_code in (401, 403, 429) or any(s in text for s in ("login_required", "checkpoint", "challenge")):
-        return False, f"HTTP {resp.status_code}: {resp.text[:200]}"
-    return True, f"HTTP {resp.status_code}"
+        data = json.loads(text)
+    except ValueError:
+        data = None
+    if not isinstance(data, dict):
+        if status in (401, 403):
+            return "login", f"HTTP {status}"
+        if status == 429:
+            return "wait", "HTTP 429"
+        return "unknown", f"HTTP {status} with {'a web page' if '<html' in text[:2000].lower() else 'no JSON'}"
+    if status == 200 and data.get("items"):
+        return "ok", "HTTP 200 with the post"
+    message = " ".join(str(data.get(key) or "") for key in ("message", "error_title", "error_type")).strip()
+    low, detail = message.lower(), f"HTTP {status}: {message[:120] or 'no message'}"
+    if "challenge" in low or "checkpoint" in low or data.get("challenge") or data.get("checkpoint_url"):
+        return "challenge", detail
+    if "login_required" in low or "logged out" in low or data.get("require_login") or status in (401, 403):
+        return "login", detail
+    if status == 429 or "wait a few minutes" in low or "rate limit" in low:
+        return "wait", detail
+    if status == 200 or "not found" in low or "unavailable" in low:
+        return "gone", detail
+    return "unknown", detail
 
 
-def mark_logged_out(reason: str) -> None:
-    LOGGED_OUT_FILE.write_text(
-        f"{datetime.now():%Y-%m-%d %H:%M} {reason}\n"
-        "Log in to instagram.com in Firefox, close Firefox, run tests/download_test.py, then delete this file.\n"
-    )
+def known_good(links: list, count: int = 2) -> list:
+    """Posts that downloaded before, for check_session."""
+    return [r for r in links if r.get("downloaded") and r.get("files") and not r.get("error")][:count]
+
+
+def check_session(cookies: dict, good: list) -> tuple[str, str]:
+    """Ask Instagram for a post that worked before, without following redirects: (state, detail).
+
+    States as in classify_answer, plus 'network'. One request; a second one only when the first post turns out
+    to be gone. Two good posts both gone is what a block looks like, so that is 'unknown', not 'ok'.
+    """
+    if not good:
+        return "unknown", "no downloaded post to check with"
+    for record in good[:2]:
+        path = f"/media/{media_id(record['shortcode'])}/info/"
+        try:
+            resp = requests.get(f"{DM_API_BASE}{path}", headers=dm_headers(cookies), cookies=cookies, timeout=20,
+                                allow_redirects=False)
+        except requests.RequestException as exc:
+            return "network", f"could not connect ({short_error(exc)[:120]})"
+        state, detail = classify_answer(resp.status_code, resp.text,
+                                        resp.headers.get("Location", "") if resp.is_redirect else "")
+        if state != "gone":
+            return state, detail
+    return "unknown", f"posts that downloaded before now come back as gone ({detail})"
+
+
+def after_streak(online: bool, state: str, passes: int) -> str:
+    """What to do when posts failed in a row: 'network' (wait for it), 'stop' (a person is needed), 'carry_on'
+    (Instagram answers normally, so the posts failed on their own) or 'block' (cool down)."""
+    if not online or state == "network":
+        return "network"
+    if state in STOP_TEXT:
+        return "stop"
+    if state == "ok" and passes < MAX_STREAK_PASSES:
+        return "carry_on"
+    return "block"
+
+
+def mark_logged_out(detail: str, state: str = "login") -> None:
+    headline, action = STOP_TEXT[state]
+    LOGGED_OUT_FILE.write_text(f"{datetime.now():%Y-%m-%d %H:%M} {headline} ({detail})\n{action}\n")
+    RECHECK_FILE.unlink(missing_ok=True)
+
+
+def last_instagram_visit(profile: str = str(FIREFOX_PROFILE)) -> datetime | None:
+    """When instagram.com was last opened in Firefox, from a copy of its history. None when that cannot be read."""
+    with tempfile.TemporaryDirectory(prefix="ig-places-") as temp:
+        try:
+            for suffix in ("", "-wal"):  # Firefox keeps its newest history in the -wal file while it is open
+                source = Path(profile) / f"places.sqlite{suffix}"
+                if source.exists():
+                    shutil.copy(source, temp)
+            db = sqlite3.connect(Path(temp) / "places.sqlite")
+            try:
+                newest = db.execute(
+                    "select max(v.visit_date) from moz_historyvisits v join moz_places p on p.id = v.place_id "
+                    "where p.url like 'https://www.instagram.com/%'").fetchone()[0]
+            finally:
+                db.close()
+        except (OSError, sqlite3.Error):
+            return None
+    return datetime.fromtimestamp(newest / 1e6) if newest else None
+
+
+def recheck_due(stopped: datetime, checked: datetime | None, visited: datetime | None, now: datetime) -> str | None:
+    """Why the stopped session should be tested now, or None."""
+    last = max(stopped, checked) if checked else stopped
+    hours = (now - last).total_seconds() / 3600
+    if visited and visited > last and hours >= (RECHECK_MIN_HOURS if checked else 0):
+        return "Instagram was opened in Firefox since the last check"
+    if hours >= RECHECK_HOURS:
+        return f"{RECHECK_HOURS} hours have passed since the last check"
+    return None
+
+
+def last_recheck() -> tuple[datetime | None, str]:
+    try:
+        data = json.loads(RECHECK_FILE.read_text())
+        return datetime.fromisoformat(data["at"]), str(data.get("result", ""))
+    except (OSError, ValueError, KeyError, TypeError):
+        return None, ""
+
+
+def recheck_logged_out(profile: str = str(FIREFOX_PROFILE), now: datetime | None = None) -> bool:
+    """Test a stopped session again when that is due, and remove output/LOGGED_OUT when it works. True when removed.
+
+    Before 2026-12-18 nothing looked again: 47 runs in a row stopped at the file after a new login on Dec 10.
+    """
+    if not LOGGED_OUT_FILE.exists():
+        return False
+    now = now or datetime.now()
+    stopped = datetime.fromtimestamp(LOGGED_OUT_FILE.stat().st_mtime)
+    why = recheck_due(stopped, last_recheck()[0], last_instagram_visit(profile), now)
+    if not why:
+        return False
+    try:
+        cookies = load_firefox_cookies(profile)
+    except Exception as exc:  # noqa: BLE001
+        logger.info(f"Stopped session not tested: {short_error(exc)}")  # no session cookie, so nothing to test
+        return False
+    good = []
+    for path in (DEFAULT_JSON, SAVES_JSON):
+        try:
+            good += known_good(json.loads(path.read_text())["links"])
+        except (OSError, ValueError, KeyError):
+            pass
+    state, detail = check_session(cookies, good)
+    logger.info(f"Stopped session tested again ({why}): {state}, {detail}")
+    if state == "network":
+        return False  # not a real test; the next run tries again
+    if state == "ok":
+        LOGGED_OUT_FILE.unlink(missing_ok=True)
+        RECHECK_FILE.unlink(missing_ok=True)
+        return True
+    if state in STOP_TEXT and STOP_TEXT[state][0] not in LOGGED_OUT_FILE.read_text(errors="replace"):
+        mark_logged_out(detail, state)  # the problem changed, for example a security check after the new login
+    RECHECK_FILE.write_text(json.dumps({"at": now.isoformat(timespec="seconds"), "result": f"{state}: {detail}"}) + "\n")
+    return False
 
 
 def network_up() -> bool:
@@ -404,12 +557,35 @@ def download_video(record: dict, folder: Path, base: str, firefox_profile: str) 
             record["caption"] = caption
     if not video.exists():
         raise RuntimeError("yt-dlp finished but wrote no mp4")
+    return with_mp3(video)
+
+
+def with_mp3(video: Path) -> list:
+    """The video plus the 16 kHz mp3 that transcribe uses."""
+    audio = video.with_suffix(".mp3")
     # Some Reels are silent (Instagram serves only a video stream), so there is nothing to transcribe.
     if not has_audio_stream(video):
         audio.unlink(missing_ok=True)
         return [video.name]
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-vn", "-ar", "16000", "-ac", "1", str(audio)])
     return [video.name, audio.name]
+
+
+def download_video_from_api(record: dict, folder: Path, base: str, cookies: dict) -> list:
+    """The second route for a reel, for when yt-dlp fails: the video link from the app API's media info."""
+    info = dm_api_get(cookies, f"/media/{media_id(record['shortcode'])}/info/")
+    items = info.get("items") or []
+    if not items:
+        raise RuntimeError("Post not found (deleted or private)")
+    caption = media_to_link(items[0])["caption"]
+    if caption and not record.get("caption"):
+        record["caption"] = caption
+    if items[0].get("media_type") != 2:
+        raise RuntimeError("the app API does not list this post as a video")
+    files = download_images(items[0], folder, base)
+    if not files[0].endswith(".mp4"):
+        raise RuntimeError("the app API gave no video link")
+    return with_mp3(folder / files[0])
 
 
 def has_audio_stream(video: Path) -> bool:
@@ -523,10 +699,21 @@ def download_post(record: dict, ig_dir: Path, cookies: dict, firefox_profile: st
     base = base_name(record)
 
     if record.get("type") == "Reel":
-        files = download_video(record, folder, base, firefox_profile)
+        try:
+            files = download_video(record, folder, base, firefox_profile)
+        except Exception as exc:  # noqa: BLE001
+            first = str(exc).strip()[:300]
+            if classify(first) != "post":
+                raise  # the network or the login: the second route would fail the same way
+            logger.info(f"  yt-dlp failed ({first[:120]}), trying the app API")
+            try:
+                files = download_video_from_api(record, folder, base, cookies)
+            except Exception as second:  # noqa: BLE001
+                raise RuntimeError(f"{str(second).strip()[:300]} | first try, yt-dlp: {first}") from None
     else:
         # /p/ links can be a photo, a carousel or a video; the media info says which.
-        info = api_get(cookies, f"/media/{media_id(record['shortcode'])}/info/")
+        # From the app API: since December 2026 the website answers this with an error page, also when logged in.
+        info = dm_api_get(cookies, f"/media/{media_id(record['shortcode'])}/info/")
         items = info.get("items") or []
         if not items:
             raise RuntimeError("Post not found (deleted or private)")
@@ -598,6 +785,8 @@ def main() -> int:
     cookies = load_firefox_cookies(args.firefox_profile)
     logger.info("✓ Firefox cookies loaded")
     args.ig_dir.mkdir(parents=True, exist_ok=True)
+    good = known_good(records)  # for check_session, when posts fail
+    passes = 0  # failure streaks this run that were not a block
 
     done = failed = 0
     code = 0
@@ -629,7 +818,7 @@ def main() -> int:
             logger.info(f"  ✓ {len(record['files'])} files in {post_dir(args.ig_dir, record)}")
         except Exception as exc:  # noqa: BLE001
             error = short_error(exc)
-            kind = classify(error)
+            kind = classify(str(exc)[:600])  # with Instagram's own words, which short_error cuts off
             folder = post_dir(args.ig_dir, record)
             if folder.is_dir() and not any(folder.iterdir()):
                 folder.rmdir()  # a failed download leaves no empty folder behind
@@ -647,11 +836,11 @@ def main() -> int:
                     break
                 continue
             if kind == "login":
-                ok, detail = session_ok(cookies, record)
-                if not ok:
+                state, detail = check_session(cookies, good)
+                if state in STOP_TEXT:
                     logger.error(f"  ✗ {error}")
-                    logger.error(f"Instagram logged the session out ({detail}). Stopping, wrote {LOGGED_OUT_FILE}")
-                    mark_logged_out(detail)
+                    logger.error(f"{STOP_TEXT[state][0]} ({detail}). Stopping, wrote {LOGGED_OUT_FILE}")
+                    mark_logged_out(detail, state)
                     code = LOGGED_OUT_EXIT
                     break
             failed += 1
@@ -660,12 +849,27 @@ def main() -> int:
             logger.warning(f"  ✗ {error}")
             streak.append(record)
             if args.max_fail_streak and len(streak) >= args.max_fail_streak:
-                # Posts rarely break one after another, so this is Instagram refusing the account. The posts are
-                # most likely fine: clear their errors so they are tried again after the cooldown.
+                # Posts rarely break one after another. Before calling it a block, try properly: is the Pi online,
+                # and does Instagram still hand out a post that downloaded before?
+                online = network_up()
+                state, detail = check_session(cookies, good) if online else ("network", "the Pi is offline")
+                action = after_streak(online, state, passes)
+                if action == "carry_on":
+                    passes += 1
+                    logger.warning(f"{len(streak)} posts in a row failed, but Instagram answers normally ({detail}): "
+                                   "they failed on their own, not a block")
+                    streak = []
+                    continue
+                # The posts are most likely fine: clear their errors so they are tried again later.
                 for bad in streak:
                     bad["error"] = False
                 failed -= len(streak)
-                if not network_up():
+                if action == "stop":
+                    logger.error(f"{STOP_TEXT[state][0]} ({detail}). Stopping, wrote {LOGGED_OUT_FILE}")
+                    mark_logged_out(detail, state)
+                    code = LOGGED_OUT_EXIT
+                    break
+                if action == "network":
                     # The Wi-Fi dropped (2026-10-27 and 2026-10-30 this paused the pipeline for a day with no
                     # block at all): these were network failures, so they do not count. Wait, then carry on.
                     logger.warning(f"{len(streak)} posts in a row failed, but the Pi is offline: not a block")
@@ -675,7 +879,8 @@ def main() -> int:
                         code = 1
                         break
                     continue
-                reason = f"{len(streak)} posts in a row failed, the last with: {error}"
+                reason = (f"{len(streak)} posts in a row failed, the last with: {error[:200]}. Checked first: the Pi "
+                          f"is online, and Instagram's answer for a post that downloaded before was: {detail}")
                 until = mark_blocked(reason, args.block_hours)
                 logger.error(f"Instagram is most likely blocking the account ({reason}). "
                              f"Stopping until {until:%a %b %-d %H:%M}, wrote {BLOCKED_FILE}")

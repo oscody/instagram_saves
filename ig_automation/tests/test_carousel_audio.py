@@ -62,7 +62,7 @@ class CarouselAudioTest(unittest.TestCase):
     def test_new_carousel_download_prepares_audio_automatically(self):
         record = copy.deepcopy(self.record)
         record["url"] = "https://instagram.com/p/fixture/"
-        with patch("download.api_get", return_value={"items": [{"media_type": 8}]}), \
+        with patch("download.dm_api_get", return_value={"items": [{"media_type": 8}]}), \
              patch("download.media_to_link", return_value={"type": "Carousel", "caption": ""}), \
              patch("download.download_images", return_value=list(record["files"])):
             download_post(record, self.root, {}, "unused")

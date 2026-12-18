@@ -42,6 +42,7 @@ DM_API_BASE = "https://i.instagram.com/api/v1"
 DM_APP_ID = "567067343352427"
 DM_USER_AGENT = "Instagram 361.0.0.35.82 Android (34/14; 420dpi; 1080x2340; samsung; SM-S918B; dm3q; qcom; en_US; 674675155)"
 
+COOKIE_RETRY_SECONDS = 3
 # Firefox ESR on this Pi keeps profiles under ~/.config/mozilla, which yt-dlp does not search.
 FIREFOX_PROFILE = Path.home() / ".config/mozilla/firefox/413ffz8o.default-esr"
 OUTPUT_DIR = Path(__file__).resolve().parent / "output"
@@ -108,14 +109,24 @@ def parse_args() -> argparse.Namespace:
 
 def load_firefox_cookies(profile: str) -> dict:
     """Read Instagram cookies from the logged in Firefox profile."""
-    jar = extract_cookies_from_browser("firefox", profile)
-    cookies = {
-        cookie.name: cookie.value
-        for cookie in jar
-        if cookie.domain.endswith("instagram.com")
-    }
+    # While Firefox is open and rewriting its cookie file, a read can come back without the session (seen
+    # 2026-12-16, a run crashed on it), so look up to three times before saying there is no login.
+    for attempt in range(3):
+        jar = extract_cookies_from_browser("firefox", profile)
+        cookies = {
+            cookie.name: cookie.value
+            for cookie in jar
+            if cookie.domain.endswith("instagram.com")
+        }
+        if "sessionid" in cookies:
+            break
+        if attempt < 2:
+            time.sleep(COOKIE_RETRY_SECONDS)
     if "sessionid" not in cookies:
         raise RuntimeError("No Instagram sessionid cookie in Firefox. Log into Instagram in Firefox first.")
+    # While Firefox is open, a just rewritten cookie can sit only in its side file (cookies.sqlite-wal), which is
+    # not read here. The session id starts with the same account id.
+    cookies.setdefault("ds_user_id", unquote(cookies["sessionid"]).split(":")[0])
     return cookies
 
 

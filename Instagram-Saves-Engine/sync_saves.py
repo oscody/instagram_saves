@@ -117,7 +117,7 @@ def parse_args() -> argparse.Namespace:
 def stop_reason(args: argparse.Namespace) -> str | None:
     """Why this run must not ask Instagram anything, or None."""
     if LOGGED_OUT_FILE.exists():
-        return f"{LOGGED_OUT_FILE.name} exists (Instagram logged the session out)"
+        return f"{LOGGED_OUT_FILE.name} exists (Instagram wants a login or a security check)"
     if until := blocked_until():
         return f"{BLOCKED_FILE.name} keeps Instagram requests stopped until {until:%a %b %-d %H:%M}"
     if PAUSED_FILE.exists():

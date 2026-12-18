@@ -22,6 +22,9 @@ picked up (newest first, so they go into that batch). It reads every new message
 --backfill-pages pages of older history, so the rest of the chat comes in a slice per batch.
 A failed export is logged as a warning; the batch carries on with the posts already in the file.
 
+While output/LOGGED_OUT or output/BLOCKED stops the Pi's own downloads, each run fetches up to --phone-batch
+posts through the Instagram app on the Android phone instead (phone_download.py), then transcribes and describes.
+
 Stop cleanly after the current batch by creating output/STOP (it is removed on exit).
 output/PAUSED keeps scheduled and manual runs stopped until it is removed.
 
@@ -50,7 +53,8 @@ from pathlib import Path
 
 from describe import CLAUDE_LIMIT_EXIT, needs_description, written_by_hailo
 from download import (SAVES_DAILY, SAVES_JSON, BLOCKED_EXIT, BLOCKED_FILE, CAP_RETRY_FILE, DEFAULT_JSON, IG_DIR, LOGGED_OUT_EXIT,
-                      LOGGED_OUT_FILE, blocked_until, needs_download)
+                      LOGGED_OUT_FILE, blocked_until, last_recheck, needs_download, recheck_logged_out)
+from phone_download import STOP_EXIT as PHONE_STOP_EXIT, phone_stop
 from research import CLAUDE_LIMIT_EXIT as RESEARCH_LIMIT_EXIT, existing_research, post_notes
 from transcribe import needs_transcript
 
@@ -70,6 +74,7 @@ HEALTH_FILE = HERE / "output" / "pipeline_health.json"
 FINISH_LINE = "Pipeline ran"
 BATCH_LINE = "=== Batch"
 ALERT_PREFIX = "[IG saves]"
+PHONE_BUSY_EXIT = 3  # phone_lock.py's exit code when another script or a person is on the phone
 ALERT_REPEAT_HOURS = 24  # a stop that is still in place is reported again after this long
 
 
@@ -115,6 +120,13 @@ def parse_args() -> argparse.Namespace:
         default=2,
         help="Dead ends to research again (dead_ends.py) once per run, after research: due retries and deeper "
         "second looks. It makes no Instagram requests. 0 turns it off. Default: 2",
+    )
+    parser.add_argument(
+        "--phone-batch",
+        type=int,
+        default=3,
+        help="Posts to fetch through the phone (phone_download.py) per run while the Pi is logged out or blocked. "
+        "It has its own cap of 10 a day. 0 turns it off. Default: 3",
     )
     parser.add_argument(
         "--foreground", action="store_true", help="Run in this terminal instead of starting in the background."
@@ -225,6 +237,30 @@ def dead_end_retries(batch: int, claude_limited: bool) -> None:
     os.environ["IG_PIPELINE"] = "1"  # research.py's output is already in the pipeline log
     counts = dead_ends.retry_due(batch, log=logger.info)
     logger.info(f"  Dead end retries finished: {counts}")
+
+
+def phone_fallback(args: argparse.Namespace) -> bool:
+    """Fetch a few chat posts through the phone while the Pi's own session is stopped, then finish them.
+
+    Returns True when Claude hit its usage limit during describe.
+    """
+    if args.rest and (reason := rest_reason(datetime.now())):
+        logger.info(f"  Phone downloads rest too: {reason}")
+        return False
+    if reason := phone_stop():
+        logger.error(f"  Phone downloads are stopped: {reason}")
+    elif pending(DEFAULT_JSON)["download"]:
+        logger.info(f"The Pi's Instagram session is stopped: up to {args.phone_batch} posts through the phone")
+        code = run_stage("phone_download.py", args.phone_batch)
+        if code == PHONE_BUSY_EXIT:
+            logger.info("  The phone is busy (another script, or in use); the next run tries again")
+        elif code == PHONE_STOP_EXIT:
+            logger.error(f"  PHONE STOPPED: {phone_stop()}")
+    limited = False
+    for script, key in (("transcribe.py", "transcribe"), ("describe.py", "describe")):
+        if pending(DEFAULT_JSON)[key] and run_stage(script, args.batch) == CLAUDE_LIMIT_EXIT and key == "describe":
+            limited = True
+    return limited
 
 
 def pi_status() -> str:
@@ -424,17 +460,27 @@ def resolve_alert() -> None:
 
 def stop_alert() -> tuple[str, str] | None:
     """Key and text of the alert for an Instagram stop that is in place now, or None."""
+    reason = phone_stop()
+    phone_key = f":phone:{reason}" if reason else ""
+    phone = (f" The phone is stopped too: {reason}." if reason
+             else " Meanwhile the phone fetches up to 10 posts a day.")
     if LOGGED_OUT_FILE.exists():
-        reason = LOGGED_OUT_FILE.read_text(errors="replace").strip().splitlines()[0:1]
-        reason = reason[0] if reason else "no reason recorded"
-        return (f"logged_out:{reason}",
-                f"Stopped: Instagram logged the session out ({reason}). Nothing runs until you fix it: "
-                "log in to instagram.com in Firefox, close Firefox, run tests/download_test.py, "
-                "then delete output/LOGGED_OUT.")
+        lines = LOGGED_OUT_FILE.read_text(errors="replace").strip().splitlines()
+        reason = lines[0] if lines else "no reason recorded"
+        action = lines[1] if len(lines) > 1 else "Log in to instagram.com in Firefox on the Pi."
+        checked, result = last_recheck()
+        again = f" Tested again {checked:%a %b %-d %-I:%M %p}: {result}." if checked else ""
+        return (f"logged_out:{reason}{phone_key}",
+                f"Stopped, and it needs you: {reason}. The Pi downloads nothing until then. {action}{again}{phone}")
     if until := blocked_until():
-        return (f"blocked:{until.isoformat()}",
-                f"Paused: posts kept failing, so Instagram is probably refusing the account. No Instagram "
-                f"requests until {until:%a %b %-d %-I:%M %p}; it starts again by itself after that.")
+        try:
+            tried = str(json.loads(BLOCKED_FILE.read_text()).get("reason") or "")
+        except (OSError, ValueError, AttributeError):
+            tried = ""
+        return (f"blocked:{until.isoformat()}{phone_key}",
+                f"Paused, nothing for you to do: Instagram is probably refusing the account. No Instagram requests "
+                f"from the Pi until {until:%a %b %-d %-I:%M %p}; it starts again by itself after that."
+                f"{' What happened: ' + tried[:500] if tried else ''}{phone}")
     return None
 
 
@@ -539,6 +585,14 @@ def main() -> int:
     crash = None
     claude_limited = False
     try:
+        # A stop that needs a person is tested again by itself, so a new login is noticed without deleting a file.
+        if recheck_logged_out():
+            logger.info("The Instagram session works again: output/LOGGED_OUT removed, downloads start again")
+    except Exception:
+        logger.exception("Could not test the stopped Instagram session again")
+    # Only a stop from an earlier run: right after a logout or block the account gets a break until the next run.
+    use_phone = args.phone_batch > 0 and (LOGGED_OUT_FILE.exists() or blocked_until() is not None)
+    try:
         while True:
             if PAUSED_FILE.exists():
                 logger.info("Pause file found, stopping")
@@ -551,7 +605,7 @@ def main() -> int:
                 break
             # Every request to Instagram waits while the session is logged out.
             if LOGGED_OUT_FILE.exists():
-                logger.error(f"Logged out of Instagram, stopping: {LOGGED_OUT_FILE.read_text().strip()}")
+                logger.error(f"Instagram needs you, no requests from the Pi: {LOGGED_OUT_FILE.read_text().strip()}")
                 break
             if until := blocked_until():
                 logger.error(f"Instagram cooldown until {until:%a %b %-d %H:%M}, stopping: see {BLOCKED_FILE}")
@@ -581,7 +635,7 @@ def main() -> int:
                 if pending(source)[key]:
                     code = run_stage(script, args.batch, *source_args(source, script))
                     if script == "download.py" and code == LOGGED_OUT_EXIT:
-                        logger.error(f"  LOGGED OUT: Instagram logged the session out, see {LOGGED_OUT_FILE}")
+                        logger.error(f"  STOPPED, NEEDS YOU: {LOGGED_OUT_FILE.read_text(errors='replace').strip()}")
                     if script == "download.py" and code == BLOCKED_EXIT:
                         logger.error(f"  BLOCKED: posts kept failing, Instagram requests stop for a while, see {BLOCKED_FILE}")
                     if script == "describe.py" and code == CLAUDE_LIMIT_EXIT:
@@ -601,6 +655,11 @@ def main() -> int:
             if all(after[k] >= before[k] for k in work):
                 logger.warning(f"Batch {batch_no} made no progress, stopping: {after}")
                 break
+        if use_phone and not PAUSED_FILE.exists() and not STOP_FILE.exists():
+            try:
+                claude_limited = phone_fallback(args) or claude_limited
+            except Exception:
+                logger.exception("The phone downloads failed; the rest of the run continues")
         # After the Instagram work, whatever stopped it (rest, block, logout, nothing left).
         if args.research_batch and not PAUSED_FILE.exists() and not STOP_FILE.exists():
             research(args.research_batch, claude_limited)

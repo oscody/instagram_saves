@@ -7,7 +7,7 @@ Posts are downloaded into output/download_test/ instead, and the folder is empti
 It runs these checks in order and stops at the first one that fails, since later ones can't pass without it:
   1. DNS: www.instagram.com resolves (the Wi-Fi drop on Oct 8 failed here).
   2. Cookies: Firefox has an Instagram sessionid.
-  3. Login: the API accepts the session (a redirect here means Instagram logged it out or wants a challenge).
+  3. Login: the app API (the address download.py uses for post details) accepts the session (a redirect here means Instagram logged it out or wants a challenge).
   4. Downloads: one Reel, one Post and one Carousel, using download.py's own code, then checks the files.
 
 By default it picks posts that downloaded fine before, so a failure points at the setup, not the post.
@@ -30,7 +30,7 @@ HERE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(HERE))
 
 from download import DEFAULT_JSON, FIREFOX_PROFILE, base_name, download_post, media_id, post_dir, short_error
-from export_chat_links import HEADERS, IG_API_BASE, load_firefox_cookies
+from export_chat_links import DM_API_BASE, dm_headers, load_firefox_cookies
 
 logging.basicConfig(
     format="%(asctime)s - %(levelname)s - %(message)s",
@@ -75,7 +75,7 @@ def check_login(cookies: dict, record: dict) -> None:
     """Fetch one post's media info without following redirects, so a logged out session shows where it goes."""
     path = f"/media/{media_id(record['shortcode'])}/info/"
     resp = requests.get(
-        f"{IG_API_BASE}{path}", headers=HEADERS, cookies=cookies, timeout=20, allow_redirects=False
+        f"{DM_API_BASE}{path}", headers=dm_headers(cookies), cookies=cookies, timeout=20, allow_redirects=False
     )
     if resp.is_redirect:
         raise RuntimeError(
