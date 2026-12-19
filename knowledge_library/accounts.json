@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18",
+ "built": "2026-12-19",
  "accounts": [
   {
    "account": "(unknown)",
@@ -497,7 +497,7 @@
   {
    "account": "simplifyinai",
    "saves": 18,
-   "recent": 14,
+   "recent": 13,
    "first_saved": "2026-08-05",
    "last_saved": "2026-12-13",
    "valid": 10,
@@ -1120,19 +1120,19 @@
   },
   {
    "account": "michellescomputer",
-   "saves": 9,
-   "recent": 2,
+   "saves": 10,
+   "recent": 3,
    "first_saved": "2025-09-28",
-   "last_saved": "2026-12-18",
+   "last_saved": "2026-12-19",
    "valid": 3,
-   "useful": 8,
+   "useful": 9,
    "noise": 0,
-   "useful_share": 0.89,
+   "useful_share": 0.9,
    "fun": 0,
    "gated": 1,
    "not_found": 0,
    "verdicts": {
-    "Partly valid": 5,
+    "Partly valid": 6,
     "Valid": 3,
     "Unresolved": 1
    },
@@ -1145,6 +1145,11 @@
     "Web and App Development Practices"
    ],
    "posts": [
+    {
+     "shortcode": "DhIUUCYhG1B",
+     "saved": "2026-12-19",
+     "note": "2026-12-19_1006_DhIUUCYhG1B/DhIUUCYhG1B_description.md"
+    },
     {
      "shortcode": "DhFPZ9vgdFA",
      "saved": "2026-12-18",
@@ -1324,6 +1329,69 @@
      "shortcode": "DeFevq3lA22",
      "saved": "2026-10-04",
      "note": "2026-10-04_2020_DeFevq3lA22/DeFevq3lA22 - Message CLASS and Ill send you a link for my FREE_description.md"
+    }
+   ]
+  },
+  {
+   "account": "simplydigital.gr",
+   "saves": 7,
+   "recent": 1,
+   "first_saved": "2025-09-04",
+   "last_saved": "2026-12-18",
+   "valid": 2,
+   "useful": 4,
+   "noise": 0,
+   "useful_share": 0.57,
+   "fun": 0,
+   "gated": 3,
+   "not_found": 0,
+   "verdicts": {
+    "Unresolved": 3,
+    "Partly valid": 2,
+    "Valid": 2
+   },
+   "topics": [
+    "AI Image Generation and Creative Showcases",
+    "Business Ideas, Startups and Management",
+    "Paid Offers and Promotions Review",
+    "AI Video Generation and Production",
+    "Job, Training and Opportunity Listings"
+   ],
+   "posts": [
+    {
+     "shortcode": "Dg7Ztz5gOPo",
+     "saved": "2026-12-18",
+     "note": "2026-12-18_2256_Dg7Ztz5gOPo/Dg7Ztz5gOPo - simplydigitalgr Comment below GUIDE to grab the_description.md"
+    },
+    {
+     "shortcode": "DXobkFvgg0Z",
+     "saved": "2026-05-01",
+     "note": "2026-05-01_0117_DXobkFvgg0Z/DXobkFvgg0Z - Comment below FULL for the Prompt guide and the_description.md"
+    },
+    {
+     "shortcode": "DTXYoXagIRw",
+     "saved": "2026-01-16",
+     "note": "2026-01-16_1541_DTXYoXagIRw/DTXYoXagIRw - Comment below CLONE for the full FREE Course_description.md"
+    },
+    {
+     "shortcode": "DSez3SLgFqH",
+     "saved": "2025-12-25",
+     "note": "2025-12-25_1445_DSez3SLgFqH/DSez3SLgFqH - Comment below AGENT to try the best video agent_description.md"
+    },
+    {
+     "shortcode": "DOnn2qEguJV",
+     "saved": "2025-09-15",
+     "note": "2025-09-15_1042_DOnn2qEguJV/DOnn2qEguJV - Do not miss these FREE insane prompts list for_description.md"
+    },
+    {
+     "shortcode": "DOlDgY_AlYR",
+     "saved": "2025-09-15",
+     "note": "2025-09-15_1040_DOlDgY_AlYR/DOlDgY_AlYR - SAVE This Brilliant method to make money with Nano_description.md"
+    },
+    {
+     "shortcode": "DOLKfq9AmlA",
+     "saved": "2025-09-04",
+     "note": "2025-09-04_1418_DOLKfq9AmlA/DOLKfq9AmlA - 4 websites to job your loveremotely_description.md"
     }
    ]
   },
@@ -2050,64 +2118,6 @@
    ]
   },
   {
-   "account": "simplydigital.gr",
-   "saves": 6,
-   "recent": 0,
-   "first_saved": "2025-09-04",
-   "last_saved": "2026-05-01",
-   "valid": 2,
-   "useful": 4,
-   "noise": 0,
-   "useful_share": 0.67,
-   "fun": 0,
-   "gated": 2,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 2,
-    "Unresolved": 2,
-    "Valid": 2
-   },
-   "topics": [
-    "AI Image Generation and Creative Showcases",
-    "Business Ideas, Startups and Management",
-    "Paid Offers and Promotions Review",
-    "AI Video Generation and Production",
-    "Job, Training and Opportunity Listings"
-   ],
-   "posts": [
-    {
-     "shortcode": "DXobkFvgg0Z",
-     "saved": "2026-05-01",
-     "note": "2026-05-01_0117_DXobkFvgg0Z/DXobkFvgg0Z - Comment below FULL for the Prompt guide and the_description.md"
-    },
-    {
-     "shortcode": "DTXYoXagIRw",
-     "saved": "2026-01-16",
-     "note": "2026-01-16_1541_DTXYoXagIRw/DTXYoXagIRw - Comment below CLONE for the full FREE Course_description.md"
-    },
-    {
-     "shortcode": "DSez3SLgFqH",
-     "saved": "2025-12-25",
-     "note": "2025-12-25_1445_DSez3SLgFqH/DSez3SLgFqH - Comment below AGENT to try the best video agent_description.md"
-    },
-    {
-     "shortcode": "DOnn2qEguJV",
-     "saved": "2025-09-15",
-     "note": "2025-09-15_1042_DOnn2qEguJV/DOnn2qEguJV - Do not miss these FREE insane prompts list for_description.md"
-    },
-    {
-     "shortcode": "DOlDgY_AlYR",
-     "saved": "2025-09-15",
-     "note": "2025-09-15_1040_DOlDgY_AlYR/DOlDgY_AlYR - SAVE This Brilliant method to make money with Nano_description.md"
-    },
-    {
-     "shortcode": "DOLKfq9AmlA",
-     "saved": "2025-09-04",
-     "note": "2025-09-04_1418_DOLKfq9AmlA/DOLKfq9AmlA - 4 websites to job your loveremotely_description.md"
-    }
-   ]
-  },
-  {
    "account": "techtalkuk",
    "saves": 6,
    "recent": 0,
@@ -2257,6 +2267,55 @@
      "shortcode": "Db5t4WOjF4Q",
      "saved": "2026-08-12",
      "note": "2026-08-12_0923_Db5t4WOjF4Q/Db5t4WOjF4Q - A developer built an opensource elemental VFX_description.md"
+    }
+   ]
+  },
+  {
+   "account": "gptprompts.ai",
+   "saves": 5,
+   "recent": 2,
+   "first_saved": "2026-07-02",
+   "last_saved": "2026-12-19",
+   "valid": 0,
+   "useful": 4,
+   "noise": 1,
+   "useful_share": 0.8,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 4,
+    "Promo": 1
+   },
+   "topics": [
+    "AI Study, Analysis and Reflection Prompts",
+    "Prompting and AI Output Evaluation"
+   ],
+   "posts": [
+    {
+     "shortcode": "DhHsVpPGEi2",
+     "saved": "2026-12-19",
+     "note": "2026-12-19_1007_DhHsVpPGEi2/DhHsVpPGEi2 - gptpromptsai Comment Chatgpt to get 1K_description.md"
+    },
+    {
+     "shortcode": "Dd60icdE1uR",
+     "saved": "2026-10-01",
+     "note": "2026-10-01_1218_Dd60icdE1uR/Dd60icdE1uR - Comment Claude to get 1K Premium Claude prompts_description.md"
+    },
+    {
+     "shortcode": "DdIxX0lkzy2",
+     "saved": "2026-09-12",
+     "note": "2026-09-12_1057_DdIxX0lkzy2/DdIxX0lkzy2 - Comment Prompt to get 1K Premium Prompts_description.md"
+    },
+    {
+     "shortcode": "Dbzz0WgCQqe",
+     "saved": "2026-08-14",
+     "note": "2026-08-14_0928_Dbzz0WgCQqe/Dbzz0WgCQqe - Comment Chatgpt to get 1K Highperformance chatgpt_description.md"
+    },
+    {
+     "shortcode": "DZwxsmBCTxj",
+     "saved": "2026-07-02",
+     "note": "2026-07-02_1222_DZwxsmBCTxj/DZwxsmBCTxj - Comment claude to get 1000 premium claude prompts_description.md"
     }
    ]
   },
@@ -2765,50 +2824,6 @@
      "shortcode": "DAXJVCNSXRi",
      "saved": "2024-11-07",
      "note": "2024-11-07_0652_DAXJVCNSXRi/DAXJVCNSXRi - One of the most moment for me to share the stage_description.md"
-    }
-   ]
-  },
-  {
-   "account": "gptprompts.ai",
-   "saves": 4,
-   "recent": 1,
-   "first_saved": "2026-07-02",
-   "last_saved": "2026-10-01",
-   "valid": 0,
-   "useful": 3,
-   "noise": 1,
-   "useful_share": 0.75,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Promo": 1,
-    "Partly valid": 3
-   },
-   "topics": [
-    "AI Study, Analysis and Reflection Prompts",
-    "Prompting and AI Output Evaluation"
-   ],
-   "posts": [
-    {
-     "shortcode": "Dd60icdE1uR",
-     "saved": "2026-10-01",
-     "note": "2026-10-01_1218_Dd60icdE1uR/Dd60icdE1uR - Comment Claude to get 1K Premium Claude prompts_description.md"
-    },
-    {
-     "shortcode": "DdIxX0lkzy2",
-     "saved": "2026-09-12",
-     "note": "2026-09-12_1057_DdIxX0lkzy2/DdIxX0lkzy2 - Comment Prompt to get 1K Premium Prompts_description.md"
-    },
-    {
-     "shortcode": "Dbzz0WgCQqe",
-     "saved": "2026-08-14",
-     "note": "2026-08-14_0928_Dbzz0WgCQqe/Dbzz0WgCQqe - Comment Chatgpt to get 1K Highperformance chatgpt_description.md"
-    },
-    {
-     "shortcode": "DZwxsmBCTxj",
-     "saved": "2026-07-02",
-     "note": "2026-07-02_1222_DZwxsmBCTxj/DZwxsmBCTxj - Comment claude to get 1000 premium claude prompts_description.md"
     }
    ]
   },
@@ -5365,14 +5380,14 @@
    "last_saved": "2026-11-17",
    "valid": 0,
    "useful": 0,
-   "noise": 0,
-   "useful_share": null,
+   "noise": 1,
+   "useful_share": 0.0,
    "fun": 1,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
     "Nothing to find": 1,
-    "Not researched": 1
+    "Promo": 1
    },
    "topics": [],
    "posts": [
@@ -5711,16 +5726,15 @@
    "recent": 2,
    "first_saved": "2026-11-17",
    "last_saved": "2026-11-17",
-   "valid": 1,
-   "useful": 1,
+   "valid": 2,
+   "useful": 2,
    "noise": 0,
-   "useful_share": 0.5,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
-   "not_found": 1,
+   "not_found": 0,
    "verdicts": {
-    "Valid": 1,
-    "Unresolved": 1
+    "Valid": 2
    },
    "topics": [],
    "posts": [
@@ -8880,6 +8894,31 @@
    ]
   },
   {
+   "account": "25jos07",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-18",
+   "last_saved": "2026-12-18",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DhEMWWaILvK",
+     "saved": "2026-12-18",
+     "note": "2026-12-18_2118_DhEMWWaILvK/DhEMWWaILvK_description.md"
+    }
+   ]
+  },
+  {
    "account": "Arthur Vance",
    "saves": 1,
    "recent": 1,
@@ -10264,33 +10303,6 @@
    ]
   },
   {
-   "account": "charlieautomates",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-09-19",
-   "last_saved": "2026-09-19",
-   "valid": 0,
-   "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 1
-   },
-   "topics": [
-    "Coding Agent Configuration and Workflows"
-   ],
-   "posts": [
-    {
-     "shortcode": "DcT55p0Rnhn",
-     "saved": "2026-09-19",
-     "note": "2026-09-19_0826_DcT55p0Rnhn/DcT55p0Rnhn - Comment Base for the GitHub repo link_description.md"
-    }
-   ]
-  },
-  {
    "account": "charliemorganbiz",
    "saves": 1,
    "recent": 1,
@@ -10379,11 +10391,11 @@
    "useful": 0,
    "noise": 0,
    "useful_share": null,
-   "fun": 0,
+   "fun": 1,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Nothing to find": 1
    },
    "topics": [],
    "posts": [
@@ -10997,13 +11009,13 @@
    "last_saved": "2026-11-17",
    "valid": 0,
    "useful": 0,
-   "noise": 0,
-   "useful_share": null,
+   "noise": 1,
+   "useful_share": 0.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Promo": 1
    },
    "topics": [],
    "posts": [
@@ -11580,11 +11592,11 @@
    "useful": 0,
    "noise": 0,
    "useful_share": null,
-   "fun": 0,
+   "fun": 1,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Nothing to find": 1
    },
    "topics": [],
    "posts": [
@@ -14568,6 +14580,31 @@
    ]
   },
   {
+   "account": "ricky_sigmaflowai",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-19",
+   "last_saved": "2026-12-19",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DgtnfX_i0nd",
+     "saved": "2026-12-19",
+     "note": "2026-12-19_1055_DgtnfX_i0nd/DgtnfX_i0nd_description.md"
+    }
+   ]
+  },
+  {
    "account": "robot_o_0",
    "saves": 1,
    "recent": 1,
@@ -14897,6 +14934,31 @@
      "shortcode": "DeUWzmiB8Le",
      "saved": "2026-10-16",
      "note": "2026-10-16_0712_DeUWzmiB8Le/DeUWzmiB8Le_description.md"
+    }
+   ]
+  },
+  {
+   "account": "slickcityseldenny",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-19",
+   "last_saved": "2026-12-19",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DhGZUEyuEK5",
+     "saved": "2026-12-19",
+     "note": "2026-12-19_1009_DhGZUEyuEK5/DhGZUEyuEK5_description.md"
     }
    ]
   },
@@ -15783,14 +15845,14 @@
    "first_saved": "2026-11-17",
    "last_saved": "2026-11-17",
    "valid": 0,
-   "useful": 0,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Partly valid": 1
    },
    "topics": [],
    "posts": [
@@ -15938,13 +16000,13 @@
    "last_saved": "2026-11-17",
    "valid": 0,
    "useful": 0,
-   "noise": 0,
-   "useful_share": null,
+   "noise": 1,
+   "useful_share": 0.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Promo": 1
    },
    "topics": [],
    "posts": [
@@ -19620,6 +19682,33 @@
      "shortcode": "C_F7HrcxpAF",
      "saved": "2024-08-27",
      "note": "2024-08-27_1600_C_F7HrcxpAF/C_F7HrcxpAF - Check my last post_description.md"
+    }
+   ]
+  },
+  {
+   "account": "charlieautomates",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2026-09-19",
+   "last_saved": "2026-09-19",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [
+    "Coding Agent Configuration and Workflows"
+   ],
+   "posts": [
+    {
+     "shortcode": "DcT55p0Rnhn",
+     "saved": "2026-09-19",
+     "note": "2026-09-19_0826_DcT55p0Rnhn/DcT55p0Rnhn - Comment Base for the GitHub repo link_description.md"
     }
    ]
   },

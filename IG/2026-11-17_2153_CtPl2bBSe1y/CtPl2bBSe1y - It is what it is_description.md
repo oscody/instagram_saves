@@ -20,3 +20,8 @@ Written by claude-haiku-5-5.
 ## Caption
 
 It is what it is #cityboys
+
+## Research
+
+* Verdict: Nothing to find. This is a meme carousel of joke tweets about first-date "dominance". It has no resource, tool or claim to check.
+* Checked: 2026-12-19 by claude-sonnet-5-5

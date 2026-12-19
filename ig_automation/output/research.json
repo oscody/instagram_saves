@@ -45932,29 +45932,45 @@
   "note": "2026-11-17_2153_CxR89F2SB63/CxR89F2SB63 - 14 Day Workout Challenge at Home_description.md"
  },
  "CwkuVQ4g6Uj": {
-  "verdict": "unresolved",
-  "verdict_reason": "The reel is one visitor's glowing review of Freeway Seafood, presented as a New Orleans business, but I found no address, official page or independent reviews for it. The food praise is personal opinion and can't be checked.",
+  "verdict": "valid",
+  "verdict_reason": "Freeway Seafood is a real business with an active Instagram account (@freewayseafood). It looks like a pop-up or takeout operation, not a fixed restaurant. The review is just one person's opinion, and I couldn't confirm the menu or prices.",
   "resources": [
    {
-    "name": "Freeway's Seafood by Chef Keshine (Cookin.com listing)",
-    "url": "https://www.cookin.com/cooks/freeways-seafood",
+    "name": "Freeway Seafood (@freewayseafood) Instagram",
+    "url": "https://www.instagram.com/freewayseafood/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The profile is named \"Splatter On A Platter\" and lists New Orleans, LA and Grand Prairie, TX. The reel's \"spider on a platter\" line and the platter match this."
+   },
+   {
+    "name": "Freeway's Seafood on Cookin (order page)",
+    "url": "https://cookin.com/cooks/freeways-seafood",
     "kind": "page",
     "found_via": "search",
     "verified": false,
-    "confidence": "low",
-    "evidence": "The name matches and the search summary describes a home-kitchen seafood seller, but the opened page showed only a title giving Grand Prairie as the city, not New Orleans, so it may be a different or relocated business."
+    "confidence": "medium",
+    "evidence": "The profile bio links here, and the page is for Freeway's Seafood by Chef Keshine in Grand Prairie. The fetch returned no menu, prices or pickup dates, so I couldn't match it to the New Orleans platter."
    }
   ],
-  "vault_notes": [],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/deadends/IG dead ends - other.md",
+    "covers": "A dead-end entry for this post saying no address, hours, price or menu had been found."
+   }
+  ],
   "ig_posts": [],
   "steps": [
-   "Before visiting, check the @freewayseafood account (tagged in the caption) for the current location, hours and how to order.",
-   "The dish reviewed is the shrimp and crab platter."
+   "Open the @freewayseafood Instagram profile and use the order link in the bio (cookin.com/cooks/freeways-seafood).",
+   "Check which pickup or delivery dates and locations are listed. The account seems to rotate between New Orleans and Grand Prairie, TX.",
+   "Order the shrimp and crab platter, which is the item in the reel.",
+   "For catering, email freewayseafoodcatering@gmail.com, which is the address in the bio."
   ],
-  "not_found": "No street address, hours, price, menu or official site for Freeway Seafood in New Orleans, and I could not confirm it is still operating. The @freewayseafood account was not opened.",
+  "not_found": "No street address, hours, prices or current New Orleans pickup dates. The order page didn't show its menu when I fetched it. I also couldn't confirm that the platter in the reel is on the current menu.",
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.08388960000000001,
-  "checked_at": "2026-12-16",
+  "cost_usd": 0.0731601,
+  "checked_at": "2026-12-19",
   "note": "2026-11-17_2153_CwkuVQ4g6Uj/CwkuVQ4g6Uj - I saw on tik tok and was on the plane THE NEXT DAY_description.md"
  },
  "CwayYBdAayo": {
@@ -48029,5 +48045,315 @@
   "cost_usd": 0.0102015,
   "checked_at": "2026-12-18",
   "note": "2026-11-17_2153_Ctb-LTTIAlC/Ctb-LTTIAlC - Summer at NYC isnt an average summer_description.md"
+ },
+ "CtS6UzioEXJ": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The Sky Tower at Tivoli Friheden is real, and it drops riders about 30 m (100 ft) into a net. The \"no cables, no restraint\" claim is overstated, because riders are harnessed in and released. The ride dates from 2014.",
+  "resources": [
+   {
+    "name": "Attractions Management: Freefall drop at Tivoli Friheden",
+    "url": "https://www.attractionsmanagement.com/attractions-news/Freefall-drop-used-to-simulate-near-death-experiences-is-newest-attraction-at-Tivoli-Friheden/310447",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The 2014 article confirms a 100 ft (30 m) freefall drop into a net at Tivoli Friheden, which fits the reel's claim."
+   },
+   {
+    "name": "Tivoli Friheden (Visit Denmark)",
+    "url": "https://www.visitdenmark.com/en-gb/denmark/tivoli-friheden-gdk603879",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The search result is the official tourism listing for the park in Aarhus. I did not open it."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "I did not check current opening status, ticket prices or ride rules. One search summary mentioned a 50 kg minimum weight, but I did not verify it.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.06543399999999999,
+  "checked_at": "2026-12-19",
+  "note": "2026-11-17_2153_CtS6UzioEXJ/CtS6UzioEXJ - Would YOU ride it Tivoli Frihedens Sky Tower is a_description.md"
+ },
+ "CtRpcLvPh75": {
+  "verdict": "promo",
+  "verdict_reason": "The reel is a generic hotel-booking ad. It sends viewers to a link in the bio for \"exclusive discounts\", and the \"$142 off compared to others\" badges are unsourced marketing claims.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "I did not search. The post is a promo with no specific resource. The discount link is only in the creator's bio, and the \"@hotel\" tag in the caption points to no identifiable booking service. The vault had no matching notes.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0116475,
+  "checked_at": "2026-12-19",
+  "note": "2026-11-17_2153_CtRpcLvPh75/CtRpcLvPh75 - Discover topnotch hotels in New York City with s_description.md"
+ },
+ "CtPl2bBSe1y": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a meme carousel of joke tweets about first-date \"dominance\". It has no resource, tool or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0102715,
+  "checked_at": "2026-12-19",
+  "note": "2026-11-17_2153_CtPl2bBSe1y/CtPl2bBSe1y - It is what it is_description.md"
+ },
+ "CtLSxLTAMqsvpmfxIZMKuYPYmPjcYw17RGVAb80": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "Entertainment reel of a man dancing at an event. There is no resource, claim or steps to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0105595,
+  "checked_at": "2026-12-19",
+  "note": "2026-11-17_2153_CtLSxLTAMqsvpmfxIZMKuYPYmPjcYw17RGVAb80/CtLSxLTAMqsvpmfxIZMKuYPYmPjcYw17RGVAb80 - Once there is music best believe Im gonna show up_description.md"
+ },
+ "CtHph6jptPv": {
+  "verdict": "promo",
+  "verdict_reason": "This is a travel agent's lead-generation reel for a real adults-only resort. The resort's site confirms the basics, but the swinger and party claims and the phone rules come only from the agent.",
+  "resources": [
+   {
+    "name": "Temptation Cancun Resort",
+    "url": "https://www.temptationresort.com",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "The site describes an adult-only (21+) all-inclusive resort in Cancun with topless-optional areas. It doesn't state a phone or recording policy, and its \"Playground Rules\" page wasn't opened."
+   },
+   {
+    "name": "The World Awaits (travel agent Tyrah)",
+    "url": "https://www.theworldawaits.info",
+    "kind": "page",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The caption gives this as the agent's booking site, with an inquiry form linked from her bio. I didn't open it."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The resort's official recording and phone policy wasn't found. The vault matches were only unrelated gmail.com mentions.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.028931,
+  "checked_at": "2026-12-19",
+  "note": "2026-11-17_2153_CtHph6jptPv/CtHph6jptPv - Temptation Resort Cancun_description.md"
+ },
+ "Ct0vq_8rYjQ": {
+  "verdict": "promo",
+  "verdict_reason": "This is an ad for a paid carnival travel package, Dubai Soca Fest, May 1-6, 2024, from $1650 USD. That date has passed, and the booking site returned 404 when I opened it.",
+  "resources": [
+   {
+    "name": "Dubai Soca Fest booking site (GoDubaiSocaFest.com)",
+    "url": "https://godubaisocafest.com",
+    "kind": "product",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "The URL comes from the post's caption and on-screen text, but WebFetch got HTTP 404, so I could not confirm the offer."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The booking page did not load (404). I found no current package details, itinerary or payment-plan terms. The 2024 event has already happened, so check whether a later edition exists before planning around it.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0391442,
+  "checked_at": "2026-12-19",
+  "note": "2026-11-17_2153_Ct0vq_8rYjQ/Ct0vq_8rYjQ - Are you ready for Dubai Soca Fest 6 Days and 6_description.md"
+ },
+ "DgtnfX_i0nd": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The five named repos are real, free and open source, and Jolt is confirmed to be used in the two named games. The other five repos are only sent by comment, and \"AAA-level games\" from Claude Code plus these libraries is an overstatement.",
+  "resources": [
+   {
+    "name": "Jolt Physics",
+    "url": "https://github.com/jrouwe/JoltPhysics",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "README names Horizon Forbidden West and Death Stranding 2; MIT license."
+   },
+   {
+    "name": "Terrain3D",
+    "url": "https://github.com/TokisanGames/Terrain3D",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Godot 4 terrain add-on with sculpting, texture painting and foliage instancing; MIT."
+   },
+   {
+    "name": "Effekseer",
+    "url": "https://github.com/effekseer/Effekseer",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Particle effect editor and runtime; the page shows an MIT license plus separate runtime and tool license files."
+   },
+   {
+    "name": "Voxel Tools for Godot (godot_voxel)",
+    "url": "https://github.com/Zylann/godot_voxel",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Voxel module for Godot 4; MIT."
+   },
+   {
+    "name": "Recast Navigation",
+    "url": "https://github.com/recastnavigation/recastnavigation",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Navmesh toolset; DetourCrowd handles crowd avoidance; Zlib license."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The other five repos (textures, character animation, lighter 3D models, procedural terrain, own engine) and the five bonus ones are only sent by comment \"GAME\". I found no public copy of that list.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0727361,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-19_1055_DgtnfX_i0nd/DgtnfX_i0nd_description.md"
+ },
+ "DhGZUEyuEK5": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Slick City Action Park is a real company with a dry-slide concept. I found no public page for the Selden location or its January 2027 opening. \"World's first\" is also doubtful, since the chain says it has 150+ locations open or in development.",
+  "resources": [
+   {
+    "name": "Slick City Action Park (official site)",
+    "url": "https://slickcity.com/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The search result shows the official site for the waterless slide park chain. I did not open it, and the snippets didn't mention Selden."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "I found no Selden-specific page, address, or confirmed opening date. I didn't open the official site, so check the locator on slickcity.com or the @slickcityseldenny Instagram account.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.03344130000000001,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-19_1009_DhGZUEyuEK5/DhGZUEyuEK5_description.md"
+ },
+ "DhHsVpPGEi2": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The five prompts are fully described in the post and you can use them as they are. The \"1000+ premium pack\" is a comment-for-DM lead-magnet with no public copy. The CNBC-style headline is a loose claim: the prompts are generic coaching prompts.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DZwxsmBCTxj",
+    "relation": "same",
+    "why": "Same creator's comment-for-1000-premium-Claude-prompts offer."
+   },
+   {
+    "shortcode": "Dbzz0WgCQqe",
+    "relation": "same",
+    "why": "Same creator's 'Comment Chatgpt to get 1K high-performance ChatGPT prompts' pack offer."
+   },
+   {
+    "shortcode": "Dd60icdE1uR",
+    "relation": "same",
+    "why": "Same creator's 1K premium Claude prompts comment offer."
+   },
+   {
+    "shortcode": "DdIxX0lkzy2",
+    "relation": "same",
+    "why": "Same creator's 1K premium prompts comment offer."
+   }
+  ],
+  "steps": [
+   "Strengths Profile: ask the AI to act as a career coach and behavioral interviewer. It asks 12 questions one at a time (wins, liked jobs, brushed-off compliments, days that flew by). It then gives 5 core strengths with evidence, daily use, where you waste them and where to aim them.",
+   "World You Grew Up In: give your birth date and ask the AI to act as a cultural historian. It describes the era's tech, music, money worries and adult rules, and links each to habits. You say which ring true, then it writes a one-page portrait.",
+   "Pattern Finder: describe 3 good decisions and 3 regrets. The AI looks at pace, who you asked, fears, what you ignored and how you felt the night before. It gives the pattern, the early signal you miss and a 5-question pre-decision check.",
+   "Energy Map: paste a typical week (tasks, people, places, hours, how you felt). The AI sorts it into strong+energizing, strong+draining, weak+fun and weak+draining. It then suggests what to grow, limit and trade, plus one change for Monday.",
+   "90-Day Plan: paste the earlier results and ask the AI to act as a personal development coach. It sets one focus per month, a weekly experiment, a daily habit, a conversation with a named person, a way to track progress and an end review. Keep it light, and finish with tomorrow morning's first step."
+  ],
+  "not_found": "The 1000+ prompt pack is only sent by DM after you comment and follow, and I found no public copy. I did no web search. The post text and your saved posts covered it. I did not check the exact wording of the prompts on the slides, because the on-screen text is garbled.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0270706,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-19_1007_DhHsVpPGEi2/DhHsVpPGEi2 - gptpromptsai Comment Chatgpt to get 1K_description.md"
+ },
+ "DhIUUCYhG1B": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The summary of Hofstadter's strange-loop idea is accurate. The \"full review\" is only sent after a GEB comment, and I found no public copy. The reel itself raises an open question about consciousness and doesn't prove anything.",
+  "resources": [
+   {
+    "name": "I Am a Strange Loop (Hofstadter) — Physics Today review",
+    "url": "https://physicstoday.aip.org/reviews/i-am-a-strange-loop",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The search result is a review of the book that sets out the self-referential \"I\" idea the reel summarizes. I didn't open it."
+   },
+   {
+    "name": "Gödel, Escher, Bach (Goodreads)",
+    "url": "https://www.goodreads.com/book/show/24115",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The search result is the book page for the Hofstadter book the reel cites. I didn't open it."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Dg6J9OBDTgn",
+    "relation": "similar",
+    "why": "Same creator (michellescomputer). It suggests reading Gödel, Escher, Bach and Hofstadter's I Am a Strange Loop on self and consciousness."
+   }
+  ],
+  "steps": [],
+  "not_found": "The \"full review\" video that is sent after a GEB comment. I found no public copy, and the search turned up none from the creator. I didn't check her profile or YouTube channel directly. I also didn't open the book links.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.05296909999999999,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-19_1006_DhIUUCYhG1B/DhIUUCYhG1B_description.md"
+ },
+ "Dg7Ztz5gOPo": {
+  "verdict": "unresolved",
+  "verdict_reason": "The post is a lead magnet. The full \"GUIDE\" is only sent after you comment, and I found no public copy. The 15 ideas are plausible, but the carousel gives no evidence on income or demand.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DSez3SLgFqH",
+    "relation": "similar",
+    "why": "Same creator, also a comment-to-get lead magnet."
+   },
+   {
+    "shortcode": "DTXYoXagIRw",
+    "relation": "similar",
+    "why": "Same creator, also a free course sent only after commenting a keyword, with no public copy."
+   }
+  ],
+  "steps": [],
+  "not_found": "The full playbook is delivered by comment or DM, and I found no public copy. I did not search the web, because the post is a comment-gated lead magnet. The vault has no notes on it.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0346549,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-18_2256_Dg7Ztz5gOPo/Dg7Ztz5gOPo - simplydigitalgr Comment below GUIDE to grab the_description.md"
  }
 }

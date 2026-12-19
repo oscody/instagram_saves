@@ -3679,5 +3679,53 @@
   "kind": "playbook",
   "title": "Cross-session memory with claude-mem",
   "times": 3
+ },
+ {
+  "at": "2026-12-19T05:00:52-05:00",
+  "event": "no reply",
+  "id": "P12",
+  "kind": "playbook",
+  "title": "Semantic code search with Claude Context (MCP)",
+  "sent_at": "2026-12-15T21:01:00-05:00"
+ },
+ {
+  "at": "2026-12-19T05:00:58-05:00",
+  "event": "sent",
+  "id": "P12",
+  "kind": "playbook",
+  "title": "Semantic code search with Claude Context (MCP)",
+  "times": 3
+ },
+ {
+  "at": "2026-12-19T08:00:52-05:00",
+  "event": "no reply",
+  "id": "D14",
+  "kind": "digest",
+  "title": "aigent-os",
+  "sent_at": "2026-12-15T19:00:58-05:00"
+ },
+ {
+  "at": "2026-12-19T08:00:59-05:00",
+  "event": "sent",
+  "id": "D14",
+  "kind": "digest",
+  "title": "aigent-os",
+  "times": 3
+ },
+ {
+  "at": "2026-12-19T10:00:52-05:00",
+  "event": "no reply",
+  "id": "F7",
+  "kind": "focus",
+  "title": "Codex automations (heartbeats) for app maintenance",
+  "sent_at": "2026-12-15T10:00:58-05:00"
+ },
+ {
+  "at": "2026-12-19T10:00:59-05:00",
+  "event": "sent",
+  "id": "F7",
+  "kind": "focus",
+  "title": "Codex automations (heartbeats) for app maintenance",
+  "times": 3
  }
 ]

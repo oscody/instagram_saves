@@ -39,3 +39,17 @@ Tyrah, Travel Agent ✈️
 🌐 www.theworldawaits.info
 
 #travelagent #bayareatravel #travelagency #traveladvisor #travelgram #booknowtravellater #explorepage #explore #vacationplanner #vacationplanning #temptationcancunresort #temptationisland #temptationresort #temptationresortcancun #allinclusiveresort #adultsonly #adultsonlyvacation
+
+## Research
+
+* Verdict: Promo. This is a travel agent's lead-generation reel for a real adults-only resort. The resort's site confirms the basics, but the swinger and party claims and the phone rules come only from the agent.
+* Checked: 2026-12-19 by claude-sonnet-5-5
+
+### Resources
+
+* [Temptation Cancun Resort (temptationresort.com)](https://www.temptationresort.com): product, found by search, verified, medium confidence. The site describes an adult-only (21+) all-inclusive resort in Cancun with topless-optional areas. It doesn't state a phone or recording policy, and its "Playground Rules" page wasn't opened.
+* [The World Awaits (travel agent Tyrah) (theworldawaits.info)](https://www.theworldawaits.info): page, in the post, not opened, high confidence. The caption gives this as the agent's booking site, with an inquiry form linked from her bio. I didn't open it.
+
+### Not found
+
+The resort's official recording and phone policy wasn't found. The vault matches were only unrelated gmail.com mentions.
