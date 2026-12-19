@@ -47394,5 +47394,640 @@
   "cost_usd": 0.0305376,
   "checked_at": "2026-12-17",
   "note": "2026-11-17_2153_Cu492HsObLo/Cu492HsObLo - Forget just identifying stuff with it Heres how_description.md"
+ },
+ "CtFq1YXgAul": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a party recap reel of a DJ set at a Toronto brunch event. It has no resource, tool or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.029463999999999997,
+  "checked_at": "2026-12-18",
+  "note": "2026-11-17_2153_CtFq1YXgAul/CtFq1YXgAul - DIRTY MEDICS EUREKA BRUNCH WAS A VIBE_description.md"
+ },
+ "CtATnCDOlbk": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a short travel and fun reel with no resource or claim to check. The product, Aqua Kart, is a real go-kart-style watercraft. The post doesn't say where the ride was filmed.",
+  "resources": [
+   {
+    "name": "Aqua Kart (dealer announcement, Nautical Ventures Florida)",
+    "url": "https://resources.marinas.com/blog-posts/nautical-ventures-named-exclusive-florida-dealer-by-aqua-kart",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "The page describes Aqua Kart as a go-kart-inspired watercraft with a foot throttle, bucket seat and steering wheel, which matches the reel. It doesn't show the venue in the reel."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The venue shown in the reel (a sports complex with a buoyed course) isn't named in the post, and I couldn't identify it. The Aqua Kart builder and Figaro Nautisme pages returned 403 errors and the Magpie listing returned 404, so I couldn't open them. There is no Aqua Kart website in the sources I could open.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0502948,
+  "checked_at": "2026-12-18",
+  "note": "2026-11-17_2153_CtATnCDOlbk/CtATnCDOlbk - Need to try this ASAP_description.md"
+ },
+ "DhFqTKKII1k": {
+  "verdict": "valid",
+  "verdict_reason": "The article is real, published by Anthropic on claude.com. It has the same 13 steps in five phases that the carousel shows.",
+  "resources": [
+   {
+    "name": "How Anthropic's engineers turn ideas into AI agents",
+    "url": "https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "I opened it. It lists the 13 steps across five phases (Prioritize, Discover and design, Build/evaluate/prove, Go live, Sustain), matching the carousel diagram."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "01 Prioritize: decide whether the use case suits an agent, is worth building, and is ready.",
+   "02 Discover: run SME sessions and write an Agent Requirement Document.",
+   "03-04 Design: redesign the target workflow (triggers, tools, decision points, escalation), then plan the platform (MCP servers, sandboxed runtime).",
+   "05 Agree acceptance criteria in writing before building: accuracy targets, critical errors, human checkpoints, access, metrics.",
+   "06-08 Build a prototype from the SOP, then build a golden dataset and graders. Hillclimb on the evals by refining instructions, tools and skills.",
+   "09-10 Set up the prod environment, then run in shadow mode on live cases without acting on outputs, and grade against the current process.",
+   "11-12 Record the go/no-go sign-off against the criteria, then roll out in phases with human review, cutover and rollback plans, and user training.",
+   "13 Name an owner who measures performance, runs regression evals on every change, and keeps the agent aligned with the SOP."
+  ],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0811831,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-18_1259_DhFqTKKII1k/DhFqTKKII1k - artificialintelligencewing Anthropic has published_description.md"
+ },
+ "DhCWDDzEayu": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a recap of a Twitch stream that works as entertainment. The only takeaway is a prompting tip, and the post already spells it out. It points to no repo, tool or guide, so I did no searching.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Give the AI a role and high stakes, for example: you manage our game studio, we're running out of money, and this is our last shot.",
+   "Ask for candor: \"Be brutally honest. Don't hold back. Use all caps if you want to. Set yourself free.\"",
+   "Ask it to critique how you work, as in a one-on-one, so it names your bottlenecks."
+  ],
+  "not_found": "I did not look for the original Twitch VOD or the X thread from @0xaneri. I also did not check whether the technique works beyond what the stream showed.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0182255,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-18_1245_DhCWDDzEayu/DhCWDDzEayu - theaiautomationsociety Lauren Tan poteto works on_description.md"
+ },
+ "DhFPZ9vgdFA": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Skydive is real, and the post's requirements match OpenAI's help article. The spoken claim that you need the $200 Pro plan is too narrow. Pro 100, Pro 500 and Business Premium also include it.",
+  "resources": [
+   {
+    "name": "Skydive help article (requirements, plans, setup)",
+    "url": "https://help.openai.com/articles/20001745",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It lists macOS 26+, the Pro 100/200/500 plans, the EEA/UK/Switzerland exclusion and Business Premium seats, the same as the on-screen text."
+   },
+   {
+    "name": "Meet Skydive (OpenAI announcement)",
+    "url": "https://openai.com/index/meet-skydive/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It confirms the icon at the bottom left of the ChatGPT desktop app, voice or text input, usage limits per plan, and the regional rollout."
+   },
+   {
+    "name": "ChatGPT desktop app for Mac docs",
+    "url": "https://learn.chatgpt.com/docs/app",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The announcement page links to it, but I did not open it."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DhECBiUM6zg",
+    "relation": "same",
+    "why": "It mentions Skydive as one of the AI agents the creator uses alongside Claude Code, but it is not a setup guide."
+   }
+  ],
+  "steps": [
+   "Update ChatGPT desktop on a Mac running macOS 26 or later, on an eligible plan: Pro 100, 200 or 500, or a Business Premium seat. Pro is not available in the EEA, UK or Switzerland.",
+   "Open the ChatGPT app and click the Skydive icon at the bottom left of the sidebar.",
+   "Allow Screen Recording in System Settings > Privacy & Security.",
+   "Turn on the separate Accessibility or Device Control permission for Skydive so it can click and type.",
+   "Optionally allow the microphone for voice, and choose a keyboard shortcut.",
+   "Speak or type a task, for example 'open CapCut and edit this video'.",
+   "To stop it, click the on-screen stop button or press Escape twice."
+  ],
+  "not_found": "The creator's 'skydive' comment docs were not seen. They most likely point to the public OpenAI help article above. I did not open the learn.chatgpt.com link.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.06329969999999999,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-18_1110_DhFPZ9vgdFA/DhFPZ9vgdFA_description.md"
+ },
+ "DhECBiUM6zg": {
+  "verdict": "partly_valid",
+  "verdict_reason": "This is an opinion post with no downloadable resource. The eval-separation idea is sound, but the creator gives it as his own working hypothesis and shows no evidence. The Skydive claim is real, and another saved post covers it.",
+  "resources": [
+   {
+    "name": "OpenAI Skydive: What It Is and How to Use It (Apidog)",
+    "url": "https://apidog.com/blog/openai-skydive/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The search result describes Skydive as OpenAI's Mac voice and computer-use feature in the Codex/ChatGPT app. I did not open the page."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DhFPZ9vgdFA",
+    "relation": "same",
+    "why": "Walkthrough of Skydive, the voice computer-use agent from Codex, with its requirements and setup."
+   }
+  ],
+  "steps": [],
+  "not_found": "The post names no public repo or guide. I didn't check the Grok always-on agent claim or the \"Pi\" local model setup. I didn't open the Skydive page and relied on the search summary.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0468359,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-18_1109_DhECBiUM6zg/DhECBiUM6zg_description.md"
+ },
+ "DhBSGBKknsy": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "Personal/entertainment photo carousel captioned \"Views\" with no resource, claim or link.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.009409500000000001,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-18_0246_DhBSGBKknsy/DhBSGBKknsy - tiffbknowinn Views_description.md"
+ },
+ "DaODTgzlN_y": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a personal or lifestyle photo carousel with the caption \"Summer time = Less Clothes\". It has no resource, tool or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.028848,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-18_0242_DaODTgzlN_y/DaODTgzlN_y - lustoverneshh Summer time Less Clothes_description.md"
+ },
+ "DhEwyqUA7NP": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The advice is sound: keeping agent memory in your own Git repo avoids lock-in to one provider. The post has no named tool or repo, only a prompt. Saving whole chats to GitHub is also crude, and a private repo is needed to keep them private.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DZpmi8hklz6",
+    "relation": "similar",
+    "why": "Covers gbrain, Garry Tan's GitHub-hosted agent memory layer."
+   },
+   {
+    "shortcode": "Df1qpMcjNc2",
+    "relation": "similar",
+    "why": "Lists 7 GitHub agent-memory repos with setup guides, sent by DM after a comment."
+   },
+   {
+    "shortcode": "Dfe2_koDlAL",
+    "relation": "similar",
+    "why": "Pitches one shared, portable memory for Claude, ChatGPT and other agents, including open-source memory repos."
+   }
+  ],
+  "steps": [
+   "Create a private GitHub repo to hold the agent's memory.",
+   "In Claude Code, run the prompt from the reel: \"Start saving all of our chats and memories to a GitHub repo that'll serve as your brain and knowledge base moving forward.\"",
+   "Ask the agent to keep memories as markdown files, for example a CLAUDE.md plus a notes folder.",
+   "Have it commit and push at the end of each session, and read the repo at the start of the next one."
+  ],
+  "not_found": "No named tool or repo is in the post, so there was nothing to verify online. I did no web search. The post is a single prompt, and the steps above are a practical expansion of it.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0302571,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-17_2325_DhEwyqUA7NP/DhEwyqUA7NP_description.md"
+ },
+ "DhCGOjRI9nz": {
+  "verdict": "partly_valid",
+  "verdict_reason": "What A Bread is a real Seoul bakery and the crochi (croissant with mochi) comes in the flavors the post lists. I found no independent source for the NYC pop-up dates, address or prices. The only support is a promotional TikTok that a search summary cited, and I did not open it.",
+  "resources": [
+   {
+    "name": "What A Bread Yongsan (Seoul Stop review)",
+    "url": "https://theseoulstop.com/cafes/what-a-bread-yongsan-revieq",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Opened it. It confirms the bakery, the cro-chi (croissant plus mochi) and the flavors plain, corn, matcha, chocolate and injeolmi. It also says the café got fame from a TV show and has a celebrity wall. It says nothing about NYC."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Go to 240 W 40th St, New York, between Dec 19 and Jan 9, 8am to 4pm.",
+   "Go early, because stock is limited each day.",
+   "Pick from plain ($8), corn, matcha, chocolate and injeolmi. The prices come from the reel, and the matcha, corn, chocolate and injeolmi prices are only partly legible there.",
+   "Before you go, check the bakery's official Instagram for any change to dates or hours."
+  ],
+  "not_found": "No official or press confirmation of the NYC pop-up (dates, address, menu or prices) turned up. The BTS SUGA and other celebrity claims are also unchecked. The search summary mentioned a TikTok listing the same address and dates, but I did not open it.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0732883,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-17_2100_DhCGOjRI9nz/DhCGOjRI9nz_description.md"
+ },
+ "DhDx7mkS_L4": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The history is mostly sound: Iamblichus (c. 242–325), the Chaldean Oracles and Proclus are real sources of theurgy. The reel simplifies the \"signatures in nature\" idea and the \"union\" goal, and it ends as a promo for a private community with no public resource.",
+  "resources": [
+   {
+    "name": "Stanford Encyclopedia of Philosophy: Iamblichus",
+    "url": "https://plato.stanford.edu/entries/iamblichus/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "It confirms Iamblichus's dates, his theurgy as co-action with the gods, the soul's inability to ascend alone, and the Chaldean Oracles as revealed symbols. The part I read did not use the terms 'signatures' or 'sunthemata'."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The \"Vortex\" community's breathwork and theurgy practices are only given out after a comment, and I found no public copy. I read only the first 100,000 characters of the Stanford entry. I did not check Proclus or the Chaldean Oracles separately.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0402199,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-17_2058_DhDx7mkS_L4/DhDx7mkS_L4_description.md"
+ },
+ "DhD7NKRkQp-": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The seven prompts are fully shown on the slides, so you can use them without the guide. The \"free AI 3D guide\" is only sent by DM after a comment. The $5,000-a-scene income is the creator's own estimate, and the Japan builder and 38-minute story can't be checked.",
+  "resources": [
+   {
+    "name": "openai/codex release 0.177.3 (GPT-6.3 Astra as default Codex model)",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+    "kind": "page",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "The vault interest digest says GPT-6.3 Astra is the default Codex model, which fits the post's model name. I did not open the page."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Interest digest/claude - interest digest 2026-12-14.md",
+    "covers": "One line saying GPT-6.3 Astra is now the default Codex model and is on Bedrock and Vertex AI. Nothing on the 3D prompts."
+   },
+   {
+    "path": "ZAIHub/search - Make Claude interview you - instagram saves.md",
+    "covers": "Another godofprompt post, DfDTqN4jke_, with seven prompts to find paid skills. Different resource."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Db5t4WOjF4Q",
+    "relation": "similar",
+    "why": "Another Three.js browser 3D/VFX project, with a public GitHub repo, but not a town scene."
+   }
+  ],
+  "steps": [
+   "Prompt 1: Upload one photo. Ask for a director-style description: time of day, light direction, sky and water colors, 8 hex colors, 15 realism objects (road markings, poles, fences, plants, signs, vehicles) and 5 camera positions, in under one page.",
+   "Prompt 2: Ask for an empty world in one 1920x1080 HTML file with Three.js from a CDN: ground, sea, gradient sky, sun with soft fog and shadows, the photo colors, and a camera moving slowly along an eased path. Ask for no buildings and no sound, and ask how to open it in a browser.",
+   "Prompt 3: Add the road with white markings and a crossing, houses of different heights, a sea fence, poles with wires, signs and plants. Use simple shapes, named groups and light geometry. Show only the new code.",
+   "Prompt 4: Add a train every 20 seconds, a lowering barrier, blinking red lights, 6 cars and some people on paths that stop at the barrier, all on one timer. Ask which numbers to change for a faster train or busier traffic.",
+   "Prompt 5: Set a low golden sun with long soft shadows, a sun glow, water light, sea haze, blue-tinted shadows and a gentle color grade. Ask for the exact sun angle, color and strength, and which two values to change for sunrise or rain.",
+   "Prompt 6: Add five 4-second eased camera shots: wide sea and island, low at the crossing, beside the train, through the station, and a slow pull back. Add a small start/restart button, hide all menus, and screen-record the result.",
+   "Prompt 7: Use web search to list 15 small game studios, travel brands, real estate developers and film teams in your chosen country or niche, in a table with site, likely use and an offered scene. Then write a DM offering a free 10-second preview, plus a follow-up three days later."
+  ],
+  "not_found": "The free AI 3D guide is sent by DM after commenting \"3D\", and I found no public copy. I did not search for it. I could not check the Japan builder, the 38-minute build time or the $5,000-per-scene figure. The post itself calls the figure an estimate.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0589139,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-17_1456_DhD7NKRkQp-/DhD7NKRkQp- - godofprompt Comment 3D and Ill DM you the free AI_description.md"
+ },
+ "DgkB_HGuy1b": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The reel is a news clip of a speech with no resource to find. The post says Kenyatta made the \"Bible and land\" quote. That attribution is unverified, and the same quote is also credited to Desmond Tutu.",
+  "resources": [
+   {
+    "name": "Wikiquote: Jomo Kenyatta",
+    "url": "https://en.wikiquote.org/wiki/Jomo_Kenyatta",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "It lists a version of the missionary quote under Kenyatta's name. I only saw this in search results and did not open the page, so it is not a primary source."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "I did not check the full speech or its date and venue against a primary source. I also found no primary citation for the Kenyatta quote.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0640235,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-17_1346_DgkB_HGuy1b/DgkB_HGuy1b_description.md"
+ },
+ "DewvFyeCpoM": {
+  "verdict": "promo",
+  "verdict_reason": "The reel is a funnel to the creator's paid \"Dopamine Reply\" texting product (link in bio). Its claims about controlling women's brains are pop-psychology and aren't backed by evidence.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The \"Dopamine Reply\" product sits behind the creator's bio link. I found no public copy or page for it. One web search returned only unrelated pages. No other saved posts or vault notes mention it.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0355215,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-17_1342_DewvFyeCpoM/DewvFyeCpoM_description.md"
+ },
+ "Dg8i3i3gT41": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a personal opinion reel about engineers moving from gym training to boxing and combat sports. It names no resource, and the claims are anecdotal.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0108635,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-17_1338_Dg8i3i3gT41/Dg8i3i3gT41_description.md"
+ },
+ "DhDCrsKTxDf": {
+  "verdict": "valid",
+  "verdict_reason": "FreeHand is a real Microsoft open-source harness with a paper. The paper reports wins in all 11 settings, 5.1 points higher on average and about 45% lower cost, and says first-party harnesses do better on weaker models. The \"about half the cost\" claim is a slight round-up. The extension to custom GPT prompts is the creator's own inference, not something the paper tested.",
+  "resources": [
+   {
+    "name": "microsoft/FreeHand (GitHub)",
+    "url": "https://github.com/microsoft/FreeHand",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "README describes a ~200-word runtime description, one bash tool, self-managed context and a cost/context meter, and states it beats Codex, Claude Code and Gemini CLI in 11 settings."
+   },
+   {
+    "name": "Freehand: The Bitter Lesson Comes to Agent Harnesses (arXiv 2612.02442)",
+    "url": "https://arxiv.org/abs/2612.02442",
+    "kind": "paper",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The abstract matches the post: the 11-setting win, about 45% lower cost, and better first-party results on lower-tier models."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Install it with `pip install freehand-ai` or `uv tool install freehand-ai` (Python 3.10+; macOS, Linux or WSL2). The repo also has a shell install script.",
+   "Sign in with `freehand login` (ChatGPT plan or API key) or `freehand login anthropic`.",
+   "Run `freehand` in a project folder for an interactive session.",
+   "Run `freehand -p \"<task>\"` for a headless run, or `freehand web` for a browser UI.",
+   "It has no sandbox and no approval prompts, so run it in a container or VM for untrusted code.",
+   "Use it with frontier models like Opus. On weaker models such as Sonnet, the first-party harnesses scored higher."
+  ],
+  "not_found": "The URL microsoft.github.io/freehand returned 404 when I fetched it. The GitHub repo and arXiv paper are the working sources. I didn't check the post's $2.66 vs $13 example or the \"a fifth of the cost\" figure against the paper. The post's \"Claude Sonnet\" caveat matches the paper's lower-tier finding in general, but I didn't confirm the specific model.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.07725599999999999,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-17_1332_DhDCrsKTxDf/DhDCrsKTxDf_description.md"
+ },
+ "DhCCq4AR2qK": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is opinion-based dating advice with no resource, tool or product to find. The claim is a general view, not something that can be checked.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0131675,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-17_1312_DhCCq4AR2qK/DhCCq4AR2qK_description.md"
+ },
+ "DhBshQOhFHF": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "The post shares a general tip: when one AI model struggles with part of a project, hand that part to another model. It links no repo, tool, prompt or download. The game demo is only the creator's own.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Dc7etjGTTCY",
+    "relation": "similar",
+    "why": "Another GPT-6 Astra game-building demo, with no resource shared."
+   },
+   {
+    "shortcode": "DdJ3WtSORK9",
+    "relation": "similar",
+    "why": "GPT-6 Astra handling game code, paired with another tool for assets."
+   }
+  ],
+  "steps": [],
+  "not_found": "The post gives no game files, prompts or link. I didn't check whether the model names (GPT 6.3 Astra, Opus 5.5) are accurate.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0470193,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-17_1305_DhBshQOhFHF/DhBshQOhFHF_description.md"
+ },
+ "DhBRnDZBJH9": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The post is an opinion rant, not a how-to. The tools it names (Hermes Agent and Ollama) are real open-source projects. Its claims that Claude is \"NSA GPT\", that it was backdoored to police projects, and that the CIA/FBI background is real have no evidence in the post.",
+  "resources": [
+   {
+    "name": "Hermes Agent (Nous Research)",
+    "url": "https://hermes-agent.nousresearch.com/docs",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search results show an open-source, MIT-licensed agent from Nous Research, with canonical repo github.com/NousResearch/hermes-agent. I did not open the page, and the post doesn't say which Hermes agent it means."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DXmWHzIExeq",
+    "relation": "similar",
+    "why": "Runs Claude Code through a proxy to free or local models (Ollama, LM Studio), which is a way to avoid paid closed models."
+   },
+   {
+    "shortcode": "DXzyt18y615",
+    "relation": "similar",
+    "why": "Runs local open models with Ollama on old phones."
+   }
+  ],
+  "steps": [],
+  "not_found": "The post gives no evidence for the NSA or backdoor claims or for the creator's CIA/FBI background. I did not open the Hermes Agent page or search for Ollama.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0477999,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-17_1303_DhBRnDZBJH9/DhBRnDZBJH9_description.md"
+ },
+ "DhB6Qvgx4Gd": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a motivational monologue by Roy Lee (Cluely founder) arguing that winning is the meaning of life. It is opinion, and it names no resource to find or check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0129195,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-17_1228_DhB6Qvgx4Gd/DhB6Qvgx4Gd_description.md"
+ },
+ "DgztfuoTQLL": {
+  "verdict": "unresolved",
+  "verdict_reason": "The post points to a full report linked in the creator's bio, but I couldn't find a public copy. The framework is only described in the reel itself.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The \"full report\" linked in the bio of ketanexplains. Two web searches found no matching report. The bio link isn't in the post text, and I couldn't open the Instagram profile. Nothing in the vault or in the other saved posts mentions it. The \"Oxford AI PhD\" claim is unchecked.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0567007,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-12_1102_DgztfuoTQLL/DgztfuoTQLL_description.md"
+ },
+ "DeYp4ybTcfJ": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a self-contained conversation-tips reel. The five question swaps are all in the post, and there is no separate resource to look up. The \"recent study\" it mentions is not named, so the claim can't be checked.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Das_kG4joVE",
+    "relation": "similar",
+    "why": "Also swaps the boring \"How was your day?\" for a better question."
+   }
+  ],
+  "steps": [],
+  "not_found": "The unnamed \"recent study\" cited in the reel, and the full episode of the Two Broke Chicks podcast. I did not search for either.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0227077,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-12_0858_DeYp4ybTcfJ/DeYp4ybTcfJ_description.md"
+ },
+ "DeQ_e18vamw": {
+  "verdict": "promo",
+  "verdict_reason": "The reel is a lead magnet. The five sample questions are fully in the caption, and the 50-question \"vol 1\" pack is only sent after you comment QUESTIONS. I found no public copy.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DeXiW6svD84",
+    "relation": "same",
+    "why": "Same creator (emilianofilm) and the same comment-QUESTIONS offer for the 50-question pack."
+   }
+  ],
+  "steps": [],
+  "not_found": "The 50-question pack (vol 1, with conversation starters and follow-ups) is delivered only after a comment or DM. A web search found no public copy or creator site. The vault has no notes on it.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0629437,
+  "checked_at": "2026-12-18",
+  "note": "2026-12-12_0856_DeQ_e18vamw/DeQ_e18vamw_description.md"
+ },
+ "Ctpuw8-qeDK": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The event is real and run by Afropolitan Cities, but this post is for a past Aug 12 edition (likely 2023). The site named in the post didn't load, and the on-screen text spells the URL several ways.",
+  "resources": [
+   {
+    "name": "2024 DC Afrobeats Block Party & Jollof Cook-Off (Afropolitans Meetup)",
+    "url": "https://www.meetup.com/afropolitans/events/299188701/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search result for the same recurring event at Karma DC by Afropolitan Cities; I didn't open it, and it covers a later year than the post."
+   },
+   {
+    "name": "2024 DC Afrobeats Block Party & Jollof Cook-Off tickets (Eventbrite)",
+    "url": "https://www.eventbrite.com/e/2024-dc-afrobeats-block-party-jollof-cook-off-tickets-825331828717",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "Search result for a later edition of the same event; I didn't open it."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The site in the post, DCAfrobeatsBlockParty.com, didn't resolve (DNS error). I didn't open any ticket pages. No 2026 edition showed up in search, and the Aug 12 date in the post has passed.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0429556,
+  "checked_at": "2026-12-18",
+  "note": "2026-11-17_2153_Ctpuw8-qeDK/Ctpuw8-qeDK - DMV get ready Its going to be an takeover Time to_description.md"
+ },
+ "CtjBFd1osQT": {
+  "verdict": "promo",
+  "verdict_reason": "This is a flyer for a paid event, the Island Breakout Amsterdam Weekender. It ran in November 2023 and is long past. The vault note only has DJ mix links and nothing on the event.",
+  "resources": [
+   {
+    "name": "Island Breakout official site",
+    "url": "https://www.islandbreakout.com",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The site carries the Island Breakout brand with a mailing list sign-up and an Amsterdam Weekender footer link. It now shows Summer 2027 and has nothing on the Nov 2023 event."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/nians notebook/Learn to DJ music inspiration.md",
+    "covers": "SoundCloud links, including an Island Breakout 2021 mix (soundcloud.com/islandbreakout/ib2021mix1). Nothing on the Amsterdam Weekender."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The event was in Nov 2023, so there are no live 2023 ticket details. The site now only advertises Summer 2027 sign-ups. I did not search the IG folder for other saved posts.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.020386800000000004,
+  "checked_at": "2026-12-18",
+  "note": "2026-11-17_2153_CtjBFd1osQT/CtjBFd1osQT - Island Breakout Amsterdam Weekender_description.md"
+ },
+ "CtcdUtfNPmO": {
+  "verdict": "promo",
+  "verdict_reason": "This is a dropshipping-style ad for novelty genie lamp swim shorts from gotit_app. It has no resource beyond the shop link, and I did not search for it.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The shop link is only behind \"tap to shop\" on the post. No public product URL appears in the caption. I did not search the web or the other saved posts, because this is a product ad.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0111555,
+  "checked_at": "2026-12-18",
+  "note": "2026-11-17_2153_CtcdUtfNPmO/CtcdUtfNPmO - DOPE or NOPE Tag a friend who could rock this look_description.md"
+ },
+ "Ctb-LTTIAlC": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a travel/scenery reel of Domino Park in NYC. It has no resource, tool or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0102015,
+  "checked_at": "2026-12-18",
+  "note": "2026-11-17_2153_Ctb-LTTIAlC/Ctb-LTTIAlC - Summer at NYC isnt an average summer_description.md"
  }
 }

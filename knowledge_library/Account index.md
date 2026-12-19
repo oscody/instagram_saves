@@ -1,11 +1,11 @@
 # Account index
 
-Built 2026-12-17 by `ig_automation/accounts.py` from 1681 posts across 1147 accounts.
+Built 2026-12-18 by `ig_automation/accounts.py` from 1712 posts across 1172 accounts.
 
 * **Useful** is the share of researched posts with a Valid or Partly valid verdict, out of the posts that had something to find. **Fun** posts (verdict Nothing to find: music, comedy, personal) are not counted against it.
 * **Comment to get it** counts posts that only send the resource after a comment or DM, and that research could not find anywhere else (from `ig_automation/output/dead_ends.json`).
-* **Last 90 days** counts saves since 2026-09-18.
-* 216 accounts have 2 or more saves and are listed below. 931 accounts have a single save (see `accounts.json`).
+* **Last 90 days** counts saves since 2026-09-19.
+* 218 accounts have 2 or more saves and are listed below. 954 accounts have a single save (see `accounts.json`).
 
 ## Best sources
 
@@ -16,7 +16,7 @@ Accounts with 3 or more saves, ranked by how often their posts held up.
 | [simplifyinai](https://instagram.com/simplifyinai/) | 18 | 14 | 100% | 10 | 0 | 0 | 0 | 2026-12-13 | Video Reconstruction, Motion Capture and Animation, 3D Modeling and World Generation |
 | [dominatingtech](https://instagram.com/dominatingtech/) | 11 | 7 | 100% | 5 | 0 | 0 | 2 | 2026-11-30 | AI Study, Analysis and Reflection Prompts, Privacy, Security and Pentesting |
 | [index.opensource](https://instagram.com/index.opensource/) | 5 | 5 | 100% | 5 | 0 | 0 | 0 | 2026-10-13 | Video Reconstruction, Motion Capture and Animation, 3D Modeling and World Generation |
-| [gittrend.io](https://instagram.com/gittrend.io/) | 4 | 4 | 100% | 4 | 0 | 0 | 0 | 2026-10-27 | Agent Skills, Memory and Knowledge Libraries, AI Video Generation and Production |
+| [gittrend.io](https://instagram.com/gittrend.io/) | 4 | 3 | 100% | 4 | 0 | 0 | 0 | 2026-10-27 | Agent Skills, Memory and Knowledge Libraries, AI Video Generation and Production |
 | [activeprogrammer](https://instagram.com/activeprogrammer/) | 5 | 2 | 100% | 3 | 0 | 0 | 0 | 2026-10-16 | 3D Modeling and World Generation, Game Development and Games Showcase |
 | [evolving.ai](https://instagram.com/evolving.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-12-14 | Game Development and Games Showcase, AI Models, Research and Industry News |
 | [justyn.ai](https://instagram.com/justyn.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-10-07 | AI Services and Business Automation, Coding Agent Configuration and Workflows |
@@ -33,7 +33,7 @@ Accounts with 2 or more saves in the last 90 days.
 | (unknown) | 37 | 28 | 71% | 9 | 8 | 2 | 2 | 2026-12-10 | Career Direction and Tech Market Commentary, Game Development and Games Showcase |
 | [githubsignals](https://instagram.com/githubsignals/) | 24 | 19 | 96% | 17 | 0 | 0 | 0 | 2026-11-19 | 3D Modeling and World Generation, Video Reconstruction, Motion Capture and Animation |
 | [simplifyinai](https://instagram.com/simplifyinai/) | 18 | 14 | 100% | 10 | 0 | 0 | 0 | 2026-12-13 | Video Reconstruction, Motion Capture and Animation, 3D Modeling and World Generation |
-| [godofprompt](https://instagram.com/godofprompt/) | 19 | 10 | 95% | 5 | 1 | 0 | 0 | 2026-12-14 | Prompting and AI Output Evaluation, AI Study, Analysis and Reflection Prompts |
+| [godofprompt](https://instagram.com/godofprompt/) | 20 | 11 | 95% | 5 | 1 | 0 | 0 | 2026-12-17 | Prompting and AI Output Evaluation, AI Study, Analysis and Reflection Prompts |
 | [graystonetrading](https://instagram.com/graystonetrading/) | 8 | 8 | 12% | 0 | 7 | 0 | 0 | 2026-12-16 | Paid Offers and Promotions Review, Personal Finance and Investing |
 | [dominatingtech](https://instagram.com/dominatingtech/) | 11 | 7 | 100% | 5 | 0 | 0 | 2 | 2026-11-30 | AI Study, Analysis and Reflection Prompts, Privacy, Security and Pentesting |
 | [theaifield](https://instagram.com/theaifield/) | 18 | 5 | 83% | 4 | 0 | 3 | 0 | 2026-12-15 | AI Models, Research and Industry News, AI Study, Analysis and Reflection Prompts |
@@ -49,6 +49,7 @@ Half or more of their saves were promo or did not hold up. Candidates to stop sa
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [graystonetrading](https://instagram.com/graystonetrading/) | 8 | 8 | 12% | 0 | 7 | 0 | 0 | 2026-12-16 | Paid Offers and Promotions Review, Personal Finance and Investing |
 | [diane.maximum.wage](https://instagram.com/diane.maximum.wage/) | 3 | 0 | 0% | 0 | 2 | 1 | 0 | 2026-01-22 | Job Search Strategy and Outreach, Resume, Cover Letter and Job Matching |
+| [emilianofilm](https://instagram.com/emilianofilm/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-12-13 |  |
 | [lauraegocheaga](https://instagram.com/lauraegocheaga/) | 2 | 1 | 0% | 0 | 2 | 0 | 0 | 2026-09-25 | Health and Wellness Claims Review |
 | [audible](https://instagram.com/audible/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2026-05-04 | Book and Reading Recommendations |
 | [expressionztravels](https://instagram.com/expressionztravels/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2024-10-23 |  |
@@ -59,10 +60,10 @@ Half or more of their saves were promo or did not hold up. Candidates to stop sa
 | [metanexus.xr](https://instagram.com/metanexus.xr/) | 2 | 2 | 50% | 0 | 1 | 0 | 0 | 2026-09-22 | DIY Hardware and Sensing Prototypes, Paid Offers and Promotions Review |
 | [stridejosh.ai](https://instagram.com/stridejosh.ai/) | 2 | 2 | 50% | 1 | 1 | 0 | 0 | 2026-11-16 | Game Development and Games Showcase |
 | [getintoai](https://instagram.com/getintoai/) | 2 | 1 | 50% | 0 | 1 | 0 | 0 | 2026-12-13 | Web and App Development Practices |
-| [grimetimeready](https://instagram.com/grimetimeready/) | 2 | 1 | 0% | 0 | 1 | 0 | 1 | 2026-09-18 | Job Interview and Offer Negotiation, Career Networking, Mentorship and Workplace Conduct |
 | [onlyrj.tech](https://instagram.com/onlyrj.tech/) | 2 | 1 | 50% | 0 | 1 | 0 | 0 | 2026-09-24 | 3D Modeling and World Generation |
 | [rewirewithjake](https://instagram.com/rewirewithjake/) | 2 | 1 | 0% | 0 | 1 | 1 | 0 | 2026-11-04 | Focus, Habits and Self-Regulation |
 | [dailyprompter](https://instagram.com/dailyprompter/) | 2 | 0 | 50% | 1 | 1 | 0 | 0 | 2025-05-29 |  |
+| [grimetimeready](https://instagram.com/grimetimeready/) | 2 | 0 | 0% | 0 | 1 | 0 | 1 | 2026-09-18 | Job Interview and Offer Negotiation, Career Networking, Mentorship and Workplace Conduct |
 | [iamashcash](https://instagram.com/iamashcash/) | 2 | 0 | 0% | 0 | 1 | 1 | 0 | 2026-05-23 | AI Services and Business Automation |
 | [saintedshiloh](https://instagram.com/saintedshiloh/) | 2 | 0 | 50% | 0 | 1 | 0 | 0 | 2026-07-19 | History, Myth and Hidden-History Claims Review |
 | [scottburnhard](https://instagram.com/scottburnhard/) | 2 | 0 | 0% | 0 | 1 | 0 | 1 | 2026-08-04 | Recipes and Food Reviews |
@@ -123,16 +124,16 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | (unknown) | 37 | 28 | 71% | 9 | 8 | 2 | 2 | 2026-12-10 | Career Direction and Tech Market Commentary, Game Development and Games Showcase |
 | [githubsignals](https://instagram.com/githubsignals/) | 24 | 19 | 96% | 17 | 0 | 0 | 0 | 2026-11-19 | 3D Modeling and World Generation, Video Reconstruction, Motion Capture and Animation |
-| [godofprompt](https://instagram.com/godofprompt/) | 19 | 10 | 95% | 5 | 1 | 0 | 0 | 2026-12-14 | Prompting and AI Output Evaluation, AI Study, Analysis and Reflection Prompts |
+| [godofprompt](https://instagram.com/godofprompt/) | 20 | 11 | 95% | 5 | 1 | 0 | 0 | 2026-12-17 | Prompting and AI Output Evaluation, AI Study, Analysis and Reflection Prompts |
 | [simplifyinai](https://instagram.com/simplifyinai/) | 18 | 14 | 100% | 10 | 0 | 0 | 0 | 2026-12-13 | Video Reconstruction, Motion Capture and Animation, 3D Modeling and World Generation |
 | [theaifield](https://instagram.com/theaifield/) | 18 | 5 | 83% | 4 | 0 | 3 | 0 | 2026-12-15 | AI Models, Research and Industry News, AI Study, Analysis and Reflection Prompts |
 | [marc.kaz](https://instagram.com/marc.kaz/) | 17 | 5 | 94% | 8 | 1 | 0 | 0 | 2026-11-30 | AI Models, Research and Industry News, Robotics Learning and Research |
 | [sabrina_ramonov](https://instagram.com/sabrina_ramonov/) | 13 | 3 | 85% | 5 | 0 | 2 | 0 | 2026-12-13 | Coding Agent Configuration and Workflows, Marketing, Sales and Content Growth |
 | [dominatingtech](https://instagram.com/dominatingtech/) | 11 | 7 | 100% | 5 | 0 | 0 | 2 | 2026-11-30 | AI Study, Analysis and Reflection Prompts, Privacy, Security and Pentesting |
 | [wassimyounes_](https://instagram.com/wassimyounes_/) | 11 | 0 | 91% | 4 | 1 | 0 | 0 | 2026-08-03 | Agent Frameworks and AI Tool References, AI Services and Business Automation |
+| [michellescomputer](https://instagram.com/michellescomputer/) | 9 | 2 | 89% | 3 | 0 | 1 | 0 | 2026-12-18 | Software Engineering Learning and Projects, Coding Agent Configuration and Workflows |
 | [theexcursiondoctor](https://instagram.com/theexcursiondoctor/) | 9 | 1 | 89% | 4 | 1 | 0 | 0 | 2026-10-23 | NYC and Regional Outings |
 | [graystonetrading](https://instagram.com/graystonetrading/) | 8 | 8 | 12% | 0 | 7 | 0 | 0 | 2026-12-16 | Paid Offers and Promotions Review, Personal Finance and Investing |
-| [michellescomputer](https://instagram.com/michellescomputer/) | 8 | 1 | 88% | 3 | 0 | 1 | 0 | 2026-12-13 | Software Engineering Learning and Projects, Coding Agent Configuration and Workflows |
 | [vee_daily19](https://instagram.com/vee_daily19/) | 7 | 1 | 100% | 0 | 0 | 0 | 0 | 2026-09-23 | Resume, Cover Letter and Job Matching, Job Interview and Offer Negotiation |
 | [benkimball.ai](https://instagram.com/benkimball.ai/) | 6 | 5 | 83% | 2 | 0 | 1 | 0 | 2026-12-15 | Agent Frameworks and AI Tool References, AI Video Generation and Production |
 | [billy.coder](https://instagram.com/billy.coder/) | 6 | 5 | 100% | 2 | 0 | 0 | 0 | 2026-11-14 | DIY Hardware and Sensing Prototypes, Video Reconstruction, Motion Capture and Animation |
@@ -150,18 +151,18 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [techtalkuk](https://instagram.com/techtalkuk/) | 6 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-04-18 | Resume, Cover Letter and Job Matching |
 | [index.opensource](https://instagram.com/index.opensource/) | 5 | 5 | 100% | 5 | 0 | 0 | 0 | 2026-10-13 | Video Reconstruction, Motion Capture and Animation, 3D Modeling and World Generation |
 | [activeprogrammer](https://instagram.com/activeprogrammer/) | 5 | 2 | 100% | 3 | 0 | 0 | 0 | 2026-10-16 | 3D Modeling and World Generation, Game Development and Games Showcase |
+| [heystevetan](https://instagram.com/heystevetan/) | 5 | 2 | 100% | 2 | 0 | 0 | 0 | 2026-12-17 | Agent Frameworks and AI Tool References, AI Services and Business Automation |
 | [sheeloveskp](https://instagram.com/sheeloveskp/) | 5 | 2 |  | 0 | 0 | 0 | 5 | 2026-11-17 | Music, DJ and Dance |
 | [evolving.ai](https://instagram.com/evolving.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-12-14 | Game Development and Games Showcase, AI Models, Research and Industry News |
 | [justyn.ai](https://instagram.com/justyn.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-10-07 | AI Services and Business Automation, Coding Agent Configuration and Workflows |
-| [gittrend.io](https://instagram.com/gittrend.io/) | 4 | 4 | 100% | 4 | 0 | 0 | 0 | 2026-10-27 | Agent Skills, Memory and Knowledge Libraries, AI Video Generation and Production |
 | [nocodealex](https://instagram.com/nocodealex/) | 4 | 4 | 75% | 1 | 0 | 1 | 0 | 2026-10-23 | Coding Agent Configuration and Workflows, Resume, Cover Letter and Job Matching |
+| [gittrend.io](https://instagram.com/gittrend.io/) | 4 | 3 | 100% | 4 | 0 | 0 | 0 | 2026-10-27 | Agent Skills, Memory and Knowledge Libraries, AI Video Generation and Production |
 | [audrey_lunda](https://instagram.com/audrey_lunda/) | 4 | 2 |  | 0 | 0 | 0 | 4 | 2026-11-17 |  |
 | [tancyacambaco](https://instagram.com/tancyacambaco/) | 4 | 2 | 100% | 0 | 0 | 0 | 3 | 2026-11-02 | Conversation Skills and Icebreakers, Dating and Relationship Advice |
 | [algorithmswithpeter](https://instagram.com/algorithmswithpeter/) | 4 | 1 | 100% | 2 | 0 | 0 | 0 | 2026-10-12 | Software Engineering Learning and Projects, Prompting and AI Output Evaluation |
 | [byaditimishra](https://instagram.com/byaditimishra/) | 4 | 1 | 100% | 1 | 0 | 0 | 0 | 2026-11-11 | LinkedIn Profile and Content, Resume, Cover Letter and Job Matching |
 | [donalleniii](https://instagram.com/donalleniii/) | 4 | 1 | 75% | 1 | 0 | 1 | 0 | 2026-11-19 | Video Reconstruction, Motion Capture and Animation, Writing and Storytelling |
 | [gptprompts.ai](https://instagram.com/gptprompts.ai/) | 4 | 1 | 75% | 0 | 1 | 0 | 0 | 2026-10-01 | AI Study, Analysis and Reflection Prompts, Prompting and AI Output Evaluation |
-| [heystevetan](https://instagram.com/heystevetan/) | 4 | 1 | 100% | 1 | 0 | 0 | 0 | 2026-10-03 | Agent Frameworks and AI Tool References, AI Services and Business Automation |
 | [itsnextwork](https://instagram.com/itsnextwork/) | 4 | 1 | 100% | 0 | 0 | 0 | 0 | 2026-11-09 | Web and App Development Practices, Application Security, Testing and Operations |
 | [wutronicai](https://instagram.com/wutronicai/) | 4 | 1 | 100% | 2 | 0 | 0 | 0 | 2026-10-11 | Game Development and Games Showcase, Video Reconstruction, Motion Capture and Animation |
 | [mylifeordebt](https://instagram.com/mylifeordebt/) | 4 | 0 | 75% | 0 | 0 | 1 | 0 | 2026-07-02 | Grants, Funding and Business Credit |
@@ -172,14 +173,15 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [emorybookeryaps](https://instagram.com/emorybookeryaps/) | 3 | 3 | 33% | 0 | 1 | 1 | 0 | 2026-11-15 |  |
 | [fitlifestylefashion_](https://instagram.com/fitlifestylefashion_/) | 3 | 3 |  | 0 | 0 | 0 | 3 | 2026-11-17 | Fashion, Grooming and Style |
 | [pearlymichi](https://instagram.com/pearlymichi/) | 3 | 3 | 100% | 1 | 0 | 0 | 1 | 2026-10-28 | Recipes and Food Reviews |
+| [sheni_icg](https://instagram.com/sheni_icg/) | 3 | 3 | 100% | 0 | 0 | 0 | 0 | 2026-12-18 |  |
 | [steel_people_](https://instagram.com/steel_people_/) | 3 | 3 | 100% | 1 | 0 | 0 | 1 | 2026-10-30 | Motivation and Mindset Commentary, Spirituality, Philosophy and Personal Development Claims |
-| [cooper.simson](https://instagram.com/cooper.simson/) | 3 | 2 | 67% | 1 | 1 | 0 | 0 | 2026-10-16 | Coding Agent Configuration and Workflows, AI Services and Business Automation |
 | [devilco.nitin](https://instagram.com/devilco.nitin/) | 3 | 2 | 100% | 2 | 0 | 0 | 0 | 2026-10-08 | Game Development and Games Showcase, 3D Modeling and World Generation |
 | [hey_molombo](https://instagram.com/hey_molombo/) | 3 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-10-27 | Game Development and Games Showcase |
 | [jackroberts___](https://instagram.com/jackroberts___/) | 3 | 2 | 100% | 2 | 0 | 0 | 0 | 2026-10-28 | Agent Skills, Memory and Knowledge Libraries, Coding Agent Configuration and Workflows |
 | [nick_saraev](https://instagram.com/nick_saraev/) | 3 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-12-15 | Game Development and Games Showcase, Coding Agent Configuration and Workflows |
 | [trishaeatsny](https://instagram.com/trishaeatsny/) | 3 | 2 | 100% | 2 | 0 | 0 | 1 | 2026-11-17 | Recipes and Food Reviews |
 | [wellbycami](https://instagram.com/wellbycami/) | 3 | 2 | 50% | 1 | 0 | 0 | 1 | 2026-11-11 | Business Ideas, Startups and Management |
+| [cooper.simson](https://instagram.com/cooper.simson/) | 3 | 1 | 67% | 1 | 1 | 0 | 0 | 2026-10-16 | Coding Agent Configuration and Workflows, AI Services and Business Automation |
 | [deonnahodges](https://instagram.com/deonnahodges/) | 3 | 1 | 100% | 2 | 0 | 0 | 0 | 2026-10-08 | Web and App Development Practices, AI and Machine Learning Study Resources |
 | [dj_prime_1](https://instagram.com/dj_prime_1/) | 3 | 1 |  | 0 | 0 | 0 | 3 | 2026-11-17 | Music, DJ and Dance |
 | [jaeriddleanime](https://instagram.com/jaeriddleanime/) | 3 | 1 | 100% | 1 | 0 | 0 | 1 | 2026-11-06 | Anime, Manga, Comics and Webnovels |
@@ -221,6 +223,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [askgpts](https://instagram.com/askgpts/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-12-15 |  |
 | [avigrondin](https://instagram.com/avigrondin/) | 2 | 2 | 50% | 0 | 0 | 1 | 0 | 2026-10-12 | Paid Offers and Promotions Review, Claude Usage, Settings and Claims |
 | [circuit_digest](https://instagram.com/circuit_digest/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-10-29 | DIY Hardware and Sensing Prototypes |
+| [emilianofilm](https://instagram.com/emilianofilm/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-12-13 |  |
 | [fitsbyryan](https://instagram.com/fitsbyryan/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-10-22 | Fashion, Grooming and Style |
 | [fitstreamio](https://instagram.com/fitstreamio/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-11-17 |  |
 | [iamdjphox](https://instagram.com/iamdjphox/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-11-17 |  |
@@ -229,6 +232,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [jordanpowery](https://instagram.com/jordanpowery/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-05 | Conversation Skills and Icebreakers |
 | [kem_glitch](https://instagram.com/kem_glitch/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-11-12 |  |
 | [metanexus.xr](https://instagram.com/metanexus.xr/) | 2 | 2 | 50% | 0 | 1 | 0 | 0 | 2026-09-22 | DIY Hardware and Sensing Prototypes, Paid Offers and Promotions Review |
+| [newyorkcity.explore](https://instagram.com/newyorkcity.explore/) | 2 | 2 |  | 0 | 0 | 0 | 1 | 2026-11-17 |  |
 | [nickiniique](https://instagram.com/nickiniique/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-04 |  |
 | [openaidevs](https://instagram.com/openaidevs/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-12-15 |  |
 | [passionateincome](https://instagram.com/passionateincome/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-10-12 | Grants, Funding and Business Credit, Learning, Memory and Thinking Skills |
@@ -237,7 +241,6 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [realrobertgutierrez](https://instagram.com/realrobertgutierrez/) | 2 | 2 | 0% | 0 | 0 | 2 | 0 | 2026-10-11 | Paid Offers and Promotions Review |
 | [saintmethod](https://instagram.com/saintmethod/) | 2 | 2 | 100% | 0 | 0 | 0 | 1 | 2026-11-02 | Health and Wellness Claims Review |
 | [sebastianhardy_](https://instagram.com/sebastianhardy_/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-12-13 |  |
-| [sheni_icg](https://instagram.com/sheni_icg/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-11-11 |  |
 | [spiralcontent.ai](https://instagram.com/spiralcontent.ai/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-11-09 | AI Career Training, Certifications and Roadmaps |
 | [stridejosh.ai](https://instagram.com/stridejosh.ai/) | 2 | 2 | 50% | 1 | 1 | 0 | 0 | 2026-11-16 | Game Development and Games Showcase |
 | [tash.putyouon](https://instagram.com/tash.putyouon/) | 2 | 2 | 50% | 1 | 0 | 0 | 0 | 2026-11-17 |  |
@@ -254,7 +257,6 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [getintoai](https://instagram.com/getintoai/) | 2 | 1 | 50% | 0 | 1 | 0 | 0 | 2026-12-13 | Web and App Development Practices |
 | [globalaiforce](https://instagram.com/globalaiforce/) | 2 | 1 | 100% | 2 | 0 | 0 | 0 | 2026-10-03 | 3D Modeling and World Generation, Game Development and Games Showcase |
 | [goodeatsonlynyc](https://instagram.com/goodeatsonlynyc/) | 2 | 1 | 100% | 1 | 0 | 0 | 0 | 2026-11-17 |  |
-| [grimetimeready](https://instagram.com/grimetimeready/) | 2 | 1 | 0% | 0 | 1 | 0 | 1 | 2026-09-18 | Job Interview and Offer Negotiation, Career Networking, Mentorship and Workplace Conduct |
 | [joansonofficial](https://instagram.com/joansonofficial/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-12-15 | Music, DJ and Dance |
 | [john_.sstyl3](https://instagram.com/john_.sstyl3/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |
 | [langstaff.greg](https://instagram.com/langstaff.greg/) | 2 | 1 | 100% | 0 | 0 | 0 | 0 | 2026-11-17 | Resume, Cover Letter and Job Matching |
@@ -298,6 +300,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [expressionztravels](https://instagram.com/expressionztravels/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2024-10-23 |  |
 | [felixleezd](https://instagram.com/felixleezd/) | 2 | 0 | 100% | 2 | 0 | 0 | 0 | 2026-09-03 | AI Study, Analysis and Reflection Prompts |
 | [forbesadvisor](https://instagram.com/forbesadvisor/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2026-01-22 | Paid Offers and Promotions Review |
+| [grimetimeready](https://instagram.com/grimetimeready/) | 2 | 0 | 0% | 0 | 1 | 0 | 1 | 2026-09-18 | Job Interview and Offer Negotiation, Career Networking, Mentorship and Workplace Conduct |
 | [handlytech](https://instagram.com/handlytech/) | 2 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-07-24 | AI Image Generation and Creative Showcases |
 | [hasantoxr](https://instagram.com/hasantoxr/) | 2 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-04-17 | AI and Machine Learning Study Resources, Job Interview and Offer Negotiation |
 | [iamashcash](https://instagram.com/iamashcash/) | 2 | 0 | 0% | 0 | 1 | 1 | 0 | 2026-05-23 | AI Services and Business Automation |

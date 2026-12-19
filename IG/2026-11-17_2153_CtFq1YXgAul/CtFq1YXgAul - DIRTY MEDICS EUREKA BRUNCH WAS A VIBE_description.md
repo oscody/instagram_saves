@@ -22,3 +22,8 @@ Written by claude-haiku-5-5.
 DIRTY MEDICS EUREKA BRUNCH WAS A VIBE! @dirtymedicstoronto @lobby.ca 🫡💫
 
 #reels #explore #dj #dancehall #caribbean #jamaica #trinidad #party #club #nightlife #toronto #downtowntoronto #lobby #boilerroom #skeng #skillibeng #vybzkartel #dextadaps
+
+## Research
+
+* Verdict: Nothing to find. This is a party recap reel of a DJ set at a Toronto brunch event. It has no resource, tool or claim to check.
+* Checked: 2026-12-18 by claude-sonnet-5-5

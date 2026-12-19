@@ -226,6 +226,8 @@ IG/
 
 **In git (since 2026-10-14):** only the notes (`IG/*/*_description.md`) are tracked in this repo, so changes to them can be seen and undone; media, transcripts and on screen text stay ignored (`.gitignore`). New notes from the timer show up in `git status` until they are committed. This repo is public on GitHub, so a push makes the notes public.
 
+**Nightly commit and push (since 2026-12-18):** `ig-daily-commit.timer` runs `daily_commit.sh` at 11:15 PM, after the last pipeline run. It commits every change in the repo (notes, data files, code) as `Daily update <date>` and pushes branch `homepi_setup`. It waits for a running pipeline, never forces a push, and refuses to commit a file whose name looks private (`.env`, cookies, keys, tokens). When it cannot finish, it says why in the Hermes chat. Try it without committing: `DRY_RUN=1 ./daily_commit.sh`. Turn it off: `systemctl --user disable --now ig-daily-commit.timer`.
+
 All three scripts get the folder from one helper, `post_dir()` in `download.py`. The date never changes, because the exporter never changes a saved post.
 
 ### How it works

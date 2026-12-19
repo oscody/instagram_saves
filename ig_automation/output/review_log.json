@@ -3583,5 +3583,101 @@
   "kind": "playbook",
   "title": "Audit CLAUDE.md for newer models with prompt-audit",
   "times": 3
+ },
+ {
+  "at": "2026-12-18T05:00:52-05:00",
+  "event": "no reply",
+  "id": "P10",
+  "kind": "playbook",
+  "title": "Canary instruction to detect session degradation",
+  "sent_at": "2026-12-14T21:00:58-05:00"
+ },
+ {
+  "at": "2026-12-18T05:00:57-05:00",
+  "event": "sent",
+  "id": "P10",
+  "kind": "playbook",
+  "title": "Canary instruction to detect session degradation",
+  "times": 3
+ },
+ {
+  "at": "2026-12-18T08:00:52-05:00",
+  "event": "no reply",
+  "id": "D12",
+  "kind": "digest",
+  "title": "lot-map",
+  "sent_at": "2026-12-14T19:00:58-05:00"
+ },
+ {
+  "at": "2026-12-18T08:00:57-05:00",
+  "event": "sent",
+  "id": "D12",
+  "kind": "digest",
+  "title": "lot-map",
+  "times": 3
+ },
+ {
+  "at": "2026-12-18T10:00:52-05:00",
+  "event": "no reply",
+  "id": "F10",
+  "kind": "focus",
+  "title": "Install find-skills",
+  "sent_at": "2026-12-14T10:01:00-05:00"
+ },
+ {
+  "at": "2026-12-18T10:00:57-05:00",
+  "event": "sent",
+  "id": "F10",
+  "kind": "focus",
+  "title": "Install find-skills",
+  "times": 2
+ },
+ {
+  "at": "2026-12-18T14:00:52-05:00",
+  "event": "no reply",
+  "id": "X7",
+  "kind": "deadend",
+  "title": "Pokémon world turned into room-scale AR",
+  "sent_at": "2026-12-14T14:00:59-05:00"
+ },
+ {
+  "at": "2026-12-18T14:00:58-05:00",
+  "event": "sent",
+  "id": "X7",
+  "kind": "deadend",
+  "title": "Pokémon world turned into room-scale AR",
+  "times": 3
+ },
+ {
+  "at": "2026-12-18T19:00:52-05:00",
+  "event": "no reply",
+  "id": "D13",
+  "kind": "digest",
+  "title": "Improve skill",
+  "sent_at": "2026-12-15T08:00:58-05:00"
+ },
+ {
+  "at": "2026-12-18T19:00:58-05:00",
+  "event": "sent",
+  "id": "D13",
+  "kind": "digest",
+  "title": "Improve skill",
+  "times": 3
+ },
+ {
+  "at": "2026-12-18T21:00:52-05:00",
+  "event": "no reply",
+  "id": "P11",
+  "kind": "playbook",
+  "title": "Cross-session memory with claude-mem",
+  "sent_at": "2026-12-15T05:00:57-05:00"
+ },
+ {
+  "at": "2026-12-18T21:00:57-05:00",
+  "event": "sent",
+  "id": "P11",
+  "kind": "playbook",
+  "title": "Cross-session memory with claude-mem",
+  "times": 3
  }
 ]

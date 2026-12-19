@@ -1,12 +1,12 @@
 {
   "account": "djboglemusic",
   "source": "saves",
-  "synced_at": "2026-12-17T10:03:15-05:00",
+  "synced_at": "2026-12-18T08:04:25-05:00",
   "all_posts_count": null,
   "collections_complete": true,
   "last_full_read": "2026-12-16T09:19:33-05:00",
-  "link_count": 495,
-  "in_chat_count": 324,
+  "link_count": 497,
+  "in_chat_count": 326,
   "collections": {
     "2113821759237338": {
       "name": "fashion",
@@ -350,6 +350,12 @@
       "count": 1,
       "readable": 1,
       "count_at_read": 1
+    },
+    "1205311995256015": {
+      "name": "content",
+      "count": 2,
+      "readable": 2,
+      "count_at_read": 2
     }
   },
   "links": [
@@ -5051,7 +5057,7 @@
       "sent_at": "Nov 17, 2026, 09:53 PM",
       "url": "https://instagram.com/p/CwqqC6TtfvN/",
       "shortcode": "CwqqC6TtfvN",
-      "type": "Carousel",
+      "type": "Post",
       "author": "vegandale",
       "caption": "NYC, Vegandale is coming for ONE DAY ONLY this Sept 16th. 🎉\n✔️Get ready for 250+ food and drink vendors from across the globe! \n✔️Experience music, and larger than life art installations. \nSwipe for a preview and grab your tickets now! 👀",
       "source": "saves",
@@ -5626,11 +5632,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CtS6UzioEXJ - Would YOU ride it Tivoli Frihedens Sky Tower is a.mp4",
+        "CtS6UzioEXJ - Would YOU ride it Tivoli Frihedens Sky Tower is a.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Tivoli Friheden Sky Tower free-fall ride",
+      "summary": "A reel showing a rider's point-of-view drop on Tivoli Friheden's Sky Tower, described in the caption as a 100-foot (30 meter) free fall into a net, followed by clips of the tower and a rider in a swing seat. The caption asks viewers whether they would ride it.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-18"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -5680,11 +5694,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CtHph6jptPv - Temptation Resort Cancun.mp4",
+        "CtHph6jptPv - Temptation Resort Cancun.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Temptation Resort Cancun adults-only travel promo",
+      "summary": "A travel agent promotes Temptation Resort in Cancun, an adults-only all-inclusive resort, with clips of its lounge and restaurant interiors. The post describes the resort's party atmosphere and phone-recording rules, then invites viewers to request a trip plan.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-18"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -5734,11 +5756,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Ct0vq_8rYjQ - Are you ready for Dubai Soca Fest 6 Days and 6.mp4",
+        "Ct0vq_8rYjQ - Are you ready for Dubai Soca Fest 6 Days and 6.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Dubai Soca Fest promotional reel",
+      "summary": "A promotional reel for Dubai Soca Fest, advertising \"6 Days and 6 Nights\" of premium parties and events in Dubai, with booking and payment-plan details. On-screen slides show the dates May 1-6, 2024 and a starting price of $1650 USD.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-18"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -5761,11 +5791,17 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
+      "downloaded": true,
       "transcribed": false,
-      "described": false,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CtjBFd1osQT - Island Breakout Amsterdam Weekender.jpg"
+      ],
+      "ai_title": "Island Breakout Amsterdam Weekender event promo",
+      "summary": "A promotional flyer for the Island Breakout Amsterdam Weekender, running Friday 17th to Monday 20th November, with 2000+ people and international guests. The caption gives pre-sale on Thursday 29th June at 11AM and general tickets on Friday 30th June at 11AM, and the flyer dates the event to November 2023.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-18"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -5869,11 +5905,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Ctpuw8-qeDK - DMV get ready Its going to be an takeover Time to.mp4",
+        "Ctpuw8-qeDK - DMV get ready Its going to be an takeover Time to.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "DC Afrobeats Block Party event promo",
+      "summary": "A promotional post for the DC Afrobeats Block Party & Jollof Cookoff on Saturday, August 12 at Karma DC (2221 Adams Place NE, Washington DC 20018), with doors open 4PM to 11PM. It urges people to buy early bird tickets via the website written in the post.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-18"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -5896,11 +5940,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CtRpcLvPh75 - Discover topnotch hotels in New York City with s.mp4",
+        "CtRpcLvPh75 - Discover topnotch hotels in New York City with s.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Hotels I'd stay at again: NYC edition",
+      "summary": "A promotional reel showing New York City hotels, including WestHouse New York and Cachet Boutique, with \"compared to others\" discount badges. It ends by directing viewers to the link in the bio for hotel discounts.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-18"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -5919,11 +5971,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Ctb-LTTIAlC - Summer at NYC isnt an average summer.mp4",
+        "Ctb-LTTIAlC - Summer at NYC isnt an average summer.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Summer at Domino Park, NYC",
+      "summary": "A summer video of Domino Park in NYC, showing crowds relaxing on the lawn in front of the old red-brick Domino Sugar building, a beach volleyball court, and bikes parked by the park's trash bins. The caption asks viewers if they plan to visit NYC this summer.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-18"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -5946,11 +6006,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CtLSxLTAMqsvpmfxIZMKuYPYmPjcYw17RGVAb80 - Once there is music best believe Im gonna show up.mp4",
+        "CtLSxLTAMqsvpmfxIZMKuYPYmPjcYw17RGVAb80 - Once there is music best believe Im gonna show up.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Dancer showing up at a event with music",
+      "summary": "A reel of a man dancing energetically at an indoor event with other guests, captioned \"Once there is music best believe I'm gonna show up\" with a thank-you note for the support. The frames show several people dancing in a hall with tables and a white-shirted man in the background.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-18"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -5973,11 +6041,17 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
+      "downloaded": true,
       "transcribed": false,
-      "described": false,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CtcdUtfNPmO - DOPE or NOPE Tag a friend who could rock this look.jpg"
+      ],
+      "ai_title": "DOPE or NOPE: Genie lamp swim shorts",
+      "summary": "A product post showing a pair of purple, pink and blue striped shorts with a golden genie lamp and the slogan \"Keep rubbing, you just might get your wish.\" The caption asks viewers to vote dope or nope and tag a friend, and prompts them to tap to shop.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-18"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -6000,11 +6074,27 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CtPl2bBSe1y - It is what it is_1.jpg",
+        "CtPl2bBSe1y - It is what it is_2.mp4",
+        "CtPl2bBSe1y_carousel_audio.mp3"
+      ],
+      "carousel_audio_sources": [
+        {
+          "file": "CtPl2bBSe1y - It is what it is_2.mp4",
+          "start_seconds": 0.0,
+          "end_seconds": 2.7166875
+        }
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Joke tweet screenshots about first-date dominance",
+      "summary": "A carousel of a 2020 tweet exchange in which one user suggests eating off a date's plate to \"establish dominance\" and a reply suggests leaving her with the bill for \"consequences.\" The second slide is a cartoon character with clasped hands, and the caption is just \"It is what it is #cityboys.\"",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-18"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7442,6 +7532,41 @@
       "described": false,
       "error": false,
       "files": []
+    },
+    {
+      "sent_at": "Nov 22, 2026, 04:20 PM",
+      "url": "https://instagram.com/reel/CiDFKzAoPDu/",
+      "shortcode": "CiDFKzAoPDu",
+      "type": "Reel",
+      "author": "gucci.weirdo",
+      "caption": "Mzala is out on all Platforms❤️‍🔥🥷🏿\n\nTag your friend and do the Mzala challenge🔥\n@blessingsithole_ ❤️",
+      "source": "saves",
+      "media_id": "2919199715664916718",
+      "product_type": "clips",
+      "published_at": "2022-09-03T10:38:47-04:00",
+      "first_seen": "2026-11-22",
+      "found_in": "saved_list",
+      "collection_ids": [
+        "17980814455502382"
+      ],
+      "collections": [
+        "Dancers"
+      ],
+      "still_saved": true,
+      "in_chat": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
+      "error": false,
+      "files": [
+        "CiDFKzAoPDu - Mzala is out on all Platforms.mp4",
+        "CiDFKzAoPDu - Mzala is out on all Platforms.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Mzala dance challenge release announcement",
+      "summary": "A short dance video of two people performing in a mall corridor at night, with a caption announcing that \"Mzala\" is out on all platforms and inviting viewers to tag a friend and do the Mzala challenge, tagging @blessingsithole_.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-11-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -9608,39 +9733,58 @@
       "files": []
     },
     {
-      "sent_at": "Nov 22, 2026, 04:20 PM",
-      "url": "https://instagram.com/reel/CiDFKzAoPDu/",
-      "shortcode": "CiDFKzAoPDu",
-      "type": "Reel",
-      "author": "gucci.weirdo",
-      "caption": "Mzala is out on all Platforms❤️‍🔥🥷🏿\n\nTag your friend and do the Mzala challenge🔥\n@blessingsithole_ ❤️",
+      "sent_at": "Dec 18, 2026, 08:04 AM",
+      "url": "https://instagram.com/p/DhBSGBKknsy/",
+      "shortcode": "DhBSGBKknsy",
+      "type": "Carousel",
+      "author": "tiffbknowinn",
+      "caption": "Views",
       "source": "saves",
-      "media_id": "2919199715664916718",
-      "product_type": "clips",
-      "published_at": "2022-09-03T10:38:47-04:00",
-      "first_seen": "2026-11-22",
-      "found_in": "saved_list",
+      "media_id": "4053600718015331122",
+      "product_type": "carousel_container",
+      "published_at": "2026-12-16T13:48:03-05:00",
+      "first_seen": "2026-12-18",
+      "found_in": "collection",
       "collection_ids": [
-        "17980814455502382"
+        "1205311995256015"
       ],
       "collections": [
-        "Dancers"
+        "content"
       ],
       "still_saved": true,
-      "in_chat": false,
-      "downloaded": true,
-      "transcribed": true,
-      "described": true,
+      "in_chat": true,
+      "downloaded": false,
+      "transcribed": false,
+      "described": false,
       "error": false,
-      "files": [
-        "CiDFKzAoPDu - Mzala is out on all Platforms.mp4",
-        "CiDFKzAoPDu - Mzala is out on all Platforms.mp3"
+      "files": []
+    },
+    {
+      "sent_at": "Dec 18, 2026, 08:04 AM",
+      "url": "https://instagram.com/p/DaODTgzlN_y/",
+      "shortcode": "DaODTgzlN_y",
+      "type": "Carousel",
+      "author": "lustoverneshh",
+      "caption": "Summer time = Less Clothes",
+      "source": "saves",
+      "media_id": "3931094059775746034",
+      "product_type": "carousel_container",
+      "published_at": "2026-06-30T14:09:11-04:00",
+      "first_seen": "2026-12-18",
+      "found_in": "collection",
+      "collection_ids": [
+        "1205311995256015"
       ],
-      "transcribed_by": "groq whisper-large-v3-turbo",
-      "ai_title": "Mzala dance challenge release announcement",
-      "summary": "A short dance video of two people performing in a mall corridor at night, with a caption announcing that \"Mzala\" is out on all platforms and inviting viewers to tag a friend and do the Mzala challenge, tagging @blessingsithole_.",
-      "described_by": "claude-haiku-5-5",
-      "described_at": "2026-11-23"
+      "collections": [
+        "content"
+      ],
+      "still_saved": true,
+      "in_chat": true,
+      "downloaded": false,
+      "transcribed": false,
+      "described": false,
+      "error": false,
+      "files": []
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",

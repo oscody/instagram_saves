@@ -60,6 +60,17 @@ class Answers(unittest.TestCase):
         self.assertEqual(d.after_streak(True, "wait", 0), "block")
 
 
+class CapSlot(unittest.TestCase):
+    """2026-12-18: 37 tries against a cap of 31 gave 5 wake-ups in 4 minutes and a lost run."""
+
+    def test_waits_until_there_is_really_room(self):
+        day = 24 * 3600
+        tries = [1000 + 60 * n for n in range(37)]
+        self.assertEqual(d.cap_reopens(tries, 31), 1000 + 60 * 6 + day)  # 7 tries have to age out
+        self.assertEqual(d.cap_reopens(tries[:31], 31), 1000 + day)  # exactly at the cap: the oldest one
+        self.assertEqual(d.cap_reopens([5, 3, 9], 2), 5 + day)  # order of the list does not matter
+
+
 class Recheck(unittest.TestCase):
     def test_when_it_is_due(self):
         hour = timedelta(hours=1)

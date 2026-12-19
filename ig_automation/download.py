@@ -409,6 +409,14 @@ def recent_attempts(path: Path = None) -> list:
     return [t for t in times if t > cutoff]
 
 
+def cap_reopens(attempts: list, cap: int) -> float:
+    """When (epoch seconds) the cap has room again: enough old tries are over 24 hours old.
+
+    With more tries than the cap (yesterday's cap was higher), the oldest one alone ageing out is not enough.
+    """
+    return sorted(attempts)[max(len(attempts) - cap, 0)] + 24 * 3600
+
+
 def note_attempt(path: Path = None) -> None:
     path = path or ATTEMPTS_FILE
     times = recent_attempts(path) + [time.time()]
@@ -799,7 +807,7 @@ def main() -> int:
             logger.info(f"This list's own cap reached ({args.source_cap} posts in 24 h), the rest waits")
             break
         if daily_cap and len(recent_attempts()) >= daily_cap:
-            next_slot = datetime.fromtimestamp(min(recent_attempts()) + 24 * 3600).astimezone()
+            next_slot = datetime.fromtimestamp(cap_reopens(recent_attempts(), daily_cap)).astimezone()
             retry_at = save_cap_retry(next_slot, args.quiet_hours)
             logger.info(f"Daily cap reached ({daily_cap} posts in 24 h), next slot at {next_slot:%a %H:%M}")
             if retry_at != next_slot:
