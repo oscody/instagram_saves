@@ -48355,5 +48355,804 @@
   "cost_usd": 0.0346549,
   "checked_at": "2026-12-19",
   "note": "2026-12-18_2256_Dg7Ztz5gOPo/Dg7Ztz5gOPo - simplydigitalgr Comment below GUIDE to grab the_description.md"
+ },
+ "DhEMWWaILvK": {
+  "verdict": "valid",
+  "verdict_reason": "The GitHub repo exists and matches the caption. It is a LichtFeld Studio plugin that runs LingBot-Map 1 and 2, VGGT-Omega and LoopMap to turn video into a COLMAP dataset for Gaussian splatting. Two of the four models are gated and noncommercial.",
+  "resources": [
+   {
+    "name": "FeedForward for LichtFeld Studio",
+    "url": "https://github.com/Draftmode25/FeedForward-for-LichtFeld-Studio",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The README describes a community plugin that turns video and photos into COLMAP datasets using LingBot-Map 1.0 and 2.0, VGGT-Omega and LoopMap."
+   },
+   {
+    "name": "radiancefields.com article: Joshua Trapanis' FeedForward brings LoopMap to LichtFeld",
+    "url": "https://radiancefields.com/joshua-trapanis-feedforward-brings-loopmap-to-lichtfeld",
+    "kind": "page",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The caption links this article. I did not open it."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "You need LichtFeld Studio 0.4.2 or newer on a supported NVIDIA system. The reconstruction models need CUDA with BF16 and at least 8 GiB of VRAM (16 GiB recommended). Plan for about 20 GiB of free disk space.",
+   "In LichtFeld Studio, open the Plugin Marketplace, paste the repo URL under \"GitHub URL or shorthand\" and click Install.",
+   "Load Feed Forward and pick a backend in Reconstruct. Then choose your video or image folder and an output location. Start with the Balanced preset.",
+   "Open Setup and acknowledge the LingBot 2 restrictions. The LingBot models download their packages and checkpoints automatically.",
+   "For LoopMap or VGGT-Omega, finish Setup first. That means signing in to Hugging Face and requesting access to each model.",
+   "For video, choose a frame rate (Low, Medium by default, Dense or Custom). You can also turn on blur filtering (default minimum sharpness 50).",
+   "Run the reconstruction and inspect the imported COLMAP scene. Then train the 3DGS as a separate step in LichtFeld Studio.",
+   "Frame limits: LingBot 1 takes 320 frames, LingBot 2 takes 1,200, LoopMap 120 and VGGT-Omega 64. Poses can be wrong and the scale is relative, not metric."
+  ],
+  "not_found": "I did not open the radiancefields.com article. I did not check whether the other saved posts that mention LingBot are related.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0646665,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-18_2118_DhEMWWaILvK/DhEMWWaILvK_description.md"
+ },
+ "CtC0NnTA8mv": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a meme carousel with captioned images. It has no resource, tool or claim to check. The vault matches only hit the word \"male\".",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0205195,
+  "checked_at": "2026-12-19",
+  "note": "2026-11-17_2153_CtC0NnTA8mv/CtC0NnTA8mv - Follow us only if you are a guy_description.md"
+ },
+ "CtN9EFAtVvu": {
+  "verdict": "partly_valid",
+  "verdict_reason": "ShawshankD is a real interactive cocktail show in Midtown Manhattan. The post is a promo, though, and its \"JUNE25\" code is probably out of date, since the Eventbrite listing I opened has ended and I couldn't check the code.",
+  "resources": [
+   {
+    "name": "ShawshankD Interactive Cocktail Show (Eventbrite)",
+    "url": "https://www.eventbrite.com/e/shawshankd-interactive-cocktail-show-tickets-722131313197",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "The page opened and names the ShawshankD Interactive Cocktail Show at 58 E 34th St, New York. It says sales have ended, with a last listed date of May 2024."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Check current dates and prices on Eventbrite or Fever, because the listing I opened showed sales ended.",
+   "Enter code JUNE25 at checkout only if it still works. The post says it was valid for one month.",
+   "Expect a ~90-minute cell-block themed show with 2 cocktails, 18+ (mocktails if under 21). This comes from a search summary of the Fever listing, and I didn't open that page."
+  ],
+  "not_found": "I found no current ticket price or upcoming dates. I couldn't check whether code JUNE25 still works. I didn't open the Fever listing.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.04047060000000001,
+  "checked_at": "2026-12-19",
+  "note": "2026-11-17_2153_CtN9EFAtVvu/CtN9EFAtVvu - This was so much fun_description.md"
+ },
+ "Dgng-ZIyQNA": {
+  "verdict": "valid",
+  "verdict_reason": "The public repo exists, is MIT-licensed, has 49 agents, and has more stars than the post shows (43.8k vs 37.9k). \"Killed game design\" is hype, and the README says the non-web engine route isn't yet proven.",
+  "resources": [
+   {
+    "name": "Donchitos/Claude-Code-Game-Studios",
+    "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The repo name came from the post's source line. I opened it and it matched: a Claude Code template with 49 agents, 75 skills and an MIT license."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Install Git, Claude Code, Python 3 and Bash. Chrome, Edge or Chromium is needed for /prototype to play and screenshot games. Node.js and jq are recommended.",
+   "Run: git clone https://github.com/Donchitos/Claude-Code-Game-Studios.git my-game",
+   "cd my-game, then run claude in the folder that holds CLAUDE.md and project.yaml.",
+   "Type /prototype with your idea, for example: /prototype a fishing game where the rare fish only bite at dusk. Or run /start for guided onboarding.",
+   "For a fuller workflow, use /brainstorm, /design-system, /create-stories, /dev-story, /qa-plan and /smoke-check.",
+   "Engines supported are Web (the default), Godot 4, Unity and Unreal 5. Use /setup-engine to change engine."
+  ],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0484749,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-19_1603_Dgng-ZIyQNA/Dgng-ZIyQNA_description.md"
+ },
+ "DhDRMBBRPVQ": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Both books are real and cover charisma and likability, which helps with flirting. Neither is a flirting book, and the reel shows only two of the three titles it promises.",
+  "resources": [
+   {
+    "name": "The Charisma Myth (Olivia Fox Cabane)",
+    "url": "https://www.penguinrandomhouse.com/books/310025/the-charisma-myth-by-olivia-fox-cabane/",
+    "kind": "other",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The Penguin Random House page matches the cover text: author Olivia Fox Cabane, 'Master the Art of Personal Magnetism'."
+   },
+   {
+    "name": "The Like Switch (Jack Schafer, Marvin Karlins)",
+    "url": "https://www.simonandschuster.com/books/The-Like-Switch/Jack-Schafer/9781476754505",
+    "kind": "other",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Search results give the same title, authors and subtitle ('An Ex-FBI Agent's Guide to Influencing, Attracting, and Winning People Over') as the cover text. I didn't open the page."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/dating/search - dating tips - instagram saves.md",
+    "covers": "Mentions The Charisma Myth or The Like Switch in a review of dating tip saves."
+   },
+   {
+    "path": "ZAIHub/dating/search - Hinge chats and IG saves review.md",
+    "covers": "Also mentions The Charisma Myth or The Like Switch."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DbCLmmhq8nZ",
+    "relation": "same",
+    "why": "A reel that also recommends The Charisma Myth."
+   },
+   {
+    "shortcode": "Db_YE1ctDqS",
+    "relation": "same",
+    "why": "Same link: The Charisma Myth (Olivia Fox Cabane)."
+   }
+  ],
+  "steps": [],
+  "not_found": "The third book isn't shown on screen, and the transcript has no usable audio. Neither vault note was opened.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.05103,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-18_2117_DhDRMBBRPVQ/DhDRMBBRPVQ_description.md"
+ },
+ "DhHC5OzR8Mb": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The post is a self-help chart with no downloadable resource, and its caption pushes a paid 1:1 program (\"comment program\"). The worth versus value idea is common pop-psychology advice, not a proven method.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No public resource exists. The 1:1 program details are only sent after a comment or DM. I did no web search because the post is advice and a promo. The vault had no matching notes. I did not search the IG folder.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.014053500000000002,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-18_2101_DhHC5OzR8Mb/DhHC5OzR8Mb_description.md"
+ },
+ "DhGeuQOHkl-": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The prompt is shown in full on the slides, so the how-to is usable. I found no public copy and couldn't check the 99-minute, $10.98 or 1,275-piece figures. The \"one prompt\" claim is plausible, but the post doesn't show the render itself or Claude Code's session.",
+  "resources": [],
+  "vault_notes": [
+   {
+    "path": "2. Areas/Botstack/openclaw - research.md",
+    "covers": "Only links two alex_prompter X posts from newsletters. It has nothing on this storm prompt."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [
+   "Pick a weather event (tornado, sandstorm, blizzard, wildfire or tsunami) and a place. Ask for a 40-second first-person shot in pure three.js (WebGL2), using Claude Code, Python and ffmpeg.",
+   "Ban video models, image models, footage and textures. Tell Claude to ask before installing anything.",
+   "Keep the camera planted: level horizon, under 40 cm of movement and under 1 degree of roll.",
+   "Set five beats: calm, approach, hit, eye, aftermath. End on a hopeful image.",
+   "Build the sky and storm in one fragment shader (ray-marched clouds, Python-made 3D noise, lightning). Build the world from code, with instanced grass and wind-driven particles.",
+   "Run a Python rigid-body simulation for the destruction. Bake it to a file and play it back as meshes.",
+   "Use one Python timeline where each frame is a pure function of its frame number. Add bloom, lens grit, a colour grade, grain and 4-sub-frame motion blur.",
+   "Preview stills of 3 key moments first. Then render 1080p60 with Playwright and headless Chrome into ffmpeg, in resumable chunks. Check frame time, flashes (3 per second at most), popping and horizon. Ask for the source, a README, the MP4 and five 4K stills."
+  ],
+  "not_found": "The creator's original public copy of the prompt, the rendered video and the cost and time figures were not found. A web search turned up nothing from alex_prompter. The caption's \"Comment AI\" is a lead-in for his weekly list.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0650697,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-18_2035_DhGeuQOHkl-/DhGeuQOHkl- - alexprompter Comment AI to get weekly AI_description.md"
+ },
+ "Ddm_yYyCcby": {
+  "verdict": "partly_valid",
+  "verdict_reason": "All three books exist and match the descriptions. The third is actually titled \"Self-Made Man\", and the author's name is Taraban, not \"Terriban\". The framing that they help \"weed out feminine traits\" is the creator's opinion. The books don't say that.",
+  "resources": [
+   {
+    "name": "The Value of Others: Understanding the Economic Model of Relationships… (Orion Taraban)",
+    "url": "https://shortform.com/summary/the-value-of-others-summary-orion-taraban",
+    "kind": "other",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Search results show the book exists (PsycHacks, 2024) and applies an economic or social-exchange model to relationships, as the post says. I did not open the page. The author name is Taraban, not Terriban."
+   },
+   {
+    "name": "The Value of Others – Barnes & Noble listing",
+    "url": "https://valsec.barnesandnoble.com/w/the-value-of-others/orion-taraban/1145915017",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "A retail listing for the book by Orion Taraban, found in search results and not opened."
+   },
+   {
+    "name": "No More Mr. Nice Guy (Robert Glover)",
+    "url": "https://www.google.com/search?q=No+More+Mr.+Nice+Guy+Robert+Glover",
+    "kind": "other",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The post names the book. Robert Glover wrote it, from my own knowledge. This is a search link, not a verified product page."
+   },
+   {
+    "name": "Self-Made Man (Norah Vincent)",
+    "url": "https://www.google.com/search?q=Self-Made+Man+Norah+Vincent",
+    "kind": "other",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The post names 'Self-Made' by Norah Vincent. The real title is 'Self-Made Man', a memoir of living as a man for about 18 months. This is a search link, not a verified product page."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/dating/search - dating tips - instagram saves.md",
+    "covers": "Lists other liddellfitness saves and judges his advice as game-playing that conflicts with the user's stated goals. It doesn't cover these three books."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DdSNW-zRJEx",
+    "relation": "same",
+    "why": "Also shows 'The Value of Others' by Orion Taraban in a stack of dating books."
+   }
+  ],
+  "steps": [
+   "Get the three books: No More Mr. Nice Guy (Glover), The Value of Others (Taraban), Self-Made Man (Vincent).",
+   "Read The Value of Others for its economic or exchange view of relationships. A Daily Economy review argues it is reductive.",
+   "Read Self-Made Man as a memoir of Vincent living as a man. It is not a self-help guide.",
+   "Treat the claim that your relationships will break apart when you change as the creator's opinion. It isn't a finding from the books."
+  ],
+  "not_found": "I did not open any book pages. I did not check No More Mr. Nice Guy or Self-Made Man online, and the links for them are search links. I did not check the Instagram post's visuals.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0514954,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-18_1957_Ddm_yYyCcby/Ddm_yYyCcby_description.md"
+ },
+ "DgkHSf_IMZt": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a short acting-creator reel of gaze tips with no tool, guide or link behind it. The tips are body-language folklore, and I didn't check them against research.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No resource exists to find. I didn't search, and I didn't check the vault or the other saved posts beyond the vault lookup you supplied, which found nothing.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.033417999999999996,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-18_1953_DgkHSf_IMZt/DgkHSf_IMZt_description.md"
+ },
+ "DgsWOVZImZH": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The two books are real and match the covers. The reel names only two of the three books it promises, and the \"3/10 to 9/10\" claim is just a hook. The transcript has no content.",
+  "resources": [
+   {
+    "name": "Models: Attract Women Through Honesty (Mark Manson)",
+    "url": "https://www.goodreads.com/book/show/58112703-models",
+    "kind": "other",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search results list this Goodreads page for the book, and other listings give the same title and author. The page fetch returned nothing usable."
+   },
+   {
+    "name": "Models (Apple Books listing)",
+    "url": "https://books.apple.com/nz/book/models/id1281858594",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Appeared in search results for the exact title and author. I did not open it."
+   },
+   {
+    "name": "How to Talk to Anyone: 92 Little Tricks for Big Success in Relationships (Leil Lowndes)",
+    "url": "https://www.audible.com",
+    "kind": "other",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The title and author are on the on-screen text and in the user's vault list. I did not search for a specific listing, so the URL is only the Audible home page."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/Library/audible read List.md",
+    "covers": "Line 93 lists How to Talk to Anyone by Leil Lowndes (2023)."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DbCLmmhq8nZ",
+    "relation": "similar",
+    "why": "Another self-improvement book list for men; it includes Mark Manson's Everything Is F*cked, not Models."
+   }
+  ],
+  "steps": [],
+  "not_found": "The third book is not identifiable from the saved description, and the transcript is empty. I could not open any book page to confirm details, and I did not look up a listing for the Lowndes book.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0466178,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-18_1619_DgsWOVZImZH/DgsWOVZImZH_description.md"
+ },
+ "Dg22EtwmD9x": {
+  "verdict": "valid",
+  "verdict_reason": "Most of the eight skills match public ones: Anthropic's example skills (frontend design, canvas design, algorithmic art, theme factory, web artifacts) and obra/superpowers. The post's \"debugging\" and \"file search\" entries are generic, and the list itself is only sent by comment.",
+  "resources": [
+   {
+    "name": "anthropics/skills",
+    "url": "https://github.com/anthropics/skills",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "I opened it and it gave the install commands. The page didn't list the individual skills, so the match for the five design skills rests on their names and on earlier saved posts."
+   },
+   {
+    "name": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "I opened it. It is a skills-based dev methodology plugin for Claude Code, which matches 'Superpowers' (skill 06)."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DVRu6GlDNHO",
+    "relation": "same",
+    "why": "Same link: anthropics/skills."
+   },
+   {
+    "shortcode": "DXEqf1ckwfb",
+    "relation": "same",
+    "why": "Same link: obra/superpowers."
+   },
+   {
+    "shortcode": "Dd15NcHvlNl",
+    "relation": "same",
+    "why": "Same link: anthropics/skills."
+   },
+   {
+    "shortcode": "Dg2hLhAmGi2",
+    "relation": "same",
+    "why": "Same link: obra/superpowers."
+   },
+   {
+    "shortcode": "DgNz0W3ExGF",
+    "relation": "same",
+    "why": "Same link: anthropics/skills."
+   }
+  ],
+  "steps": [
+   "In Claude Code run /plugin marketplace add anthropics/skills.",
+   "Run /plugin install example-skills@anthropic-agent-skills (document-skills@anthropic-agent-skills is also available).",
+   "For Superpowers run /plugin install superpowers@claude-plugins-official, or /plugin marketplace add obra/superpowers-marketplace and then /plugin install superpowers@superpowers-marketplace.",
+   "Restart Claude Code, then name the skill in your prompt, for example 'use the frontend-design skill'."
+  ],
+  "not_found": "The creator's exact list of 8 skills is only sent after a comment, and I found no public copy. Skills 07 (Debugging) and 08 (File Search) have no obvious single repo. I didn't open the anthropics/skills skills folder, so I did not confirm that each of the five design skills is in it.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.047597600000000004,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-18_1619_Dg22EtwmD9x/Dg22EtwmD9x - alamin8020ai Comment SKILL if you want these 8_description.md"
+ },
+ "Dg5mSRFHM92": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The seven prompts are fully shown on the slides. The full guide is only sent by DM after a comment. The $10,000 a month figure is the creator's own estimate with no evidence. The Sagrada Família film is a real community build, but it was made in Blender scenes and Python scripts, not one prompt.",
+  "resources": [
+   {
+    "name": "Sagrada Família: Casa de Llum (krishnerkar/sagrada-familia)",
+    "url": "https://github.com/krishnerkar/sagrada-familia",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "An earlier saved-post note (Dg_MpU2mG-i) opened this repo. It holds Blender scenes and scripts for a film of 144 years of construction. The repo does not mention Astra, so the link to this post's video is not proven."
+   },
+   {
+    "name": "Sagrada Família project site",
+    "url": "https://sagrada.krish.sh/",
+    "kind": "page",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "The same earlier note verified this page as the film's project site. I did not re-open it."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Interest digest/claude - interest digest 2026-12-14.md",
+    "covers": "Mentions GPT-6.3 Astra becoming the default Codex model."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/IG saves - AI game development posts.md",
+    "covers": "Lists other godofprompt Astra posts, such as the 3D racing game prompts. It does not cover this post."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Dg_MpU2mG-i",
+    "relation": "same",
+    "why": "Same link: Sagrada Família: Casa de Llum (krishnerkar/sagrada-familia)."
+   },
+   {
+    "shortcode": "Dg8OnMJHK_m",
+    "relation": "similar",
+    "why": "Another godofprompt carousel of 7 Astra prompts, for a 3D racing game."
+   }
+  ],
+  "steps": [
+   "Prompt 1: With web search on, ask for a timeline of 12 dated key moments of [building]. Each needs the year, what changed, what the site looked like, and a source link. Mark uncertain items, don't invent dates, and wait for approval.",
+   "Prompt 2: Build the building in 3D with code and your own renderer, not image or video tools. Make one stage per timeline moment with real proportions, add scaffolding and cranes, and list what you guessed.",
+   "Prompt 3: Add the surroundings, which change from open fields to city blocks to a modern city. Match sky and haze to each period, and show three stills.",
+   "Prompt 4: Render a 10-second test of the first stages. Then render the full timelapse at 1080x1920, 30 fps, 60 seconds, with one slow camera circle and the year in the top-left corner.",
+   "Prompt 5: Light it like a film with warm late sun, haze, rough stone and old and new parts in different colors. End at dusk with 3 seconds of fireworks.",
+   "Prompt 6: Add captions of 6 words or fewer, a 2-second title, and audio made only with code. Export with sound and write a caption with 5 hashtags.",
+   "Prompt 7: Find 20 buildings with dramatic build stories and 15 possible sponsors. Draft a DM offering one sponsored video and a 30-day posting plan."
+  ],
+  "not_found": "The full Astra guide is only sent by DM after commenting ASTRA, and I found no public copy. I did not check whether the repo's film is the one in the carousel, and I found no support for the $10,000 a month claim.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0508579,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-18_1618_Dg5mSRFHM92/Dg5mSRFHM92 - godofprompt Comment ASTRA and Ill DM you the full_description.md"
+ },
+ "DhBY6qOEgrm": {
+  "verdict": "partly_valid",
+  "verdict_reason": "xQc did live-stream vibe coding a Roblox game with AI agents in December 2026, and the news coverage backs that up. The sources I opened don't confirm the \"50 agents\", the PC crash or the GPT-6.3 Astra switch. Coverage says he mainly used Claude, then Codex.",
+  "resources": [
+   {
+    "name": "Dexerto: xQc is building a Roblox game with Claude",
+    "url": "https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "I opened it. It confirms xQc built a Roblox game ('Rot Run') with Claude Code and ran agent 'swarms'. It doesn't mention Astra, 50 agents or a PC crash."
+   },
+   {
+    "name": "CryptoSlate: OpenAI's Codex chief shows xQc how to put up to 128 AI agents to work",
+    "url": "https://cryptoslate.com/openais-codex-chief-shows-xqc-how-to-put-up-to-128-ai-agents-to-work-on-his-game/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "It appeared in search results and matches the later Codex switch. I did not open it."
+   },
+   {
+    "name": "openai/codex release 0.177.3",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The vault interest digest says GPT-6.3 Astra is now the default Codex model. I did not open the release page."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Interest digest/claude - interest digest 2026-12-14.md",
+    "covers": "A line saying GPT-6.3 Astra became the default Codex model (openai/codex 0.177.3). It has nothing on xQc."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DhD7NKRkQp-",
+    "relation": "same",
+    "why": "Same link: openai/codex release 0.177.3."
+   },
+   {
+    "shortcode": "Dg5mSRFHM92",
+    "relation": "similar",
+    "why": "Another saved post about GPT-6.3 Astra (a timelapse prompt carousel). It has nothing on xQc."
+   },
+   {
+    "shortcode": "Dg_MpU2mG-i",
+    "relation": "similar",
+    "why": "An OpenAI Devs post on what you can build with GPT-6.3 Astra."
+   }
+  ],
+  "steps": [],
+  "not_found": "I found no source for the exact \"50 agents running, PC crash, blind test, Astra promoted\" details. They probably come from the stream recap on X, which I didn't check. One search summary says reports put agent counts lower than 50, for example 23 subagents on one car and up to 128 possible agents. No other saved post covers xQc.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0706185,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-18_1617_DhBY6qOEgrm/DhBY6qOEgrm - dominatingtech xQc has spent just three days vibe_description.md"
+ },
+ "DhGD5PXRtjj": {
+  "verdict": "partly_valid",
+  "verdict_reason": "What A Bread is a real Seoul bakery, and another saved post gives the same pop-up details. I found no independent public source for the NYC pop-up dates, address or prices.",
+  "resources": [
+   {
+    "name": "What A Bread NYC pop-up (inside BTS NYC 40th St, 240 W 40th St)",
+    "url": "https://instagram.com/reel/DhGD5PXRtjj/",
+    "kind": "page",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "Only the reel itself and one other saved reel describe the pop-up (hours 8am–4pm through Jan 9, 2027). A web search found no match for it."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DhCGOjRI9nz",
+    "relation": "same",
+    "why": "Same What A Bread three-week pop-up at 240 W 40th St, with the same hours and a Dec 19 to Jan 9 run. It calls the pastry CROCHI, and this post calls it CROZZI."
+   }
+  ],
+  "steps": [
+   "Go to 240 W 40th St, New York (inside BTS NYC 40th St).",
+   "Go between 8am and 4pm any day through Jan 9, 2027.",
+   "Arrive early, because batches are limited and sell out.",
+   "The on-screen menu shows matcha at $12, and other flavors are offered."
+  ],
+  "not_found": "No independent source (news, the bakery's official page, or a venue page) confirms the pop-up dates, address or prices. I did not open the bakery's Instagram. The web search for the pop-up returned only unrelated BTS pop-ups.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0636373,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-18_1615_DhGD5PXRtjj/DhGD5PXRtjj_description.md"
+ },
+ "CtKtoTiOqLa": {
+  "verdict": "not_valid",
+  "verdict_reason": "The post is sponsored and promotes North River Lobster Company's $20 sunset cruise. Circle Line's page says the company permanently closed after its final sail on Sept 29, 2024, so the cruise can't be booked.",
+  "resources": [
+   {
+    "name": "Circle Line – North River Lobster Co. page",
+    "url": "https://www.circleline.com/northriverlobsterco",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Page says North River Lobster Company made its final sail on Sept 29, 2024 and permanently closed. It also lists a separate Circle Line $20 Tuesday cruise for NY/NJ/CT residents."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/dating/search - Hinge chats and IG saves review.md",
+    "covers": "Lists this reel as a date idea (North River Lobster Co sunset cruise, $20), marked for a pescatarian match. It doesn't mention that the company has closed."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No active North River Lobster Company booking page was found. I didn't check Circle Line's current sunset cruise prices or whether the Tuesday $20 deal applies to a sunset sailing.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.048399700000000004,
+  "checked_at": "2026-12-19",
+  "note": "2026-11-17_2153_CtKtoTiOqLa/CtKtoTiOqLa - Cheap Date Ideas In NYC_description.md"
+ },
+ "Csv-oTqMVVa": {
+  "verdict": "promo",
+  "verdict_reason": "The reel is a travel promo for the Melé Destinations Cancun Carnival (Sept 7–11, 2023). It has no resource to use, and the event has already happened.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "Nothing searched, as this is an entertainment and travel promo. The booking link was in the creator's bio and not in the post. The \"from $300 per person\" price is the post's own claim, and I did not check it.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0129115,
+  "checked_at": "2026-12-19",
+  "note": "2026-11-17_2153_Csv-oTqMVVa/Csv-oTqMVVa - TRIBE YUH READY to LIKE YUH SELF_description.md"
+ },
+ "Cslo38KgcD0": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a list of five conversation questions for couples. The full text is in the caption, and there is no separate resource to look up.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0118295,
+  "checked_at": "2026-12-19",
+  "note": "2026-11-17_2153_Cslo38KgcD0/Cslo38KgcD0 - 1 What is your biggest fear in our relationship_description.md"
+ },
+ "CsjLKczAtT4": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a dance reel with a motivational caption (dance to express feelings, not to impress). It has no resource, tool or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0110495,
+  "checked_at": "2026-12-19",
+  "note": "2026-11-17_2153_CsjLKczAtT4/CsjLKczAtT4 - never dance to impress negatively_description.md"
+ },
+ "DgqnFDDB-h5": {
+  "verdict": "unresolved",
+  "verdict_reason": "The prompts, editable files and workflows are only sent after a \"prompt\" comment, and I found no public copy. The post gives no source for the build times and costs, so I can't confirm the comparison.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The prompts, files and workflows are gated behind a \"prompt\" comment. I didn't search the web, because the post names no public resource. Nothing in the vault or the other saved posts mentions the creator or these models.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.034179299999999996,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-19_2201_DgqnFDDB-h5/DgqnFDDB-h5_description.md"
+ },
+ "DhH8MMeoh3G": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The Blender MCP repo is real and matches the on-screen card. The post's list of 20 repos is never shown, and I found no public copy. Five of the repos are named in the post. The \"GPT 6.3 Astra\" model name in the transcript looks like a transcription error or a made-up name.",
+  "resources": [
+   {
+    "name": "MCP for Blender (ahujasid/mcp-for-blender, formerly blender-mcp)",
+    "url": "https://github.com/ahujasid/blender-mcp",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The README description, \"Community plugin to control Blender 3D with any LLM of your choice\", matches the card on screen. It shows about 40.1k stars and 3.8k forks (the card shows 39.9k and 3.7k). The post's own link github.com/ahujasid/mcp-for-blender is the repo's new name, and the old URL redirects to it."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Ddp8_uQGW5-",
+    "relation": "same",
+    "why": "Same link: MCP for Blender (ahujasid/mcp-for-blender, formerly blender-mcp)."
+   },
+   {
+    "shortcode": "DeqBxOIkfq0",
+    "relation": "same",
+    "why": "Same link: MCP for Blender (ahujasid/mcp-for-blender, formerly blender-mcp)."
+   },
+   {
+    "shortcode": "Dg9Xu1vv-ni",
+    "relation": "same",
+    "why": "Same link: MCP for Blender (ahujasid/mcp-for-blender, formerly blender-mcp)."
+   }
+  ],
+  "steps": [
+   "Run the one-line installer from the README, or run `uvx mcp-for-blender setup` if you already have uv. It needs Blender 3.0+ and Python 3.10+.",
+   "Manual route: add the server to your MCP client. For Claude Code the command is `claude mcp add blender uvx mcp-for-blender`. Codex and other clients use similar config entries.",
+   "Install the addon with `uvx mcp-for-blender install-addon`.",
+   "In Blender, go to Edit → Preferences → Add-ons and enable \"Interface: MCP for Blender\".",
+   "In the 3D viewport, press N, open the MCP for Blender tab, and click Start MCP Server.",
+   "Restart your MCP client and ask it to build a model. Run only one MCP client at a time."
+  ],
+  "not_found": "The post's full list of 20 repos was not found. Only three.js, Rapier.js, Blender MCP, Colyseus and Playwright are named, and I did not open the other four. I did not check the 800k combined stars claim.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.042015899999999995,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-19_2138_DhH8MMeoh3G/DhH8MMeoh3G_description.md"
+ },
+ "DhJaZMLIXDf": {
+  "verdict": "not_valid",
+  "verdict_reason": "This is an opinion reel about astrology and gender energy. It offers no resource, and the claims (water sign men can't be manipulated, \"feminine energy\" attracts money and women) have no scientific support.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No resource to find. I did not search, because the post is personal opinion and astrology content.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0151755,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-19_2137_DhJaZMLIXDf/DhJaZMLIXDf_description.md"
+ },
+ "DhJSXb8I-V1": {
+  "verdict": "partly_valid",
+  "verdict_reason": "GPT-6.3 Astra is a real model, released Dec 11, 2026. I couldn't find the Reddit post, so the contract claim is unverified. The post's own figures are a little odd: 9 wins worth $212,400 is about $23.6k per contract, and the on-screen text mentions a $12,000 office cleaning job.",
+  "resources": [
+   {
+    "name": "GPT-6.3 Astra (OpenAI model) coverage",
+    "url": "https://smallbiztrends.com/openai-launches-gpt-6-3-astra-with-native-audio-and-video-skills/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The search result confirms the model exists. I didn't open the page, and it says nothing about the Reddit user's contracts."
+   },
+   {
+    "name": "openai/codex release 0.177.3",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The vault digest says Astra is now the default Codex model. I didn't open the link."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Interest digest/claude - interest digest 2026-12-14.md",
+    "covers": "Mentions GPT-6.3 Astra as the default Codex model, also on Bedrock and Vertex AI."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DhBY6qOEgrm",
+    "relation": "same",
+    "why": "Same link: openai/codex release 0.177.3."
+   },
+   {
+    "shortcode": "DhD7NKRkQp-",
+    "relation": "same",
+    "why": "Same link: openai/codex release 0.177.3."
+   }
+  ],
+  "steps": [],
+  "not_found": "The Reddit thread by u/contractbuilder in r/smallbusiness wasn't found. I didn't check the claimed SAM.gov awards. I didn't search the IG folder for similar posts.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0425818,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-19_1749_DhJSXb8I-V1/DhJSXb8I-V1 - theaifield A Reddit user claims to have built a_description.md"
+ },
+ "Dg_QoGNxMKo": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The Higgsfield plugin in ChatGPT is real and the setup steps match Higgsfield's guide. The \"link\" the reel offers is only sent after a comment. I did not check that GPT-6.3 Astra can build a playable game from the prompts, beyond a vault digest line that lists it as a Codex model.",
+  "resources": [
+   {
+    "name": "Higgsfield: generate AI videos from ChatGPT",
+    "url": "https://higgsfield.ai/blog/generate-ai-videos-from-chatgpt",
+    "kind": "guide",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it. It describes adding Higgsfield from the ChatGPT Plugins Directory, signing in, and generating images and video, which matches the reel's setup."
+   },
+   {
+    "name": "Higgsfield ChatGPT plugin",
+    "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a3293e129088191abf0875820e839da",
+    "kind": "tool",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The link is saved in the user's vault note. I did not open it, because ChatGPT pages need a login."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/VR Work/z-xr/higgsfield x chatgpt.md",
+    "covers": "Two links only: the ChatGPT Higgsfield plugin and the Higgsfield blog post on ChatGPT video generation."
+   },
+   {
+    "path": "ZAIHub/Interest digest/claude - interest digest 2026-12-14.md",
+    "covers": "Says GPT-6.3 Astra is now the default Codex model and is also on Bedrock and Vertex AI."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DdVFEaEOPus",
+    "relation": "same",
+    "why": "Same link: Higgsfield: generate AI videos from ChatGPT."
+   },
+   {
+    "shortcode": "DcwBKAtIkcp",
+    "relation": "similar",
+    "why": "Another Higgsfield plugin workflow, using Claude, Blender and Seedance."
+   }
+  ],
+  "steps": [
+   "Open ChatGPT, go to the Plugins Directory, find Higgsfield and click Add (or use higgsfield.ai/mcp).",
+   "Sign in to your Higgsfield account and approve the connection. No API key is needed.",
+   "Pick the Astra 6.3 model.",
+   "Ask Higgsfield for two matching images: an abandoned hospital hallway at night, and a tall pale creature with long arms.",
+   "Tell Astra to turn the images into a first-person horror game where you search for the pharmacy key and hide in a locker when the monster walks by.",
+   "Expect plugin generations to use Higgsfield credits. Unlimited model access works only in the web app."
+  ],
+  "not_found": "The \"GAME\" link the creator sends by comment has no public copy. I did not check the Astra 6.3 game-building claim itself.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0469348,
+  "checked_at": "2026-12-19",
+  "note": "2026-12-19_1749_Dg_QoGNxMKo/Dg_QoGNxMKo_description.md"
  }
 }

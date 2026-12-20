@@ -3727,5 +3727,53 @@
   "kind": "focus",
   "title": "Codex automations (heartbeats) for app maintenance",
   "times": 3
+ },
+ {
+  "at": "2026-12-19T14:00:52-05:00",
+  "event": "no reply",
+  "id": "X8",
+  "kind": "deadend",
+  "title": "Starting a Book: The Why Questions",
+  "sent_at": "2026-12-15T14:00:58-05:00"
+ },
+ {
+  "at": "2026-12-19T14:01:00-05:00",
+  "event": "sent",
+  "id": "X8",
+  "kind": "deadend",
+  "title": "Starting a Book: The Why Questions",
+  "times": 3
+ },
+ {
+  "at": "2026-12-19T19:00:52-05:00",
+  "event": "no reply",
+  "id": "D15",
+  "kind": "digest",
+  "title": "Agentic OS folder",
+  "sent_at": "2026-12-16T08:00:59-05:00"
+ },
+ {
+  "at": "2026-12-19T19:00:58-05:00",
+  "event": "sent",
+  "id": "D15",
+  "kind": "digest",
+  "title": "Agentic OS folder",
+  "times": 3
+ },
+ {
+  "at": "2026-12-19T21:00:52-05:00",
+  "event": "no reply",
+  "id": "P13",
+  "kind": "playbook",
+  "title": "BASE: keyword-triggered rules from a knowledge graph",
+  "sent_at": "2026-12-16T05:00:59-05:00"
+ },
+ {
+  "at": "2026-12-19T21:00:57-05:00",
+  "event": "sent",
+  "id": "P13",
+  "kind": "playbook",
+  "title": "BASE: keyword-triggered rules from a knowledge graph",
+  "times": 3
  }
 ]
