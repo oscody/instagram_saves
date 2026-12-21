@@ -2557,6 +2557,35 @@
   ]
  },
  {
+  "shortcode": "Dg8Xtx2Byw6",
+  "list": "other",
+  "stage": "research",
+  "type": "not_found",
+  "status": "open",
+  "reason": "The original X document, which the post credits to Mark Santos, wasn't found. Neither were the example posts by @kurorosage and @chrisdimarco. Two web searches returned nothing relevant, and the vault has no matching note. I didn't search GitHub or the creators' X profiles directly. The post gives no link.",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/reel/Dg8Xtx2Byw6/",
+  "author": "broskitalk",
+  "title": "Two habits for better AI games",
+  "covered_by": [
+   {
+    "shortcode": "Db5t4WOjF4Q",
+    "relation": "similar"
+   }
+  ],
+  "next_retry": "2026-12-24",
+  "attempts": [],
+  "added_at": "2026-12-21T08:30:34-05:00",
+  "updated_at": "2026-12-21T08:30:34-05:00",
+  "history": [
+   {
+    "at": "2026-12-21T08:30:34-05:00",
+    "event": "added: not_found"
+   }
+  ]
+ },
+ {
   "shortcode": "DeLV__fgBXu",
   "list": "other",
   "stage": "research",

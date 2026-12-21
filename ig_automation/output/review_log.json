@@ -3871,5 +3871,69 @@
   "kind": "playbook",
   "title": "Find and install skills (skills CLI, large libraries)",
   "times": 3
+ },
+ {
+  "at": "2026-12-21T05:00:52-05:00",
+  "event": "no reply",
+  "id": "P9",
+  "kind": "playbook",
+  "title": "Audit CLAUDE.md for newer models with prompt-audit",
+  "sent_at": "2026-12-17T21:00:58-05:00"
+ },
+ {
+  "at": "2026-12-21T05:00:52-05:00",
+  "event": "parked",
+  "id": "P9",
+  "kind": "playbook",
+  "title": "Audit CLAUDE.md for newer models with prompt-audit",
+  "times": 3
+ },
+ {
+  "at": "2026-12-21T05:01:03-05:00",
+  "event": "sent",
+  "id": "P16",
+  "kind": "playbook",
+  "title": "Engineering-discipline skill pack (addyosmani/agent-skills)",
+  "times": 1
+ },
+ {
+  "at": "2026-12-21T08:00:52-05:00",
+  "event": "no reply",
+  "id": "D11",
+  "kind": "digest",
+  "title": "Plannotator",
+  "sent_at": "2026-12-17T19:00:58-05:00"
+ },
+ {
+  "at": "2026-12-21T08:00:52-05:00",
+  "event": "parked",
+  "id": "D11",
+  "kind": "digest",
+  "title": "Plannotator",
+  "times": 3
+ },
+ {
+  "at": "2026-12-21T08:00:57-05:00",
+  "event": "sent",
+  "id": "D18",
+  "kind": "digest",
+  "title": "agent-mcts",
+  "times": 1
+ },
+ {
+  "at": "2026-12-21T10:00:52-05:00",
+  "event": "no reply",
+  "id": "F9",
+  "kind": "focus",
+  "title": "Compare your vault library with Karpathy's LLM Wiki",
+  "sent_at": "2026-12-17T10:00:58-05:00"
+ },
+ {
+  "at": "2026-12-21T10:00:59-05:00",
+  "event": "sent",
+  "id": "F9",
+  "kind": "focus",
+  "title": "Compare your vault library with Karpathy's LLM Wiki",
+  "times": 3
  }
 ]

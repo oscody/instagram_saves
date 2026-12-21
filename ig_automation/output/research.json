@@ -49908,5 +49908,317 @@
   "cost_usd": 0.0108515,
   "checked_at": "2026-12-20",
   "note": "2026-11-17_2153_CrJi0ifo9_u/CrJi0ifo9_u - When me say bogle move everybody fi a move big_description.md"
+ },
+ "Dg8Xtx2Byw6": {
+  "verdict": "unresolved",
+  "verdict_reason": "The post cites an X document by Mark Santos on building games with AI, with example builds by @kurorosage and @chrisdimarco. I couldn't find any of these publicly. The advice is plausible, but I couldn't check it against the source.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Db5t4WOjF4Q",
+    "relation": "similar",
+    "why": "Open-source Three.js VFX playground with an in-browser control panel, so it's loosely related to the control-panel idea. It isn't the same resource."
+   }
+  ],
+  "steps": [
+   "Ask the AI to build an in-game control panel first, with sliders and buttons to spawn and clear enemies and to change the camera, lighting and filters while you play.",
+   "Get the base game working and solid.",
+   "Give one open-ended goal, quoted from the clip: \"Elevate this to its best possible version, keep building it out with a focus on three priorities: top-tier visuals, deeper simulation mechanics, and maximally fun gameplay.\""
+  ],
+  "not_found": "The original X document, which the post credits to Mark Santos, wasn't found. Neither were the example posts by @kurorosage and @chrisdimarco. Two web searches returned nothing relevant, and the vault has no matching note. I didn't search GitHub or the creators' X profiles directly. The post gives no link.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0829011,
+  "checked_at": "2026-12-21",
+  "note": "2026-12-21_0757_Dg8Xtx2Byw6/Dg8Xtx2Byw6_description.md"
+ },
+ "DhIwTrXO55K": {
+  "verdict": "valid",
+  "verdict_reason": "The course site exists and lists public YouTube links for lectures. It actually has about 18 lectures with videos, so the post's \"first 10\" undersells it. The DM isn't needed, since the full list is public.",
+  "resources": [
+   {
+    "name": "CS 329Z: Engineering AI Agents (Stanford, Fall 2026)",
+    "url": "https://cs329z.stanford.edu",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: it lists the instructors, the schedule, the YouTube link for each lecture and the Oct 26 Terminal-Bench guest lecture by Ryan Marten and Alex Shaw."
+   },
+   {
+    "name": "Terminal-Bench guest lecture (Oct 26)",
+    "url": "https://youtu.be/7GW-9ug2nvw",
+    "kind": "video",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The course page links it for the Terminal-Bench guest lecture. I didn't open the video itself."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Open cs329z.stanford.edu and go to the schedule.",
+   "Start with Sep 23, Foundations & Landscape: https://youtu.be/DGI4vucR71w",
+   "Follow the order: LLMs for Builders, RAG, Tool Use and MCP, Frameworks, Design Patterns, Memory, Multi-Agent, Optimization.",
+   "Watch the Terminal-Bench guest lecture: https://youtu.be/7GW-9ug2nvw",
+   "Later lectures cover data, evaluation, Andrew Ng's fireside chat, SWE-bench, safety, coding agents and proactive agents. Each has a link on the page.",
+   "Slides and readings are linked per lecture on the schedule page."
+  ],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0379477,
+  "checked_at": "2026-12-21",
+  "note": "2026-12-21_0642_DhIwTrXO55K/DhIwTrXO55K_description.md"
+ },
+ "DaLI43jBc-7": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a personal summer-break vlog reel. The audio is a Jay-Z track (the \"Summer\" verse). It has no resource, tool or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0108275,
+  "checked_at": "2026-12-21",
+  "note": "2026-12-21_0552_DaLI43jBc-7/DaLI43jBc-7_description.md"
+ },
+ "DhGNFa4AAt3": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The repo exists, is MIT licensed, and is a local photo-to-rigged-character pipeline. But it is work in progress. Hair, eyelids, and licensing are unresolved, and it hasn't passed independent visual review. \"Game ready\" and \"free to use\" are overstated.",
+  "resources": [
+   {
+    "name": "directed-games/charbaby",
+    "url": "https://github.com/directed-games/charbaby",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Repo name, owner, MIT license and targets (Three.js, Blender, Unreal) match the post. The README lists open problems and CC0 base meshes."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Requirements: Python 3.12+, Blender (built against 5.3, with the MPFB2 extension), and an NVIDIA GPU with CUDA. A --cpu-only path exists.",
+   "Clone https://github.com/directed-games/charbaby and create a virtualenv.",
+   "Run: pip install -e \".[dev,gpu]\"",
+   "Run `charbaby doctor` to check the setup.",
+   "Name the reference photos by view, e.g. front.png and profile_left.png.",
+   "Run `charbaby init`, then `charbaby build`, then `charbaby deliver`.",
+   "Export GLB, FBX or USD for Three.js, Blender or Unreal.",
+   "Check LICENSES.md before commercial use: some third-party models are test-only, and some hair parts are withheld."
+  ],
+  "not_found": "The repo is public, so the comment/DM isn't needed. I didn't verify the output quality, since the README says nothing has passed independent human visual review.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.029726800000000005,
+  "checked_at": "2026-12-21",
+  "note": "2026-12-18_1516_DhGNFa4AAt3/DhGNFa4AAt3_description.md"
+ },
+ "Dgxkw9jOR0z": {
+  "verdict": "valid",
+  "verdict_reason": "Wingy is a real iOS AI texting app that gives three replies in chosen vibes (Bold and Flirty among them), which matches the reel. It is a paid subscription app, and the \"comment app\" prompt is only a lead-in to the link.",
+  "resources": [
+   {
+    "name": "Wingy: AI Rizz Wingman (App Store)",
+    "url": "https://apps.apple.com/us/app/wingy-ai-rizz-wingman/id6476637191",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The listing describes text replies with a vibe picker (Friendly, Flirty, Bold, Spicy), three suggested responses and openers. This matches the on-screen \"Text back / Pick a vibe\" UI."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Install Wingy from the App Store (iOS 14+, free to download).",
+   "Paste a message or upload a chat or profile screenshot.",
+   "Pick a vibe, such as Flirty, Bold or Playful.",
+   "Copy one of the three suggested replies.",
+   "Or use the openers and icebreakers feature to start a chat.",
+   "Note that full use needs a subscription: $4.99 weekly, $9.99 monthly or $39.99 yearly."
+  ],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0435536,
+  "checked_at": "2026-12-21",
+  "note": "2026-12-18_1454_Dgxkw9jOR0z/Dgxkw9jOR0z_description.md"
+ },
+ "DhGOsiVI1r_": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The Unity Catalog repo exists and its README describes Unity Ontology, a prototype on the `ontology` branch. The README has no Genie benchmark, so the 91% vs 45%/58% figures come from the video, not the repo. The \"1.6x accuracy, under half the tokens\" claim is roughly consistent with the on-screen numbers, but the benchmark isn't confirmed in the repo.",
+  "resources": [
+   {
+    "name": "Unity Catalog (with Unity Ontology prototype)",
+    "url": "https://github.com/unitycatalog/unitycatalog",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The README describes Unity Ontology as an open, governed context layer for AI agents, and links to a guide and a demo on the `ontology` branch."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Open the unitycatalog/unitycatalog repo and switch to the `ontology` branch for the Unity Ontology prototype.",
+   "Read the Unity Ontology guide linked in the README. It covers concepts, MCP setup and the API.",
+   "Try the interactive demo on the `ontology` branch.",
+   "For plain Unity Catalog, start the server with `bin/start-uc-server`, then explore it with the CLI, DuckDB or the UI.",
+   "Define business concepts such as customer lifetime value once, including which data to use and where it lives, so agents reuse them."
+  ],
+  "not_found": "I couldn't find the Genie + Ontology benchmark (91% vs 45%/58%, token counts) in the repo README. It is probably in a Databricks announcement, which I didn't search for. Ontology is still a prototype, planned for Unity Catalog 1.0.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.048486100000000004,
+  "checked_at": "2026-12-21",
+  "note": "2026-12-18_1423_DhGOsiVI1r_/DhGOsiVI1r__description.md"
+ },
+ "Dg_JzKgBM_5": {
+  "verdict": "valid",
+  "verdict_reason": "The talk is real, and Lauren Tan's useEffect ban matches the reel's account. The vault already has a detailed study note on it.",
+  "resources": [
+   {
+    "name": "All Code Is Slop (Except Mine) — Lauren Tan (AI Engineer talk page)",
+    "url": "https://ai.engineer/code/2026/talks/lauren-tan",
+    "kind": "video",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The link is in the user's vault study note. I did not open it."
+   },
+   {
+    "name": "AI Engineer Guide: All Code Is Slop (Except Mine) by Lauren Tan",
+    "url": "https://aiengineerguide.com/til/all-code-is-slop-except-mine-by-lauren-tan/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "I opened it. It says useEffect was banned because it caused confusion in their Dune framework, and it gives the same core points as the reel."
+   },
+   {
+    "name": "Trust First, Then Parallel (redreamality summary)",
+    "url": "https://redreamality.com/blog/lauren-tan-poteto-trust-before-parallel/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "It appeared in search results as a write-up of the talk. I did not open it."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/study - Lauren Tan, SpaceXSI.md",
+    "covers": "Talk links and a full summary. It includes the useEffect ban (allowed only in framework internals), the trust pyramid, turning corrections into lint checks, and the revert rate of about 0.5%."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Df-rrGbOiaa",
+    "relation": "similar",
+    "why": "Lauren Tan on her pstack agent skill."
+   },
+   {
+    "shortcode": "DfTRO1qHAQy",
+    "relation": "similar",
+    "why": "Covers Lauren Tan's pstack and her approach of hardening the codebase with constraints first."
+   },
+   {
+    "shortcode": "DhCWDDzEayu",
+    "relation": "similar",
+    "why": "Another recap of Lauren Tan (poteto) and her work on Grok Bot."
+   }
+  ],
+  "steps": [
+   "Find patterns that need nuance to use well, and that agents get subtly wrong (useEffect is her example).",
+   "Ban them in product code with a lint rule that fails the build, not a line in AGENTS.md.",
+   "Allow them only in a few places, such as inside the API or framework layer.",
+   "Put the nuanced logic behind better APIs so product code never touches it.",
+   "Each time you correct an agent, ask whether the fix can become a deterministic check."
+  ],
+  "not_found": "I did not open the full talk video or the ai.engineer talk page. The summary comes from the AI Engineer Guide write-up and the vault note. Sources disagree on her employer (SpaceXSI, xAI or SpaceX) and on the talk's date.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0722137,
+  "checked_at": "2026-12-21",
+  "note": "2026-12-18_1409_Dg_JzKgBM_5/Dg_JzKgBM_description.md"
+ },
+ "DghLqbaoCyo": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a relationship-advice reel with five conversation questions. It has no tool, repo or product to look up, and the advice is general and reasonable.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.013771499999999999,
+  "checked_at": "2026-12-21",
+  "note": "2026-12-12_0855_DghLqbaoCyo/DghLqbaoCyo_description.md"
+ },
+ "DgzyJZtiGUL": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a music news post about Mr Eazi's single 'Sugar Daddy'. It has no tool, guide or resource to find. The 2027 album idea is speculation, and the post says nothing is confirmed.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.015249500000000001,
+  "checked_at": "2026-12-21",
+  "note": "2026-12-11_1845_DgzyJZtiGUL/DgzyJZtiGUL - chopdailymusic After weeks of teasing and keeping_description.md"
+ },
+ "Dg0Oco_IP3q": {
+  "verdict": "valid",
+  "verdict_reason": "The post summarizes Felix Rieseberg's public essay accurately: it has the four dimensions of speed, altitude, depth and range. The \"Apex\" comment offer is a VC-network promo that you don't need.",
+  "resources": [
+   {
+    "name": "How to be more ambitious: a tutorial for humans with models (Felix Rieseberg)",
+    "url": "https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "I opened it. It covers speed, altitude, depth and range, and the title matches the on-screen text exactly."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/prompt - Felix Rieseberg’s advice.md",
+    "covers": "The full depth prompt, saved verbatim (found via the other saved posts' notes; I didn't open it)."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Dek6wBjJgnA",
+    "relation": "same",
+    "why": "Same link: How to be more ambitious: a tutorial for humans with models (Felix Rieseberg)."
+   },
+   {
+    "shortcode": "Dep_z2oEnAj",
+    "relation": "same",
+    "why": "Same link: How to be more ambitious: a tutorial for humans with models (Felix Rieseberg)."
+   },
+   {
+    "shortcode": "Dey0nCDJT8w",
+    "relation": "same",
+    "why": "Same link: How to be more ambitious: a tutorial for humans with models (Felix Rieseberg)."
+   }
+  ],
+  "steps": [
+   "Read the essay on felixrieseberg.com.",
+   "Speed: you probably already use AI to do the same work faster. The essay skips this one.",
+   "Altitude: ask for the outcome, not the task. For example, 'Tell me what changed this quarter, why, and what we should do about it.'",
+   "Depth: append the essay's prompt, 'I want a deeper version of this task, not a bigger one.' It asks the model to name what a top professional would do, the rawest material they'd start from, and the methods and tools they'd use. It also asks what outside check would verify the result. Then it asks the model to rewrite your prompt to ask for exactly that.",
+   "Depth: test your belief against raw data. For example, 'We believe churn is an onboarding problem. Try to reproduce that from the raw data.'",
+   "Range: have the model do what a specialist does instead of role-playing one. For example, ask it to do what a short seller does to research a position, not to write like one.",
+   "Don't let the model grade its own work. Verify with something independent."
+  ],
+  "not_found": "The essay's altitude and range prompts were truncated in the fetch, so I haven't read them in full. Rieseberg's job title wasn't checked. Search summaries call him an engineering lead on Claude.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0647864,
+  "checked_at": "2026-12-21",
+  "note": "2026-12-11_1816_Dg0Oco_IP3q/Dg0Oco_IP3q - startupstealth How to Be More Ambitious with AI_description.md"
  }
 }

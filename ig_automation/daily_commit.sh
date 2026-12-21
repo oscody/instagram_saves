@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Commit and push the day's changes of the instagram_saves repo. Run by ig-daily-commit.timer at 11:15 PM.
+# Commit and push the changes of the instagram_saves repo. Run by ig-pipeline.service after every pipeline run (ExecStopPost).
 # The repo is public on GitHub, so everything committed here becomes public.
 # Never forces a push and never pulls. When it cannot finish, it says why in the Hermes chat.
 set -uo pipefail
@@ -12,7 +12,7 @@ SECRETS='(^|/)\.env|cookie|credential|secret|token|password|\.pem$|\.key$|id_ed2
 
 stop() {
     echo "NOT DONE: $1" >&2
-    [ -n "${DRY_RUN:-}" ] || /home/homepi/.local/bin/hermes send -q --to "$CHAT" "[IG saves] Daily commit not done. $1"
+    [ -n "${DRY_RUN:-}" ] || /home/homepi/.local/bin/hermes send -q --to "$CHAT" "[IG saves] Commit after the run not done. $1"
     exit 1
 }
 
@@ -21,12 +21,11 @@ cd "$REPO" || stop "Folder $REPO is missing."
 now=$(git rev-parse --abbrev-ref HEAD)
 [ "$now" = "$BRANCH" ] || stop "The repo is on branch '$now', not '$BRANCH'. Nothing was committed."
 
-# A running pipeline may be half way through writing a file: wait up to 30 minutes for it.
-for _ in $(seq 60); do
-    pgrep -f 'run_pipeline\.py' >/dev/null || break
-    sleep 30
-done
-pgrep -f 'run_pipeline\.py' >/dev/null && stop "The pipeline was still running after 30 minutes. Nothing was committed."
+# A pipeline still running (a manual run) may be half way through writing a file: leave it, the next run commits.
+if pgrep -f 'run_pipeline\.py' >/dev/null; then
+    echo "A pipeline run is still going, nothing committed this time"
+    exit 0
+fi
 
 git add -A || stop "git add failed. Run: git -C $REPO status"
 
@@ -48,7 +47,7 @@ else
         git reset -q
         exit 0
     fi
-    git commit -q -m "Daily update $(date +%F): $notes post notes, $files files" \
+    git commit -q -m "Update $(date '+%F %H:%M'): $notes post notes, $files files" \
         || stop "git commit failed. Run: git -C $REPO status"
     echo "Committed $files files ($notes post notes)"
 fi

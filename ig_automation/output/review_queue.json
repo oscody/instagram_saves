@@ -972,7 +972,7 @@
    "kind": "digest",
    "key": "digest:https://github.com/backnotprop/plannotator",
    "title": "Plannotator",
-   "status": "sent",
+   "status": "parked",
    "sends": [
     {
      "at": "2026-12-10T19:00:58-05:00"
@@ -985,14 +985,15 @@
     }
    ],
    "replies": [],
-   "added_at": "2026-12-10T19:00:52-05:00"
+   "added_at": "2026-12-10T19:00:52-05:00",
+   "parked_at": "2026-12-21T08:00:52-05:00"
   },
   "playbook:Audit CLAUDE.md for newer models with prompt-audit": {
    "id": "P9",
    "kind": "playbook",
    "key": "playbook:Audit CLAUDE.md for newer models with prompt-audit",
    "title": "Audit CLAUDE.md for newer models with prompt-audit",
-   "status": "sent",
+   "status": "parked",
    "sends": [
     {
      "at": "2026-12-10T21:01:07-05:00"
@@ -1005,7 +1006,8 @@
     }
    ],
    "replies": [],
-   "added_at": "2026-12-10T21:00:52-05:00"
+   "added_at": "2026-12-10T21:00:52-05:00",
+   "parked_at": "2026-12-21T05:00:52-05:00"
   },
   "playbook:Canary instruction to detect session degradation": {
    "id": "P10",
@@ -1299,6 +1301,9 @@
     },
     {
      "at": "2026-12-17T10:00:58-05:00"
+    },
+    {
+     "at": "2026-12-21T10:00:59-05:00"
     }
    ],
    "replies": [],
@@ -1377,11 +1382,39 @@
    ],
    "replies": [],
    "added_at": "2026-12-14T10:00:52-05:00"
+  },
+  "playbook:Engineering-discipline skill pack (addyosmani/agent-skills)": {
+   "id": "P16",
+   "kind": "playbook",
+   "key": "playbook:Engineering-discipline skill pack (addyosmani/agent-skills)",
+   "title": "Engineering-discipline skill pack (addyosmani/agent-skills)",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-12-21T05:01:03-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-12-21T05:00:52-05:00"
+  },
+  "digest:https://github.com/natsu0529/agent-mcts": {
+   "id": "D18",
+   "kind": "digest",
+   "key": "digest:https://github.com/natsu0529/agent-mcts",
+   "title": "agent-mcts",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-12-21T08:00:57-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-12-21T08:00:52-05:00"
   }
  },
  "next_number": {
-  "P": 16,
-  "D": 18,
+  "P": 17,
+  "D": 19,
   "F": 11,
   "X": 11
  },
