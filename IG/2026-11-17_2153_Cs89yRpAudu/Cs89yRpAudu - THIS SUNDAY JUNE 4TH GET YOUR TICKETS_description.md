@@ -37,3 +37,16 @@ Limited Advanced $45 tickets available at www.SocaRehab.com
 👣 Follow us @socarehab for all info 
 
 #SOCAREHAB #SummerSlamBoatride #JerseyCity #NJ #BoatrideSeason #Legends #Soca
+
+## Research
+
+* Verdict: Promo. This is a ticket promo for a Soca Rehab boat ride on Sunday, June 4 in Jersey City. The date has passed, and the post offers no resource beyond ticket sales.
+* Checked: 2026-12-20 by claude-sonnet-5-5
+
+### Resources
+
+* [Soca Rehab tickets (socarehab.com) (socarehab.com)](https://www.socarehab.com): page, in the post, not opened, medium confidence. The caption links to this site. It redirects (301) to linktr.ee/socarehab. I did not open the Linktree page, so I didn't check its contents.
+
+### Not found
+
+I didn't open the Linktree page, so I can't confirm whether it still lists this event. The event date has passed.

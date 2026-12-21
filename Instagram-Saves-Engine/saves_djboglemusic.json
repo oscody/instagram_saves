@@ -1,7 +1,7 @@
 {
   "account": "djboglemusic",
   "source": "saves",
-  "synced_at": "2026-12-19T12:07:12-05:00",
+  "synced_at": "2026-12-20T14:09:18-05:00",
   "all_posts_count": null,
   "collections_complete": true,
   "last_full_read": "2026-12-16T09:19:33-05:00",
@@ -6633,11 +6633,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CsZlvuUv9Qj - summer Time.mp4",
+        "CsZlvuUv9Qj - summer Time.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Drift challenge step-by-step breakdown",
+      "summary": "A dancer in a poolside setting breaks down the \"drift\" dance challenge move by move, demonstrating each part so viewers can learn it. The post is a video walkthrough of the sequence.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-20"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -6714,11 +6722,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Cqlc05gAnZm - Ready always 3 songs in 45 seconds Quick mixing.mp4",
+        "Cqlc05gAnZm - Ready always 3 songs in 45 seconds Quick mixing.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Quick Mixing 101: Umbrella into Roses",
+      "summary": "A DJ demonstrates a quick mix of Rihanna's \"Umbrella\" into The Chainsmokers' \"Roses,\" with on-screen notes on the transitions. The caption says the aim is a smooth mix that makes sense and flows well enough for people to dance.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-20"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -6737,11 +6753,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CrjX3UHq1wf - Its not a failure Its steps to success Tell Em.mp4",
+        "CrjX3UHq1wf - Its not a failure Its steps to success Tell Em.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Press conference clip: a season is not failure",
+      "summary": "A press-conference clip in which a player argues that a losing season is not a failure but a step toward success, comparing it to yearly work toward a promotion and to Michael Jordan's championship years. The caption reads \"It's not a failure. It's steps to success. Tell 'Em\" and tags @giannis_an34.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-20"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -6764,11 +6788,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Crj6t8CP-IU - BREAKING NEWSNOW THAT WE HAVE SECURED A BIGGER.mp4",
+        "Crj6t8CP-IU - BREAKING NEWSNOW THAT WE HAVE SECURED A BIGGER.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "First Jab Brooklyn Jouvert ticket update",
+      "summary": "A promo announcing a bigger venue for the First Jab Jouvert event in Brooklyn on Memorial Sunday morning, May 28th, with ticket holders now allowed a plus one at a new $35 price after the $25 tickets sold out. The post also lists the event hours, 11am to 6pm, and the ticket link.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-20"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -6787,11 +6819,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CrQ-ASNskx9 - LEVEL DANGEROUS TAG A FRIEND THAT CAN DO THIS.mp4",
+        "CrQ-ASNskx9 - LEVEL DANGEROUS TAG A FRIEND THAT CAN DO THIS.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Group dance clip with \"tag a friend\" caption",
+      "summary": "A short video of several women in black crop tops and white wraps dancing together in an indoor space, with the caption \"LEVEL DANGEROUS\" and a call to tag a friend. The rest of the caption promotes a music account's playlists and bell notifications.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-20"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -6814,11 +6854,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CrJi0ifo9_u - When me say bogle move everybody fi a move big.mp4",
+        "CrJi0ifo9_u - When me say bogle move everybody fi a move big.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Bogle move dance clip in a plaza",
+      "summary": "A man in a tie-dye pastel tracksuit performs the bogle dance moves in an open city plaza in front of a glass and brick building. The caption tags the song's artist and a dancer, and the spoken audio is a song about doing the bogle move.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-20"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -6841,11 +6889,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Cqs2C-1PyfU - Class in DC was a vybe Up next NYC only 8 days to.mp4",
+        "Cqs2C-1PyfU - Class in DC was a vybe Up next NYC only 8 days to.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "NYC Afro dance class promo, April 14 session",
+      "summary": "A promo for an open-to-all-levels Afro dance class in New York on Friday April 14th, 7pm-9pm, at Ripley Grier Studios, with clips of the choreographer and dancers in a studio. Early bird tickets are advertised, with the ticket link said to be in the bio.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-20"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -6868,11 +6924,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Cc6QTj7gMms - From a Junglist to a junglist easy does it man.mp4",
+        "Cc6QTj7gMms - From a Junglist to a junglist easy does it man.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Dancehall dance clip from a studio",
+      "summary": "A dancer in a wood-floored studio performs a dancehall-style routine in a green jacket and ripped jeans, with people watching behind him. The caption is a shout-out to the track \"laalee_ranks\" and tags #begginerclass and #dancehall.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-20"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -6922,11 +6986,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CoZ20QZD4nS - New steps for the 2023.mp4",
+        "CoZ20QZD4nS - New steps for the 2023.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "New dancehall steps for 2023 by @highqsquad",
+      "summary": "A person in a pink hoodie and jeans performs a dancehall routine on a colorful outdoor basketball court, with the caption announcing new @highqsquad steps for 2023. The clip is a dance showcase with hashtags such as #dancehall, #nycdancehall and #dancehallsteps.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-20"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -6949,11 +7021,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CqgIuhtI2tA - Quick Vibe On The Touch Down Wit The Bro.mp4",
+        "CqgIuhtI2tA - Quick Vibe On The Touch Down Wit The Bro.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Two dancers share a quick dancehall vibe",
+      "summary": "A short video of two men dancing in a small apartment, one in a red tracksuit and one in a cream sweatshirt and cap, with a dancehall-style soundtrack. The caption calls it a quick vibe with a friend and tags #TechsDemOut, #NYCVibe and #Dancehall.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-20"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",

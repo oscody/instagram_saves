@@ -1,11 +1,11 @@
 # Account index
 
-Built 2026-12-19 by `ig_automation/accounts.py` from 1749 posts across 1196 accounts.
+Built 2026-12-20 by `ig_automation/accounts.py` from 1766 posts across 1209 accounts.
 
 * **Useful** is the share of researched posts with a Valid or Partly valid verdict, out of the posts that had something to find. **Fun** posts (verdict Nothing to find: music, comedy, personal) are not counted against it.
 * **Comment to get it** counts posts that only send the resource after a comment or DM, and that research could not find anywhere else (from `ig_automation/output/dead_ends.json`).
-* **Last 90 days** counts saves since 2026-09-20.
-* 222 accounts have 2 or more saves and are listed below. 974 accounts have a single save (see `accounts.json`).
+* **Last 90 days** counts saves since 2026-09-21.
+* 223 accounts have 2 or more saves and are listed below. 986 accounts have a single save (see `accounts.json`).
 
 ## Best sources
 
@@ -143,6 +143,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [angus.sewell](https://instagram.com/angus.sewell/) | 6 | 4 | 20% | 0 | 0 | 4 | 1 | 2026-12-15 | Paid Offers and Promotions Review, AI Study, Analysis and Reflection Prompts |
 | [nateherkai](https://instagram.com/nateherkai/) | 6 | 4 | 67% | 1 | 0 | 2 | 0 | 2026-11-22 | Web and App Development Practices, AI Video Generation and Production |
 | [dj_dennyhus.dancehall](https://instagram.com/dj_dennyhus.dancehall/) | 6 | 3 | 50% | 0 | 0 | 0 | 4 | 2026-11-15 | Music, DJ and Dance |
+| [donalleniii](https://instagram.com/donalleniii/) | 6 | 3 | 67% | 1 | 0 | 2 | 0 | 2026-12-20 | Video Reconstruction, Motion Capture and Animation, Writing and Storytelling |
 | [jonathanwordsofwisdom](https://instagram.com/jonathanwordsofwisdom/) | 6 | 2 | 60% | 0 | 1 | 1 | 1 | 2026-11-10 | Resume, Cover Letter and Job Matching, Job Search Strategy and Outreach |
 | [lostandlucky](https://instagram.com/lostandlucky/) | 6 | 2 | 100% | 2 | 0 | 0 | 2 | 2026-11-01 | Claude Usage, Settings and Claims, Coding Agent Configuration and Workflows |
 | [nyc_forfree](https://instagram.com/nyc_forfree/) | 6 | 1 | 80% | 2 | 1 | 0 | 1 | 2026-09-30 | NYC and Regional Outings |
@@ -156,6 +157,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [gptprompts.ai](https://instagram.com/gptprompts.ai/) | 5 | 2 | 80% | 0 | 1 | 0 | 0 | 2026-12-19 | AI Study, Analysis and Reflection Prompts, Prompting and AI Output Evaluation |
 | [heystevetan](https://instagram.com/heystevetan/) | 5 | 2 | 100% | 2 | 0 | 0 | 0 | 2026-12-17 | Agent Frameworks and AI Tool References, AI Services and Business Automation |
 | [sheeloveskp](https://instagram.com/sheeloveskp/) | 5 | 2 |  | 0 | 0 | 0 | 5 | 2026-11-17 | Music, DJ and Dance |
+| [wutronicai](https://instagram.com/wutronicai/) | 5 | 2 | 80% | 2 | 0 | 0 | 0 | 2026-12-20 | Game Development and Games Showcase, Video Reconstruction, Motion Capture and Animation |
 | [evolving.ai](https://instagram.com/evolving.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-12-14 | Game Development and Games Showcase, AI Models, Research and Industry News |
 | [justyn.ai](https://instagram.com/justyn.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-10-07 | AI Services and Business Automation, Coding Agent Configuration and Workflows |
 | [nocodealex](https://instagram.com/nocodealex/) | 4 | 4 | 75% | 1 | 0 | 1 | 0 | 2026-10-23 | Coding Agent Configuration and Workflows, Resume, Cover Letter and Job Matching |
@@ -165,9 +167,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [thedigitalkinggg](https://instagram.com/thedigitalkinggg/) | 4 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-12-19 | Coding Agent Configuration and Workflows, AI Study, Analysis and Reflection Prompts |
 | [algorithmswithpeter](https://instagram.com/algorithmswithpeter/) | 4 | 1 | 100% | 2 | 0 | 0 | 0 | 2026-10-12 | Software Engineering Learning and Projects, Prompting and AI Output Evaluation |
 | [byaditimishra](https://instagram.com/byaditimishra/) | 4 | 1 | 100% | 1 | 0 | 0 | 0 | 2026-11-11 | LinkedIn Profile and Content, Resume, Cover Letter and Job Matching |
-| [donalleniii](https://instagram.com/donalleniii/) | 4 | 1 | 75% | 1 | 0 | 1 | 0 | 2026-11-19 | Video Reconstruction, Motion Capture and Animation, Writing and Storytelling |
 | [itsnextwork](https://instagram.com/itsnextwork/) | 4 | 1 | 100% | 0 | 0 | 0 | 0 | 2026-11-09 | Web and App Development Practices, Application Security, Testing and Operations |
-| [wutronicai](https://instagram.com/wutronicai/) | 4 | 1 | 100% | 2 | 0 | 0 | 0 | 2026-10-11 | Game Development and Games Showcase, Video Reconstruction, Motion Capture and Animation |
 | [mylifeordebt](https://instagram.com/mylifeordebt/) | 4 | 0 | 75% | 0 | 0 | 1 | 0 | 2026-07-02 | Grants, Funding and Business Credit |
 | [trending__teen](https://instagram.com/trending__teen/) | 4 | 0 |  | 0 | 0 | 0 | 4 | 2026-07-24 | Dating and Relationship Advice, Conversation Skills and Icebreakers |
 | [asharasjad](https://instagram.com/asharasjad/) | 3 | 3 | 100% | 1 | 0 | 0 | 0 | 2026-11-16 |  |
@@ -224,6 +224,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [aja_is_saxy](https://instagram.com/aja_is_saxy/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |
 | [alamin.8020ai](https://instagram.com/alamin.8020ai/) | 2 | 2 | 100% | 2 | 0 | 0 | 0 | 2026-12-18 |  |
 | [andrewcodesmith](https://instagram.com/andrewcodesmith/) | 2 | 2 | 50% | 0 | 1 | 0 | 0 | 2026-11-30 |  |
+| [artem.novitckii](https://instagram.com/artem.novitckii/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-12-19 |  |
 | [askgpts](https://instagram.com/askgpts/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-12-15 |  |
 | [avigrondin](https://instagram.com/avigrondin/) | 2 | 2 | 50% | 0 | 0 | 1 | 0 | 2026-10-12 | Paid Offers and Promotions Review, Claude Usage, Settings and Claims |
 | [circuit_digest](https://instagram.com/circuit_digest/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-10-29 | DIY Hardware and Sensing Prototypes |

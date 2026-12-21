@@ -37,3 +37,33 @@ comment “GAME” and i’ll send you all 10 free github repos + the prompt to 
 claude code can already build real aaa style games, it just needs the right tools: the physics from horizon forbidden west, maps your players can blow up and npcs that find their own way around
 
 #claude #claudecode #gamedev #github #aitools
+
+## Research
+
+* Verdict: Partly valid. The three repos shown on screen are real, free, MIT-licensed and match the post. The full list of 10 and the Claude Code prompt are only sent by comment, and "AAA-style games" is an overstatement.
+* Checked: 2026-12-20 by claude-sonnet-5-5
+
+### Resources
+
+* [Wicked Engine (github.com)](https://github.com/turanszkij/WickedEngine): repo, in the post, verified, high confidence. Opened it. MIT 3D engine with ray tracing and GI topics, Jolt physics and Lua scripting. The on-screen name has a typo (turanskiWickedEngine).
+* [Voxel Tools for Godot (godot_voxel) (github.com)](https://github.com/Zylann/godot_voxel): repo, in the post, verified, high confidence. Opened it. Godot 4 volumetric terrain module with real-time creation and destruction, tunnels and overhangs, MIT.
+* [ozz-animation (github.com)](https://github.com/guillaumeblanc/ozz-animation): repo, found by search, verified, high confidence. Opened it. C++ skeletal animation runtime that loads, samples and blends animations, MIT. The on-screen text misspells the author as 'oulaumeblanc'.
+* [Jolt Physics (github.com)](https://github.com/jrouwe/JoltPhysics): repo, in the vault, not opened, high confidence. Another saved post's note verified this repo. I did not open it. It is the Jolt named in the reel.
+
+### Already in IG saves
+
+* Same: Web: [Free GitHub repos for AAA-style Claude Code games (instagram.com)](https://instagram.com/p/DgtnfX_i0nd/) (`DgtnfX_i0nd`). Same link: Jolt Physics.
+* Same: Web: [10 open-source GitHub repos for 3D game dev (instagram.com)](https://instagram.com/p/DhIEZmkPY1J/) (`DhIEZmkPY1J`). Same link: Jolt Physics.
+
+### Key steps
+
+1. Wicked Engine is a standalone C++ engine (DX12/Vulkan), so it is an alternative to Godot. Pick one base engine, not both.
+2. Add Jolt Physics, which Wicked Engine already supports.
+3. For Godot, add Voxel Tools (godot_voxel) and Terrain3D as Godot 4 add-ons or modules.
+4. Add Recast Navigation for NPC pathfinding.
+5. Use ozz-animation for runtime blending of skeletal animations. It converts glTF and FBX into its own runtime format.
+6. Give Claude Code the repo list as context.
+
+### Not found
+
+The full list of 10 repos and the Claude Code prompt are only sent after commenting "GAME", and no public copy was found. I did not open FX, Terrain3D, Material Maker or Recast Navigation. The post's "FX" is probably Effekseer, going by a related saved post.

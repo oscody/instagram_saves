@@ -1,0 +1,30 @@
+Machine-generated transcript from YouTube automatic captions. Names and wording may contain errors.
+
+[00:00] There's a huge gap between how engineers
+[00:02] at Anthropic are using AI and how the
+[00:04] rest of us are. Most of us write Claude
+[00:06] a detailed prompt and then wonder why
+[00:07] the answers come back so generic. But
+[00:09] that's actually the opposite of what
+[00:10] Anthropic tells us to do. They call it
+[00:12] the prompt pyramid. First, tell Claude
+[00:14] what we want the finished output to look
+[00:16] like. Instead of research Nvidia for me,
+[00:18] say, I want a one page note I can read
+[00:20] in 2 minutes that compares Nvidia with
+[00:22] AMD and Broadcom on growth and valuation
+[00:24] with a clear answer at the top on which
+[00:26] is the cheapest right now. Second, ask
+[00:28] it to research the best way to do the
+[00:30] job first, because sometimes AI might
+[00:32] have a better way of doing things.
+[00:33] Third, tell it to interview us so it can
+[00:35] ask us questions one at a time until it
+[00:37] actually gets what we want. So it
+[00:39] doesn't waste our tokens and we don't
+[00:40] waste our time on bad responses. Lastly,
+[00:42] show it what a good output looks like.
+[00:44] Paste in two or three real examples so
+[00:46] it matches our preference instead of
+[00:47] guessing it. Follow and comment Claude
+[00:49] and I'll send you the full guide.

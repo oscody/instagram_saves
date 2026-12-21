@@ -49154,5 +49154,759 @@
   "cost_usd": 0.0469348,
   "checked_at": "2026-12-19",
   "note": "2026-12-19_1749_Dg_QoGNxMKo/Dg_QoGNxMKo_description.md"
+ },
+ "Dg-_O-mCUu8": {
+  "verdict": "partly_valid",
+  "verdict_reason": "All five tools are real and free, and they are public. They are not \"plugins\" that Claude runs as a set, though. Only Blender MCP connects Claude to Blender, and \"Claude just killed 3D animation\" is hype. The link list is only sent by comment.",
+  "resources": [
+   {
+    "name": "MapAnything (facebookresearch/map-anything)",
+    "url": "https://github.com/facebookresearch/map-anything",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Search results name this as Meta's official repo for the multi-photo 3D reconstruction model. The research checkpoint is CC-BY-NC, and an Apache checkpoint also exists. I did not open the page."
+   },
+   {
+    "name": "Blender MCP (ahujasid/blender-mcp)",
+    "url": "https://github.com/ahujasid/blender-mcp",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "A vault note (Ddp8_uQGW5-) lists it, and search confirms it lets Claude control Blender. The project may be renamed mcp-for-blender, so check the README for current install steps."
+   },
+   {
+    "name": "UniRig (VAST-AI-Research/UniRig)",
+    "url": "https://github.com/VAST-AI-Research/UniRig",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Search shows an auto-rigging framework for skeletons and skinning. Its README says full checkpoints are still pending and points to the successor SkinTokens."
+   },
+   {
+    "name": "Hunyuan3D-2 (Tencent-Hunyuan)",
+    "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "A vault note lists it as Tencent's image-to-3D model. Blender MCP also has Hunyuan3D support."
+   },
+   {
+    "name": "Poly Haven",
+    "url": "https://polyhaven.com",
+    "kind": "page",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The post's on-screen text shows Poly Haven and '100% free'. I did not open the site."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Ddp8_uQGW5-",
+    "relation": "same",
+    "why": "Same link: Blender MCP (ahujasid/blender-mcp)."
+   },
+   {
+    "shortcode": "DeqBxOIkfq0",
+    "relation": "same",
+    "why": "Same link: Blender MCP (ahujasid/blender-mcp)."
+   },
+   {
+    "shortcode": "Dg4uV5KkpE3",
+    "relation": "same",
+    "why": "Same link: UniRig (VAST-AI-Research/UniRig)."
+   },
+   {
+    "shortcode": "Dg9Xu1vv-ni",
+    "relation": "same",
+    "why": "Same link: MapAnything (facebookresearch/map-anything)."
+   },
+   {
+    "shortcode": "DhH8MMeoh3G",
+    "relation": "same",
+    "why": "Same link: Blender MCP (ahujasid/blender-mcp)."
+   },
+   {
+    "shortcode": "DfaV3s0DuSq",
+    "relation": "similar",
+    "why": "Covers Anthropic's Blender MCP connector for Claude."
+   }
+  ],
+  "steps": [
+   "MapAnything: clone facebookresearch/map-anything, install it, and load the model with MapAnything.from_pretrained. Run it on a few photos to get a 3D reconstruction.",
+   "Blender MCP: install the Blender add-on and the MCP server (uv), then add the server to Claude. Check the README for the current name.",
+   "Hunyuan3D: run image-to-3D on one photo and export a mesh. Blender MCP can also call Hunyuan3D.",
+   "UniRig: run generate_skeleton.sh, then generate_skin.sh, then merge.sh to get a rigged GLB. This needs a CUDA GPU with more than 8GB VRAM.",
+   "Poly Haven: download free HDRIs and textures, and import them into Blender."
+  ],
+  "not_found": "The creator's comment-only link list was not found. I did not open any of the pages, so none is marked verified. UniRig's full checkpoints may not all be released.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.1215657,
+  "checked_at": "2026-12-20",
+  "note": "2026-12-19_1603_Dg-_O-mCUu8/Dg-_O-mCUu8_description.md"
+ },
+ "DhIEZmkPY1J": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The five named repos are real, open source and match the descriptions. The other five are only sent by comment. The \"effects\" repo is unnamed, and the same list is in another saved post, which names it as Effekseer.",
+  "resources": [
+   {
+    "name": "JoltPhysics",
+    "url": "https://github.com/jrouwe/JoltPhysics",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it. It is a C++ rigid body physics library under the MIT license, matching the on-screen repo page."
+   },
+   {
+    "name": "Terrain3D",
+    "url": "https://github.com/TokisanGames/Terrain3D",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it. It is an editable terrain add-on for Godot 4 under the MIT license."
+   },
+   {
+    "name": "Voxel Tools for Godot",
+    "url": "https://github.com/Zylann/godot_voxel",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Another saved post verified this repo. I did not open it myself."
+   },
+   {
+    "name": "Recast Navigation",
+    "url": "https://github.com/recastnavigation/recastnavigation",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Another saved post verified this repo, which includes DetourCrowd for crowds. I did not open it myself."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DgtnfX_i0nd",
+    "relation": "same",
+    "why": "Same link: JoltPhysics."
+   },
+   {
+    "shortcode": "Dg-IFAHT8XT",
+    "relation": "similar",
+    "why": "Similar list of game repos to use with Claude Code, including Jolt, Voxel Tools and Recast."
+   }
+  ],
+  "steps": [
+   "Pick a repo for each missing feature: Jolt for physics, Terrain3D for terrain, Voxel Tools for digging, Recast for NPC navigation.",
+   "Jolt: build with CMake (VS 2022+, Clang 16+ or GCC 12+). Start from the HelloWorld example.",
+   "Terrain3D and Voxel Tools: install them as Godot 4 add-ons or modules. Follow terrain3d.readthedocs.io for Terrain3D.",
+   "Ask Claude Code to wire each library into your project."
+  ],
+  "not_found": "The last five repos (textures, character animation, faster 3D models, procedural terrain, custom engine) are only sent after commenting \"GAME\". The effects repo is not named in this post. I did not open the Voxel Tools and Recast pages.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.042083499999999996,
+  "checked_at": "2026-12-20",
+  "note": "2026-12-19_1601_DhIEZmkPY1J/DhIEZmkPY1J_description.md"
+ },
+ "Dg-IFAHT8XT": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The three repos shown on screen are real, free, MIT-licensed and match the post. The full list of 10 and the Claude Code prompt are only sent by comment, and \"AAA-style games\" is an overstatement.",
+  "resources": [
+   {
+    "name": "Wicked Engine",
+    "url": "https://github.com/turanszkij/WickedEngine",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it. MIT 3D engine with ray tracing and GI topics, Jolt physics and Lua scripting. The on-screen name has a typo (turanskiWickedEngine)."
+   },
+   {
+    "name": "Voxel Tools for Godot (godot_voxel)",
+    "url": "https://github.com/Zylann/godot_voxel",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it. Godot 4 volumetric terrain module with real-time creation and destruction, tunnels and overhangs, MIT."
+   },
+   {
+    "name": "ozz-animation",
+    "url": "https://github.com/guillaumeblanc/ozz-animation",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it. C++ skeletal animation runtime that loads, samples and blends animations, MIT. The on-screen text misspells the author as 'oulaumeblanc'."
+   },
+   {
+    "name": "Jolt Physics",
+    "url": "https://github.com/jrouwe/JoltPhysics",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Another saved post's note verified this repo. I did not open it. It is the Jolt named in the reel."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DgtnfX_i0nd",
+    "relation": "same",
+    "why": "Same link: Jolt Physics."
+   },
+   {
+    "shortcode": "DhIEZmkPY1J",
+    "relation": "same",
+    "why": "Same link: Jolt Physics."
+   }
+  ],
+  "steps": [
+   "Wicked Engine is a standalone C++ engine (DX12/Vulkan), so it is an alternative to Godot. Pick one base engine, not both.",
+   "Add Jolt Physics, which Wicked Engine already supports.",
+   "For Godot, add Voxel Tools (godot_voxel) and Terrain3D as Godot 4 add-ons or modules.",
+   "Add Recast Navigation for NPC pathfinding.",
+   "Use ozz-animation for runtime blending of skeletal animations. It converts glTF and FBX into its own runtime format.",
+   "Give Claude Code the repo list as context."
+  ],
+  "not_found": "The full list of 10 repos and the Claude Code prompt are only sent after commenting \"GAME\", and no public copy was found. I did not open FX, Terrain3D, Material Maker or Recast Navigation. The post's \"FX\" is probably Effekseer, going by a related saved post.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.057668000000000004,
+  "checked_at": "2026-12-20",
+  "note": "2026-12-19_1315_Dg-IFAHT8XT/Dg-IFAHT8XT_description.md"
+ },
+ "DgwKthMTYQV": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a personal intro reel from a design engineer who says she will share build tutorials. It names no resource, repo, tool or guide.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0110115,
+  "checked_at": "2026-12-20",
+  "note": "2026-12-18_1611_DgwKthMTYQV/DgwKthMTYQV_description.md"
+ },
+ "DhGa52FAq6p": {
+  "verdict": "valid",
+  "verdict_reason": "The repo exists and its README matches the post: a research preview, no security audit, and a warning against production use. The 10x and 100 ms figures are stated goals with no benchmarks, and the post words them as achieved.",
+  "resources": [
+   {
+    "name": "anthropics/rattle",
+    "url": "https://github.com/anthropics/rattle",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "README describes a Rust-like dependently typed language with proofs down to x86 bytes. It states the 10x faster debug build and under 100 ms goals, and the research-preview and no-production warnings."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Read the repo README at github.com/anthropics/rattle.",
+   "Build the compiler by following rattle/README.md#building-from-source. It uses Bazel and targets x86-64 Linux without glibc.",
+   "Learn the language from rattle/docs/GUIDE.md.",
+   "Learn the AnTT proof assistant from antt/docs/primer.md.",
+   "Write functions with requires/ensures contracts and prove them in AnTT.",
+   "Optionally copy the two Agent Skills from the skills folder into your AI coding tool.",
+   "Run binaries on the x86 model by following x86-model/README.md#building.",
+   "Don't use it in production. It is unmaintained, not security audited and has known holes."
+  ],
+  "not_found": "I did not read the build commands themselves. The README only links to them in the sub-READMEs.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.04793119999999999,
+  "checked_at": "2026-12-20",
+  "note": "2026-12-18_1610_DhGa52FAq6p/DhGa52FAq6p - therundownai Anthropic has released Rattle an_description.md"
+ },
+ "CsM43l7tk_b": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a music reel of a DJ mixtape on TWELVE gear. It has no resource, claim or how-to to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.030076,
+  "checked_at": "2026-12-20",
+  "note": "2026-11-17_2153_CsM43l7tk_b/CsM43l7tk_b - Drift_description.md"
+ },
+ "Cs89yRpAudu": {
+  "verdict": "promo",
+  "verdict_reason": "This is a ticket promo for a Soca Rehab boat ride on Sunday, June 4 in Jersey City. The date has passed, and the post offers no resource beyond ticket sales.",
+  "resources": [
+   {
+    "name": "Soca Rehab tickets (socarehab.com)",
+    "url": "https://www.socarehab.com",
+    "kind": "page",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The caption links to this site. It redirects (301) to linktr.ee/socarehab. I did not open the Linktree page, so I didn't check its contents."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "I didn't open the Linktree page, so I can't confirm whether it still lists this event. The event date has passed.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0193051,
+  "checked_at": "2026-12-20",
+  "note": "2026-11-17_2153_Cs89yRpAudu/Cs89yRpAudu - THIS SUNDAY JUNE 4TH GET YOUR TICKETS_description.md"
+ },
+ "Cs4jF0dtlP6": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a sneaker showcase and a Jordan 1 Low vs Mid poll. It has no link, tool or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0103455,
+  "checked_at": "2026-12-20",
+  "note": "2026-11-17_2153_Cs4jF0dtlP6/Cs4jF0dtlP6 - What do you prefer Jordan 1 Low or Jordan 1 Mid_description.md"
+ },
+ "CrtwHwgJ3gC": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The post is a 2023 hotel-booking announcement from Anime NYC. That booking window has long closed, so it's now outdated. The official site still points to a hotel booking portal, but for a later event.",
+  "resources": [
+   {
+    "name": "Anime NYC official site (hotel booking via Passkey)",
+    "url": "https://animenyc.com",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "The homepage lists a hotel booking link (Passkey) for the current convention. The post's 2023 link-in-bio is gone, so this is the current equivalent."
+   },
+   {
+    "name": "Anime NYC hotel booking portal (current event)",
+    "url": "https://book.passkey.com/event/51104894/owner/14227/home",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "Link taken from the animenyc.com homepage. I didn't open it. It is probably for the current event, not 2023."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The original 2023 booking link from the bio could not be found. The /hotels page on animenyc.com returned a 404.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0231586,
+  "checked_at": "2026-12-20",
+  "note": "2026-11-17_2153_CrtwHwgJ3gC/CrtwHwgJ3gC - Anime NYC Hotels are now LIVE_description.md"
+ },
+ "DhLJWYSDGfQ": {
+  "verdict": "unresolved",
+  "verdict_reason": "The checklist is sound, but the \"SAFE\" interview prompt it promotes is only sent after a comment or DM. I found no public copy.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Df75VvIS5pD",
+    "relation": "same",
+    "why": "An earlier post by the same creator on the same personal constitution and the same \"SAFE\" interview prompt, also sent only by comment or DM."
+   }
+  ],
+  "steps": [],
+  "not_found": "The \"SAFE\" interview prompt has no public copy. The vault has no note on it. A web search turned up nothing from the creator, only unrelated skill audits.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0678684,
+  "checked_at": "2026-12-20",
+  "note": "2026-12-20_1245_DhLJWYSDGfQ/DhLJWYSDGfQ - donalleniii Dont connect your AI agent to your_description.md"
+ },
+ "CsZlvuUv9Qj": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a dance tutorial reel, and the post itself is the whole resource. There is no repo, tool or link to find.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No separate resource exists. A search of the saved posts for \"drift challenge\" and the hashtags found only this post. I did not search the web, because this is entertainment with nothing to look up.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0174325,
+  "checked_at": "2026-12-20",
+  "note": "2026-11-17_2153_CsZlvuUv9Qj/CsZlvuUv9Qj - summer Time_description.md"
+ },
+ "Cqlc05gAnZm": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a DJ performance clip that mixes Umbrella into Roses. It links to no tool, repo, guide or product.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0119355,
+  "checked_at": "2026-12-20",
+  "note": "2026-11-17_2153_Cqlc05gAnZm/Cqlc05gAnZm - Ready always 3 songs in 45 seconds Quick mixing_description.md"
+ },
+ "DhLPsfATaC_": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The four tools are real: Meta Muse, OpenAI Dots, Anthropic's Claude Duet and Nous Research's Hermes Agent. The post is one person's workflow with no guide or link, and the \"45 agents down to 4\" claim can't be checked.",
+  "resources": [
+   {
+    "name": "Claude Duet (Anthropic)",
+    "url": "https://claude.com/blog/claude-duet",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search results show Anthropic's Oct 2026 research preview of a proactive background agent, matching the on-screen 'Claude Duet by Anthropic'. I didn't open the page."
+   },
+   {
+    "name": "Hermes Agent (Nous Research)",
+    "url": "https://hermes-agent.nousresearch.com/",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search results describe an open-source (MIT), self-improving agent that runs on Linux, which fits the post's separate Linux machine for private work. The docs URL redirected to hermesagent.com and I didn't follow it."
+   },
+   {
+    "name": "Muse and Dots (coverage)",
+    "url": "https://9to5mac.com/2026/10/21/anthropic-takes-on-chatgpt-dots-and-meta-muse-with-claude-duet",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "The headline names Meta Muse and ChatGPT Dots as Duet's rivals. That suggests Muse and Dot are those products, but the creator doesn't say so. I didn't open the page."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/search - claudex-loop - similar ai agent workflows.md",
+    "covers": "Matched 'Hermes agent' or 'Claude Duet' in a text search. It is a loosely related note on agent workflows, and I didn't open it."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [
+   "Make Muse your default agent for day-to-day work.",
+   "When Muse is blocked, ask it to write instructions for Dot, Codex or Claude that would unblock the task.",
+   "Run Hermes on a separate Linux machine for private material.",
+   "Have Hermes strip private details before anything goes to the other agents, and strip them again before results come back."
+  ],
+  "not_found": "The creator's earlier carousel on how to set this up wasn't found. I didn't confirm that Muse is Meta Muse or that Dot is OpenAI Dots. I didn't open any product page, and the vault note listed above wasn't read.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.10091739999999999,
+  "checked_at": "2026-12-20",
+  "note": "2026-12-20_1225_DhLPsfATaC_/DhLPsfATaC__description.md"
+ },
+ "DhKGl6-v15O": {
+  "verdict": "unresolved",
+  "verdict_reason": "The method comes from an X thread by @BlendiByl, and I couldn't find that thread or any public code for it. The reel says the exact rig code is only shared in the creator's Discord.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Da05QgdBcTh",
+    "relation": "similar",
+    "why": "Also feeds a rough 3D reference (a camera-path video) into Seedance to control AI video output."
+   },
+   {
+    "shortcode": "DcwBKAtIkcp",
+    "relation": "similar",
+    "why": "Uses Blender grey-box renders as a motion reference for Seedance 2.5, the same reference-then-generate idea."
+   }
+  ],
+  "steps": [
+   "Generate character images and convert them to 3D models (the post names Meshy).",
+   "Render the model from two orthogonal cameras and place the views side by side in one image.",
+   "Give that image to Kling or Seedance and ask it to animate both views at once.",
+   "Have an agent write a solver that tracks 2D joints in the video and poses a 3D rig to match.",
+   "Render the posed rig from the same two cameras and compare it with the video. Refine by minimizing joint and silhouette error, with limits on bone length, joint angles and frame-to-frame smoothness.",
+   "For non-humanoid characters such as a dragon, build a custom skeleton, then repeat the check.",
+   "Import the verified animation into three.js."
+  ],
+  "not_found": "The original @BlendiByl X thread and the rig code. Two web searches found nothing. I couldn't open X directly. The claim about the overlap rising from 63.7% to 90.2% comes only from the on-screen text, and I couldn't check it. The vault has no mention of the post or its creator.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.078554,
+  "checked_at": "2026-12-20",
+  "note": "2026-12-20_0810_DhKGl6-v15O/DhKGl6-v15O_description.md"
+ },
+ "DhKfiRFyA80": {
+  "verdict": "valid",
+  "verdict_reason": "The 4DAnyone repo exists, is Apache-2.0, and does what the post says. It turns one monocular video into multi-view videos for 4DGS reconstruction. The post's wording \"fully explorable 4D character\" is a bit loose, because the tool outputs multi-view videos and you still need a separate reconstruction step.",
+  "resources": [
+   {
+    "name": "4DAnyone (GitHub)",
+    "url": "https://github.com/ant-research/4DAnyone",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "README matches the post's install commands, Apache-2.0 license, and the monocular-video-to-multiview-for-4DGS description."
+   },
+   {
+    "name": "4DAnyone project page",
+    "url": "https://4danyone.github.io/",
+    "kind": "page",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Linked from the README (seen in the fetch summary); I did not open it."
+   },
+   {
+    "name": "4DAnyone paper (arXiv 2608.20335)",
+    "url": "https://arxiv.org/abs/2608.20335",
+    "kind": "paper",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Linked from the README (seen in the fetch summary); I did not open it."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
+    "covers": "An unchecked checklist item (line 975) for 4DAnyone, single phone video to multi-view videos for 4DGS. It has no install steps."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DcVSOAejZUN",
+    "relation": "same",
+    "why": "Same link: 4DAnyone (GitHub)."
+   },
+   {
+    "shortcode": "DgGqstiNhfq",
+    "relation": "similar",
+    "why": "Open4DGS, another route to 4D capture and reconstruction; its note mentions 4DAnyone."
+   }
+  ],
+  "steps": [
+   "git clone https://github.com/ant-research/4DAnyone.git && cd 4DAnyone",
+   "git submodule update --init third_party/GVHMR",
+   "conda create -n 4danyone python=3.11 -y && conda activate 4danyone",
+   "pip install -r requirements.txt",
+   "Optional: install FlashAttention-3 or SageAttention for faster inference. The code uses whichever is installed.",
+   "Models and examples download on first run. To fetch them by hand, run scripts/download_smplx.py, scripts/download_model.py and scripts/download_example.py.",
+   "Run: python inference.py --video_path source.mp4 --output_dir out/clip --views_per_layer 6. This makes a 6-view orbit. Other layout flags are --layer_pitches, --start_yaw and --yaw_span.",
+   "Input should be one person, full or upper body, 1080p or higher, 9:16, at least 121 frames. Expect about 22 GB of GPU memory. Pass the output views to a 4DGS reconstruction tool. A Gradio GUI is available with python app.py."
+  ],
+  "not_found": "The fetch showed the page under the robbyant-research org, while the clone command uses ant-research. I did not check which org is canonical. I also did not open the project page or the arXiv paper.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0497972,
+  "checked_at": "2026-12-20",
+  "note": "2026-12-20_0719_DhKfiRFyA80/DhKfiRFyA80_description.md"
+ },
+ "CrjX3UHq1wf": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a press-conference clip with a motivational message. It has no resource, tool or guide to look up.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0116435,
+  "checked_at": "2026-12-20",
+  "note": "2026-11-17_2153_CrjX3UHq1wf/CrjX3UHq1wf - Its not a failure Its steps to success Tell Em_description.md"
+ },
+ "Crj6t8CP-IU": {
+  "verdict": "promo",
+  "verdict_reason": "This is a ticket promo for a Brooklyn Jouvert party. The listed date, May 28 on Memorial Sunday, matches 2023, so the offer is probably long expired by now (Dec 2026).",
+  "resources": [
+   {
+    "name": "First Jab ticket page (Frontline Ticketing)",
+    "url": "https://frontlineticketing.com/event/view/firstjab",
+    "kind": "page",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The post's link firstjab.frontlineticketing.com redirects (302) to this page, but it returned 403 so I couldn't check the contents."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "I couldn't open the ticket page (403), so I couldn't confirm the price, date or venue. The post says the exact venue is only emailed to ticket holders. The vault has no notes on it, and no other saved post covers it.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.025110399999999998,
+  "checked_at": "2026-12-20",
+  "note": "2026-11-17_2153_Crj6t8CP-IU/Crj6t8CP-IU - BREAKING NEWSNOW THAT WE HAVE SECURED A BIGGER_description.md"
+ },
+ "Dg-adBzuD8X": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The named repos exist, are free and open source, and do what the post says. The full list of 10 and the prompt are only sent after a \"GAME\" comment. The claim that they make AI games look AAA is hype.",
+  "resources": [
+   {
+    "name": "Wicked Engine",
+    "url": "https://github.com/turanszkij/WickedEngine",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it. MIT 3D engine with raytracing and GI topics and Jolt physics."
+   },
+   {
+    "name": "ozz-animation",
+    "url": "https://github.com/guillaumeblanc/ozz-animation",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it. MIT C++ skeletal animation library that loads, samples and blends animations."
+   },
+   {
+    "name": "Jolt Physics",
+    "url": "https://github.com/jrouwe/JoltPhysics",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "A saved-post note verified this repo. I did not open it here."
+   },
+   {
+    "name": "Terrain3D",
+    "url": "https://github.com/TokisanGames/Terrain3D",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "A saved-post note verified it as a Godot 4 terrain add-on. I did not open it here."
+   },
+   {
+    "name": "Voxel Tools for Godot",
+    "url": "https://github.com/Zylann/godot_voxel",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "A saved-post note verified this Godot voxel module. I did not open it here."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Dg-IFAHT8XT",
+    "relation": "same",
+    "why": "Same link: Wicked Engine."
+   },
+   {
+    "shortcode": "DgtnfX_i0nd",
+    "relation": "same",
+    "why": "Same link: Jolt Physics."
+   },
+   {
+    "shortcode": "DhIEZmkPY1J",
+    "relation": "same",
+    "why": "Same link: Jolt Physics."
+   }
+  ],
+  "steps": [
+   "Add Wicked Engine (turanszkij/WickedEngine) as the base engine. It has Jolt physics built in.",
+   "Add Jolt Physics for collisions.",
+   "For Godot, add Terrain3D for terrain and Voxel Tools for destructible maps.",
+   "Add Recast Navigation for NPC pathfinding.",
+   "Use ozz-animation for runtime animation blending. It converts glTF and FBX.",
+   "Give your AI coding tool the repo links as context. The post's own prompt is only sent by comment."
+  ],
+  "not_found": "The full list of 10 and the prompt are sent only after commenting \"GAME\". I found no public copy. I didn't check the FX, Recast, Substance or the other repos on this run. The saved posts DgtnfX_i0nd and Dg-IFAHT8XT may cover them.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0678799,
+  "checked_at": "2026-12-20",
+  "note": "2026-12-19_2314_Dg-adBzuD8X/Dg-adBzuD8X_description.md"
+ },
+ "DhF-YtHiVaO": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "A personal-development parable about a lemon (the orange-dispute story, a well-known negotiation example of interests vs positions). It has no resource to find.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.011655500000000001,
+  "checked_at": "2026-12-20",
+  "note": "2026-12-18_1522_DhF-YtHiVaO/DhF-YtHiVaO_description.md"
+ },
+ "DhBHd7JReuw": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The tweet is real and the numbers (400+ likes, 60+ matches, 10+ dates) are what Deon Menezes posted. They are self-reported and unverified. The \"Skill File\" link only shows as a t.co short link, and I couldn't open it.",
+  "resources": [
+   {
+    "name": "Deon Menezes tweet: \"I gave Chatgpt Skydive My Hinge profile…\"",
+    "url": "https://x.com/DeonMen/status/2133045422339801294",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The search snippet quotes the tweet: 400+ likes, 60+ matches, 10+ date nights in one night, \"Skill File: https://t.co/BHQe4trjUy\". The page itself returned HTTP 402, so I couldn't open it."
+   },
+   {
+    "name": "9to5Mac: workaround lets ChatGPT's Skydive interact with iPhone apps",
+    "url": "https://9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Opened it. It describes the method behind this kind of stunt: Skydive in the Mac app plus iPhone Mirroring. It doesn't mention Deon Menezes or the skill file."
+   },
+   {
+    "name": "Skill file (t.co/BHQe4trjUy)",
+    "url": "https://t.co/BHQe4trjUy",
+    "kind": "other",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "This short link appears in the tweet text from search results. I didn't open it, so I don't know where it goes. I found no public copy of the file."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "You need a Mac on macOS 26 or later, and access to ChatGPT Skydive (Pro, or Business Premium, outside the EEA, UK and Switzerland).",
+   "Start iPhone Mirroring from the Mac and approve the connection on the iPhone.",
+   "Open Hinge on the mirrored iPhone.",
+   "Give Skydive the skill file or instructions. It then reads profiles, picks a detail to comment on, and sends likes. I couldn't see the skill file's contents.",
+   "Be aware that Hinge banned Menezes afterwards. Search coverage says Match extended similar bans to other apps for another user."
+  ],
+  "not_found": "I couldn't open the tweet (HTTP 402) or the t.co skill-file link. I didn't find the skill file's contents or a GitHub repo for it. I also couldn't check the 400/60/10 numbers or whether any dates took place. AGI Hunt pages loaded without usable content.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.112825,
+  "checked_at": "2026-12-20",
+  "note": "2026-12-18_1521_DhBHd7JReuw/DhBHd7JReuw_description.md"
+ },
+ "CrQ-ASNskx9": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a soca and carnival dance clip from a music promo page (@wimmuzik). It has a \"tag a friend\" caption and no resource, tool or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0116315,
+  "checked_at": "2026-12-20",
+  "note": "2026-11-17_2153_CrQ-ASNskx9/CrQ-ASNskx9 - LEVEL DANGEROUS TAG A FRIEND THAT CAN DO THIS_description.md"
+ },
+ "CrJi0ifo9_u": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a dance and music clip. It shows bogle dance moves to an Elephant Man song, with no tool, guide or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0108515,
+  "checked_at": "2026-12-20",
+  "note": "2026-11-17_2153_CrJi0ifo9_u/CrJi0ifo9_u - When me say bogle move everybody fi a move big_description.md"
  }
 }

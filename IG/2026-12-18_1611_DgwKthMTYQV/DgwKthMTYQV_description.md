@@ -26,3 +26,8 @@ now I’m taking the ideas in my head, making them REAL, and showing you every s
 bc you don’t need to be “technical” to make cool things anymore. with tech and AI, anyone can learn to build anything.
 
 so follow along, build from scratch with me, and become the most creative version of yourself!
+
+## Research
+
+* Verdict: Nothing to find. This is a personal intro reel from a design engineer who says she will share build tutorials. It names no resource, repo, tool or guide.
+* Checked: 2026-12-20 by claude-sonnet-5-5
