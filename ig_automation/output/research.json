@@ -50461,5 +50461,18 @@
   "cost_usd": 0.0115175,
   "checked_at": "2026-12-21",
   "note": "2026-11-17_2153_Cc6QTj7gMms/Cc6QTj7gMms - From a Junglist to a junglist easy does it man_description.md"
+ },
+ "CqJIBznj2jE": {
+  "verdict": "promo",
+  "verdict_reason": "The post advertises a paid Afrobeats dance class ($20 RSVP, $25 at the door) taught by the creator at Ripley-Grier Studios in New York. The date was Friday 31 March, which has already passed, and there is no resource to look up.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "I did no searches. The vault matches only share the word \"gmail.com\" and have nothing to do with this post.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.036792,
+  "checked_at": "2026-12-21",
+  "note": "2026-11-17_2153_CqJIBznj2jE/CqJIBznj2jE - SABILITY in Times Square_description.md"
  }
 }
