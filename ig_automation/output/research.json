@@ -50409,5 +50409,57 @@
   "cost_usd": 0.0856796,
   "checked_at": "2026-12-21",
   "note": "2026-12-11_1039_DgzHZuZvXVK/DgzHZuZvXVK_description.md"
+ },
+ "Cqs2C-1PyfU": {
+  "verdict": "promo",
+  "verdict_reason": "The post advertises a paid Afro dance class in NYC. The event was on a past April 14th, and the ticket link was only in the creator's bio. No resource to look up.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The ticket link was only in the @dhatboyaj bio and was not checked. The event date has passed. I did no searching, per the promo/entertainment rule.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.031868,
+  "checked_at": "2026-12-21",
+  "note": "2026-11-17_2153_Cqs2C-1PyfU/Cqs2C-1PyfU - Class in DC was a vybe Up next NYC only 8 days to_description.md"
+ },
+ "CqgIuhtI2tA": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a dance clip of two men set to a dancehall track. It has no resource, tool or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.010875500000000001,
+  "checked_at": "2026-12-21",
+  "note": "2026-11-17_2153_CqgIuhtI2tA/CqgIuhtI2tA - Quick Vibe On The Touch Down Wit The Bro_description.md"
+ },
+ "CoZ20QZD4nS": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a dance showcase reel of dancehall steps. It names no tool, guide or product to look up.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.011037499999999999,
+  "checked_at": "2026-12-21",
+  "note": "2026-11-17_2153_CoZ20QZD4nS/CoZ20QZD4nS - New steps for the 2023_description.md"
+ },
+ "Cc6QTj7gMms": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a dancehall dance clip shared for entertainment. It points to no tool, guide or product to look up.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0115175,
+  "checked_at": "2026-12-21",
+  "note": "2026-11-17_2153_Cc6QTj7gMms/Cc6QTj7gMms - From a Junglist to a junglist easy does it man_description.md"
  }
 }

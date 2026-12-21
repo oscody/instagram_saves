@@ -21,3 +21,8 @@ Written by claude-haiku-5-5.
 
 From a Junglist to a junglist @laalee_ranks 🔥🔥🔥 easy does it man #begginerclass #dancehall @activedancers_ja @highqsquad @dancafamily @feverboss #nyc #bx
 Video: @geniusphotos00
+
+## Research
+
+* Verdict: Nothing to find. This is a dancehall dance clip shared for entertainment. It points to no tool, guide or product to look up.
+* Checked: 2026-12-21 by claude-sonnet-5-5

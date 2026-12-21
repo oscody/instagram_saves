@@ -22,3 +22,8 @@ Written by claude-haiku-5-5.
 Quick Vibe On The Touch Down Wit The Bro @pyrotech_unruly 😎🔥
 
 #TechsDemOut #NYCVibe #Dancehall
+
+## Research
+
+* Verdict: Nothing to find. This is a dance clip of two men set to a dancehall track. It has no resource, tool or claim to check.
+* Checked: 2026-12-21 by claude-sonnet-5-5

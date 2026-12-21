@@ -38,3 +38,12 @@ Choreo: @dhatboyaj
 🎶: @dahlingage1 -#n3k3
 ______________________
 #afrodance #danceclassnyc #ripleygrierstudios #danceclass #afrobeats #afrobeatsdancenyc #dance #ripleygrierstudio #ripleygrier #danceclassnyc #africa #foryou #foryoupage #Ghana
+
+## Research
+
+* Verdict: Promo. The post advertises a paid Afro dance class in NYC. The event was on a past April 14th, and the ticket link was only in the creator's bio. No resource to look up.
+* Checked: 2026-12-21 by claude-sonnet-5-5
+
+### Not found
+
+The ticket link was only in the @dhatboyaj bio and was not checked. The event date has passed. I did no searching, per the promo/entertainment rule.

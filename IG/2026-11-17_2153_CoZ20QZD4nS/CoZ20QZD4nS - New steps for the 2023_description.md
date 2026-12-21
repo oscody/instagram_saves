@@ -29,3 +29,8 @@ New @highqsquad steps for the 2023
 #heartache
 
 #dancehall #nycdancehall #bayka #mhmm #highqsquad #newdance #dancehallsteps
+
+## Research
+
+* Verdict: Nothing to find. This is a dance showcase reel of dancehall steps. It names no tool, guide or product to look up.
+* Checked: 2026-12-21 by claude-sonnet-5-5
