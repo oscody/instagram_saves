@@ -31,3 +31,19 @@ Written by claude-haiku-5-5.
 it all starts with an awkward hello. 
 
 comment ICEBREAKER and i’ll add you to the list for what i’m launching in january.
+
+## Research
+
+* Verdict: Partly valid. The four openers are common social-skills advice and are fully listed in the post. "No-fail" is an overstatement. The comment-ICEBREAKER offer is only a waitlist for an unnamed January launch, so it's a promo teaser with no public resource.
+* Checked: 2026-12-21 by claude-sonnet-5-5
+
+### Key steps
+
+1. Introduce yourself: "Hey, I don't think I've met you yet. My name is ___."
+2. Call out something obvious (sunglasses, workout gear, a regular spot) and ask a related question.
+3. Stand near a group. If you hear something interesting, say "I don't mean to interrupt, but I couldn't help but overhear ___."
+4. When traveling or in a new city, ask a stranger for a recommendation instead of searching Yelp or Google.
+
+### Not found
+
+The January launch product isn't named, and nothing public exists for it. I didn't search the web because the post only offers a comment-to-join waitlist.

@@ -50220,5 +50220,194 @@
   "cost_usd": 0.0647864,
   "checked_at": "2026-12-21",
   "note": "2026-12-11_1816_Dg0Oco_IP3q/Dg0Oco_IP3q - startupstealth How to Be More Ambitious with AI_description.md"
+ },
+ "DgawMzfOb8A": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The post is a list of three Hinge opening lines, and all of them are in the post. The claim that they work \"every single time\" with a \"10/10\" response rate rests only on cherry-picked screenshots. The \"dark tetrad\" explanation is pseudo-psychology, and the \"comment hinge\" offer is a lead-in to a paid service.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "C8CIZURNEYl",
+    "relation": "similar",
+    "why": "Another saved list of flirty openers meant to replace generic ones."
+   },
+   {
+    "shortcode": "DIXi7ZKRzQW",
+    "relation": "similar",
+    "why": "Another saved list of ready-made openers (Instagram DMs)."
+   }
+  ],
+  "steps": [],
+  "not_found": "I found no separate resource. The \"comment hinge\" material is sent by DM, so there is no public copy. I did not search the web, because the post is a list of lines with no resource behind it. No vault note covers this post or its creator, zakithor.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0582589,
+  "checked_at": "2026-12-21",
+  "note": "2026-12-11_1811_DgawMzfOb8A/DgawMzfOb8A_description.md"
+ },
+ "Dgwg_8SqO4w": {
+  "verdict": "promo",
+  "verdict_reason": "This is a dating-advice reel that sells a done-for-you profile service (\"DM DFY\"). It has no downloadable resource, and the \"works\" claim rests on the creator's own screenshots.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "C64x4PnLL2Q",
+    "relation": "similar",
+    "why": "Also gives example Hinge prompt answers for men and why they land."
+   }
+  ],
+  "steps": [
+   "Pick the travel story prompt on Hinge.",
+   "Write a short story that ends on a mystery, for example finding a hidden door at a villa after a bonfire party in Brazil. Leave the ending out.",
+   "Tell it as plain storytelling, with no bragging.",
+   "When she asks what was behind the door, reply that you'll tell her on a romantic date, then suggest plans."
+  ],
+  "not_found": "I found no public resource. The paid 1-1 service is only offered by DM. I did not check the creator's profile or search the web, and I did not verify his claims about results. I found nothing in the vault.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0337675,
+  "checked_at": "2026-12-21",
+  "note": "2026-12-11_1810_Dgwg_8SqO4w/Dgwg_8SqO4w_description.md"
+ },
+ "DeLWz7IOrV3": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The four openers are common social-skills advice and are fully listed in the post. \"No-fail\" is an overstatement. The comment-ICEBREAKER offer is only a waitlist for an unnamed January launch, so it's a promo teaser with no public resource.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Introduce yourself: \"Hey, I don't think I've met you yet. My name is ___.\"",
+   "Call out something obvious (sunglasses, workout gear, a regular spot) and ask a related question.",
+   "Stand near a group. If you hear something interesting, say \"I don't mean to interrupt, but I couldn't help but overhear ___.\"",
+   "When traveling or in a new city, ask a stranger for a recommendation instead of searching Yelp or Google."
+  ],
+  "not_found": "The January launch product isn't named, and nothing public exists for it. I didn't search the web because the post only offers a comment-to-join waitlist.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.020862600000000002,
+  "checked_at": "2026-12-21",
+  "note": "2026-12-11_1634_DeLWz7IOrV3/DeLWz7IOrV3_description.md"
+ },
+ "DgILor8Eb8P": {
+  "verdict": "valid",
+  "verdict_reason": "The workshop is real: Anthropic's \"Prompting 101\" from Code w/ Claude, about 24 minutes, with Hannah Moran and Christian Ryan. It's public on YouTube, so you don't need to comment for a DM. I matched the YouTube title and a transcript mirror, but I couldn't see the channel name.",
+  "resources": [
+   {
+    "name": "Prompting 101 | Code w/ Claude (YouTube)",
+    "url": "https://www.youtube.com/watch?v=ysPbXH0LpIE",
+    "kind": "video",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The page title matches. A transcript mirror shows Hannah and Christian from Anthropic's Applied AI team, running to about 24:48. The post's transcript opens with the same greeting."
+   },
+   {
+    "name": "Prompting 101 transcript (lawwu)",
+    "url": "https://lawwu.github.io/transcripts/ysPbXH0LpIE.html",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "A third-party transcript of the same video ID. It gives the prompt-building structure."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DRyb55XDe_a",
+    "relation": "same",
+    "why": "Same link: Prompting 101 | Code w/ Claude (YouTube)."
+   },
+   {
+    "shortcode": "DSawWiYEwNN",
+    "relation": "same",
+    "why": "Same link: Prompting 101 | Code w/ Claude (YouTube)."
+   },
+   {
+    "shortcode": "DVe-JoniaEz",
+    "relation": "same",
+    "why": "Same link: Prompting 101 | Code w/ Claude (YouTube)."
+   },
+   {
+    "shortcode": "DYuoAY-MVZZ",
+    "relation": "same",
+    "why": "Same link: Prompting 101 | Code w/ Claude (YouTube)."
+   },
+   {
+    "shortcode": "DZ36x_YA2op",
+    "relation": "same",
+    "why": "Same link: Prompting 101 | Code w/ Claude (YouTube)."
+   },
+   {
+    "shortcode": "DZalExDujId",
+    "relation": "same",
+    "why": "Same link: Prompting 101 | Code w/ Claude (YouTube)."
+   },
+   {
+    "shortcode": "DZpLH93RBgo",
+    "relation": "same",
+    "why": "Same link: Prompting 101 | Code w/ Claude (YouTube)."
+   },
+   {
+    "shortcode": "DbRpu01gzLI",
+    "relation": "same",
+    "why": "Same link: Prompting 101 | Code w/ Claude (YouTube)."
+   }
+  ],
+  "steps": [
+   "Open the YouTube video \"Prompting 101 | Code w/ Claude\" (about 24 minutes).",
+   "Start the prompt with the task description and Claude's role.",
+   "Add the dynamic content to analyze, such as the form or image.",
+   "Write detailed step-by-step instructions on how to reason through it.",
+   "Add examples of inputs and ideal outputs for hard cases.",
+   "Put the stable background in the system prompt, where it can be cached, and use XML tags to organize the prompt.",
+   "End with reminders: don't guess, stay confident, then tell Claude to begin.",
+   "Specify the output format, such as the verdict in tags. You can also prefill the start of Claude's response."
+  ],
+  "not_found": "I couldn't open the YouTube page to confirm the channel name, the exact length or the upload date. The post's DM link isn't needed because the video is public. I checked the vault and saved posts, and neither mentions it.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.053831199999999996,
+  "checked_at": "2026-12-21",
+  "note": "2026-12-11_1042_DgILor8Eb8P/DgILor8Eb8P - aiupdateshub Like this post and comment Claude to_description.md"
+ },
+ "DgzHZuZvXVK": {
+  "verdict": "valid",
+  "verdict_reason": "The workflow uses real tools: Spirula Studio is free and open source (GPL-3.0), and SuperSplat and Octane for Blender exist. The creator's full videos are on YouTube, linked from the Instagram bio. I couldn't find the channel by search.",
+  "resources": [
+   {
+    "name": "Spirula Studio (harry7557558/spirula-studio)",
+    "url": "https://github.com/harry7557558/spirula-studio",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The Radiance Fields platform page, which I opened, describes it as a free video/photos-to-splat trainer (GPL-3.0) with SfM, frame extraction and training in one app. This matches the post's step 2. I did not open the GitHub page itself."
+   },
+   {
+    "name": "Spirula Studio on Radiance Fields",
+    "url": "https://radiancefields.com/platforms/spirula-studio",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it. It lists the GitHub link, license, Vulkan/CUDA backends and usage."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Shoot several video passes around the subject with a phone camera app that lets you set shutter speed. Use a fast shutter to avoid motion blur.",
+   "Download Spirula Studio from the GitHub releases page, for Windows, Linux or macOS. Use the Vulkan backend.",
+   "Import each video as a separate pass. The app extracts the sharpest frames and builds the point cloud (structure from motion).",
+   "Start training the splat in the app.",
+   "Open the result in SuperSplat, trim stray or oversized splats, and export a PLY.",
+   "Import the PLY into Blender with Octane as the render engine.",
+   "Switch on the relight option (power to color) and light the scene with an HDRI.",
+   "Adjust the HDRI until the render looks right."
+  ],
+  "not_found": "I couldn't find the creator's \"1 Polygon With Me\" YouTube channel or the three splatting videos. The link is only in the Instagram bio. I didn't open SuperSplat or Octane pages. No other saved post covers Spirula Studio.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0856796,
+  "checked_at": "2026-12-21",
+  "note": "2026-12-11_1039_DgzHZuZvXVK/DgzHZuZvXVK_description.md"
  }
 }

@@ -39,3 +39,28 @@ Want to follow the full process? Tap the link in my bio and head to 1 Polygon Wi
 .
 
 #GaussianSplatting #Blender3D #OctaneRender #SpirulaStudio #SuperSplat 3DScanning
+
+## Research
+
+* Verdict: Valid. The workflow uses real tools: Spirula Studio is free and open source (GPL-3.0), and SuperSplat and Octane for Blender exist. The creator's full videos are on YouTube, linked from the Instagram bio. I couldn't find the channel by search.
+* Checked: 2026-12-21 by claude-sonnet-5-5
+
+### Resources
+
+* [Spirula Studio (harry7557558/spirula-studio) (github.com)](https://github.com/harry7557558/spirula-studio): tool, found by search, verified, high confidence. The Radiance Fields platform page, which I opened, describes it as a free video/photos-to-splat trainer (GPL-3.0) with SfM, frame extraction and training in one app. This matches the post's step 2. I did not open the GitHub page itself.
+* [Spirula Studio on Radiance Fields (radiancefields.com)](https://radiancefields.com/platforms/spirula-studio): page, found by search, verified, high confidence. Opened it. It lists the GitHub link, license, Vulkan/CUDA backends and usage.
+
+### Key steps
+
+1. Shoot several video passes around the subject with a phone camera app that lets you set shutter speed. Use a fast shutter to avoid motion blur.
+2. Download Spirula Studio from the GitHub releases page, for Windows, Linux or macOS. Use the Vulkan backend.
+3. Import each video as a separate pass. The app extracts the sharpest frames and builds the point cloud (structure from motion).
+4. Start training the splat in the app.
+5. Open the result in SuperSplat, trim stray or oversized splats, and export a PLY.
+6. Import the PLY into Blender with Octane as the render engine.
+7. Switch on the relight option (power to color) and light the scene with an HDRI.
+8. Adjust the HDRI until the render looks right.
+
+### Not found
+
+I couldn't find the creator's "1 Polygon With Me" YouTube channel or the three splatting videos. The link is only in the Instagram bio. I didn't open SuperSplat or Octane pages. No other saved post covers Spirula Studio.

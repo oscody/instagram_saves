@@ -26,3 +26,17 @@ Written by claude-haiku-5-5.
 10/10 hinge openers part 5
 
 Follow for more
+
+## Research
+
+* Verdict: Partly valid. The post is a list of three Hinge opening lines, and all of them are in the post. The claim that they work "every single time" with a "10/10" response rate rests only on cherry-picked screenshots. The "dark tetrad" explanation is pseudo-psychology, and the "comment hinge" offer is a lead-in to a paid service.
+* Checked: 2026-12-21 by claude-sonnet-5-5
+
+### Already in IG saves
+
+* Similar: Web: [Flirty questions to stand out from others (instagram.com)](https://instagram.com/p/C8CIZURNEYl/) (`C8CIZURNEYl`). Another saved list of flirty openers meant to replace generic ones.
+* Similar: Web: [3 Best DMs to Bag a Baddie (instagram.com)](https://instagram.com/p/DIXi7ZKRzQW/) (`DIXi7ZKRzQW`). Another saved list of ready-made openers (Instagram DMs).
+
+### Not found
+
+I found no separate resource. The "comment hinge" material is sent by DM, so there is no public copy. I did not search the web, because the post is a list of lines with no resource behind it. No vault note covers this post or its creator, zakithor.
