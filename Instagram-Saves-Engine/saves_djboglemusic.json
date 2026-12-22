@@ -7145,11 +7145,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CpsfXl2sRdq - Mi neva let dem get to my medulla.mp4",
+        "CpsfXl2sRdq - Mi neva let dem get to my medulla.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Dance reel with city-street glass backdrop",
+      "summary": "A man in a black blazer and dark trousers dances on a pale stone platform in front of large glass windows showing a city street with a historic building and passersby. The caption reads \"Mi neva let dem get to my medulla 🧠\", credits the shoot to @jermaine_g and the edit to @andii_media, and tags #MickiiOverload and #blaqbonez; the transcript is song lyrics.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-21"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",

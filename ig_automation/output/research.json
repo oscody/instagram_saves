@@ -50514,5 +50514,18 @@
   "cost_usd": 0.011543500000000002,
   "checked_at": "2026-12-21",
   "note": "2026-11-17_2153_CqGjfyyPZZ1/CqGjfyyPZZ1 - Last Time at Shonen Pump_description.md"
+ },
+ "CpsfXl2sRdq": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a dance reel set to a song (Blaqbonez). It has no resource, tool or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0114015,
+  "checked_at": "2026-12-21",
+  "note": "2026-11-17_2153_CpsfXl2sRdq/CpsfXl2sRdq - Mi neva let dem get to my medulla_description.md"
  }
 }
