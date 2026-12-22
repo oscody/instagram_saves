@@ -1014,7 +1014,7 @@
    "kind": "playbook",
    "key": "playbook:Canary instruction to detect session degradation",
    "title": "Canary instruction to detect session degradation",
-   "status": "sent",
+   "status": "parked",
    "sends": [
     {
      "at": "2026-12-11T05:01:00-05:00"
@@ -1027,7 +1027,8 @@
     }
    ],
    "replies": [],
-   "added_at": "2026-12-11T05:00:52-05:00"
+   "added_at": "2026-12-11T05:00:52-05:00",
+   "parked_at": "2026-12-21T21:00:52-05:00"
   },
   "digest:https://github.com/alexeyw/lot-map": {
    "id": "D12",
@@ -1095,7 +1096,7 @@
    "kind": "digest",
    "key": "digest:https://aitoolly.com/ai-news/article/2026-11-13-improve-an-ai-agent-skill-for-codebase-auditing-and-execution-planning",
    "title": "Improve skill",
-   "status": "sent",
+   "status": "parked",
    "sends": [
     {
      "at": "2026-12-11T19:00:58-05:00"
@@ -1108,14 +1109,15 @@
     }
    ],
    "replies": [],
-   "added_at": "2026-12-11T19:00:52-05:00"
+   "added_at": "2026-12-11T19:00:52-05:00",
+   "parked_at": "2026-12-22T08:00:52-05:00"
   },
   "playbook:Cross-session memory with claude-mem": {
    "id": "P11",
    "kind": "playbook",
    "key": "playbook:Cross-session memory with claude-mem",
    "title": "Cross-session memory with claude-mem",
-   "status": "sent",
+   "status": "parked",
    "sends": [
     {
      "at": "2026-12-11T21:01:00-05:00"
@@ -1128,7 +1130,8 @@
     }
    ],
    "replies": [],
-   "added_at": "2026-12-11T21:00:52-05:00"
+   "added_at": "2026-12-11T21:00:52-05:00",
+   "parked_at": "2026-12-22T05:00:52-05:00"
   },
   "playbook:Semantic code search with Claude Context (MCP)": {
    "id": "P12",
@@ -1428,11 +1431,53 @@
    ],
    "replies": [],
    "added_at": "2026-12-21T19:00:52-05:00"
+  },
+  "playbook:Claude Code starter stack: official skills, subagent library, Superpowers, file-based planning": {
+   "id": "P17",
+   "kind": "playbook",
+   "key": "playbook:Claude Code starter stack: official skills, subagent library, Superpowers, file-based planning",
+   "title": "Claude Code starter stack: official skills, subagent library, Superpowers, file-based planning",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-12-21T21:00:59-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-12-21T21:00:52-05:00"
+  },
+  "playbook:Everything Claude Code (ECC) harness bundle": {
+   "id": "P18",
+   "kind": "playbook",
+   "key": "playbook:Everything Claude Code (ECC) harness bundle",
+   "title": "Everything Claude Code (ECC) harness bundle",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-12-22T05:01:00-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-12-22T05:00:52-05:00"
+  },
+  "digest:https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/": {
+   "id": "D20",
+   "kind": "digest",
+   "key": "digest:https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
+   "title": "Claude Code verification approach",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-12-22T08:00:58-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-12-22T08:00:52-05:00"
   }
  },
  "next_number": {
-  "P": 17,
-  "D": 20,
+  "P": 19,
+  "D": 21,
   "F": 11,
   "X": 11
  },
