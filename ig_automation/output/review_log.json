@@ -4063,5 +4063,29 @@
   "kind": "focus",
   "title": "Install find-skills",
   "times": 3
+ },
+ {
+  "at": "2026-12-22T14:00:52-05:00",
+  "event": "no reply",
+  "id": "X7",
+  "kind": "deadend",
+  "title": "Pokémon world turned into room-scale AR",
+  "sent_at": "2026-12-18T14:00:58-05:00"
+ },
+ {
+  "at": "2026-12-22T14:00:52-05:00",
+  "event": "parked",
+  "id": "X7",
+  "kind": "deadend",
+  "title": "Pokémon world turned into room-scale AR",
+  "times": 3
+ },
+ {
+  "at": "2026-12-22T14:00:58-05:00",
+  "event": "sent",
+  "id": "X11",
+  "kind": "deadend",
+  "title": "Using Claude to find and score job listings",
+  "times": 1
  }
 ]
