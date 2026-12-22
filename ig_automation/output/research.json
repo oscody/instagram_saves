@@ -50474,5 +50474,45 @@
   "cost_usd": 0.036792,
   "checked_at": "2026-12-21",
   "note": "2026-11-17_2153_CqJIBznj2jE/CqJIBznj2jE - SABILITY in Times Square_description.md"
+ },
+ "DgrBC7zEaLp": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The prompt is shown on the slides, so you can reuse it, and the method is plausible. The caption's \"Claude Fable 5.2\" model and the horse-and-wave river video couldn't be checked. No public copy of the full prompt turned up, and the post pushes a \"comment AI\" newsletter signup.",
+  "resources": [],
+  "vault_notes": [
+   {
+    "path": "2. Areas/Botstack/openclaw - research.md",
+    "covers": "Only two unrelated alex_prompter X links from newsletters (one of them about healthcare). It doesn't hold this prompt."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [
+   "Describe the scene and the one moment the shot builds to, then answer Claude's 5 questions: length, resolution, look, reference frames or films, and what must look completely real.",
+   "Have Claude write simulations instead of keyframes: shallow-water sheet for large calm surfaces, FLIP particles for splashes, a grid solver for smoke and fire, springs for cloth.",
+   "Run the detailed simulation only where the camera sees it, and save every simulation step to disk so renders never re-simulate.",
+   "Start each character from a free open-license 3D model, then build the rig and animate from real motion reference.",
+   "Add physically based materials, depth of field, motion blur and a film grade.",
+   "After each stage, render a still and a low-res preview. Compare them to your references, score them out of 10, list the 3 biggest differences and fix the worst first.",
+   "Ask for three outputs: the final video, the full source code, and a table of part, method, resolution, render time per frame and what is still weak.",
+   "Work in 5 stages (blockout, simulation, characters, look, final render) and approve each before the next."
+  ],
+  "not_found": "The full prompt text isn't public. The slide text is partly garbled by OCR, and one web search found no copy. I didn't verify the \"Claude Fable 5.2\" model or the horse-wave video.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0708274,
+  "checked_at": "2026-12-21",
+  "note": "2026-12-21_1510_DgrBC7zEaLp/DgrBC7zEaLp - alexprompter Comment AI to get your weekly AI_description.md"
+ },
+ "CqGjfyyPZZ1": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a promo reel for a past party event (Shonen Pump #6, March 31, 2023). It has no resource to use, and the event is over.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.011543500000000002,
+  "checked_at": "2026-12-21",
+  "note": "2026-11-17_2153_CqGjfyyPZZ1/CqGjfyyPZZ1 - Last Time at Shonen Pump_description.md"
  }
 }

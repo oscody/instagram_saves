@@ -1,11 +1,11 @@
 # Account index
 
-Built 2026-12-21 by `ig_automation/accounts.py` from 1782 posts across 1223 accounts.
+Built 2026-12-21 by `ig_automation/accounts.py` from 1784 posts across 1224 accounts.
 
 * **Useful** is the share of researched posts with a Valid or Partly valid verdict, out of the posts that had something to find. **Fun** posts (verdict Nothing to find: music, comedy, personal) are not counted against it.
 * **Comment to get it** counts posts that only send the resource after a comment or DM, and that research could not find anywhere else (from `ig_automation/output/dead_ends.json`).
 * **Last 90 days** counts saves since 2026-09-22.
-* 224 accounts have 2 or more saves and are listed below. 999 accounts have a single save (see `accounts.json`).
+* 225 accounts have 2 or more saves and are listed below. 999 accounts have a single save (see `accounts.json`).
 
 ## Best sources
 
@@ -224,6 +224,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [aiproductlabs](https://instagram.com/aiproductlabs/) | 2 | 2 | 50% | 1 | 0 | 0 | 0 | 2026-10-12 | Video Reconstruction, Motion Capture and Animation, Robotics Learning and Research |
 | [aja_is_saxy](https://instagram.com/aja_is_saxy/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |
 | [alamin.8020ai](https://instagram.com/alamin.8020ai/) | 2 | 2 | 100% | 2 | 0 | 0 | 0 | 2026-12-18 |  |
+| [alex_prompter](https://instagram.com/alex_prompter/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-12-21 |  |
 | [andrewcodesmith](https://instagram.com/andrewcodesmith/) | 2 | 2 | 50% | 0 | 1 | 0 | 0 | 2026-11-30 |  |
 | [artem.novitckii](https://instagram.com/artem.novitckii/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-12-19 |  |
 | [askgpts](https://instagram.com/askgpts/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-12-15 |  |
