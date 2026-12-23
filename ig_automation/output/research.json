@@ -50855,5 +50855,435 @@
   "cost_usd": 0.1378739,
   "checked_at": "2026-12-23",
   "note": "2026-12-22_1641_DhLHD4Vs26C/DhLHD4Vs26C_description.md"
+ },
+ "Dg-8dPfEwXG": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The KERNEL framework traces to a Reddit post by u/volodith, and its six tips are sensible prompting advice. The figures (94% first-try success, about half the tokens) are self-reported, I found no method behind them, and I could not open the thread itself.",
+  "resources": [
+   {
+    "name": "After 1000 hours of prompt engineering, I found the 6 patterns that actually matter (u/volodith, r/PromptEngineering)",
+    "url": "https://www.reddit.com/r/PromptEngineering/comments/1nt7x7v/after_1000_hours_of_prompt_engineering_i_found/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "This is the original post's link as given on both the cybercorsairs and dev.to summaries; Reddit could not be fetched."
+   },
+   {
+    "name": "The KERNEL prompting framework (cybercorsairs summary)",
+    "url": "https://cybercorsairs.com/the-kernel-prompting-framework/",
+    "kind": "guide",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: it credits u/volodith, links the Reddit thread and has the same CSV-merge example, though it does not spell out all six letters."
+   },
+   {
+    "name": "KERNEL Prompt Framework (Develop with Dave blog)",
+    "url": "https://webdevelopwithdave.blogspot.com/2025/11/kernel-prompt-framework.html",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: all six principles, the Redis and CSV examples and the claimed numbers match the post."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
+    "covers": "Has an unticked entry, 'KERNEL checklist for writing a single prompt', under Prompting and AI Output Evaluation; only the title."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/deadends/IG dead ends - comment to get it.md",
+    "covers": "Lists the earlier @theaifield copy (DQxhS3EDMji) with the u/volodith Reddit post marked as missing; the thread link above fills that gap."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DQxhS3EDMji",
+    "relation": "same",
+    "why": "@theaifield's carousel of the same KERNEL / Voloditha framework, with a nearly identical caption and CSV example."
+   },
+   {
+    "shortcode": "Dbzz0WgCQqe",
+    "relation": "same",
+    "why": "Same link: The KERNEL prompting framework (cybercorsairs summary)."
+   },
+   {
+    "shortcode": "C_GXrs_SO7J",
+    "relation": "similar",
+    "why": "Gives five other prompt-structure formulas (R-T-F, T-A-G, B-A-B, C-A-R-E, R-I-S-E)."
+   },
+   {
+    "shortcode": "DEBwHbzSwvo",
+    "relation": "similar",
+    "why": "Teaches a different multi-element formula for writing a single prompt."
+   },
+   {
+    "shortcode": "DTN5FeJjpko",
+    "relation": "similar",
+    "why": "The Lyra prompt has the AI rewrite your prompt using a 4-D method."
+   }
+  ],
+  "steps": [
+   "Keep it simple: state one clear goal, e.g. 'Write a technical tutorial on Redis caching'.",
+   "Easy to verify: give checkable success criteria, e.g. 'include 3 code examples', not 'make it engaging'.",
+   "Reproducible: avoid 'latest' or 'current'; name exact versions and requirements.",
+   "Narrow scope: one prompt per goal; split code, docs and tests.",
+   "Explicit constraints: say what not to do, e.g. 'No external libraries. No functions over 20 lines.'",
+   "Logical structure: write Context (input), Task, Constraints, then Output format.",
+   "Template from the example: Task: Python script to merge CSVs. Input: multiple CSVs, same columns. Constraints: pandas only, under 50 lines. Output: single merged.csv. Verify: run on test_data/.",
+   "For bigger jobs, chain single-purpose prompts, feeding each output into the next."
+  ],
+  "not_found": "The Reddit thread could not be opened, so its text and comments are unchecked. I found no method or data behind the 94%, token-reduction or accuracy figures.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.19294429999999999,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-22_1641_Dg-8dPfEwXG/Dg-8dPfEwXG - theaichapter After spending over 1000 hours_description.md"
+ },
+ "DhQN6PaHqu3": {
+  "verdict": "valid",
+  "verdict_reason": "The official site offers \"Enter Zion: Village Defence\" free in the browser until 27 December, and its About page credits C Mills Animation (with Gizzada Software). I did not play the game, and the demo page's text also contains a \"playtest has ended\" line, probably a hidden message for after the deadline.",
+  "resources": [
+   {
+    "name": "Enter Zion: Village Defence, game demo",
+    "url": "https://www.asweenterzion.com/game-demo",
+    "kind": "product",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The post's own link opens a free browser tower-defence playtest titled Enter Zion, running until 27 December, 11:59 p.m. Jamaica time."
+   },
+   {
+    "name": "Enter Zion official site",
+    "url": "https://www.asweenterzion.com/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Home page links the Village Defence demo, the series and the @weenterzion Instagram account named in the post."
+   },
+   {
+    "name": "Enter Zion About page (makers and inspiration)",
+    "url": "https://www.asweenterzion.com/about",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Names C Mills Animation and Gizzada Software, and cites Jamaican culture and African-inspired mythology."
+   },
+   {
+    "name": "Enter Zion Episode 0, \"From Cleansing Fire\" (YouTube)",
+    "url": "https://www.youtube.com/watch?v=AXwx2cdLZ4U",
+    "kind": "video",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Linked from the official home page as the series' Episode 0; I did not open the video."
+   },
+   {
+    "name": "Jamaica Gleaner: Illustrator Cory Mills determined to 'Enter Zion' (2019)",
+    "url": "https://past.jamaica-gleaner.com/article/entertainment/20190820/illustrator-cory-mills-determined-enter-zion",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Background that supports \"years of development\": a 2019 comic with a planned Gizzada game, featuring the character Imani seen in the post's on-screen text."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DRyb55XDe_a",
+    "relation": "same",
+    "why": "Same link: Enter Zion Episode 0, \"From Cleansing Fire\" (YouTube)."
+   },
+   {
+    "shortcode": "DSawWiYEwNN",
+    "relation": "same",
+    "why": "Same link: Enter Zion Episode 0, \"From Cleansing Fire\" (YouTube)."
+   },
+   {
+    "shortcode": "DVe-JoniaEz",
+    "relation": "same",
+    "why": "Same link: Enter Zion Episode 0, \"From Cleansing Fire\" (YouTube)."
+   },
+   {
+    "shortcode": "DYuoAY-MVZZ",
+    "relation": "same",
+    "why": "Same link: Enter Zion Episode 0, \"From Cleansing Fire\" (YouTube)."
+   },
+   {
+    "shortcode": "DZ36x_YA2op",
+    "relation": "same",
+    "why": "Same link: Enter Zion Episode 0, \"From Cleansing Fire\" (YouTube)."
+   },
+   {
+    "shortcode": "DZalExDujId",
+    "relation": "same",
+    "why": "Same link: Enter Zion Episode 0, \"From Cleansing Fire\" (YouTube)."
+   },
+   {
+    "shortcode": "DZpLH93RBgo",
+    "relation": "same",
+    "why": "Same link: Enter Zion Episode 0, \"From Cleansing Fire\" (YouTube)."
+   },
+   {
+    "shortcode": "DbRpu01gzLI",
+    "relation": "same",
+    "why": "Same link: Enter Zion Episode 0, \"From Cleansing Fire\" (YouTube)."
+   }
+  ],
+  "steps": [
+   "Open https://www.asweenterzion.com/game-demo before 27 December, 11:59 p.m. Jamaica time.",
+   "Click \"Play free\". It runs in the browser with no download and no card.",
+   "On a phone, turn it sideways or tap \"Play fullscreen\".",
+   "Prepare the village during the day, then defend the Tree of Life at night.",
+   "Optional: use the feedback forms to rate the demo, report bugs or sign up for updates.",
+   "After the free week, access is by one-time pass: US$4.99 for 30 days or US$45.99 for 365 days. Checkout showed \"opens soon\"."
+  ],
+  "not_found": "I did not run the game, so I could not confirm that it still loads. The site states no year for the 27 December deadline. No news coverage of the demo release turned up.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.11726529999999999,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-22_1640_DhQN6PaHqu3/DhQN6PaHqu3 - thetropixs After years of development local_description.md"
+ },
+ "DhQWu8Sky7j": {
+  "verdict": "promo",
+  "verdict_reason": "The seven prompts lead into a trading masterclass pitch that cites $40k profit in a month. I found nothing to confirm the $1,412-for-$186 flight, and a prompt alone doesn't show that Claude can get live or regional fares.",
+  "resources": [
+   {
+    "name": "Google Flights: track flight prices (official help)",
+    "url": "https://support.google.com/travel/answer/6235879",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The official page gives real price-tracking steps that do the job of prompt 7; it is not something the post links to. I opened it, but it is an alternative and not the post's own resource."
+   },
+   {
+    "name": "Time: does your search history change flight prices?",
+    "url": "https://time.com/4899508/flight-search-history-price",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Checks the premise of prompt 2: a 2016 Consumer Reports test found differences between browsers with and without cookies, often with higher fares on the scrubbed one, and the cause was unclear."
+   },
+   {
+    "name": "Afar: can you get banned for skiplagging?",
+    "url": "https://www.afar.com/magazine/can-you-get-banned-from-flying-for-skiplagging",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Covers the risk in prompt 1: major US airlines prohibit hidden-city ticketing and can cancel tickets or remove miles."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/nians notebook/options trading.md",
+    "covers": "Notes on the creator's paid trading group (6,000 for the year) with Instagram, case study, Reddit and Trustpilot links. Nothing on airline prompts."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Dd1_GC-sJVz",
+    "relation": "similar",
+    "why": "A promo reel that includes an AI agent for finding flight deals."
+   },
+   {
+    "shortcode": "DdCYDXqkm1N",
+    "relation": "similar",
+    "why": "ChatGPT trip-planning prompts that include asking for best-value flights and money-saving options."
+   }
+  ],
+  "steps": [
+   "Use the seven prompts from the slides as research checklists, and check any fare Claude suggests on a live booking site.",
+   "In Google Flights, set stops, cabin class and number of tickets, then choose departure and destination.",
+   "Turn on 'Track prices' for your dates, or 'Any dates' if you're flexible. You can also track a single flight.",
+   "To test for cookie effects, run the same search in two browsers, one without cookies.",
+   "Treat hidden-city tickets as a rule violation: the airline can cancel the rest of the trip, charge the fare difference, remove miles or ban you.",
+   "If you still try one, note that checked bags go to the final ticketed city and a reroute may skip your intended stop."
+  ],
+  "not_found": "No source for the $1,412 vs $186 flight or for the creator's $40k November profit. I found no public copy of the prompts outside the carousel. American Airlines' contract page returned a 403, so the airline rules come from Afar. I did not check the geo-pricing claim (prompt 3).",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.21900509999999998,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-22_1230_DhQWu8Sky7j/DhQWu8Sky7j - graystonetrading Click the link in my bio to_description.md"
+ },
+ "DhQPeQJiXGI": {
+  "verdict": "valid",
+  "verdict_reason": "The repo exists, and its README supports the point-cloud export (the splat PLY is only a conversion), the local Apple Silicon processing, the filming tips and the 237 frames in 242 s on an M5 Max. The 360-footage result is the author's own test and isn't in the README; I did not run the app.",
+  "resources": [
+   {
+    "name": "lingbot-desktop-mac",
+    "url": "https://github.com/donalleniii/lingbot-desktop-mac",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The README matches the post: Mac app on Lingbot-Map, point cloud and splat-format PLY, filming tips, and the 237-frame, 242 s benchmark."
+   },
+   {
+    "name": "LingBot-Map (upstream model, Robbyant)",
+    "url": "https://github.com/Robbyant/lingbot-map",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "This is the streaming 3D reconstruction model the post says the app is built on; the repo is Apache-2.0."
+   },
+   {
+    "name": "LingBot-Map model weights (Hugging Face)",
+    "url": "https://huggingface.co/robbyant/lingbot-map",
+    "kind": "other",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The model card lists Apache-2.0, though the app's README warns the checkpoint terms may be more restrictive because its lineage includes the non-commercial VGGT."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/ig repo to review.md",
+    "covers": "Upstream robbyant/lingbot-map link, a one-line summary and a 'not ready for mac yet' remark; not the Mac app."
+   },
+   {
+    "path": "ZAIHub/repos - 3d.md",
+    "covers": "Upstream lingbot-map link only."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
+    "covers": "Unchecked items for LingBot-Map on an NVIDIA GPU and 'Lingbot Studio local app on Apple Silicon'."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DaRFxFuBnLi",
+    "relation": "same",
+    "why": "Same link: lingbot-desktop-mac."
+   },
+   {
+    "shortcode": "Dbp9VytG9-A",
+    "relation": "same",
+    "why": "Same link: LingBot-Map (upstream model, Robbyant)."
+   },
+   {
+    "shortcode": "DeR1_SMgX3i",
+    "relation": "same",
+    "why": "Same link: LingBot-Map (upstream model, Robbyant)."
+   },
+   {
+    "shortcode": "DeTXC43OIpB",
+    "relation": "same",
+    "why": "Same link: LingBot-Map (upstream model, Robbyant)."
+   },
+   {
+    "shortcode": "Da6tDoqDeve",
+    "relation": "similar",
+    "why": "depth-anything.cpp makes a 3D point cloud from phone video on a home GPU."
+   },
+   {
+    "shortcode": "Df2pmnUKkLQ",
+    "relation": "similar",
+    "why": "DA3 Studio turns a phone walkthrough video into a browsable point cloud."
+   },
+   {
+    "shortcode": "DhEMWWaILvK",
+    "relation": "similar",
+    "why": "A LichtFeld Studio plugin runs LingBot-Map on video to build a dataset for training real Gaussian splats, which this app does not do."
+   }
+  ],
+  "steps": [
+   "You need an Apple Silicon Mac, Homebrew ffmpeg (brew install ffmpeg), Python 3.10 (uv) and about 4.6 GB for the checkpoint. No minimum memory is stated; the only benchmarks are from an M5 Max with 128 GB.",
+   "Read install.sh first, then run: curl -fsSL https://raw.githubusercontent.com/donalleniii/lingbot-desktop-mac/main/install.sh | bash (it asks before installing). The README also gives manual steps.",
+   "The checkpoint is lingbot-map-long.pt from huggingface.co/robbyant/lingbot-map. The installer checks its sha256; review its terms before commercial use.",
+   "Start it with launch.command, which serves the app at http://localhost:8000.",
+   "Film by moving through the scene and around objects, steadily. Don't just pan in place.",
+   "Drop in the video and create the scene. Expect about 0.3 to 1 frame per second, slower for portrait footage.",
+   "Save the point cloud as PLY. The splat-format PLY is converted from the same points and is not a trained Gaussian splat."
+  ],
+  "not_found": "The 360-footage result could not be checked, as it isn't in the README. I did not install or run the app.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.16207280000000002,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-22_1230_DhQPeQJiXGI/DhQPeQJiXGI - donalleniii Correction my Lingbot app for Mac_description.md"
+ },
+ "Dg9sZJkjK7l": {
+  "verdict": "valid",
+  "verdict_reason": "The repo exists, is MIT-licensed, and its README lists the features the reel names; it now shows 412 stars and 53 forks, above the 296 and 39 in the caption. I did not run it or view the demos, so output quality from your own image is untested.",
+  "resources": [
+   {
+    "name": "michaelheina/threejs-cinematic-skill-for-agents",
+    "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The README matches the post: reference image to cinematic three.js scene, film-lens post chain, god rays, volumetric clouds, 4K frame-by-frame render and the Last Harbor example."
+   },
+   {
+    "name": "Last Harbor live demo",
+    "url": "https://www.michaelheina.com/lab/last-harbor/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Linked in the repo README as the live version of the second example shown in the reel; not opened."
+   },
+   {
+    "name": "Last Autumn on Earth live demo",
+    "url": "https://www.michaelheina.com/lab/last-autumn-on-earth/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Linked in the repo README as the live version of the first example; not opened."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/repo - img2threejs.md",
+    "covers": "Only two /img2threejs prompts for rebuilding an object from an image; a related tool, not this skill."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DcY6-PRji1y",
+    "relation": "similar",
+    "why": "img2threejs is an agent skill that turns a reference image into Three.js code, though it rebuilds a single object and not a cinematic scene."
+   },
+   {
+    "shortcode": "DfdBBafjmj2",
+    "relation": "similar",
+    "why": "3Dviz Pro Max is an open-source agent skill that builds interactive 3D scenes from a one-sentence request."
+   },
+   {
+    "shortcode": "DgrBC7zEaLp",
+    "relation": "similar",
+    "why": "A prompt for having Claude build a cinematic 3D shot in code, reviewed in stages against reference images."
+   },
+   {
+    "shortcode": "DhIxDTipAzn",
+    "relation": "similar",
+    "why": "Graphics keywords paired with specific places to make a Three.js scene look less like a game."
+   }
+  ],
+  "steps": [
+   "Claude Code: git clone https://github.com/michaelheina/threejs-cinematic-skill-for-agents, then cp -r threejs-cinematic-skill-for-agents/skills/threejs-cinematic-scenes ~/.claude/skills/",
+   "claude.ai: zip skills/threejs-cinematic-scenes and upload it under Settings → Capabilities → Skills.",
+   "Codex, Cursor and others: copy that folder into your project and add a line in AGENTS.md or the rules file pointing to skills/threejs-cinematic-scenes/SKILL.md.",
+   "Prompt: \"Recreate this image as a cinematic real-time three.js scene using the threejs-cinematic-scenes skill. 21:9, golden hour, slow push-in, film grain. Deliver one HTML page.\"",
+   "For an existing scene: \"Here is my three.js scene. Run the skill's look-dev audit and fix what makes it look like a game.\"",
+   "State the aspect ratio; still, camera move or trailer; length; music; and the target hardware.",
+   "To run an example: cd example/last-harbor, npm install, npm run build, npx serve dist, then open http://localhost:3000.",
+   "Offline 4K render and testing also need ffmpeg and headless Chrome."
+  ],
+  "not_found": "The live demos were not opened and the skill was not run. The falconspido.com page in the caption was not checked, as the repo link is public and no comment or DM is needed.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.16930960000000003,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-22_0905_Dg9sZJkjK7l/Dg9sZJkjK7l_description.md"
  }
 }

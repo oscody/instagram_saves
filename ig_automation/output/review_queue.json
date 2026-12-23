@@ -1078,7 +1078,7 @@
    "kind": "deadend",
    "key": "deadend:DYXX9klBI0c:research",
    "title": "Starting a Book: The Why Questions",
-   "status": "sent",
+   "status": "parked",
    "sends": [
     {
      "at": "2026-12-11T14:00:58-05:00"
@@ -1091,7 +1091,8 @@
     }
    ],
    "replies": [],
-   "added_at": "2026-12-11T14:00:52-05:00"
+   "added_at": "2026-12-11T14:00:52-05:00",
+   "parked_at": "2026-12-23T14:00:52-05:00"
   },
   "digest:https://aitoolly.com/ai-news/article/2026-11-13-improve-an-ai-agent-skill-for-codebase-auditing-and-execution-planning": {
    "id": "D13",
@@ -1566,13 +1567,27 @@
    ],
    "replies": [],
    "added_at": "2026-12-23T10:00:52-05:00"
+  },
+  "deadend:DQxhS3EDMji:research": {
+   "id": "X12",
+   "kind": "deadend",
+   "key": "deadend:DQxhS3EDMji:research",
+   "title": "Six Traits of Effective AI Prompts",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-12-23T14:00:58-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-12-23T14:00:52-05:00"
   }
  },
  "next_number": {
   "P": 21,
   "D": 23,
   "F": 12,
-  "X": 12
+  "X": 13
  },
  "replies_checked_until": 1795023429.0
 }

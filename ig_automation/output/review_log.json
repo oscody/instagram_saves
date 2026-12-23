@@ -4207,5 +4207,29 @@
   "kind": "focus",
   "title": "Turn one study book into a skill with book-to-skill",
   "times": 1
+ },
+ {
+  "at": "2026-12-23T14:00:52-05:00",
+  "event": "no reply",
+  "id": "X8",
+  "kind": "deadend",
+  "title": "Starting a Book: The Why Questions",
+  "sent_at": "2026-12-19T14:01:00-05:00"
+ },
+ {
+  "at": "2026-12-23T14:00:52-05:00",
+  "event": "parked",
+  "id": "X8",
+  "kind": "deadend",
+  "title": "Starting a Book: The Why Questions",
+  "times": 3
+ },
+ {
+  "at": "2026-12-23T14:00:58-05:00",
+  "event": "sent",
+  "id": "X12",
+  "kind": "deadend",
+  "title": "Six Traits of Effective AI Prompts",
+  "times": 1
  }
 ]

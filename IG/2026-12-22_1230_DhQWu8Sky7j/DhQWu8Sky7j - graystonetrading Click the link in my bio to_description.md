@@ -29,3 +29,36 @@ Written by claude-haiku-5-5.
 graystonetrading Click the link in my bio to register for my FREE Live Masterclass 📲
 
 Disclosure: This content is for educational purposes only and should not be construed as financial advice. We are not licensed financial professionals. Any earnings or performance figures referenced are exceptional and not representative of the average user’s experience. Individual results will vary based on a range of factors including effort, skill, market conditions, and personal risk tolerance. Trading involves risk, and there is no guarantee of profit. Always conduct your own due diligence and consult a licensed advisor before making financial decisions.
+
+## Research
+
+* Verdict: Promo. The seven prompts lead into a trading masterclass pitch that cites $40k profit in a month. I found nothing to confirm the $1,412-for-$186 flight, and a prompt alone doesn't show that Claude can get live or regional fares.
+* Checked: 2026-12-23 by claude-sonnet-5-6
+
+### Resources
+
+* [Google Flights: track flight prices (official help) (support.google.com)](https://support.google.com/travel/answer/6235879): guide, found by search, not opened, high confidence. The official page gives real price-tracking steps that do the job of prompt 7; it is not something the post links to. I opened it, but it is an alternative and not the post's own resource.
+* [Time: does your search history change flight prices? (time.com)](https://time.com/4899508/flight-search-history-price): page, found by search, not opened, medium confidence. Checks the premise of prompt 2: a 2016 Consumer Reports test found differences between browsers with and without cookies, often with higher fares on the scrubbed one, and the cause was unclear.
+* [Afar: can you get banned for skiplagging? (afar.com)](https://www.afar.com/magazine/can-you-get-banned-from-flying-for-skiplagging): page, found by search, not opened, high confidence. Covers the risk in prompt 1: major US airlines prohibit hidden-city ticketing and can cancel tickets or remove miles.
+
+### Already in the vault
+
+* Vault: `4. Archives/Evernote/nians notebook/options trading.md`: Notes on the creator's paid trading group (6,000 for the year) with Instagram, case study, Reddit and Trustpilot links. Nothing on airline prompts.
+
+### Already in IG saves
+
+* Similar: Web: [Six AI bots that run a personal life (instagram.com)](https://instagram.com/p/Dd1_GC-sJVz/) (`Dd1_GC-sJVz`). A promo reel that includes an AI agent for finding flight deals.
+* Similar: Web: [8 ChatGPT prompts for trip planning (instagram.com)](https://instagram.com/p/DdCYDXqkm1N/) (`DdCYDXqkm1N`). ChatGPT trip-planning prompts that include asking for best-value flights and money-saving options.
+
+### Key steps
+
+1. Use the seven prompts from the slides as research checklists, and check any fare Claude suggests on a live booking site.
+2. In Google Flights, set stops, cabin class and number of tickets, then choose departure and destination.
+3. Turn on 'Track prices' for your dates, or 'Any dates' if you're flexible. You can also track a single flight.
+4. To test for cookie effects, run the same search in two browsers, one without cookies.
+5. Treat hidden-city tickets as a rule violation: the airline can cancel the rest of the trip, charge the fare difference, remove miles or ban you.
+6. If you still try one, note that checked bags go to the final ticketed city and a reroute may skip your intended stop.
+
+### Not found
+
+No source for the $1,412 vs $186 flight or for the creator's $40k November profit. I found no public copy of the prompts outside the carousel. American Airlines' contract page returned a 403, so the airline rules come from Afar. I did not check the geo-pricing claim (prompt 3).

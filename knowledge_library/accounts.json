@@ -369,8 +369,8 @@
   },
   {
    "account": "godofprompt",
-   "saves": 21,
-   "recent": 11,
+   "saves": 22,
+   "recent": 12,
    "first_saved": "2026-02-01",
    "last_saved": "2026-12-18",
    "valid": 5,
@@ -382,6 +382,7 @@
    "not_found": 0,
    "verdicts": {
     "Partly valid": 15,
+    "Not researched": 1,
     "Valid": 5,
     "Promo": 1
    },
@@ -411,6 +412,11 @@
      "shortcode": "Dg8OnMJHK_m",
      "saved": "2026-12-14",
      "note": "2026-12-14_1608_Dg8OnMJHK_m/Dg8OnMJHK_m - godofprompt Comment 3D and Ill DM you the free AI_description.md"
+    },
+    {
+     "shortcode": "Dgsy2tjnCoB",
+     "saved": "2026-12-10",
+     "note": "2026-12-10_1246_Dgsy2tjnCoB/Dgsy2tjnCoB - godofprompt Comment ASTRA and Ill DM you the full_description.md"
     },
     {
      "shortcode": "DfnkeLJDhFU",
@@ -1225,15 +1231,14 @@
    "last_saved": "2026-12-22",
    "valid": 0,
    "useful": 1,
-   "noise": 7,
-   "useful_share": 0.12,
+   "noise": 8,
+   "useful_share": 0.11,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1,
-    "Partly valid": 1,
-    "Promo": 7
+    "Promo": 8,
+    "Partly valid": 1
    },
    "topics": [
     "Paid Offers and Promotions Review",
@@ -1424,18 +1429,17 @@
    "recent": 4,
    "first_saved": "2024-11-07",
    "last_saved": "2026-12-22",
-   "valid": 1,
-   "useful": 4,
+   "valid": 2,
+   "useful": 5,
    "noise": 0,
-   "useful_share": 0.67,
+   "useful_share": 0.71,
    "fun": 0,
    "gated": 2,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1,
+    "Valid": 2,
     "Unresolved": 2,
-    "Partly valid": 3,
-    "Valid": 1
+    "Partly valid": 3
    },
    "topics": [
     "Video Reconstruction, Motion Capture and Animation",
@@ -1476,6 +1480,68 @@
      "shortcode": "DAXJVCNSXRi",
      "saved": "2024-11-07",
      "note": "2024-11-07_0652_DAXJVCNSXRi/DAXJVCNSXRi - One of the most moment for me to share the stage_description.md"
+    }
+   ]
+  },
+  {
+   "account": "lostandlucky",
+   "saves": 7,
+   "recent": 3,
+   "first_saved": "2026-04-08",
+   "last_saved": "2026-12-10",
+   "valid": 2,
+   "useful": 4,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 2,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1,
+    "Partly valid": 2,
+    "Valid": 2,
+    "Nothing to find": 2
+   },
+   "topics": [
+    "Claude Usage, Settings and Claims",
+    "Coding Agent Configuration and Workflows",
+    "AI Models, Research and Industry News"
+   ],
+   "posts": [
+    {
+     "shortcode": "DgjOSQ3oj-4",
+     "saved": "2026-12-10",
+     "note": "2026-12-10_1246_DgjOSQ3oj-4/DgjOSQ3oj-4_description.md"
+    },
+    {
+     "shortcode": "DeSsCPAO771",
+     "saved": "2026-11-01",
+     "note": "2026-11-01_2140_DeSsCPAO771/DeSsCPAO771_description.md"
+    },
+    {
+     "shortcode": "DeWuGEKDTJi",
+     "saved": "2026-10-12",
+     "note": "2026-10-12_0215_DeWuGEKDTJi/DeWuGEKDTJi_description.md"
+    },
+    {
+     "shortcode": "Da0m_d6xLbZ",
+     "saved": "2026-07-16",
+     "note": "2026-07-16_0555_Da0m_d6xLbZ/Da0m_d6xLbZ - Everything you automate can become just a tool in_description.md"
+    },
+    {
+     "shortcode": "DYXWNTERFhZ",
+     "saved": "2026-05-16",
+     "note": "2026-05-16_1509_DYXWNTERFhZ/DYXWNTERFhZ - just your friendly neighborhood antihype post of_description.md"
+    },
+    {
+     "shortcode": "DYAGJr9Rf-X",
+     "saved": "2026-05-06",
+     "note": "2026-05-06_2001_DYAGJr9Rf-X/DYAGJr9Rf-X - If you look on your computer right now one of the_description.md"
+    },
+    {
+     "shortcode": "DWXHdPuD7l-",
+     "saved": "2026-04-08",
+     "note": "2026-04-08_1423_DWXHdPuD7l-/DWXHdPuD7l- - Its wild how few people really grasp the last_description.md"
     }
    ]
   },
@@ -1885,62 +1951,6 @@
    ]
   },
   {
-   "account": "lostandlucky",
-   "saves": 6,
-   "recent": 2,
-   "first_saved": "2026-04-08",
-   "last_saved": "2026-11-01",
-   "valid": 2,
-   "useful": 4,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 2,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 2,
-    "Valid": 2,
-    "Nothing to find": 2
-   },
-   "topics": [
-    "Claude Usage, Settings and Claims",
-    "Coding Agent Configuration and Workflows",
-    "AI Models, Research and Industry News"
-   ],
-   "posts": [
-    {
-     "shortcode": "DeSsCPAO771",
-     "saved": "2026-11-01",
-     "note": "2026-11-01_2140_DeSsCPAO771/DeSsCPAO771_description.md"
-    },
-    {
-     "shortcode": "DeWuGEKDTJi",
-     "saved": "2026-10-12",
-     "note": "2026-10-12_0215_DeWuGEKDTJi/DeWuGEKDTJi_description.md"
-    },
-    {
-     "shortcode": "Da0m_d6xLbZ",
-     "saved": "2026-07-16",
-     "note": "2026-07-16_0555_Da0m_d6xLbZ/Da0m_d6xLbZ - Everything you automate can become just a tool in_description.md"
-    },
-    {
-     "shortcode": "DYXWNTERFhZ",
-     "saved": "2026-05-16",
-     "note": "2026-05-16_1509_DYXWNTERFhZ/DYXWNTERFhZ - just your friendly neighborhood antihype post of_description.md"
-    },
-    {
-     "shortcode": "DYAGJr9Rf-X",
-     "saved": "2026-05-06",
-     "note": "2026-05-06_2001_DYAGJr9Rf-X/DYAGJr9Rf-X - If you look on your computer right now one of the_description.md"
-    },
-    {
-     "shortcode": "DWXHdPuD7l-",
-     "saved": "2026-04-08",
-     "note": "2026-04-08_1423_DWXHdPuD7l-/DWXHdPuD7l- - Its wild how few people really grasp the last_description.md"
-    }
-   ]
-  },
-  {
    "account": "nyc_forfree",
    "saves": 6,
    "recent": 1,
@@ -2307,6 +2317,56 @@
      "shortcode": "DdwsRh5v750",
      "saved": "2026-10-01",
      "note": "2026-10-01_1256_DdwsRh5v750/DdwsRh5v750 - Open source today 4D Gaussian Splatting_description.md"
+    }
+   ]
+  },
+  {
+   "account": "thedigitalkinggg",
+   "saves": 5,
+   "recent": 3,
+   "first_saved": "2025-12-09",
+   "last_saved": "2026-12-19",
+   "valid": 0,
+   "useful": 4,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 4,
+    "Not researched": 1
+   },
+   "topics": [
+    "Coding Agent Configuration and Workflows",
+    "AI Study, Analysis and Reflection Prompts",
+    "Web and App Development Practices"
+   ],
+   "posts": [
+    {
+     "shortcode": "Dg_QoGNxMKo",
+     "saved": "2026-12-19",
+     "note": "2026-12-19_1749_Dg_QoGNxMKo/Dg_QoGNxMKo_description.md"
+    },
+    {
+     "shortcode": "DgvKeWmxESR",
+     "saved": "2026-12-10",
+     "note": "2026-12-10_1247_DgvKeWmxESR/DgvKeWmxESR_description.md"
+    },
+    {
+     "shortcode": "DegASWXxIDY",
+     "saved": "2026-10-16",
+     "note": "2026-10-16_0010_DegASWXxIDY/DegASWXxIDY_description.md"
+    },
+    {
+     "shortcode": "DTO0tTFkV-h",
+     "saved": "2026-01-07",
+     "note": "2026-01-07_2215_DTO0tTFkV-h/DTO0tTFkV-h - 7 Essential AI Prompts You Cant Miss_description.md"
+    },
+    {
+     "shortcode": "DR--1uRkaib",
+     "saved": "2025-12-09",
+     "note": "2025-12-09_1137_DR--1uRkaib/DR--1uRkaib - Comment DESIGN to get the link_description.md"
     }
    ]
   },
@@ -2873,50 +2933,6 @@
      "shortcode": "DbcHWoBgg6P",
      "saved": "2026-07-31",
      "note": "2026-07-31_1642_DbcHWoBgg6P/DbcHWoBgg6P - 1 What does a healthy relationship look like to_description.md"
-    }
-   ]
-  },
-  {
-   "account": "thedigitalkinggg",
-   "saves": 4,
-   "recent": 2,
-   "first_saved": "2025-12-09",
-   "last_saved": "2026-12-19",
-   "valid": 0,
-   "useful": 4,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 4
-   },
-   "topics": [
-    "Coding Agent Configuration and Workflows",
-    "AI Study, Analysis and Reflection Prompts",
-    "Web and App Development Practices"
-   ],
-   "posts": [
-    {
-     "shortcode": "Dg_QoGNxMKo",
-     "saved": "2026-12-19",
-     "note": "2026-12-19_1749_Dg_QoGNxMKo/Dg_QoGNxMKo_description.md"
-    },
-    {
-     "shortcode": "DegASWXxIDY",
-     "saved": "2026-10-16",
-     "note": "2026-10-16_0010_DegASWXxIDY/DegASWXxIDY_description.md"
-    },
-    {
-     "shortcode": "DTO0tTFkV-h",
-     "saved": "2026-01-07",
-     "note": "2026-01-07_2215_DTO0tTFkV-h/DTO0tTFkV-h - 7 Essential AI Prompts You Cant Miss_description.md"
-    },
-    {
-     "shortcode": "DR--1uRkaib",
-     "saved": "2025-12-09",
-     "note": "2025-12-09_1137_DR--1uRkaib/DR--1uRkaib - Comment DESIGN to get the link_description.md"
     }
    ]
   },
@@ -5575,6 +5591,37 @@
    ]
   },
   {
+   "account": "jamesokoye_",
+   "saves": 2,
+   "recent": 2,
+   "first_saved": "2026-10-29",
+   "last_saved": "2026-12-10",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 1,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1,
+    "Nothing to find": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DgQmxE3RmFP",
+     "saved": "2026-12-10",
+     "note": "2026-12-10_1458_DgQmxE3RmFP/DgQmxE3RmFP_description.md"
+    },
+    {
+     "shortcode": "DeZ76TDoOTw",
+     "saved": "2026-10-29",
+     "note": "2026-10-29_2344_DeZ76TDoOTw/DeZ76TDoOTw_description.md"
+    }
+   ]
+  },
+  {
    "account": "justinmendez.ai",
    "saves": 2,
    "recent": 2,
@@ -5982,15 +6029,15 @@
    "recent": 2,
    "first_saved": "2026-11-17",
    "last_saved": "2026-12-22",
-   "valid": 0,
-   "useful": 0,
+   "valid": 1,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 1,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1,
+    "Valid": 1,
     "Nothing to find": 1
    },
    "topics": [],
@@ -12099,15 +12146,15 @@
    "recent": 1,
    "first_saved": "2026-12-22",
    "last_saved": "2026-12-22",
-   "valid": 0,
-   "useful": 0,
+   "valid": 1,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Valid": 1
    },
    "topics": [],
    "posts": [
@@ -13025,31 +13072,6 @@
      "shortcode": "DhEwyqUA7NP",
      "saved": "2026-12-17",
      "note": "2026-12-17_2325_DhEwyqUA7NP/DhEwyqUA7NP_description.md"
-    }
-   ]
-  },
-  {
-   "account": "jamesokoye_",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-10-29",
-   "last_saved": "2026-10-29",
-   "valid": 0,
-   "useful": 0,
-   "noise": 0,
-   "useful_share": null,
-   "fun": 1,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Nothing to find": 1
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "DeZ76TDoOTw",
-     "saved": "2026-10-29",
-     "note": "2026-10-29_2344_DeZ76TDoOTw/DeZ76TDoOTw_description.md"
     }
    ]
   },
@@ -16886,14 +16908,14 @@
    "first_saved": "2026-12-22",
    "last_saved": "2026-12-22",
    "valid": 0,
-   "useful": 0,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Partly valid": 1
    },
    "topics": [],
    "posts": [
