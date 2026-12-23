@@ -34,3 +34,12 @@ If you want my help using your astrology to make more money and stop wrestling y
 Comment Claim and I’ll send you all the details!! 
 
 #scorpio #scorpio♏ #scorpioseason #astrology #astrologytiktok
+
+## Research
+
+* Verdict: Promo. The reel promotes the creator's paid astrology business program, CLAIM. Its three tips are ordinary business advice, and nothing in the post shows they apply to Scorpios in particular.
+* Checked: 2026-12-23 by claude-sonnet-5-6
+
+### Not found
+
+The post says CLAIM details are sent after commenting "Claim". One web search found no public page, price or description for the program. The vault and other saved posts showed no match for the creator.

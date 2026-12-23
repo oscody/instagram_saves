@@ -50640,5 +50640,220 @@
   "cost_usd": 0.08210830000000001,
   "checked_at": "2026-12-23",
   "note": "2026-12-22_2319_DhPMQi0xO18/DhPMQi0xO18_description.md"
+ },
+ "DhQsMf1A0Us": {
+  "verdict": "promo",
+  "verdict_reason": "The reel promotes the creator's paid astrology business program, CLAIM. Its three tips are ordinary business advice, and nothing in the post shows they apply to Scorpios in particular.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The post says CLAIM details are sent after commenting \"Claim\". One web search found no public page, price or description for the program. The vault and other saved posts showed no match for the creator.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0574941,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-22_2230_DhQsMf1A0Us/DhQsMf1A0Us_description.md"
+ },
+ "DhIxDTipAzn": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The advice to give each graphics term a specific target in the scene is sound, and the reel itself names all 16 terms. The full guide is sent only by DM after commenting JUNGLE and no public copy turned up. The reel's demo was not independently tested.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Dg9sZJkjK7l",
+    "relation": "similar",
+    "why": "An open-source agent skill for making three.js scenes look cinematic, with post processing, god rays and volumetric clouds."
+   },
+   {
+    "shortcode": "DgrBC7zEaLp",
+    "relation": "similar",
+    "why": "A detailed prompt for more realistic code-built 3D scenes, with named techniques assigned to specific elements and staged review against references."
+   },
+   {
+    "shortcode": "DhO8tDmxNhI",
+    "relation": "similar",
+    "why": "A prompting tip for better visuals in AI-built 3D scenes, using the general line \"make visuals look better\" rather than targeted terms."
+   }
+  ],
+  "steps": [
+   "Surfaces (from the reel): displacement mapping to break up cliffs; procedural texture for wood grain on the bridge; alpha mask to cut slits in leaves.",
+   "Vegetation and placement: fractal tree to fill the canopy; Poisson disc sampling to scatter ferns along the banks; texture splatting to blend moss into limestone.",
+   "Water: planar reflection to mirror the gorge; flow map distortion for rushing water; particle system for spray; turbulence texture to break the waterfall into strands.",
+   "Light: soft shadows across the planks; ambient occlusion in cracks; volumetric lighting through the trees.",
+   "Detail: edge wear (heard as \"Edgeware\") to chip planks and fray ropes; subsurface scattering for sunlit leaves; global illumination to bounce light off the water.",
+   "Write each request as term + object + visible result, for example \"Poisson disc sampling: scatter ferns along the banks\"."
+  ],
+  "not_found": "The JUNGLE guide is DM-only. Two web searches for the creator and guide, one search on the techniques and one GitHub repository search found no public copy, scene code or creator site. The vault has no note on this post that I could find.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.21151190000000003,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-22_2227_DhIxDTipAzn/DhIxDTipAzn_description.md"
+ },
+ "DhO8tDmxNhI": {
+  "verdict": "valid",
+  "verdict_reason": "Anthropic's Opus 5.6 prompting guide has the exact line \"Make visuals look better.\" and gives the same 15–40% extra output tokens. The creator's own results (five of six better, 59% more tokens) come from one run each and were not independently tested.",
+  "resources": [
+   {
+    "name": "Prompting Claude Opus 5.6 (Anthropic docs), section \"Ask for more polished visual work\"",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6#visual-quality",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "I opened the page: it has the four-word prompt, names artifacts, webpages and 3D scenes, reports about 15–40% more output tokens, and says Claude Code doesn't need the page's prompts added."
+   }
+  ],
+  "steps": [
+   "Add this to the user message that asks for the visual work (not the system prompt): Make visuals look better.",
+   "Use it for artifacts, webpages, 3D scenes and illustrations. Anthropic says it improved most visuals, especially illustrations and graphics.",
+   "Expect about 15–40% more output tokens and considerably longer requests, so save it for work people will see.",
+   "The guide is for direct API use on Claude Opus 5.6. It says you don't need to add its prompts to Claude Code itself."
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Dg22EtwmD9x",
+    "relation": "similar",
+    "why": "Lists Claude Code skills including Anthropic's frontend-design, another way to get more polished web visuals."
+   },
+   {
+    "shortcode": "Dg9sZJkjK7l",
+    "relation": "similar",
+    "why": "An open-source agent skill for making three.js scenes look more cinematic."
+   },
+   {
+    "shortcode": "DgrBC7zEaLp",
+    "relation": "similar",
+    "why": "A detailed prompt for more realistic code-built 3D scenes with Claude."
+   },
+   {
+    "shortcode": "DhIxDTipAzn",
+    "relation": "similar",
+    "why": "Also improves AI-built 3D visuals by prompting, but pairs specific graphics terms with specific objects instead of one general line."
+   }
+  ],
+  "not_found": "The creator's six test prompts and outputs were not looked for, so the 59% figure and the before/after comparison are unchecked. The vault has no note on this tip that a name search turned up.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1259878,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-22_1859_DhO8tDmxNhI/DhO8tDmxNhI_description.md"
+ },
+ "DhQlB5uoT57": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Harness² is a real Google Cloud AI Research and Northwestern repo, but GLM-5 with it only beats Gemini 3.5 Flash's unimproved harness on WorkBuddy-Bench (75.7 vs 72.4 on OpenCode). When Gemini also uses Harness² it stays ahead (77.5 vs 75.7), and at k=5 it is 80.8 vs 79.6.",
+  "resources": [
+   {
+    "name": "google-research/harness2",
+    "url": "https://github.com/google-research/harness2",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: Apache 2.0, harness2-setup command, task-level Propose-Probe-Compose and harness-level recursion with frozen weights, matching the screenshots."
+   },
+   {
+    "name": "Harness² project page",
+    "url": "https://harness2.github.io",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The post's source link; it names the authors and links to the repo and paper."
+   },
+   {
+    "name": "Harness²: Recursive Agent Harnessing for an Open World (arXiv 2610.14224)",
+    "url": "https://arxiv.org/abs/2610.14224",
+    "kind": "paper",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Read the first 100,000 characters of the HTML version (arxiv.org/html/2610.14224v1), including the GLM-5 and Gemini result figures."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/Recursive Harness Memory 10x Better.md",
+    "covers": "A different Google and Penn State paper (arXiv 2611.18856) on self-improving harnesses with a memory of why each edit was made, with build steps. It does not cover Harness²."
+   },
+   {
+    "path": "1. Projects/Projects/Projects.md",
+    "covers": "Lists the Recursive Harness Memory note as a #todo. No Harness² link."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DWTw4T4EtjV",
+    "relation": "similar",
+    "why": "Uses Karpathy's autoresearch keep-or-revert loop to improve prompts by testing each change, a simpler form of the same idea."
+   },
+   {
+    "shortcode": "DYRPGf0ujs4",
+    "relation": "similar",
+    "why": "Covers PAI and OpenSpace, which have self-improving loop designs for agent setups."
+   }
+  ],
+  "steps": [
+   "Clone https://github.com/google-research/harness2, then run `uv venv --python 3.12 .venv`, `source .venv/bin/activate` and `uv pip install -e '.[render]'`.",
+   "Try the demo, which needs no credentials: `harness2-demo --output runs/demo --k 2`.",
+   "For real runs, install Node.js 20+ and the Google Cloud CLI (Docker for WorkBuddy-Bench, pandoc and poppler for LAB). Copy `.env.example` to `.env`, set your Vertex AI project and model IDs, and run `gcloud auth application-default login`.",
+   "Set up a benchmark: `harness2-setup lab` (or `jb`, `wb`), then `harness2-check --bench lab`.",
+   "Start small to limit API cost: `harness2 --bench lab --k 1 --mode parallel --only-domains antitrust-competition --max-tasks 1`. Add `--dry-run` to preview without model calls.",
+   "Score it with `harness2-judge` and `harness2-report`, using the same `--bench`, `--k` and `--mode`.",
+   "The default executor is OpenCode; use `--substrate cx` for Codex (see docs/SETUP.md for the bridge).",
+   "Restrict network access first: executor network access is unrestricted and Codex runs with its sandbox disabled."
+  ],
+  "not_found": "The end of the paper's HTML (last 68,866 characters) was not read, and I did not install or run the repo. No dollar cost per run was found in the part read. The docs don't say whether the main models can run outside Vertex AI. I did not check the \"trending\" claim. The repo says it is not an officially supported Google product, and its documented commands run on three benchmarks, so using it on your own tasks may take extra work.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.17962519999999998,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-22_1858_DhQlB5uoT57/DhQlB5uoT57_description.md"
+ },
+ "DhLHD4Vs26C": {
+  "verdict": "unresolved",
+  "verdict_reason": "The creator only sends the material if you comment \"2027\", and my searches found no public copy of it. The idea itself is plausible: a separate public guide describes having Claude interview you and then build a 2027 dashboard.",
+  "resources": [
+   {
+    "name": "Build Your Own 2027 Dashboard With AI (No Coding, Free), by 90s Mom AI",
+    "url": "https://the90smomai.substack.com/p/build-your-own-2027-dashboard-with",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Opened it: it is a different author's free alternative with the same flow (Claude interviews you, then builds a 2027 dashboard with a vision board and goals), not joaog.ai's \"Best Year Ever\" app."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/search - Make Claude interview you - instagram saves.md",
+    "covers": "Collects \"have the AI interview you first\" prompts from other saved posts. It is related only, with no 2027 dashboard or this post."
+   },
+   {
+    "path": "2. Areas/Career Development/Career coach/Clementina Adetoro/Career Acceleration/vision board.md",
+    "covers": "Your own coaching vision board, as a Google Slides link. It is not about this app."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Dg6EFK6BVxD",
+    "relation": "similar",
+    "why": "Gives a one-line prompt to have ChatGPT or another AI draw a 2027 vision board from what it knows about you."
+   }
+  ],
+  "steps": [
+   "These steps come from the 90s Mom AI alternative guide, not from the creator. To get the creator's own version, comment \"2027\" on the reel.",
+   "In Claude, go to Settings > Capabilities and turn on \"Create and edit files\".",
+   "Start a new chat and ask Claude to interview you one question at a time (about 10 to 15 questions): your 2026 reflection, current life and time, a 2027 brain dump, top wants and what usually stops you. End with a summary.",
+   "Check and correct the summary.",
+   "In the same chat, ask for an interactive dashboard artifact built from your answers: vision board, goals with quarterly milestones, prioritized actions, progress bars, monthly review, and \"Copy my data\" and \"Load my data\" buttons. The full prompts are in the guide.",
+   "To match the reel, also ask for a year timeline to December 2027, a word of the year, a month calendar and life-area scores with next moves.",
+   "Click through every section, then ask for changes one at a time.",
+   "Before closing, copy your data and save it. The guide says that on the free plan the dashboard can't save data by itself."
+  ],
+  "not_found": "joaog.ai's \"Best Year Ever\" app and prompt: no public copy, repo or creator page turned up in the vault, saved posts or web searches. The reel's claim that Claude built it could not be checked.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1378739,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-22_1641_DhLHD4Vs26C/DhLHD4Vs26C_description.md"
  }
 }

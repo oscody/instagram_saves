@@ -2044,6 +2044,39 @@
   ]
  },
  {
+  "shortcode": "DhLHD4Vs26C",
+  "list": "comment_to_get",
+  "stage": "research",
+  "type": "gated",
+  "status": "needs_you",
+  "reason": "joaog.ai's \"Best Year Ever\" app and prompt: no public copy, repo or creator page turned up in the vault, saved posts or web searches. The reel's claim that Claude built it could not be checked.",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/reel/DhLHD4Vs26C/",
+  "author": "joaog.ai",
+  "title": "Claude-built \"Best Year Ever\" 2027 planning dashboard",
+  "covered_by": [
+   {
+    "shortcode": "Dg6EFK6BVxD",
+    "relation": "similar"
+   }
+  ],
+  "next_retry": null,
+  "attempts": [],
+  "added_at": "2026-12-23T12:24:39-05:00",
+  "updated_at": "2026-12-23T12:24:39-05:00",
+  "history": [
+   {
+    "at": "2026-12-23T12:24:39-05:00",
+    "event": "added: gated"
+   },
+   {
+    "at": "2026-12-23T12:24:39-05:00",
+    "event": "needs you: comment keyword unclear"
+   }
+  ]
+ },
+ {
   "shortcode": "DcrFYPLJ4cI",
   "list": "comment_to_get",
   "stage": "research",
@@ -2594,6 +2627,30 @@
    {
     "at": "2026-12-21T08:30:34-05:00",
     "event": "added: not_found"
+   }
+  ]
+ },
+ {
+  "shortcode": "DgxjZlqiCoe",
+  "list": "other",
+  "stage": "download",
+  "type": "download_failed",
+  "status": "open",
+  "reason": "HTTP 400 on /media/4049173230039607838/info/",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/p/DgxjZlqiCoe/",
+  "author": "quantumfield.ai",
+  "title": null,
+  "covered_by": [],
+  "next_retry": null,
+  "attempts": [],
+  "added_at": "2026-12-23T12:24:39-05:00",
+  "updated_at": "2026-12-23T12:24:39-05:00",
+  "history": [
+   {
+    "at": "2026-12-23T12:24:39-05:00",
+    "event": "added: download_failed"
    }
   ]
  },
