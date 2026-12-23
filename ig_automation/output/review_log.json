@@ -4111,5 +4111,29 @@
   "kind": "digest",
   "title": "Claude Code best practices",
   "times": 1
+ },
+ {
+  "at": "2026-12-22T21:00:52-05:00",
+  "event": "no reply",
+  "id": "P12",
+  "kind": "playbook",
+  "title": "Semantic code search with Claude Context (MCP)",
+  "sent_at": "2026-12-19T05:00:58-05:00"
+ },
+ {
+  "at": "2026-12-22T21:00:52-05:00",
+  "event": "parked",
+  "id": "P12",
+  "kind": "playbook",
+  "title": "Semantic code search with Claude Context (MCP)",
+  "times": 3
+ },
+ {
+  "at": "2026-12-22T21:01:05-05:00",
+  "event": "sent",
+  "id": "P19",
+  "kind": "playbook",
+  "title": "Anti-laziness task gates (unlazy skill)",
+  "times": 1
  }
 ]
