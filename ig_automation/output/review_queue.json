@@ -1159,7 +1159,7 @@
    "kind": "digest",
    "key": "digest:https://github.com/wrg32786/aigent-os",
    "title": "aigent-os",
-   "status": "sent",
+   "status": "parked",
    "sends": [
     {
      "at": "2026-12-12T08:00:57-05:00"
@@ -1172,7 +1172,8 @@
     }
    ],
    "replies": [],
-   "added_at": "2026-12-12T08:00:52-05:00"
+   "added_at": "2026-12-12T08:00:52-05:00",
+   "parked_at": "2026-12-22T19:00:52-05:00"
   },
   "focus:The implementation notes prompt": {
    "id": "F8",
@@ -1491,11 +1492,25 @@
    ],
    "replies": [],
    "added_at": "2026-12-22T14:00:52-05:00"
+  },
+  "digest:https://www.mindstudio.ai/blog/anthropic-claude-code-best-practices-2025/": {
+   "id": "D21",
+   "kind": "digest",
+   "key": "digest:https://www.mindstudio.ai/blog/anthropic-claude-code-best-practices-2025/",
+   "title": "Claude Code best practices",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-12-22T19:00:58-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-12-22T19:00:52-05:00"
   }
  },
  "next_number": {
   "P": 19,
-  "D": 21,
+  "D": 22,
   "F": 11,
   "X": 12
  },
