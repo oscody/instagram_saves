@@ -1057,7 +1057,7 @@
    "kind": "focus",
    "key": "focus:Codex automations (heartbeats) for app maintenance",
    "title": "Codex automations (heartbeats) for app maintenance",
-   "status": "sent",
+   "status": "parked",
    "sends": [
     {
      "at": "2026-12-11T10:00:59-05:00"
@@ -1070,7 +1070,8 @@
     }
    ],
    "replies": [],
-   "added_at": "2026-12-11T10:00:52-05:00"
+   "added_at": "2026-12-11T10:00:52-05:00",
+   "parked_at": "2026-12-23T10:00:52-05:00"
   },
   "deadend:DYXX9klBI0c:research": {
    "id": "X8",
@@ -1551,12 +1552,26 @@
    ],
    "replies": [],
    "added_at": "2026-12-23T08:00:52-05:00"
+  },
+  "focus:Turn one study book into a skill with book-to-skill": {
+   "id": "F11",
+   "kind": "focus",
+   "key": "focus:Turn one study book into a skill with book-to-skill",
+   "title": "Turn one study book into a skill with book-to-skill",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-12-23T10:01:01-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-12-23T10:00:52-05:00"
   }
  },
  "next_number": {
   "P": 21,
   "D": 23,
-  "F": 11,
+  "F": 12,
   "X": 12
  },
  "replies_checked_until": 1795023429.0

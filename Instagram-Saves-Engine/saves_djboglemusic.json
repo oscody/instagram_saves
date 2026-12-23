@@ -1,10 +1,10 @@
 {
   "account": "djboglemusic",
   "source": "saves",
-  "synced_at": "2026-12-21T12:09:22-05:00",
+  "synced_at": "2026-12-23T10:17:06-05:00",
   "all_posts_count": null,
   "collections_complete": true,
-  "last_full_read": "2026-12-16T09:19:33-05:00",
+  "last_full_read": "2026-12-23T10:17:06-05:00",
   "link_count": 497,
   "in_chat_count": 326,
   "collections": {
@@ -107,7 +107,7 @@
     "17859724314026878": {
       "name": "Nyc eats",
       "count": 62,
-      "readable": 60,
+      "readable": 59,
       "count_at_read": 62
     },
     "17843676239664678": {
@@ -238,7 +238,7 @@
     "18068272084777469": {
       "name": "Ja 2025 carnival",
       "count": 7,
-      "readable": 2,
+      "readable": 3,
       "count_at_read": 7
     },
     "18060181216634658": {
@@ -354,7 +354,7 @@
     "1205311995256015": {
       "name": "content",
       "count": 2,
-      "readable": 2,
+      "readable": 0,
       "count_at_read": 2
     }
   },
@@ -7180,11 +7180,17 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
+      "downloaded": true,
       "transcribed": false,
-      "described": false,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Cpf2EScJwL1 - All I want for my Birthday is to see LIVE 2023.jpg"
+      ],
+      "ai_title": "2 Chainz live at Mochafest Jamaica 2023",
+      "summary": "Event promo for the BlackOut party by Mochafest Jamaica, with a 2 Chainz performance at Wavz Beach, Negril on May 26 at 10pm, theme \"Sexy in Black\". The post says tickets are on mochafest.com and that the party pass includes the show.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7207,11 +7213,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Cm7io67DHDQ - The rain didnt stop the vibes I want to say thank.mp4",
+        "Cm7io67DHDQ - The rain didnt stop the vibes I want to say thank.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Reggae Fest Live New Year's Eve crowd recap",
+      "summary": "A thank-you recap from a Reggae Fest Live New Year's Eve show at the Kings Theatre, with a crowd filling the venue waving glow sticks and a countdown to midnight in the audio. The post is a promotional event video and does not teach anything.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7234,11 +7248,17 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
+      "downloaded": true,
       "transcribed": false,
-      "described": false,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CpgKCW7OpgU - So many of you have been asking.jpg"
+      ],
+      "ai_title": "Shonen Pump #6 90s Bashment Edition party",
+      "summary": "An event flyer announcing Shonen Pump #6, a 90s Anime Bashment party on March 31, 2023, 10pm-3am at Luv-Story Bar in Brooklyn, with a 90s anime cosplay theme, video games, guest cosplayers and a guest DJ. Tickets are $17 early bird, $21 advanced and $25 at the door, sold through the link given.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7257,11 +7277,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Cozv7ZjMJpO - Is Dubai on your bucket list Im going back in.mp4",
+        "Cozv7ZjMJpO - Is Dubai on your bucket list Im going back in.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Dubai trip reel: Aura Skypool, desert ATVs, dinner",
+      "summary": "A travel reel from @kemoy_martin showing a Dubai trip: the Aura Skypool infinity pool at sunset, a desert ATV ride with a group, and dinner in the sky. The caption invites followers to join a Dubai trip in April and a travel and wealth community with a giveaway.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7284,11 +7312,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Cm9jgqrKwYP - nyc date ideas under 10.mp4",
+        "Cm9jgqrKwYP - nyc date ideas under 10.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Free NYC date spot: Pier 35 swings",
+      "summary": "A free NYC date idea recommending Pier 35 for its giant swings, skyline views of the Manhattan and Brooklyn bridges, and calm atmosphere. The creator says it is best visited at night, when it is less crowded.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7311,11 +7347,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CpX3Gr4Dh-i - Coming This March NYC FIRST STOP FULLY CHARGE.mp4",
+        "CpX3Gr4Dh-i - Coming This March NYC FIRST STOP FULLY CHARGE.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Fully Charge Dancehall Workshops and Battles",
+      "summary": "An event announcement for the Fully Charge dancehall workshops and battles in New York City on March 25–26, listing the workshop teachers and times at Ripley Grier Studios and Movers Bodega, plus a battle on March 26. Tickets and battle registration are directed to the link in the bio.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7392,11 +7436,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Cmby5IbJ7xq - The key is PRACTICE.mp4",
+        "Cmby5IbJ7xq - The key is PRACTICE.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Afro leg work basics: base movements and tippy toes",
+      "summary": "A dancer in a grey room demonstrates basic afro leg work footwork, with on-screen labels for base movements, tippy toes sequences, and a 1,2,3 count. The caption stresses daily practice.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7419,11 +7471,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CnK8gQqhY1y - GENERAL Dance is food for life.mp4",
+        "CnK8gQqhY1y - GENERAL Dance is food for life.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Group dance video at a gas station",
+      "summary": "A night-time video of a group of men performing a choreographed dance outside a gas station, with the caption tagging \"GENERAL\" and North Coast hashtags and saying \"Dance is food for life.\" The spoken audio is song lyrics rather than instruction.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-23"
     },
     {
       "sent_at": "Dec 16, 2026, 09:11 AM",
@@ -7477,11 +7537,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CnV2N1HqVbA - HOW CARIBBEAN ARE YOU.mp4",
+        "CnV2N1HqVbA - HOW CARIBBEAN ARE YOU.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "How Caribbean Are You? Checklist Dance Reel",
+      "summary": "A dance reel with an on-screen \"How Caribbean Are U\" checklist running from 10% to 100%, with the 10% through 50% or higher rows ticked as a man in a red, yellow and green bandana dances on a porch. The caption credits a dancer and asks viewers to follow and submit posts through a link in the bio.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7504,11 +7572,74 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CnKvBpzPxPj - This is Dancehall_1.mp4",
+        "CnKvBpzPxPj - This is Dancehall_2.mp4",
+        "CnKvBpzPxPj - This is Dancehall_3.mp4",
+        "CnKvBpzPxPj - This is Dancehall_4.mp4",
+        "CnKvBpzPxPj - This is Dancehall_5.mp4",
+        "CnKvBpzPxPj - This is Dancehall_6.mp4",
+        "CnKvBpzPxPj - This is Dancehall_7.mp4",
+        "CnKvBpzPxPj - This is Dancehall_8.mp4",
+        "CnKvBpzPxPj - This is Dancehall_9.mp4",
+        "CnKvBpzPxPj_carousel_audio.mp3"
+      ],
+      "carousel_audio_sources": [
+        {
+          "file": "CnKvBpzPxPj - This is Dancehall_1.mp4",
+          "start_seconds": 0.0,
+          "end_seconds": 59.9693125
+        },
+        {
+          "file": "CnKvBpzPxPj - This is Dancehall_2.mp4",
+          "start_seconds": 59.9693125,
+          "end_seconds": 119.9943125
+        },
+        {
+          "file": "CnKvBpzPxPj - This is Dancehall_3.mp4",
+          "start_seconds": 119.9943125,
+          "end_seconds": 179.972875
+        },
+        {
+          "file": "CnKvBpzPxPj - This is Dancehall_4.mp4",
+          "start_seconds": 179.972875,
+          "end_seconds": 234.4715
+        },
+        {
+          "file": "CnKvBpzPxPj - This is Dancehall_5.mp4",
+          "start_seconds": 234.4715,
+          "end_seconds": 294.4834375
+        },
+        {
+          "file": "CnKvBpzPxPj - This is Dancehall_6.mp4",
+          "start_seconds": 294.4834375,
+          "end_seconds": 354.45275
+        },
+        {
+          "file": "CnKvBpzPxPj - This is Dancehall_7.mp4",
+          "start_seconds": 354.45275,
+          "end_seconds": 389.8460625
+        },
+        {
+          "file": "CnKvBpzPxPj - This is Dancehall_8.mp4",
+          "start_seconds": 389.8460625,
+          "end_seconds": 426.7326875
+        },
+        {
+          "file": "CnKvBpzPxPj - This is Dancehall_9.mp4",
+          "start_seconds": 426.7326875,
+          "end_seconds": 486.744625
+        }
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "This is Dancehall: street dance montage",
+      "summary": "A nine-slide carousel of outdoor dancehall footage: a performer on a stage, and groups of dancers moving together on a street in a crowd. The caption reads \"This is Dancehall\" and credits the Dancehall Mecca account.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-23"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -9956,60 +10087,6 @@
       "files": []
     },
     {
-      "sent_at": "Dec 18, 2026, 08:04 AM",
-      "url": "https://instagram.com/p/DhBSGBKknsy/",
-      "shortcode": "DhBSGBKknsy",
-      "type": "Carousel",
-      "author": "tiffbknowinn",
-      "caption": "Views",
-      "source": "saves",
-      "media_id": "4053600718015331122",
-      "product_type": "carousel_container",
-      "published_at": "2026-12-16T13:48:03-05:00",
-      "first_seen": "2026-12-18",
-      "found_in": "collection",
-      "collection_ids": [
-        "1205311995256015"
-      ],
-      "collections": [
-        "content"
-      ],
-      "still_saved": true,
-      "in_chat": true,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
-      "error": false,
-      "files": []
-    },
-    {
-      "sent_at": "Dec 18, 2026, 08:04 AM",
-      "url": "https://instagram.com/p/DaODTgzlN_y/",
-      "shortcode": "DaODTgzlN_y",
-      "type": "Carousel",
-      "author": "lustoverneshh",
-      "caption": "Summer time = Less Clothes",
-      "source": "saves",
-      "media_id": "3931094059775746034",
-      "product_type": "carousel_container",
-      "published_at": "2026-06-30T14:09:11-04:00",
-      "first_seen": "2026-12-18",
-      "found_in": "collection",
-      "collection_ids": [
-        "1205311995256015"
-      ],
-      "collections": [
-        "content"
-      ],
-      "still_saved": true,
-      "in_chat": true,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
-      "error": false,
-      "files": []
-    },
-    {
       "sent_at": "Nov 17, 2026, 09:53 PM",
       "url": "https://instagram.com/reel/DZ7pZrJgXpn/",
       "shortcode": "DZ7pZrJgXpn",
@@ -12036,33 +12113,6 @@
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
-      "url": "https://instagram.com/reel/CyGv5giO2Mk/",
-      "shortcode": "CyGv5giO2Mk",
-      "type": "Reel",
-      "author": "seymanyc",
-      "caption": "✨✨✨\n@nubeluzbyjose \n@publichotels \n@1hotel.bklynbridge \n@springplace \n@manhatta_nyc \n@opheliany \n@peakhudsonyards \n@barblondeau \n@overstory \n@chezzou \n@daintreenyc \n@dearirving \n@theskylarknyc \n@thehighlightroomnyc \n@panoramaroomnyc \n\n✨✨✨\n.\n.\n#nyc #rooftop",
-      "source": "saves",
-      "media_id": "3208462444678308644",
-      "product_type": "clips",
-      "published_at": "2023-10-07T13:09:33-04:00",
-      "first_seen": "2026-11-17",
-      "found_in": "collection",
-      "collection_ids": [
-        "17859724314026878"
-      ],
-      "collections": [
-        "Nyc eats"
-      ],
-      "still_saved": true,
-      "in_chat": true,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
-      "error": false,
-      "files": []
-    },
-    {
-      "sent_at": "Nov 17, 2026, 09:53 PM",
       "url": "https://instagram.com/reel/Cy0IxufqLq8/",
       "shortcode": "Cy0IxufqLq8",
       "type": "Reel",
@@ -13252,6 +13302,34 @@
       "files": []
     },
     {
+      "sent_at": "Nov 17, 2026, 09:53 PM",
+      "url": "https://instagram.com/p/C5i7TBDuMOo/",
+      "shortcode": "C5i7TBDuMOo",
+      "type": "Post",
+      "author": "yanwill.esq",
+      "caption": "No behavior 🎶🎶🎶🇯🇲",
+      "source": "saves",
+      "media_id": "3342494665012724648",
+      "product_type": "feed",
+      "published_at": "2024-04-09T11:27:16-04:00",
+      "first_seen": "2026-11-17",
+      "found_in": "collection",
+      "collection_ids": [
+        "18068272084777469"
+      ],
+      "collections": [
+        "Ja 2025 carnival"
+      ],
+      "still_saved": true,
+      "in_chat": true,
+      "downloaded": false,
+      "transcribed": false,
+      "described": false,
+      "error": false,
+      "files": [],
+      "unsaved_seen": "2026-12-16"
+    },
+    {
       "sent_at": "Nov 30, 2026, 02:16 PM",
       "url": "https://instagram.com/p/DEGbZweNji7/",
       "shortcode": "DEGbZweNji7",
@@ -14116,6 +14194,90 @@
       "files": []
     },
     {
+      "sent_at": "Dec 18, 2026, 08:04 AM",
+      "url": "https://instagram.com/p/DhBSGBKknsy/",
+      "shortcode": "DhBSGBKknsy",
+      "type": "Carousel",
+      "author": "tiffbknowinn",
+      "caption": "Views",
+      "source": "saves",
+      "media_id": "4053600718015331122",
+      "product_type": "carousel_container",
+      "published_at": "2026-12-16T13:48:03-05:00",
+      "first_seen": "2026-12-18",
+      "found_in": "collection",
+      "collection_ids": [
+        "1205311995256015"
+      ],
+      "collections": [
+        "content"
+      ],
+      "still_saved": false,
+      "in_chat": true,
+      "downloaded": false,
+      "transcribed": false,
+      "described": false,
+      "error": false,
+      "files": [],
+      "unsaved_seen": "2026-12-23"
+    },
+    {
+      "sent_at": "Dec 18, 2026, 08:04 AM",
+      "url": "https://instagram.com/p/DaODTgzlN_y/",
+      "shortcode": "DaODTgzlN_y",
+      "type": "Carousel",
+      "author": "lustoverneshh",
+      "caption": "Summer time = Less Clothes",
+      "source": "saves",
+      "media_id": "3931094059775746034",
+      "product_type": "carousel_container",
+      "published_at": "2026-06-30T14:09:11-04:00",
+      "first_seen": "2026-12-18",
+      "found_in": "collection",
+      "collection_ids": [
+        "1205311995256015"
+      ],
+      "collections": [
+        "content"
+      ],
+      "still_saved": false,
+      "in_chat": true,
+      "downloaded": false,
+      "transcribed": false,
+      "described": false,
+      "error": false,
+      "files": [],
+      "unsaved_seen": "2026-12-23"
+    },
+    {
+      "sent_at": "Nov 17, 2026, 09:53 PM",
+      "url": "https://instagram.com/reel/CyGv5giO2Mk/",
+      "shortcode": "CyGv5giO2Mk",
+      "type": "Reel",
+      "author": "seymanyc",
+      "caption": "✨✨✨\n@nubeluzbyjose \n@publichotels \n@1hotel.bklynbridge \n@springplace \n@manhatta_nyc \n@opheliany \n@peakhudsonyards \n@barblondeau \n@overstory \n@chezzou \n@daintreenyc \n@dearirving \n@theskylarknyc \n@thehighlightroomnyc \n@panoramaroomnyc \n\n✨✨✨\n.\n.\n#nyc #rooftop",
+      "source": "saves",
+      "media_id": "3208462444678308644",
+      "product_type": "clips",
+      "published_at": "2023-10-07T13:09:33-04:00",
+      "first_seen": "2026-11-17",
+      "found_in": "collection",
+      "collection_ids": [
+        "17859724314026878"
+      ],
+      "collections": [
+        "Nyc eats"
+      ],
+      "still_saved": false,
+      "in_chat": true,
+      "downloaded": false,
+      "transcribed": false,
+      "described": false,
+      "error": false,
+      "files": [],
+      "unsaved_seen": "2026-12-23"
+    },
+    {
       "sent_at": "Nov 17, 2026, 09:53 PM",
       "url": "https://instagram.com/p/DbGuJPnjqI4/",
       "shortcode": "DbGuJPnjqI4",
@@ -14353,34 +14515,6 @@
       ],
       "collections": [
         "Dance tutorial africa"
-      ],
-      "still_saved": false,
-      "in_chat": true,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
-      "error": false,
-      "files": [],
-      "unsaved_seen": "2026-12-16"
-    },
-    {
-      "sent_at": "Nov 17, 2026, 09:53 PM",
-      "url": "https://instagram.com/p/C5i7TBDuMOo/",
-      "shortcode": "C5i7TBDuMOo",
-      "type": "Post",
-      "author": "yanwill.esq",
-      "caption": "No behavior 🎶🎶🎶🇯🇲",
-      "source": "saves",
-      "media_id": "3342494665012724648",
-      "product_type": "feed",
-      "published_at": "2024-04-09T11:27:16-04:00",
-      "first_seen": "2026-11-17",
-      "found_in": "collection",
-      "collection_ids": [
-        "18068272084777469"
-      ],
-      "collections": [
-        "Ja 2025 carnival"
       ],
       "still_saved": false,
       "in_chat": true,

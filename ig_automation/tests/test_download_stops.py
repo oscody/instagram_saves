@@ -70,6 +70,14 @@ class CapSlot(unittest.TestCase):
         self.assertEqual(d.cap_reopens(tries[:31], 31), 1000 + day)  # exactly at the cap: the oldest one
         self.assertEqual(d.cap_reopens([5, 3, 9], 2), 5 + day)  # order of the list does not matter
 
+    def test_waits_for_room_for_the_whole_batch(self):
+        """2026-12-21: at the cap, a wake-up for each single slot gave 4 extra starts and a false 'failed' message."""
+        day = 24 * 3600
+        tries = [1000 + 60 * n for n in range(32)]
+        self.assertEqual(d.cap_reopens(tries, 32, room=10), 1000 + 60 * 9 + day)  # the 10th oldest has to age out
+        self.assertEqual(d.cap_reopens(tries, 32, room=99), 1000 + 60 * 31 + day)  # never later than the newest try
+        self.assertEqual(d.cap_reopens(tries + [5000] * 5, 32, room=10), 1000 + 60 * 14 + day)  # over the cap as well
+
 
 class Recheck(unittest.TestCase):
     def test_when_it_is_due(self):

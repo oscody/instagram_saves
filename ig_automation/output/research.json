@@ -50508,5 +50508,137 @@
   "cost_usd": 0.0114015,
   "checked_at": "2026-12-21",
   "note": "2026-11-17_2153_CpsfXl2sRdq/CpsfXl2sRdq - Mi neva let dem get to my medulla_description.md"
+ },
+ "DhMinfEAp49": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Pruning bloated CLAUDE.md or agents.md files is sound, widely repeated advice. The claim that labs are telling people to delete everything is overstated, and the \"no file beats a file\" comparison has no evidence behind it.",
+  "resources": [
+   {
+    "name": "The new rules of context engineering for Claude 5 generation models (Claude blog)",
+    "url": "https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "It appeared in search results as a Claude-published post about dropping old rules-heavy prompting. The URL redirects to claude.dev, a different host, which I did not open, so I couldn't check it against the post."
+   },
+   {
+    "name": "CLAUDE.md instruction audit (Better Stack)",
+    "url": "https://betterstack.com/community/guides/ai/claude-md-instruction-audit/",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "The search result is a guide to auditing CLAUDE.md instructions. It matches the post's advice to check whether each instruction is needed, but I did not open it."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DgNz0W3ExGF",
+    "relation": "similar",
+    "why": "The note's title says Anthropic's own engineers say to stop something. It mentions CLAUDE.md or agents.md, but I didn't read the note to confirm it is about trimming."
+   }
+  ],
+  "steps": [
+   "Open your CLAUDE.md or agents.md. It can be global or in the project.",
+   "Ask the agent: \"Show me what my CLAUDE.md contains. Is each instruction still necessary for the current model?\"",
+   "Delete rules that only fix old model mistakes, are obvious, or duplicate what the code already shows.",
+   "Keep project-specific facts such as build and deploy commands. Use hooks for hard safety limits.",
+   "Aim for well under about 200 lines.",
+   "Test with and without the file on a real task, and keep only the rules that change the result."
+  ],
+  "not_found": "The post names no specific resource or link. I did not open any Anthropic or OpenAI page to confirm that the labs told people to delete their instruction files. The \"Opus 5.6\" and \"Aster 6.3\" model names in the transcript were not checked. Several of the other saved posts that mention CLAUDE.md were not read.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0837784,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-23_0803_DhMinfEAp49/DhMinfEAp49_description.md"
+ },
+ "DhPRRQXxWYE": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a personal opinion reel about why the creator is learning hardware. It links to no tool, repo or guide. The motor-mount diagram is only a background clip, and the post doesn't name the kit.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The post doesn't name the robot or motor kit in the diagram, so I didn't search for it. I didn't search the web, the vault or the saved posts, because the post has no resource to look up.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0135915,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-22_2327_DhPRRQXxWYE/DhPRRQXxWYE_description.md"
+ },
+ "DejRXj-Ct8M": {
+  "verdict": "promo",
+  "verdict_reason": "This is a follow-and-comment lead magnet. The nine skills and the 36-page guide go out only by DM, and I found no public copy. The \"10x matches\" claim has no evidence behind it.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DeaVrDIl-VF",
+    "relation": "same",
+    "why": "Same creator and the same free nine-skill Claude dating pack and 36-page guide, also by comment DATING and DM."
+   }
+  ],
+  "steps": [],
+  "not_found": "The nine Claude skills and the 36-page dating guide have no public copy. They are only sent by DM after you follow and comment DATING. A web search for stridejosh.ai and the guide found nothing. The vault note that mentions this creator is about game ideas and has nothing on dating.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0445606,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-22_2325_DejRXj-Ct8M/DejRXj-Ct8M_description.md"
+ },
+ "DhJj2kShpoT": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a short list of opinion-based prompting tips with no tool, repo or link behind it. The tips are plausible but are one creator's advice, so there is nothing to verify.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Dcwk8hBGDvv",
+    "relation": "similar",
+    "why": "Covers splitting a large change across parallel subagents in Claude Code with /batch, which is the same idea as the swarm tip."
+   }
+  ],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0203423,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-22_2322_DhJj2kShpoT/DhJj2kShpoT_description.md"
+ },
+ "DhPMQi0xO18": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The repo exists and matches: 82 skills, 12 engines, Apache-2.0, and a router. The reel's hype is overstated. \"Beats GTA 6\" and \"build AAA games\" are exaggerations, and the 98.7% figure isn't on the README, which gives 96.85% and 99.21%.",
+  "resources": [
+   {
+    "name": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The README lists 82 skills across 12 engines (Godot, Unity, Unreal, Roblox and others), Apache-2.0, a router and the npx skills add command. It shows 17.6k stars."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "De8q9xDETx-",
+    "relation": "same",
+    "why": "Same link: gamedev-skills/awesome-gamedev-agent-skills."
+   }
+  ],
+  "steps": [
+   "Check that Node.js 22.20 or later is installed.",
+   "In your project folder, run: npx skills add gamedev-skills/awesome-gamedev-agent-skills -y (add --list to preview).",
+   "Add this line to CLAUDE.md, or to AGENTS.md or GEMINI.md: \"For any game-development task, load the `router` skill first and follow the skill it points to.\"",
+   "Start a new chat. If no skill loads, type /router or /game-loop (Claude Code, Cursor) or $router (Codex).",
+   "Describe the game you want. The router detects your engine from project.godot or *.uproject and loads only the skills it needs.",
+   "Alternative for Claude Code: claude plugin marketplace add gamedev-skills/awesome-gamedev-agent-skills, then claude plugin install gamedev@awesome-gamedev-agent-skills."
+  ],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.08210830000000001,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-22_2319_DhPMQi0xO18/DhPMQi0xO18_description.md"
  }
 }
