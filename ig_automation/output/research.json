@@ -51560,5 +51560,292 @@
   "cost_usd": 0.0101794,
   "checked_at": "2026-12-23",
   "note": "2026-12-10_1458_DgQmxE3RmFP/DgQmxE3RmFP_description.md"
+ },
+ "DgvKeWmxESR": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Claude can drive Blender through Higgsfield's connector, and HappyWan is a real Higgsfield video model. But HappyWan outputs video, not a playable game, so the \"turns any sketch into a full playable game\" claim is wrong, and the creator's own workflow link is only sent after commenting \"WORKFLOW\".",
+  "resources": [
+   {
+    "name": "HappyWan on Higgsfield (official blog)",
+    "url": "https://higgsfield.ai/blog/happy-wan-on-higgsfield",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Describes the model the reel names, with video references, 2 to 45 second clips and use from Claude via MCP; it has no knight example or Seedance 2.5 price comparison."
+   },
+   {
+    "name": "Higgsfield Blender plugin and Bridge for Claude",
+    "url": "https://higgsfield.ai/plugins/blender",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Lets Claude build blockouts, models and lighting inside an open Blender scene, matching steps 1 to 3; the reel does not say which connector it used."
+   },
+   {
+    "name": "claude-higgsfield-blender-demo (az9713)",
+    "url": "https://github.com/az9713/claude-higgsfield-blender-demo",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "A public alternative with prompts: Claude builds a Blender previz and a depth-guided video model restyles it. It is not the creator's knight workflow and does not mention HappyWan in the summary I read."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/VR Work/z-xr/higgsfield x chatgpt.md",
+    "covers": "Only two links: the Higgsfield ChatGPT plugin and a blog on making videos from ChatGPT. Nothing on Claude, Blender or HappyWan."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
+    "covers": "Unticked one-line entries for driving Blender from Claude Code via MCP and for Blender grey-box blocking as a Seedance 2.5 reference. No steps for this workflow."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DcwBKAtIkcp",
+    "relation": "same",
+    "why": "Same link: Higgsfield Blender plugin and Bridge for Claude."
+   },
+   {
+    "shortcode": "Ddp8_uQGW5-",
+    "relation": "similar",
+    "why": "Claude builds a 3D model in Blender from an uploaded reference drawing."
+   },
+   {
+    "shortcode": "DeqBxOIkfq0",
+    "relation": "similar",
+    "why": "A free Blender add-on lets Claude build 3D game worlds from text."
+   },
+   {
+    "shortcode": "Dg_QoGNxMKo",
+    "relation": "similar",
+    "why": "Uses Higgsfield assets inside a chat assistant (ChatGPT) to make an actually playable game."
+   }
+  ],
+  "steps": [
+   "Install Blender 5.1 or later (a search result says Windows or macOS), then download the Higgsfield add-on zip from higgsfield.ai/plugins/blender, drag it into Blender and sign in.",
+   "In Claude, go to Settings > Connectors and add a custom connector 'Higgsfield Bridge' with https://bridge.higgsfield.ai/mcp so Claude can work in the open scene.",
+   "Add a second connector, 'Higgsfield', with https://mcp.higgsfield.ai/mcp for video generation. Every MCP generation spends credits.",
+   "Upload the character sheet, ask Claude to model it, then ask for a grey blockout of the level. Save a backup after each stage.",
+   "Walk the route and fix it before adding textures, then set one look (deep blue shadows, warm light, stained glass) for every scene.",
+   "Give Claude the Blender preview render and the asset images, and ask it to make the shot with HappyWan using them as video and image references.",
+   "If you write timed shots, end the last one exactly at the clip length. The blog lists a 5-second 720p clip at 17.5 credits.",
+   "For something you can actually play, have Claude build the game code separately (for example in Three.js or a game engine). HappyWan only gives footage."
+  ],
+  "not_found": "The creator's \"WORKFLOW\" link and prompts are sent only after commenting, and I found no public copy. I also found no Higgsfield source for \"2.5x cheaper than Seedance 2.5\"; third-party pages agree HappyWan is cheaper, at roughly 2x to 4x depending on platform and resolution.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2883243,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-10_1247_DgvKeWmxESR/DgvKeWmxESR_description.md"
+ },
+ "Dgsy2tjnCoB": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The seven prompts are on the slides, so you can use them without the DM guide, and GPT-6.2 Astra is a real OpenAI model. The one-prompt, 12-minute build and the $5,000-per-model price have no evidence, and the post's own steps take several prompts.",
+  "resources": [
+   {
+    "name": "Introducing GPT-6.2 Astra and Sol (OpenAI)",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Confirms the model the post names and shows it building interactive 3D browser scenes; it does not show this city block."
+   },
+   {
+    "name": "God of Prompt AI 3D Mastery Guide",
+    "url": "https://godofprompt.ai/guides/ai-3d-mastery-guide",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "Same creator's free, email-gated 3D guide mentioning a city-block workflow, but its page names GPT-6.3 Astra and no cutaway or subway, so it is not shown to be the guide promised here."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DgL9B6HGPfG",
+    "relation": "same",
+    "why": "Same link: Introducing GPT-6.2 Astra and Sol (OpenAI)."
+   },
+   {
+    "shortcode": "Dezy-hcjqBY",
+    "relation": "similar",
+    "why": "Claude builds a walkable 3D room from drawings and a floor plan, suggested for real estate agents and designers."
+   },
+   {
+    "shortcode": "DfnkeLJDhFU",
+    "relation": "similar",
+    "why": "godofprompt's seven prompts turn a floor plan into a Three.js walkthrough with a dollhouse view and pitch it to builders, using Claude."
+   },
+   {
+    "shortcode": "Dg5mSRFHM92",
+    "relation": "similar",
+    "why": "godofprompt's seven Astra prompts build a detailed 3D building with its surroundings, sold as a timelapse video rather than an explorable model."
+   },
+   {
+    "shortcode": "DhD7NKRkQp-",
+    "relation": "similar",
+    "why": "godofprompt's seven prompts build an animated Three.js town from one photo and then find buyers, including real estate developers."
+   }
+  ],
+  "steps": [],
+  "not_found": "No public copy of the DM-only \"ASTRA\" guide or of the Mercer St Station demo turned up. The 12-minute build time and $5,000 price could not be checked. No vault note covers this post.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2759102,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-10_1246_Dgsy2tjnCoB/Dgsy2tjnCoB - godofprompt Comment ASTRA and Ill DM you the full_description.md"
+ },
+ "DgjOSQ3oj-4": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The repo is real, public and does what the reel says. The Anthropic talk says to stop rebuilding a new agent per domain and to give one general agent skills (folders of instructions and scripts), not that agents are a waste of time or that folders replace them.",
+  "resources": [
+   {
+    "name": "RinDig/icm-architect",
+    "url": "https://github.com/RinDig/icm-architect",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened the repo and README: an MIT-licensed agent skill that designs or restructures folders into ICM workspaces, matching the repo name shown on screen."
+   },
+   {
+    "name": "Don't Build Agents, Build Skills Instead (Barry Zhang & Mahesh Murag, Anthropic)",
+    "url": "https://www.ai.engineer/talks/agent-skills",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The talk page shows the two Anthropic speakers arguing for skill folders on top of a general agent, which is the video the reel refers to."
+   },
+   {
+    "name": "Interpretable Context Methodology (RinDig)",
+    "url": "https://github.com/RinDig/Interpretable-Context-Methodology",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The vault's focus-topics note and earlier saved posts link it as the method behind icm-architect; not opened this time."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Interest digest/claude - interest digest 2026-12-07.md",
+    "covers": "Lists RinDig/icm-architect with its link and a one-line description; 'Would save' is unticked. No install steps."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/Focus topics - coding agents and agent skills by claude.md",
+    "covers": "Recommends reading the ICM method and links the Interpretable-Context-Methodology repo, not icm-architect."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
+    "covers": "Has an unticked item on stage-scoped context folders (ICM)."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DcmuyLFJtCp",
+    "relation": "same",
+    "why": "Same link: Interpretable Context Methodology (RinDig)."
+   },
+   {
+    "shortcode": "DfFSZDvN6oV",
+    "relation": "same",
+    "why": "Same link: Interpretable Context Methodology (RinDig)."
+   },
+   {
+    "shortcode": "DYAGJr9Rf-X",
+    "relation": "similar",
+    "why": "An earlier post by the same creator about Claude Agent Skills as folders that one agent loads when needed."
+   },
+   {
+    "shortcode": "DgNz0W3ExGF",
+    "relation": "similar",
+    "why": "Makes the same 'Anthropic says stop building agents, use skill folders' claim, linking anthropics/skills."
+   }
+  ],
+  "steps": [
+   "Get the icm-architect folder from github.com/RinDig/icm-architect and keep that folder name, since a skill's name must match its folder.",
+   "Claude Code: put it in ~/.claude/skills/ (or .claude/skills/ in a project). Codex: ~/.agents/skills/ or .agents/skills/.",
+   "Claude apps: zip the folder and upload it under Customize → Skills. Other models: give them the folder, or paste SKILL.md and the files it points to.",
+   "To build a new workspace, ask the agent \"build me a workspace for X\" or \"structure this for agents\".",
+   "To convert an existing folder, repo or vault, say \"ICM this\". It audits and proposes a migration map for your approval before moving anything.",
+   "Expect numbered stage folders, plain markdown files for state, and AGENTS.md as the entry file, with a check at the end of each step.",
+   "Validate with the 'walk test': an agent with no memory should be able to orient itself and report status from the files alone."
+  ],
+  "not_found": "I did not watch the Anthropic video or read a transcript, so the talk is checked against its AI Engineer talk page. I did not check the creator's claims about view counts, comments, or his earlier video.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.14935199999999998,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-10_1246_DgjOSQ3oj-4/DgjOSQ3oj-4_description.md"
+ },
+ "CpgKCW7OpgU": {
+  "verdict": "promo",
+  "verdict_reason": "This is a flyer advertising a paid party, Shonen Pump #6, on March 31, 2023, at 894 Wyckoff Ave, Brooklyn. The event date has passed, so there is nothing left to use.",
+  "resources": [
+   {
+    "name": "Shonen Pump #6 ticket page",
+    "url": "https://shonenpump6.splashthat.com",
+    "kind": "page",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The caption gives this as the ticket link, but it returned HTTP 403 when opened."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "CqGjfyyPZZ1",
+    "relation": "same",
+    "why": "A recap reel from the same account advertising the same Shonen Pump #6 party and ticket link."
+   }
+  ],
+  "steps": [],
+  "not_found": "The ticket page could not be opened (HTTP 403). I did not search further because the event is over.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0311593,
+  "checked_at": "2026-12-23",
+  "note": "2026-11-17_2153_CpgKCW7OpgU/CpgKCW7OpgU - So many of you have been asking_description.md"
+ },
+ "Cpf2EScJwL1": {
+  "verdict": "promo",
+  "verdict_reason": "This is an ad for a Mocha Fest Jamaica 2023 party with 2 Chainz on May 26, 2023, so the event and its tickets are long over. A Jamaica Observer report confirms 2 Chainz attended the 2023 festival, and the brand now lists a Jamaica edition for May 27–31, 2027.",
+  "resources": [
+   {
+    "name": "Mocha Fest official site (mochafest.com now redirects to Mocha Trips)",
+    "url": "https://mochatrips.com/",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The post's mochafest.com redirects here, and it lists Mocha Fest Jamaica 2027 (May 27–31) with a Book Now link; it does not mention 2 Chainz or the 2023 party."
+   },
+   {
+    "name": "Jamaica Observer: American rapper 2 Chainz revels in Jamaica at Mocha Fest 2023",
+    "url": "https://www.jamaicaobserver.com/2023/05/25/american-rapper-2chainz-revels-in-jamaica-at-mocha-fest-2023/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It reports 2 Chainz at the Mocha Fest Jamaica 2023 kickoff party at Elevate Lounge in Montego Bay; it does not cover the May 26 Negril show."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/ToDo/2023 things to do , travel , trips , vacation , party.md",
+    "covers": "Mochafest links: its Instagram accounts (main, Jamaica, Cancun), Linktree and mochafest.com. No 2 Chainz or BlackOut party details."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No official page for the May 26, 2023 BlackOut party was found, and I could not confirm from a primary source that the Wavz Beach show happened as advertised. Jamaica 2027 pass prices are not shown on the home page, and I did not open the booking page.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.06715020000000001,
+  "checked_at": "2026-12-23",
+  "note": "2026-11-17_2153_Cpf2EScJwL1/Cpf2EScJwL1 - All I want for my Birthday is to see LIVE 2023_description.md"
  }
 }

@@ -51,3 +51,25 @@ The 7 prompts in this post:
 Save this post and run prompt 2 tonight.
 
 Follow @godofprompt for AI use cases you can copy the same day.
+
+## Research
+
+* Verdict: Partly valid. The seven prompts are on the slides, so you can use them without the DM guide, and GPT-6.2 Astra is a real OpenAI model. The one-prompt, 12-minute build and the $5,000-per-model price have no evidence, and the post's own steps take several prompts.
+* Checked: 2026-12-23 by claude-sonnet-5-6
+
+### Resources
+
+* [Introducing GPT-6.2 Astra and Sol (OpenAI) (openai.com)](https://openai.com/index/introducing-gpt-6-2-astra-sol): page, found by search, verified, high confidence. Confirms the model the post names and shows it building interactive 3D browser scenes; it does not show this city block.
+* [God of Prompt AI 3D Mastery Guide (godofprompt.ai)](https://godofprompt.ai/guides/ai-3d-mastery-guide): guide, found by search, not opened, low confidence. Same creator's free, email-gated 3D guide mentioning a city-block workflow, but its page names GPT-6.3 Astra and no cutaway or subway, so it is not shown to be the guide promised here.
+
+### Already in IG saves
+
+* Same: Web: [GPT-6.2 for 3D: community projects showcase (instagram.com)](https://instagram.com/p/DgL9B6HGPfG/) (`DgL9B6HGPfG`). Same link: Introducing GPT-6.2 Astra and Sol (OpenAI).
+* Similar: Web: [Claude builds a walkable 3D room from drawings (instagram.com)](https://instagram.com/p/Dezy-hcjqBY/) (`Dezy-hcjqBY`). Claude builds a walkable 3D room from drawings and a floor plan, suggested for real estate agents and designers.
+* Similar: Web: [Turning a floor plan into a 3D walkthrough with Claude (instagram.com)](https://instagram.com/p/DfnkeLJDhFU/) (`DfnkeLJDhFU`). godofprompt's seven prompts turn a floor plan into a Three.js walkthrough with a dollhouse view and pitch it to builders, using Claude.
+* Similar: Web: [Seven prompts for a year-by-year building timelapse (instagram.com)](https://instagram.com/p/Dg5mSRFHM92/) (`Dg5mSRFHM92`). godofprompt's seven Astra prompts build a detailed 3D building with its surroundings, sold as a timelapse video rather than an explorable model.
+* Similar: Web: [3D town from one photo: seven prompts (instagram.com)](https://instagram.com/p/DhD7NKRkQp-/) (`DhD7NKRkQp-`). godofprompt's seven prompts build an animated Three.js town from one photo and then find buyers, including real estate developers.
+
+### Not found
+
+No public copy of the DM-only "ASTRA" guide or of the Mercer St Station demo turned up. The 12-minute build time and $5,000 price could not be checked. No vault note covers this post.

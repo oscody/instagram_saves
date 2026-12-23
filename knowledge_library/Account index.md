@@ -59,6 +59,7 @@ Half or more of their saves were promo or did not hold up. Candidates to stop sa
 | [levelupinnyc](https://instagram.com/levelupinnyc/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2025-04-24 |  |
 | [andrewcodesmith](https://instagram.com/andrewcodesmith/) | 2 | 2 | 50% | 0 | 1 | 0 | 0 | 2026-11-30 |  |
 | [newyorkcity.explore](https://instagram.com/newyorkcity.explore/) | 2 | 2 | 0% | 0 | 1 | 0 | 1 | 2026-11-17 |  |
+| [shonenpumpparty](https://instagram.com/shonenpumpparty/) | 2 | 2 | 0% | 0 | 1 | 0 | 1 | 2026-11-17 |  |
 | [veedaily19.ai](https://instagram.com/veedaily19.ai/) | 2 | 2 | 50% | 1 | 1 | 0 | 0 | 2026-12-21 |  |
 | [getintoai](https://instagram.com/getintoai/) | 2 | 1 | 50% | 0 | 1 | 0 | 0 | 2026-12-13 | Web and App Development Practices |
 | [japanesecarlos](https://instagram.com/japanesecarlos/) | 2 | 1 | 50% | 0 | 1 | 0 | 0 | 2026-11-17 |  |
@@ -250,7 +251,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [quentin_aimarketing](https://instagram.com/quentin_aimarketing/) | 2 | 2 | 100% | 2 | 0 | 0 | 0 | 2026-11-01 | Paid Offers and Promotions Review |
 | [saintmethod](https://instagram.com/saintmethod/) | 2 | 2 | 100% | 0 | 0 | 0 | 1 | 2026-11-02 | Health and Wellness Claims Review |
 | [sebastianhardy_](https://instagram.com/sebastianhardy_/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-12-13 |  |
-| [shonenpumpparty](https://instagram.com/shonenpumpparty/) | 2 | 2 |  | 0 | 0 | 0 | 1 | 2026-11-17 |  |
+| [shonenpumpparty](https://instagram.com/shonenpumpparty/) | 2 | 2 | 0% | 0 | 1 | 0 | 1 | 2026-11-17 |  |
 | [spiralcontent.ai](https://instagram.com/spiralcontent.ai/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-11-09 | AI Career Training, Certifications and Roadmaps |
 | [tash.putyouon](https://instagram.com/tash.putyouon/) | 2 | 2 | 100% | 2 | 0 | 0 | 0 | 2026-11-17 |  |
 | [themarketinginterns](https://instagram.com/themarketinginterns/) | 2 | 2 | 100% | 0 | 0 | 0 | 1 | 2026-12-23 |  |

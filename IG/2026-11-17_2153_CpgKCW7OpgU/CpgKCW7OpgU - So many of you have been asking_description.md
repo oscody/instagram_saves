@@ -88,3 +88,20 @@ Art by @quasimodox
 #animeparty 
 #dancehall 
 #soca
+
+## Research
+
+* Verdict: Promo. This is a flyer advertising a paid party, Shonen Pump #6, on March 31, 2023, at 894 Wyckoff Ave, Brooklyn. The event date has passed, so there is nothing left to use.
+* Checked: 2026-12-23 by claude-sonnet-5-6
+
+### Resources
+
+* [Shonen Pump #6 ticket page (shonenpump6.splashthat.com)](https://shonenpump6.splashthat.com): page, in the post, not opened, medium confidence. The caption gives this as the ticket link, but it returned HTTP 403 when opened.
+
+### Already in IG saves
+
+* Same: Web: [Shonen Pump party recap reel (instagram.com)](https://instagram.com/p/CqGjfyyPZZ1/) (`CqGjfyyPZZ1`). A recap reel from the same account advertising the same Shonen Pump #6 party and ticket link.
+
+### Not found
+
+The ticket page could not be opened (HTTP 403). I did not search further because the event is over.
