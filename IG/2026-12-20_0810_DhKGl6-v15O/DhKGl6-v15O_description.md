@@ -33,24 +33,9 @@ Create perfect animations in 3D for your video games
 
 ## Research
 
-* Verdict: Unresolved. The method comes from an X thread by @BlendiByl, and I couldn't find that thread or any public code for it. The reel says the exact rig code is only shared in the creator's Discord.
-* Checked: 2026-12-20 by claude-sonnet-5-5
-
-### Already in IG saves
-
-* Similar: Web: [Film Space: iPhone camera moves as AI video reference (instagram.com)](https://instagram.com/p/Da05QgdBcTh/) (`Da05QgdBcTh`). Also feeds a rough 3D reference (a camera-path video) into Seedance to control AI video output.
-* Similar: Web: [AI road-trip film built from grey Blender blocking (instagram.com)](https://instagram.com/p/DcwBKAtIkcp/) (`DcwBKAtIkcp`). Uses Blender grey-box renders as a motion reference for Seedance 2.5, the same reference-then-generate idea.
-
-### Key steps
-
-1. Generate character images and convert them to 3D models (the post names Meshy).
-2. Render the model from two orthogonal cameras and place the views side by side in one image.
-3. Give that image to Kling or Seedance and ask it to animate both views at once.
-4. Have an agent write a solver that tracks 2D joints in the video and poses a 3D rig to match.
-5. Render the posed rig from the same two cameras and compare it with the video. Refine by minimizing joint and silhouette error, with limits on bone length, joint angles and frame-to-frame smoothness.
-6. For non-humanoid characters such as a dragon, build a custom skeleton, then repeat the check.
-7. Import the verified animation into three.js.
+* Verdict: Unresolved. The method is plausible, but I couldn't find the @BlendiByl thread or the rig code. The creator only offers the code in their Discord. The 63.7% to 90.2% figure comes only from the post's screenshot.
+* Checked: 2026-12-23 by claude-sonnet-5-5
 
 ### Not found
 
-The original @BlendiByl X thread and the rig code. Two web searches found nothing. I couldn't open X directly. The claim about the overlap rising from 63.7% to 90.2% comes only from the on-screen text, and I couldn't check it. The vault has no mention of the post or its creator.
+The original X thread by @BlendiByl couldn't be opened (x.com returned HTTP 402). Web searches found no public copy of the thread, the solver code or a repo. The creator says the exact rig code is only posted in their Discord, linked in their bio. The 63.7% to 90.2% overlap result is unconfirmed beyond the post's screenshot. The Kling 4.5, Seedance 2.6 and Meshy 7.5 version numbers weren't checked. I didn't check the vault hits for "Meshy" or "BlendiByl" (an IG dead-ends note and an Openclaw hub skills note).

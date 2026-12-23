@@ -1221,7 +1221,7 @@
    "kind": "digest",
    "key": "digest:https://www.mindstudio.ai/blog/agentic-operating-system-explained/",
    "title": "Agentic OS folder",
-   "status": "sent",
+   "status": "parked",
    "sends": [
     {
      "at": "2026-12-12T19:00:58-05:00"
@@ -1234,14 +1234,15 @@
     }
    ],
    "replies": [],
-   "added_at": "2026-12-12T19:00:52-05:00"
+   "added_at": "2026-12-12T19:00:52-05:00",
+   "parked_at": "2026-12-23T08:00:52-05:00"
   },
   "playbook:BASE: keyword-triggered rules from a knowledge graph": {
    "id": "P13",
    "kind": "playbook",
    "key": "playbook:BASE: keyword-triggered rules from a knowledge graph",
    "title": "BASE: keyword-triggered rules from a knowledge graph",
-   "status": "sent",
+   "status": "parked",
    "sends": [
     {
      "at": "2026-12-12T21:01:14-05:00"
@@ -1254,7 +1255,8 @@
     }
    ],
    "replies": [],
-   "added_at": "2026-12-12T21:00:52-05:00"
+   "added_at": "2026-12-12T21:00:52-05:00",
+   "parked_at": "2026-12-23T05:00:52-05:00"
   },
   "playbook:Author skills: one agent plus skill folders instead of many agents": {
    "id": "P14",
@@ -1521,11 +1523,39 @@
    ],
    "replies": [],
    "added_at": "2026-12-22T21:00:52-05:00"
+  },
+  "playbook:Spec-driven development with GitHub Spec Kit": {
+   "id": "P20",
+   "kind": "playbook",
+   "key": "playbook:Spec-driven development with GitHub Spec Kit",
+   "title": "Spec-driven development with GitHub Spec Kit",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-12-23T05:01:00-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-12-23T05:00:52-05:00"
+  },
+  "digest:https://github.com/Viktotovich/vb-harness-for-agentic-building": {
+   "id": "D22",
+   "kind": "digest",
+   "key": "digest:https://github.com/Viktotovich/vb-harness-for-agentic-building",
+   "title": "VB Harness",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-12-23T08:00:57-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-12-23T08:00:52-05:00"
   }
  },
  "next_number": {
-  "P": 20,
-  "D": 22,
+  "P": 21,
+  "D": 23,
   "F": 11,
   "X": 12
  },

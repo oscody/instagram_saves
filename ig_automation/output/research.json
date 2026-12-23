@@ -49609,34 +49609,15 @@
  },
  "DhKGl6-v15O": {
   "verdict": "unresolved",
-  "verdict_reason": "The method comes from an X thread by @BlendiByl, and I couldn't find that thread or any public code for it. The reel says the exact rig code is only shared in the creator's Discord.",
+  "verdict_reason": "The method is plausible, but I couldn't find the @BlendiByl thread or the rig code. The creator only offers the code in their Discord. The 63.7% to 90.2% figure comes only from the post's screenshot.",
   "resources": [],
   "vault_notes": [],
-  "ig_posts": [
-   {
-    "shortcode": "Da05QgdBcTh",
-    "relation": "similar",
-    "why": "Also feeds a rough 3D reference (a camera-path video) into Seedance to control AI video output."
-   },
-   {
-    "shortcode": "DcwBKAtIkcp",
-    "relation": "similar",
-    "why": "Uses Blender grey-box renders as a motion reference for Seedance 2.5, the same reference-then-generate idea."
-   }
-  ],
-  "steps": [
-   "Generate character images and convert them to 3D models (the post names Meshy).",
-   "Render the model from two orthogonal cameras and place the views side by side in one image.",
-   "Give that image to Kling or Seedance and ask it to animate both views at once.",
-   "Have an agent write a solver that tracks 2D joints in the video and poses a 3D rig to match.",
-   "Render the posed rig from the same two cameras and compare it with the video. Refine by minimizing joint and silhouette error, with limits on bone length, joint angles and frame-to-frame smoothness.",
-   "For non-humanoid characters such as a dragon, build a custom skeleton, then repeat the check.",
-   "Import the verified animation into three.js."
-  ],
-  "not_found": "The original @BlendiByl X thread and the rig code. Two web searches found nothing. I couldn't open X directly. The claim about the overlap rising from 63.7% to 90.2% comes only from the on-screen text, and I couldn't check it. The vault has no mention of the post or its creator.",
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The original X thread by @BlendiByl couldn't be opened (x.com returned HTTP 402). Web searches found no public copy of the thread, the solver code or a repo. The creator says the exact rig code is only posted in their Discord, linked in their bio. The 63.7% to 90.2% overlap result is unconfirmed beyond the post's screenshot. The Kling 4.5, Seedance 2.6 and Meshy 7.5 version numbers weren't checked. I didn't check the vault hits for \"Meshy\" or \"BlendiByl\" (an IG dead-ends note and an Openclaw hub skills note).",
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.078554,
-  "checked_at": "2026-12-20",
+  "cost_usd": 0.0952774,
+  "checked_at": "2026-12-23",
   "note": "2026-12-20_0810_DhKGl6-v15O/DhKGl6-v15O_description.md"
  },
  "DhKfiRFyA80": {

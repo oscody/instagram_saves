@@ -2528,8 +2528,8 @@
   "list": "other",
   "stage": "research",
   "type": "not_found",
-  "status": "open",
-  "reason": "The original @BlendiByl X thread and the rig code. Two web searches found nothing. I couldn't open X directly. The claim about the overlap rising from 63.7% to 90.2% comes only from the on-screen text, and I couldn't check it. The vault has no mention of the post or its creator.",
+  "status": "retrying",
+  "reason": "The original X thread by @BlendiByl couldn't be opened (x.com returned HTTP 402). Web searches found no public copy of the thread, the solver code or a repo. The creator says the exact rig code is only posted in their Discord, linked in their bio. The 63.7% to 90.2% overlap result is unconfirmed beyond the post's screenshot. The Kling 4.5, Seedance 2.6 and Meshy 7.5 version numbers weren't checked",
   "keyword": null,
   "focus": false,
   "url": "https://instagram.com/reel/DhKGl6-v15O/",
@@ -2545,14 +2545,26 @@
     "relation": "similar"
    }
   ],
-  "next_retry": "2026-12-23",
-  "attempts": [],
+  "next_retry": "2027-01-12",
+  "attempts": [
+   {
+    "at": "2026-12-23T08:05:16-05:00",
+    "kind": "retry",
+    "verdict": "unresolved",
+    "model": "claude-sonnet-5-5",
+    "cost_usd": 0.0952774
+   }
+  ],
   "added_at": "2026-12-20T20:22:28-05:00",
-  "updated_at": "2026-12-20T20:22:28-05:00",
+  "updated_at": "2026-12-23T08:05:16-05:00",
   "history": [
    {
     "at": "2026-12-20T20:22:28-05:00",
     "event": "added: not_found"
+   },
+   {
+    "at": "2026-12-23T08:05:16-05:00",
+    "event": "retry 1: still unresolved, next retry 2027-01-12"
    }
   ]
  },

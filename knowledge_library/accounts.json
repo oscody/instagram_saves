@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "accounts": [
   {
    "account": "(unknown)",
@@ -370,7 +370,7 @@
   {
    "account": "godofprompt",
    "saves": 21,
-   "recent": 12,
+   "recent": 11,
    "first_saved": "2026-02-01",
    "last_saved": "2026-12-18",
    "valid": 5,
@@ -1418,7 +1418,7 @@
   {
    "account": "vee_daily19",
    "saves": 7,
-   "recent": 1,
+   "recent": 0,
    "first_saved": "2026-01-14",
    "last_saved": "2026-09-23",
    "valid": 0,
@@ -1532,62 +1532,6 @@
    ]
   },
   {
-   "account": "billy.coder",
-   "saves": 6,
-   "recent": 5,
-   "first_saved": "2026-09-03",
-   "last_saved": "2026-11-14",
-   "valid": 2,
-   "useful": 6,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Valid": 2,
-    "Partly valid": 4
-   },
-   "topics": [
-    "DIY Hardware and Sensing Prototypes",
-    "Video Reconstruction, Motion Capture and Animation",
-    "Robotics Learning and Research",
-    "AI Models, Research and Industry News"
-   ],
-   "posts": [
-    {
-     "shortcode": "Dfp3i-bglg7",
-     "saved": "2026-11-14",
-     "note": "2026-11-14_0407_Dfp3i-bglg7/Dfp3i-bglg7_description.md"
-    },
-    {
-     "shortcode": "DeuHTV_gHnt",
-     "saved": "2026-10-25",
-     "note": "2026-10-25_1729_DeuHTV_gHnt/DeuHTV_gHnt_description.md"
-    },
-    {
-     "shortcode": "Dd9pxPOiEXF",
-     "saved": "2026-10-03",
-     "note": "2026-10-03_0019_Dd9pxPOiEXF/Dd9pxPOiEXF - Carnegie Mellon proved WiFi can see through walls_description.md"
-    },
-    {
-     "shortcode": "DeAIlHrClCu",
-     "saved": "2026-10-03",
-     "note": "2026-10-03_0016_DeAIlHrClCu/DeAIlHrClCu - Matterport wants 6000 for the camera and 69 a_description.md"
-    },
-    {
-     "shortcode": "Dc4hRpyCkAI",
-     "saved": "2026-09-23",
-     "note": "2026-09-23_0414_Dc4hRpyCkAI/Dc4hRpyCkAI - MathWorks charges 8840 for the software Then their_description.md"
-    },
-    {
-     "shortcode": "DcyTDUmlFao",
-     "saved": "2026-09-03",
-     "note": "2026-09-03_1034_DcyTDUmlFao/DcyTDUmlFao - Everyone is posting this as open source The code_description.md"
-    }
-   ]
-  },
-  {
    "account": "angus.sewell",
    "saves": 6,
    "recent": 4,
@@ -1642,6 +1586,62 @@
      "shortcode": "DdUNm6sx_x1",
      "saved": "2026-09-16",
      "note": "2026-09-16_1521_DdUNm6sx_x1/DdUNm6sx_x1 - If you want the job audit prompts comment audit_description.md"
+    }
+   ]
+  },
+  {
+   "account": "billy.coder",
+   "saves": 6,
+   "recent": 4,
+   "first_saved": "2026-09-03",
+   "last_saved": "2026-11-14",
+   "valid": 2,
+   "useful": 6,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Valid": 2,
+    "Partly valid": 4
+   },
+   "topics": [
+    "DIY Hardware and Sensing Prototypes",
+    "Video Reconstruction, Motion Capture and Animation",
+    "Robotics Learning and Research",
+    "AI Models, Research and Industry News"
+   ],
+   "posts": [
+    {
+     "shortcode": "Dfp3i-bglg7",
+     "saved": "2026-11-14",
+     "note": "2026-11-14_0407_Dfp3i-bglg7/Dfp3i-bglg7_description.md"
+    },
+    {
+     "shortcode": "DeuHTV_gHnt",
+     "saved": "2026-10-25",
+     "note": "2026-10-25_1729_DeuHTV_gHnt/DeuHTV_gHnt_description.md"
+    },
+    {
+     "shortcode": "Dd9pxPOiEXF",
+     "saved": "2026-10-03",
+     "note": "2026-10-03_0019_Dd9pxPOiEXF/Dd9pxPOiEXF - Carnegie Mellon proved WiFi can see through walls_description.md"
+    },
+    {
+     "shortcode": "DeAIlHrClCu",
+     "saved": "2026-10-03",
+     "note": "2026-10-03_0016_DeAIlHrClCu/DeAIlHrClCu - Matterport wants 6000 for the camera and 69 a_description.md"
+    },
+    {
+     "shortcode": "Dc4hRpyCkAI",
+     "saved": "2026-09-23",
+     "note": "2026-09-23_0414_Dc4hRpyCkAI/Dc4hRpyCkAI - MathWorks charges 8840 for the software Then their_description.md"
+    },
+    {
+     "shortcode": "DcyTDUmlFao",
+     "saved": "2026-09-03",
+     "note": "2026-09-03_1034_DcyTDUmlFao/DcyTDUmlFao - Everyone is posting this as open source The code_description.md"
     }
    ]
   },
@@ -3347,46 +3347,6 @@
    ]
   },
   {
-   "account": "steel_people_",
-   "saves": 3,
-   "recent": 3,
-   "first_saved": "2026-09-23",
-   "last_saved": "2026-10-30",
-   "valid": 1,
-   "useful": 2,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 1,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Valid": 1,
-    "Partly valid": 1,
-    "Nothing to find": 1
-   },
-   "topics": [
-    "Motivation and Mindset Commentary",
-    "Spirituality, Philosophy and Personal Development Claims"
-   ],
-   "posts": [
-    {
-     "shortcode": "De8sn7XjKzB",
-     "saved": "2026-10-30",
-     "note": "2026-10-30_1924_De8sn7XjKzB/De8sn7XjKzB - steelpeople Sometimes a single book can help you_description.md"
-    },
-    {
-     "shortcode": "DeYw_o-DGMq",
-     "saved": "2026-10-12",
-     "note": "2026-10-12_1041_DeYw_o-DGMq/DeYw_o-DGMq - steelpeople Three months will pass anyway What do_description.md"
-    },
-    {
-     "shortcode": "DdoD-UbjKCu",
-     "saved": "2026-09-23",
-     "note": "2026-09-23_0755_DdoD-UbjKCu/DdoD-UbjKCu - Sometimes an ancient book helps us notice things_description.md"
-    }
-   ]
-  },
-  {
    "account": "devilco.nitin",
    "saves": 3,
    "recent": 2,
@@ -3575,6 +3535,46 @@
      "shortcode": "DRrzloXD26X",
      "saved": "2025-12-25",
      "note": "2025-12-25_1052_DRrzloXD26X/DRrzloXD26X - Comment GOOGLE to get this New Free AI Tool from_description.md"
+    }
+   ]
+  },
+  {
+   "account": "steel_people_",
+   "saves": 3,
+   "recent": 2,
+   "first_saved": "2026-09-23",
+   "last_saved": "2026-10-30",
+   "valid": 1,
+   "useful": 2,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 1,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Valid": 1,
+    "Partly valid": 1,
+    "Nothing to find": 1
+   },
+   "topics": [
+    "Motivation and Mindset Commentary",
+    "Spirituality, Philosophy and Personal Development Claims"
+   ],
+   "posts": [
+    {
+     "shortcode": "De8sn7XjKzB",
+     "saved": "2026-10-30",
+     "note": "2026-10-30_1924_De8sn7XjKzB/De8sn7XjKzB - steelpeople Sometimes a single book can help you_description.md"
+    },
+    {
+     "shortcode": "DeYw_o-DGMq",
+     "saved": "2026-10-12",
+     "note": "2026-10-12_1041_DeYw_o-DGMq/DeYw_o-DGMq - steelpeople Three months will pass anyway What do_description.md"
+    },
+    {
+     "shortcode": "DdoD-UbjKCu",
+     "saved": "2026-09-23",
+     "note": "2026-09-23_0755_DdoD-UbjKCu/DdoD-UbjKCu - Sometimes an ancient book helps us notice things_description.md"
     }
    ]
   },
@@ -5481,38 +5481,6 @@
    ]
   },
   {
-   "account": "jordanpowery",
-   "saves": 2,
-   "recent": 2,
-   "first_saved": "2026-09-23",
-   "last_saved": "2026-11-05",
-   "valid": 0,
-   "useful": 0,
-   "noise": 0,
-   "useful_share": null,
-   "fun": 2,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Nothing to find": 2
-   },
-   "topics": [
-    "Conversation Skills and Icebreakers"
-   ],
-   "posts": [
-    {
-     "shortcode": "DeuOYqRBz8A",
-     "saved": "2026-11-05",
-     "note": "2026-11-05_1207_DeuOYqRBz8A/DeuOYqRBz8A_description.md"
-    },
-    {
-     "shortcode": "DdMZg5NTvMs",
-     "saved": "2026-09-23",
-     "note": "2026-09-23_0432_DdMZg5NTvMs/DdMZg5NTvMs - meaningful conversations smol talk_description.md"
-    }
-   ]
-  },
-  {
    "account": "kem_glitch",
    "saves": 2,
    "recent": 2,
@@ -5693,38 +5661,6 @@
      "shortcode": "DeET_LNFrz5",
      "saved": "2026-10-16",
      "note": "2026-10-16_0009_DeET_LNFrz5/DeET_LNFrz5 - quentinaimarketing Anthropics own engineers walk_description.md"
-    }
-   ]
-  },
-  {
-   "account": "realrobertgutierrez",
-   "saves": 2,
-   "recent": 2,
-   "first_saved": "2026-09-23",
-   "last_saved": "2026-10-11",
-   "valid": 0,
-   "useful": 0,
-   "noise": 0,
-   "useful_share": 0.0,
-   "fun": 0,
-   "gated": 2,
-   "not_found": 0,
-   "verdicts": {
-    "Unresolved": 2
-   },
-   "topics": [
-    "Paid Offers and Promotions Review"
-   ],
-   "posts": [
-    {
-     "shortcode": "DeSf5MxNp-j",
-     "saved": "2026-10-11",
-     "note": "2026-10-11_1739_DeSf5MxNp-j/DeSf5MxNp-j_description.md"
-    },
-    {
-     "shortcode": "DcrFYPLJ4cI",
-     "saved": "2026-09-23",
-     "note": "2026-09-23_0410_DcrFYPLJ4cI/DcrFYPLJ4cI - Introducing Neurosynth_description.md"
     }
    ]
   },
@@ -6466,6 +6402,38 @@
    ]
   },
   {
+   "account": "jordanpowery",
+   "saves": 2,
+   "recent": 1,
+   "first_saved": "2026-09-23",
+   "last_saved": "2026-11-05",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 2,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Nothing to find": 2
+   },
+   "topics": [
+    "Conversation Skills and Icebreakers"
+   ],
+   "posts": [
+    {
+     "shortcode": "DeuOYqRBz8A",
+     "saved": "2026-11-05",
+     "note": "2026-11-05_1207_DeuOYqRBz8A/DeuOYqRBz8A_description.md"
+    },
+    {
+     "shortcode": "DdMZg5NTvMs",
+     "saved": "2026-09-23",
+     "note": "2026-09-23_0432_DdMZg5NTvMs/DdMZg5NTvMs - meaningful conversations smol talk_description.md"
+    }
+   ]
+  },
+  {
    "account": "langstaff.greg",
    "saves": 2,
    "recent": 1,
@@ -6757,6 +6725,38 @@
    ]
   },
   {
+   "account": "realrobertgutierrez",
+   "saves": 2,
+   "recent": 1,
+   "first_saved": "2026-09-23",
+   "last_saved": "2026-10-11",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": 0.0,
+   "fun": 0,
+   "gated": 2,
+   "not_found": 0,
+   "verdicts": {
+    "Unresolved": 2
+   },
+   "topics": [
+    "Paid Offers and Promotions Review"
+   ],
+   "posts": [
+    {
+     "shortcode": "DeSf5MxNp-j",
+     "saved": "2026-10-11",
+     "note": "2026-10-11_1739_DeSf5MxNp-j/DeSf5MxNp-j_description.md"
+    },
+    {
+     "shortcode": "DcrFYPLJ4cI",
+     "saved": "2026-09-23",
+     "note": "2026-09-23_0410_DcrFYPLJ4cI/DcrFYPLJ4cI - Introducing Neurosynth_description.md"
+    }
+   ]
+  },
+  {
    "account": "rewirewithjake",
    "saves": 2,
    "recent": 1,
@@ -6914,39 +6914,6 @@
      "shortcode": "Cw0Pbn0LLAO",
      "saved": "2026-01-19",
      "note": "2026-01-19_0730_Cw0Pbn0LLAO/Cw0Pbn0LLAO - Like and follow for more_description.md"
-    }
-   ]
-  },
-  {
-   "account": "vardy.mov",
-   "saves": 2,
-   "recent": 1,
-   "first_saved": "2025-11-06",
-   "last_saved": "2026-09-23",
-   "valid": 0,
-   "useful": 0,
-   "noise": 0,
-   "useful_share": 0.0,
-   "fun": 0,
-   "gated": 2,
-   "not_found": 0,
-   "verdicts": {
-    "Unresolved": 2
-   },
-   "topics": [
-    "Agent Frameworks and AI Tool References",
-    "Software Engineering Learning and Projects"
-   ],
-   "posts": [
-    {
-     "shortcode": "DdktNuQKNQc",
-     "saved": "2026-09-23",
-     "note": "2026-09-23_0405_DdktNuQKNQc/DdktNuQKNQc - pt 4 a newer concept many havent heard of comment_description.md"
-    },
-    {
-     "shortcode": "DM3oYgVxa4-",
-     "saved": "2025-11-06",
-     "note": "2025-11-06_0431_DM3oYgVxa4-/DM3oYgVxa4- - follow me comment guide for the in depth guide i_description.md"
     }
    ]
   },
@@ -9069,6 +9036,39 @@
    ]
   },
   {
+   "account": "vardy.mov",
+   "saves": 2,
+   "recent": 0,
+   "first_saved": "2025-11-06",
+   "last_saved": "2026-09-23",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": 0.0,
+   "fun": 0,
+   "gated": 2,
+   "not_found": 0,
+   "verdicts": {
+    "Unresolved": 2
+   },
+   "topics": [
+    "Agent Frameworks and AI Tool References",
+    "Software Engineering Learning and Projects"
+   ],
+   "posts": [
+    {
+     "shortcode": "DdktNuQKNQc",
+     "saved": "2026-09-23",
+     "note": "2026-09-23_0405_DdktNuQKNQc/DdktNuQKNQc - pt 4 a newer concept many havent heard of comment_description.md"
+    },
+    {
+     "shortcode": "DM3oYgVxa4-",
+     "saved": "2025-11-06",
+     "note": "2025-11-06_0431_DM3oYgVxa4-/DM3oYgVxa4- - follow me comment guide for the in depth guide i_description.md"
+    }
+   ]
+  },
+  {
    "account": "vyzual.ai",
    "saves": 2,
    "recent": 0,
@@ -10867,33 +10867,6 @@
      "shortcode": "DefIicBgCiv",
      "saved": "2026-10-14",
      "note": "2026-10-14_2152_DefIicBgCiv/DefIicBgCiv_description.md"
-    }
-   ]
-  },
-  {
-   "account": "clayrified_",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-09-23",
-   "last_saved": "2026-09-23",
-   "valid": 0,
-   "useful": 0,
-   "noise": 0,
-   "useful_share": null,
-   "fun": 1,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Nothing to find": 1
-   },
-   "topics": [
-    "Motivation and Mindset Commentary"
-   ],
-   "posts": [
-    {
-     "shortcode": "Ddm7_DEMQwJ",
-     "saved": "2026-09-23",
-     "note": "2026-09-23_0757_Ddm7_DEMQwJ/Ddm7_DEMQwJ - He carried her across the mud His brother carried_description.md"
     }
    ]
   },
@@ -14685,33 +14658,6 @@
    ]
   },
   {
-   "account": "oneday12368",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-09-23",
-   "last_saved": "2026-09-23",
-   "valid": 0,
-   "useful": 0,
-   "noise": 0,
-   "useful_share": null,
-   "fun": 1,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Nothing to find": 1
-   },
-   "topics": [
-    "Motivation and Mindset Commentary"
-   ],
-   "posts": [
-    {
-     "shortcode": "DdkFIz6xQBk",
-     "saved": "2026-09-23",
-     "note": "2026-09-23_0419_DdkFIz6xQBk/DdkFIz6xQBk - Day 165 845 to go_description.md"
-    }
-   ]
-  },
-  {
    "account": "onespinn",
    "saves": 1,
    "recent": 1,
@@ -15247,33 +15193,6 @@
    ]
   },
   {
-   "account": "raptechpcs_",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-09-23",
-   "last_saved": "2026-09-23",
-   "valid": 0,
-   "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 1
-   },
-   "topics": [
-    "Privacy, Security and Pentesting"
-   ],
-   "posts": [
-    {
-     "shortcode": "DdZLV6iPxOo",
-     "saved": "2026-09-23",
-     "note": "2026-09-23_0426_DdZLV6iPxOo/DdZLV6iPxOo - Your internet provider been watching you the whole_description.md"
-    }
-   ]
-  },
-  {
    "account": "rasheed.mcray",
    "saves": 1,
    "recent": 1,
@@ -15451,33 +15370,6 @@
      "shortcode": "Dg5UyQitZS1",
      "saved": "2026-12-14",
      "note": "2026-12-14_0257_Dg5UyQitZS1/Dg5UyQitZS1_description.md"
-    }
-   ]
-  },
-  {
-   "account": "rick_morty.tech",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-09-23",
-   "last_saved": "2026-09-23",
-   "valid": 1,
-   "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Valid": 1
-   },
-   "topics": [
-    "Coding Agent Configuration and Workflows"
-   ],
-   "posts": [
-    {
-     "shortcode": "DdmSyAMN5hm",
-     "saved": "2026-09-23",
-     "note": "2026-09-23_0407_DdmSyAMN5hm/DdmSyAMN5hm - Comment PLUGIN for the guide_description.md"
     }
    ]
   },
@@ -16527,33 +16419,6 @@
      "shortcode": "DhCWDDzEayu",
      "saved": "2026-12-18",
      "note": "2026-12-18_1245_DhCWDDzEayu/DhCWDDzEayu - theaiautomationsociety Lauren Tan poteto works on_description.md"
-    }
-   ]
-  },
-  {
-   "account": "thealexanderlari",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-09-23",
-   "last_saved": "2026-09-23",
-   "valid": 0,
-   "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 1
-   },
-   "topics": [
-    "Paid Offers and Promotions Review"
-   ],
-   "posts": [
-    {
-     "shortcode": "Ddl-hfiAnWK",
-     "saved": "2026-09-23",
-     "note": "2026-09-23_0403_Ddl-hfiAnWK/Ddl-hfiAnWK - If you want to learn how to start your first_description.md"
     }
    ]
   },
@@ -17736,33 +17601,6 @@
    ]
   },
   {
-   "account": "vicmensa",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-09-23",
-   "last_saved": "2026-09-23",
-   "valid": 0,
-   "useful": 0,
-   "noise": 0,
-   "useful_share": null,
-   "fun": 1,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Nothing to find": 1
-   },
-   "topics": [
-    "Film, TV and Streaming"
-   ],
-   "posts": [
-    {
-     "shortcode": "Ddb7klDRJuC",
-     "saved": "2026-09-23",
-     "note": "2026-09-23_0429_Ddb7klDRJuC/Ddb7klDRJuC - was zion really free in the matrix_description.md"
-    }
-   ]
-  },
-  {
    "account": "viewtifulb",
    "saves": 1,
    "recent": 1,
@@ -17836,33 +17674,6 @@
      "shortcode": "DgRlIXGtD0k",
      "saved": "2026-12-13",
      "note": "2026-12-13_1203_DgRlIXGtD0k/DgRlIXGtD0k_description.md"
-    }
-   ]
-  },
-  {
-   "account": "vtgenz",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-09-23",
-   "last_saved": "2026-09-23",
-   "valid": 0,
-   "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 1
-   },
-   "topics": [
-    "Career Networking, Mentorship and Workplace Conduct"
-   ],
-   "posts": [
-    {
-     "shortcode": "DdB_2WTxk74",
-     "saved": "2026-09-23",
-     "note": "2026-09-23_0419_DdB_2WTxk74/DdB_2WTxk74 - How to find a mentor using AI as a young adult_description.md"
     }
    ]
   },
@@ -21229,6 +21040,33 @@
      "shortcode": "DJl80Q-tbcn",
      "saved": "2025-05-15",
      "note": "2025-05-15_1546_DJl80Q-tbcn/DJl80Q-tbcn - Prompts_description.md"
+    }
+   ]
+  },
+  {
+   "account": "clayrified_",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2026-09-23",
+   "last_saved": "2026-09-23",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 1,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Nothing to find": 1
+   },
+   "topics": [
+    "Motivation and Mindset Commentary"
+   ],
+   "posts": [
+    {
+     "shortcode": "Ddm7_DEMQwJ",
+     "saved": "2026-09-23",
+     "note": "2026-09-23_0757_Ddm7_DEMQwJ/Ddm7_DEMQwJ - He carried her across the mud His brother carried_description.md"
     }
    ]
   },
@@ -29552,6 +29390,33 @@
    ]
   },
   {
+   "account": "oneday12368",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2026-09-23",
+   "last_saved": "2026-09-23",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 1,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Nothing to find": 1
+   },
+   "topics": [
+    "Motivation and Mindset Commentary"
+   ],
+   "posts": [
+    {
+     "shortcode": "DdkFIz6xQBk",
+     "saved": "2026-09-23",
+     "note": "2026-09-23_0419_DdkFIz6xQBk/DdkFIz6xQBk - Day 165 845 to go_description.md"
+    }
+   ]
+  },
+  {
    "account": "onegirloneworld",
    "saves": 1,
    "recent": 0,
@@ -30211,6 +30076,33 @@
    ]
   },
   {
+   "account": "raptechpcs_",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2026-09-23",
+   "last_saved": "2026-09-23",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [
+    "Privacy, Security and Pentesting"
+   ],
+   "posts": [
+    {
+     "shortcode": "DdZLV6iPxOo",
+     "saved": "2026-09-23",
+     "note": "2026-09-23_0426_DdZLV6iPxOo/DdZLV6iPxOo - Your internet provider been watching you the whole_description.md"
+    }
+   ]
+  },
+  {
    "account": "readandrisee",
    "saves": 1,
    "recent": 0,
@@ -30525,6 +30417,33 @@
      "shortcode": "DZtJTQKPEt3",
      "saved": "2026-07-02",
      "note": "2026-07-02_1933_DZtJTQKPEt3/DZtJTQKPEt3 - THE RULES OF EARTH part 1_description.md"
+    }
+   ]
+  },
+  {
+   "account": "rick_morty.tech",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2026-09-23",
+   "last_saved": "2026-09-23",
+   "valid": 1,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Valid": 1
+   },
+   "topics": [
+    "Coding Agent Configuration and Workflows"
+   ],
+   "posts": [
+    {
+     "shortcode": "DdmSyAMN5hm",
+     "saved": "2026-09-23",
+     "note": "2026-09-23_0407_DdmSyAMN5hm/DdmSyAMN5hm - Comment PLUGIN for the guide_description.md"
     }
    ]
   },
@@ -32953,6 +32872,33 @@
    ]
   },
   {
+   "account": "thealexanderlari",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2026-09-23",
+   "last_saved": "2026-09-23",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [
+    "Paid Offers and Promotions Review"
+   ],
+   "posts": [
+    {
+     "shortcode": "Ddl-hfiAnWK",
+     "saved": "2026-09-23",
+     "note": "2026-09-23_0403_Ddl-hfiAnWK/Ddl-hfiAnWK - If you want to learn how to start your first_description.md"
+    }
+   ]
+  },
+  {
    "account": "theappbadger",
    "saves": 1,
    "recent": 0,
@@ -34311,6 +34257,33 @@
    ]
   },
   {
+   "account": "vicmensa",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2026-09-23",
+   "last_saved": "2026-09-23",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 1,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Nothing to find": 1
+   },
+   "topics": [
+    "Film, TV and Streaming"
+   ],
+   "posts": [
+    {
+     "shortcode": "Ddb7klDRJuC",
+     "saved": "2026-09-23",
+     "note": "2026-09-23_0429_Ddb7klDRJuC/Ddb7klDRJuC - was zion really free in the matrix_description.md"
+    }
+   ]
+  },
+  {
    "account": "vincenttcreates",
    "saves": 1,
    "recent": 0,
@@ -34467,6 +34440,33 @@
      "shortcode": "DQr72bNgCTc",
      "saved": "2026-01-08",
      "note": "2026-01-08_0735_DQr72bNgCTc/DQr72bNgCTc_description.md"
+    }
+   ]
+  },
+  {
+   "account": "vtgenz",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2026-09-23",
+   "last_saved": "2026-09-23",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [
+    "Career Networking, Mentorship and Workplace Conduct"
+   ],
+   "posts": [
+    {
+     "shortcode": "DdB_2WTxk74",
+     "saved": "2026-09-23",
+     "note": "2026-09-23_0419_DdB_2WTxk74/DdB_2WTxk74 - How to find a mentor using AI as a young adult_description.md"
     }
    ]
   },
