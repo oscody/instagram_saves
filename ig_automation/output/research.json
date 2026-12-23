@@ -51285,5 +51285,280 @@
   "cost_usd": 0.16930960000000003,
   "checked_at": "2026-12-23",
   "note": "2026-12-22_0905_Dg9sZJkjK7l/Dg9sZJkjK7l_description.md"
+ },
+ "DhQC9wHMvsY": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The launch and demos are real, including the 1,048 slide edits (Sonnet 5.6 made them all; Sonnet 5.5 missed 44). The \"for free\" framing is overstated: the syrup and forest demos were made with Opus 5.6, which is on paid plans, and 3D Builds (the in-app 3D design tool) needs Pro, Max or Ultra.",
+  "resources": [
+   {
+    "name": "Anthropic announcement: Claude Opus 5.6 and Sonnet 5.6",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Linked from The Decoder's coverage and opened: it has the syrup-pour ad (Opus 5.6), the zoom from redwood forest to atoms (Opus 5.6), the 1,048-edit deck (Sonnet 5.6) and says Sonnet 5.6 is the Free plan default."
+   },
+   {
+    "name": "Get started with Claude 3D Builds (Help Center)",
+    "url": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened: this is Claude's tool for designing 3D-printable objects with STL, 3MF and STEP export, matching the ring prompt, and it is in beta on Pro, Max and Ultra only."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/job insta - byaditimishra.md",
+    "covers": "Only a link to instagram.com/byaditimishra (possibly the same creator) among job-hunt links; nothing about these demos or prompts."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DdWwZhgTnY_",
+    "relation": "similar",
+    "why": "OpenMontage is a free repo that lets Claude Code produce and edit videos, an alternative to the creator's unshared video-editing method."
+   },
+   {
+    "shortcode": "DdhgEIeAqzY",
+    "relation": "similar",
+    "why": "Procedura is an open-source text-to-editable-3D-model tool (OpenSCAD), an alternative for designing the ring."
+   },
+   {
+    "shortcode": "DgrBC7zEaLp",
+    "relation": "similar",
+    "why": "A detailed prompt for building realistic 3D scenes with Claude, the same job as the forest prompt."
+   },
+   {
+    "shortcode": "DhO8tDmxNhI",
+    "relation": "similar",
+    "why": "A prompt tip for better-looking Claude 5.6-era artifacts and 3D scenes (add \"make visuals look better\"), useful for the forest prompt."
+   }
+  ],
+  "steps": [
+   "Forest: paste the caption's forest prompt into Claude. Free accounts get Sonnet 5.6; Anthropic's zoom demo used Opus 5.6 (paid), so expect a simpler result on free.",
+   "Ring: use a Pro, Max or Ultra plan, on the web or Claude Desktop for best results.",
+   "In Settings > Capabilities, turn on cloud code execution and file creation (\"Create and edit files\").",
+   "Ask Claude to use 3D Builds, or add it from the Artifacts / Your library \"+\" menu. Paste the ring prompt with style, ring size and stone size.",
+   "Rotate the model, compare the variations and pick one.",
+   "Export with Share > Export: STL (shape only), 3MF (keeps colours and print settings) or STEP (for other CAD software).",
+   "Before printing, check ring size and stone settings yourself with a test print (my advice, not from Anthropic)."
+  ],
+  "not_found": "The creator's video-editing walkthrough (sent after commenting CLAUDE) has no public copy that I found, and the official announcement shows no video-editing demo, so \"edited entirely by Claude\" is unchecked. The pinned-comment prompts were not seen. I did not test either prompt, or check whether a free account can produce an STL another way.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2528724,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-22_0904_DhQC9wHMvsY/DhQC9wHMvsY_description.md"
+ },
+ "Dgwbx2UPKhX": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a home baker in Monrovia, CA showing off a mango sticky rice tres leches cake with a holiday wishlist joke. The post shares no recipe, link, price or ordering details, and makes no claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "I did not search for a recipe or the baker's ordering page, since the post is a food showcase that points to neither. To order, the creator's Instagram profile (@krybabycakes) is the place to check.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.014613399999999999,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-11_0234_Dgwbx2UPKhX/Dgwbx2UPKhX_description.md"
+ },
+ "DgwtDVXu1SB": {
+  "verdict": "partly_valid",
+  "verdict_reason": "This is an artist's demo, and the depth model it names (Depth Anything 3) is real and predicts depth and camera pose. I found no public code or write-up of Henkel's realtime pipeline, so the realtime claim can't be checked. The caption also says the camera tracking is pre-baked here.",
+  "resources": [
+   {
+    "name": "Depth Anything 3 (ByteDance-Seed)",
+    "url": "https://github.com/ByteDance-Seed/Depth-Anything-3",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The caption names DAv3 as the depth estimator, and the repo covers depth and camera pose prediction with point cloud (PLY/GLB) export; it is the model used, not the creator's project."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/repos - 3d.md",
+    "covers": "Related links only: the depth-anything.cpp phone-video point cloud post, lingbot-map and SpatialLM. Nothing on this creator or realtime point cloud visuals."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
+    "covers": "Has Depth Anything items for room reconstruction and local video point clouds, not this post."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Da6tDoqDeve",
+    "relation": "similar",
+    "why": "depth-anything.cpp uses Depth Anything 3 to turn video into a 3D point cloud."
+   },
+   {
+    "shortcode": "DeTXC43OIpB",
+    "relation": "similar",
+    "why": "lingbot-map rebuilds a scene from video as a point cloud, a reconstruction tool rather than a live visual effect."
+   },
+   {
+    "shortcode": "Df2pmnUKkLQ",
+    "relation": "similar",
+    "why": "DA3 Studio, built on depth-anything.cpp, turns a phone walkthrough video into a browsable point cloud."
+   }
+  ],
+  "steps": [
+   "These steps run the Depth Anything 3 model only. They don't reproduce Henkel's realtime, manipulable visual.",
+   "Clone https://github.com/ByteDance-Seed/Depth-Anything-3, then run: pip install xformers \"torch>=2\" torchvision",
+   "In the repo folder, run: pip install -e . (use pip install -e \".[app]\" for the Gradio web UI, Python 3.10+)",
+   "Process a clip with: da3 video <file.mp4> (or da3 auto <folder> for images)",
+   "In Python, load a model with DepthAnything3.from_pretrained(...) and call model.inference(images) to get depth, confidence, camera extrinsics and intrinsics.",
+   "For live use, try DA3-SMALL or DA3-BASE first: they are the smallest and are Apache 2.0. The Large and Giant any-view models are CC BY-NC 4.0 (non-commercial)."
+  ],
+  "not_found": "No public code, patch or tutorial from Philipp Henkel turned up in web searches or a GitHub repo search for \"vvvv depth anything\". I didn't open his Instagram profile or bio. The vvvv hashtag suggests he built it in vvvv, but that isn't confirmed. The on-screen footage and frame rate weren't checked.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.23933529999999997,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-10_2133_DgwtDVXu1SB/DgwtDVXu1SB_description.md"
+ },
+ "Dgx8HN2xK6W": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The bill is real (TRACE Act, H.R. 11301) and the model families are on Hugging Face, but it is only a proposal, covers foreign-adversary models and their derivatives, and says nothing about copies already downloaded. A 2TB drive also can't hold all these base and abliterated models at full size, though selected quantized versions could fit.",
+  "resources": [
+   {
+    "name": "H.R. 11301, TRACE Act (bill text)",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/xhtml/BILLS-119hr11301ih.html",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Introduced 2026-12-09 and referred to House Energy and Commerce; it requires identity registration to upload or download covered models, which matches the quoted warning."
+   },
+   {
+    "name": "Unite.AI explainer on the TRACE Act",
+    "url": "https://www.unite.ai/trace-act-ai-model-downloads/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Summarizes scope and penalties and says the bill does not recall copies already in circulation."
+   },
+   {
+    "name": "zai-org/GLM-5.3",
+    "url": "https://huggingface.co/zai-org/GLM-5.3",
+    "kind": "other",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "On the post's list; the Hugging Face API shows the repo using about 756 GB."
+   },
+   {
+    "name": "zai-org/GLM-5.3-Flash",
+    "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+    "kind": "other",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "On the post's list; the Hugging Face API shows about 657 GB."
+   },
+   {
+    "name": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+    "kind": "other",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "On the post's list; the Hugging Face API shows about 510 GB."
+   },
+   {
+    "name": "Amazon-FMR/Ergo",
+    "url": "https://huggingface.co/Amazon-FMR/Ergo",
+    "kind": "other",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "On the post's list; about 1.1 trillion parameters and 626 GB."
+   },
+   {
+    "name": "Qwen/Qwen4-35B-A3B",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "kind": "other",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "On the post's list; the Hugging Face API shows about 123 GB, and GGUF and abliterated builds appear in search."
+   },
+   {
+    "name": "thinkingmachines/Inkling-2-Mini",
+    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+    "kind": "other",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Listed in the Hugging Face search API for Inkling; the model page was not opened."
+   },
+   {
+    "name": "unsloth/Qwen3.8-Flash-Next-GGUF",
+    "url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF",
+    "kind": "other",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Quantized build of a listed model, seen in the Hugging Face search API; the page was not opened."
+   },
+   {
+    "name": "Heretic (p-e-w/heretic)",
+    "url": "https://github.com/p-e-w/heretic",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Open-source tool for making abliterated versions of models; the post doesn't name it, and the repo is now archived."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Da-yYUrutzP",
+    "relation": "similar",
+    "why": "llmfit checks which models your hardware can run before you download them."
+   },
+   {
+    "shortcode": "DadNwl5uCIY",
+    "relation": "similar",
+    "why": "Hugging Bay is an alternative catalog for getting and hash-checking open model weights, reportedly by torrent."
+   },
+   {
+    "shortcode": "DgD2-N9oS7N",
+    "relation": "similar",
+    "why": "Shows how to run a downloaded local model with llama.cpp."
+   }
+  ],
+  "steps": [
+   "Read the bill's scope first: it covers models from foreign entities of concern and their derivatives. Amazon's Ergo, for example, would not be covered unless it is derived from one.",
+   "Budget storage before buying. The official GLM 5.3, GLM 5.3 Flash, DeepSeek V4.1 Flash, Ergo and Qwen4-35B repos total about 2.7 TB (repo storage may include extra files).",
+   "On 2TB, save selected GGUF quantizations (unsloth and ggml-org publish them) instead of every full-precision repo.",
+   "Download with the Hugging Face CLI: pip install -U huggingface_hub, then hf download <repo-id> --local-dir <folder on the drive>.",
+   "For abliterated versions, search Hugging Face for the model name plus 'abliterated' (huihui-ai publishes several). These are third-party uploads, so check the uploader and license.",
+   "Also save the runtime (llama.cpp source or binaries) so the files can be run offline later.",
+   "To make your own abliterated model: pip install -U heretic-llm, then heretic <model-id>. It needs Python 3.10+, PyTorch 2.6+ and suitable hardware."
+  ],
+  "not_found": "The quoted X post by 'Vlad' (@VladTheinflator) was not located or opened. Sizes for Qwen3.8-Flash-Next and Inkling 2 Mini were not checked, and I saw no 'Inkling 2 Small' repo in the search results. The download command comes from general knowledge of the Hugging Face CLI and was not checked here. No vault note covers this.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2807093,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-10_2132_Dgx8HN2xK6W/Dgx8HN2xK6W_description.md"
+ },
+ "DgQmxE3RmFP": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a styling reel showing three outfits, with a hashtag-only caption and song lyrics as audio. It names no brand, product, guide or link and makes no claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0101794,
+  "checked_at": "2026-12-23",
+  "note": "2026-12-10_1458_DgQmxE3RmFP/DgQmxE3RmFP_description.md"
  }
 }

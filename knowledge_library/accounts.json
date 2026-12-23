@@ -5600,12 +5600,11 @@
    "useful": 0,
    "noise": 0,
    "useful_share": null,
-   "fun": 1,
+   "fun": 2,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1,
-    "Nothing to find": 1
+    "Nothing to find": 2
    },
    "topics": [],
    "posts": [
@@ -9672,14 +9671,14 @@
    "first_saved": "2026-12-22",
    "last_saved": "2026-12-22",
    "valid": 0,
-   "useful": 0,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Partly valid": 1
    },
    "topics": [],
    "posts": [
@@ -13703,11 +13702,11 @@
    "useful": 0,
    "noise": 0,
    "useful_share": null,
-   "fun": 0,
+   "fun": 1,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Nothing to find": 1
    },
    "topics": [],
    "posts": [
@@ -13931,14 +13930,14 @@
    "first_saved": "2026-12-10",
    "last_saved": "2026-12-10",
    "valid": 0,
-   "useful": 0,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Partly valid": 1
    },
    "topics": [],
    "posts": [
@@ -15399,14 +15398,14 @@
    "first_saved": "2026-12-10",
    "last_saved": "2026-12-10",
    "valid": 0,
-   "useful": 0,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Partly valid": 1
    },
    "topics": [],
    "posts": [

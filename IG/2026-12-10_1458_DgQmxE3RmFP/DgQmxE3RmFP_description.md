@@ -18,3 +18,8 @@ Written by claude-haiku-5-5.
 ## Caption
 
 Styling  #explore#jostyles#fashionista#stylist
+
+## Research
+
+* Verdict: Nothing to find. This is a styling reel showing three outfits, with a hashtag-only caption and song lyrics as audio. It names no brand, product, guide or link and makes no claim to check.
+* Checked: 2026-12-23 by claude-sonnet-5-6

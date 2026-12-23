@@ -25,3 +25,12 @@ Located in Monrovia, CA
 .
 .
 #dearsanta #homebaker #mangostickyrice #tresleches #dessertlover dear santa, I’ve been nice
+
+## Research
+
+* Verdict: Nothing to find. This is a home baker in Monrovia, CA showing off a mango sticky rice tres leches cake with a holiday wishlist joke. The post shares no recipe, link, price or ordering details, and makes no claim to check.
+* Checked: 2026-12-23 by claude-sonnet-5-6
+
+### Not found
+
+I did not search for a recipe or the baker's ordering page, since the post is a food showcase that points to neither. To order, the creator's Instagram profile (@krybabycakes) is the place to check.
