@@ -1,7 +1,7 @@
 {
   "account": "djboglemusic",
   "source": "saves",
-  "synced_at": "2026-12-23T10:17:06-05:00",
+  "synced_at": "2026-12-24T10:20:14-05:00",
   "all_posts_count": null,
   "collections_complete": true,
   "last_full_read": "2026-12-23T10:17:06-05:00",
@@ -301,7 +301,7 @@
     },
     "18025578044573328": {
       "name": "Investing",
-      "count": 1,
+      "count": 0,
       "readable": 0,
       "count_at_read": 1
     },
@@ -7658,11 +7658,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Cm8AvNzoZzp - Follow for more nyc birthday recs Details.mp4",
+        "Cm8AvNzoZzp - Follow for more nyc birthday recs Details.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "QC Spa on Governor's Island for NYC birthdays",
+      "summary": "A reel recommending QC Spa on Governor's Island as a New York City birthday spot, showing its heated pools with skyline views, city-themed areas, and a facial mask station. The caption states free entry with one paying guest within 7 days of your birthday.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-24"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7681,11 +7689,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Cm-m6GfoAUx - Follow for more nyc spots.mp4",
+        "Cm-m6GfoAUx - Follow for more nyc spots.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Bocca di Bacco bottomless brunch in NYC",
+      "summary": "A reel recommending Bocca di Bacco in New York City for bottomless brunch. It shows welcome shots and drinks, a cacio e pepe pasta, an avocado Benedict, and a chicken sandwich with fries.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-24"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7727,11 +7743,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Cktnd_GpXm5 - are you ready to live your ninja warrior dreams.mp4",
+        "Cktnd_GpXm5 - are you ready to live your ninja warrior dreams.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Ferox Athletics ninja warrior class promo",
+      "summary": "A promotional reel for a ninja warrior class at Ferox Athletics (72 Noble Street, Williamsburg, hours listed in the caption), showing the obstacle course and two instructors on the course. The caption also mentions that the classes are led by professionals, some of whom have appeared on NBC's American Ninja Warrior.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-24"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7750,11 +7774,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "ClRf19kJwTE - Share this with a friend.mp4",
+        "ClRf19kJwTE - Share this with a friend.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Daily Travel Costs: Guatemala and Ecuador",
+      "summary": "A short travel clip of a man at a seaside infinity pool, a clifftop viewpoint in Guatemala, and a mountain pool in Ecuador, with on-screen daily spending figures of $53 for Guatemala and $51 for Ecuador. The caption asks viewers to share it and points to a paid travel program.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-24"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7773,11 +7805,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Cj5XtvKvuJ1 - This hidden gem is right in Bedstuy Yall Ive been.mp4",
+        "Cj5XtvKvuJ1 - This hidden gem is right in Bedstuy Yall Ive been.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Bed-Stuy hidden gem: Caribbean Tex-Mex menu highlights",
+      "summary": "A reviewer shares a run-through of dishes at a Bed-Stuy, Brooklyn taco spot they call a hidden gem, including oxtail mac and cheese, oxtail empanadas, tacos, snapper, drinks, and chicken and waffles. The caption says they have returned about five times and that the Caribbean Tex-Mex options are their favorites.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-24"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7800,11 +7840,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "ChSFvqsj9OH - with the lovely.mp4",
+        "ChSFvqsj9OH - with the lovely.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Dripchallenge dance video in a city park",
+      "summary": "A short dance video of two people in matching black outfits dancing on a paved plaza under trees, with a \"W 136 St\" street sign visible. The caption tags it #dripchallenge and credits the song \"last last\" by Burna Boy, with dancehall and afrobeat hashtags.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-24"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7827,11 +7875,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CltxtwZjsPo - Weekly flow.mp4",
+        "CltxtwZjsPo - Weekly flow.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Weekly dancehall flow class schedule reel",
+      "summary": "A studio clip of a dancer performing dancehall-style moves with a group behind him, set to the track \"Speed Off.\" The caption lists the weekly class times for a Peridance Center flow class.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-24"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7854,11 +7910,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Cl46maSPJGQ - Issa Giveaway.mp4",
+        "Cl46maSPJGQ - Issa Giveaway.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Ferox Athletics ninja gym ticket giveaway",
+      "summary": "A holiday giveaway of two tickets to Ferox Athletics, a ninja warrior-style entertainment center and gym in Greenpoint, Brooklyn, with entry by following the two accounts and tagging a friend. The reel's frames show people on trampolines, a ninja course, and a rope obstacle, with captions describing the space.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-24"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -7881,11 +7945,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CI_TbrAA0vN - ISSA VIBES STAY LOCKED.mp4",
+        "CI_TbrAA0vN - ISSA VIBES STAY LOCKED.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Dancehall dance reel with group in studio",
+      "summary": "A short reel showing several people dancing together in a bright studio space, captioned \"ISSA VIBES!! STAY LOCKED\" with Jamaica and Switzerland flag emojis and dancehall hashtags. The clip is a dance showcase, with no spoken explanation or instructions.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-24"
     },
     {
       "sent_at": "Nov 22, 2026, 04:20 PM",
@@ -7943,11 +8015,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Cjq4M8TN3Tt - Dlegends styledem.mp4",
+        "Cjq4M8TN3Tt - Dlegends styledem.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Two men dancing on a city sidewalk",
+      "summary": "A short dance video of two men performing on a city sidewalk, with \"FREELANCE\" and \"BAPPY\" text overlays. The caption is a tag list (#Freelance #Oneside #Praise #Bappy) and the audio is a rap track.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-24"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",

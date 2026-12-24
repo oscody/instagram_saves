@@ -4327,5 +4327,29 @@
   "kind": "digest",
   "title": "skill-distill",
   "times": 1
+ },
+ {
+  "at": "2026-12-24T10:00:52-05:00",
+  "event": "no reply",
+  "id": "F8",
+  "kind": "focus",
+  "title": "The implementation notes prompt",
+  "sent_at": "2026-12-20T10:00:58-05:00"
+ },
+ {
+  "at": "2026-12-24T10:00:52-05:00",
+  "event": "parked",
+  "id": "F8",
+  "kind": "focus",
+  "title": "The implementation notes prompt",
+  "times": 3
+ },
+ {
+  "at": "2026-12-24T10:01:02-05:00",
+  "event": "sent",
+  "id": "F12",
+  "kind": "focus",
+  "title": "Read the ICM method",
+  "times": 1
  }
 ]

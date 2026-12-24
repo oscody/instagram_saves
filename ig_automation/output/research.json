@@ -51956,5 +51956,301 @@
  "Cm7io67DHDQ": {
   "error": "claude: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
   "checked_at": "2026-12-24"
+ },
+ "Deff1_AtlFi": {
+  "verdict": "valid",
+  "verdict_reason": "The reel is the guide itself: its eight layers (charge, core, trail, burst, hit reaction, sound, aftermath, damage numbers) are a sensible game-feel checklist, judged from general game-dev knowledge rather than tested. I found no linked project, code or written version.",
+  "resources": [],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/search - competition ideas by claude.md",
+    "covers": "Does not cover this reel. It saves related ideas for RTSVR: the juicy damage numbers reel and the Three.js elemental VFX playground."
+   },
+   {
+    "path": "2. Areas/VR Work/opensource/repo - LinearAbiltyCastingThreeJS.md",
+    "covers": "A Three.js spell-casting VFX repo you could use to try these layers. I saw the file and its summary in another saved post, but did not open the note."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Db5t4WOjF4Q",
+    "relation": "similar",
+    "why": "An open-source Three.js spell VFX playground with six elemental abilities, giving working code for spell effects."
+   },
+   {
+    "shortcode": "DbORY7-OLjT",
+    "relation": "similar",
+    "why": "Links open-source agent skills that include game VFX and audio feedback for Three.js games."
+   },
+   {
+    "shortcode": "DcDs7f9uaqo",
+    "relation": "similar",
+    "why": "A tutorial on juicy damage numbers (pop, float, fade, arc, crit shake) that goes deeper on this reel's step 8."
+   }
+  ],
+  "steps": [],
+  "not_found": "No repo, project file or written guide from vasilev.yegor turned up in web searches or one GitHub repo search. The creator's Instagram page showed no links, only an invitation to message about collaborations. The engine used is not identified, and I did not watch the video.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1525854,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-24_0647_Deff1_AtlFi/Deff1_AtlFi_description.md"
+ },
+ "DhTotC0nFh1": {
+  "verdict": "valid",
+  "verdict_reason": "Boris Cherny did post a 12-part thread on Dec 23, 2026, and it is public, so there is no need to comment BORIS. The Lex Fridman transcript also has both the \"IDE in about a month\" line and \"I stopped reading the code maybe six months ago.\"",
+  "resources": [
+   {
+    "name": "Boris Cherny's 12-tip thread on X (Dec 23, 2026)",
+    "url": "https://x.com/bcherny/status/2135821781680509089",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "X itself refused the fetch, but the api.fxtwitter.com mirror showed Cherny's opening post dated Dec 23, 2026, plus tips 4 (verify skill) and 6 (flaky-test prompt) matching the slides."
+   },
+   {
+    "name": "How Boris Cherny uses Claude Code, with worked examples (Sulat)",
+    "url": "https://news.sulat.com/2026/12/24/boris-cherny-claude-code-workflow/",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Third-party write-up listing all 12 habits with example prompts and a link to each tweet."
+   },
+   {
+    "name": "How Boris Cherny Uses Claude Code: 12 Tips (explainx.ai)",
+    "url": "https://explainx.ai/blog/boris-cherny-how-i-use-claude-code-12-tips-december-2026",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "A second third-party summary of the same 12 tips, which agrees with the Sulat list."
+   },
+   {
+    "name": "Lex Fridman Podcast transcript: Boris Cherny and Katelyn Lesse (#507)",
+    "url": "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript",
+    "kind": "video",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Has the IDE line at 00:06:09 and the stopped-reading-code line at 01:10:55, the source of the post's clip."
+   },
+   {
+    "name": "Claude Code skills docs (bundled /verify)",
+    "url": "https://code.claude.com/docs/en/skills",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Official docs say Claude Code ships a /verify skill that builds and runs the app, and can save its recipe to .claude/skills/verify/SKILL.md."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/Focus topics - coding agents and agent skills by claude.md",
+    "covers": "Advises reading the official Claude Code best practices once, since many saved Boris Cherny tip posts repeat it. It does not have the Dec 23 thread."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/Search - Self learning AI system for Instagram saves by claude.md",
+    "covers": "Lists two earlier Boris Cherny CLAUDE.md saves (DVHiGM5DJRn, DV8qasfDWXx), not this thread."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DYAGJr9Rf-X",
+    "relation": "same",
+    "why": "Same link: Claude Code skills docs (bundled /verify)."
+   },
+   {
+    "shortcode": "DV8qasfDWXx",
+    "relation": "similar",
+    "why": "A CLAUDE.md rules file attributed to Cherny, a third-party reconstruction."
+   },
+   {
+    "shortcode": "DVHiGM5DJRn",
+    "relation": "similar",
+    "why": "A CLAUDE.md workflow template attributed to Cherny, though the attribution looks secondhand."
+   },
+   {
+    "shortcode": "DX9TVLojYTa",
+    "relation": "similar",
+    "why": "Eight Claude Code tips from an earlier Boris Cherny talk."
+   },
+   {
+    "shortcode": "DbwmInXHFgH",
+    "relation": "similar",
+    "why": "Claude Code setup and workflow tips tied to Cherny's \"Mastering Claude Code in 30 minutes\" talk."
+   },
+   {
+    "shortcode": "Dcwk8hBGDvv",
+    "relation": "similar",
+    "why": "Another eight-tip recap of Cherny's Claude Code advice, including verification."
+   }
+  ],
+  "steps": [
+   "Check work: run the built-in /verify, or keep your own recipe in .claude/skills/verify/SKILL.md. Have it start the app, use the changed feature with bad or edge-case input, and report what it saw or the startup error. For apps with a database or a multi-step build, run /run-skill-generator.",
+   "Prompt with the goal, the evidence source, the standard and how often, not the steps. Example from the slide: \"fix the root causes for all our flakies. use the data from ci to find flakes. be exhaustive. do it weekly.\"",
+   "Schedule chores with /schedule or at claude.ai/code/routines (flaky tests, dead code, outdated docs). Run each once before leaving it alone.",
+   "Use auto mode. Allow legitimate blocked actions with /permissions, and add an \"ask\" rule for production deploys.",
+   "Keep docs/PRODUCT.md, docs/DESIGN.md and docs/SECURITY.md in the repo, and connect tools through MCP, starting with read-only access.",
+   "Review with /code-review medium, and give measurable targets (for example, CI p90 under 5 minutes) while requiring tests to keep passing.",
+   "When lost in code, ask for an explainer: a short video, an interactive page or a diagram of how a request flows.",
+   "The other tips: hand big jobs to Projects, run sessions in the cloud (claude --cloud, claude --teleport), and ask for things that seem too hard, retrying failures with newer models."
+  ],
+  "not_found": "X refused direct fetches (HTTP 402). Through a mirror I checked only the opening post and tips 4 and 6, and got summaries rather than exact wording. The other tips and the commands in them come from two third-party write-ups. The DM version with \"prompts to paste\" is comment-gated and was not seen.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2559725,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-23_2316_DhTotC0nFh1/DhTotC0nFh1 - theaiautomationsociety Boris Cherny created Claude_description.md"
+ },
+ "DgwQn5zuZ2m": {
+  "verdict": "valid",
+  "verdict_reason": "The advice to send a short, gracious reply matches standard career guidance, and the full sample reply is in the caption. Reopened offers are possible but not guaranteed, and the \"30 days later\" example has no evidence behind it.",
+  "resources": [
+   {
+    "name": "Grammarly: How to reply to a job rejection email",
+    "url": "https://www.grammarly.com/blog/emailing/how-to-reply-to-a-job-rejection-email/",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "A public guide, not by the creator, that gives the same advice: thank them, mention a specific interview detail, stay open to future roles and do not ask them to reconsider."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Wait a few hours, then reply within 24 to 48 hours in the same email thread.",
+   "Send this: \"Thank you for the update. Although I was hoping for a different outcome, I genuinely appreciate the opportunity to meet with you and learn more about the company. I particularly enjoyed our conversation about [specific topic]. I'm still interested in the organization and would welcome the opportunity to reconnect if another suitable position becomes available. Thank you again for your time.\"",
+   "Keep it to two or three short paragraphs and proofread it. Don't re-pitch yourself or ask them to reconsider.",
+   "Optionally, after replying, send a short personalised LinkedIn connection request.",
+   "Ask for feedback only after a substantial interview process, and make it easy to decline.",
+   "Skip the reply if the rejection is automated or you had little contact with the company.",
+   "Note the company, contact and role so you can check for new openings later."
+  ],
+  "not_found": "The creator's \"Comeback Interview Guide\" is sent by DM after commenting COMEBACK, and one web search found no public copy.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.11110790000000001,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-10_1246_DgwQn5zuZ2m/DgwQn5zuZ2m_description.md"
+ },
+ "Dgvp7m8EeO5": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The seven prompts are shown on the slides and are a sensible plan for a small three.js world, so you don't need the DM guide. The claims that one person built the shown world in a week and that such games earn $10,000 a month have no support I could find.",
+  "resources": [
+   {
+    "name": "Claude Fable 5.2 Mastery Guide (God of Prompt)",
+    "url": "https://godofprompt.ai/guides/fable-5-2-mastery-guide",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Same title and author as the guide in the caption; it is free with an email address, but its listed contents do not include these game world prompts."
+   },
+   {
+    "name": "Steamworks: Steam Direct fee",
+    "url": "https://partner.steamgames.com/doc/gettingstarted/appfee",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "For prompt 7: $100 per app, recouped after $1,000 adjusted gross revenue."
+   },
+   {
+    "name": "itch.io creator payments docs",
+    "url": "https://itch.io/docs/creators/payments",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "For prompt 7: itch.io's share defaults to 10% (adjustable 0 to 100%), plus processor fees of $0.30 and 2.9% per sale."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/IG saves - AI game development posts.md",
+    "covers": "A list of saved posts on building games and 3D worlds with AI, including other godofprompt prompt sets. It does not list this post."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DfgALTjDsSG",
+    "relation": "similar",
+    "why": "godofprompt's seven Claude prompts for building a small three.js browser game and then selling it to a brand."
+   },
+   {
+    "shortcode": "DfnUu81HL6w",
+    "relation": "similar",
+    "why": "godofprompt's seven-prompt walkthrough for a small explorable 3D browser game in Gemini Canvas."
+   },
+   {
+    "shortcode": "DfnkeLJDhFU",
+    "relation": "similar",
+    "why": "Also offers a Claude Fable guide for commenting FABLE, with seven Fable 5.2 prompts for a walkthrough 3D home tour."
+   },
+   {
+    "shortcode": "Dg8OnMJHK_m",
+    "relation": "similar",
+    "why": "godofprompt's seven prompts for a browser 3D game (a racing game, with GPT-6.3 Astra), from planning through sound and selling."
+   }
+  ],
+  "steps": [],
+  "not_found": "No public demo, store page or repo for the black sun horse world, so the one-week build and player reactions are unchecked. The DM copy was not seen. I found no reliable typical sales figure for small walking games. At an example price of $5 and Steam's usual 30% cut, $10,000 a month takes about 2,860 sales every month, before tax and refunds.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.24011129999999997,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-10_1245_Dgvp7m8EeO5/Dgvp7m8EeO5 - godofprompt Comment FABLE and Ill DM you the_description.md"
+ },
+ "DgvLVVvtrwP": {
+  "verdict": "valid",
+  "verdict_reason": "Anthropic's official docs confirm Code Mode, the environment variable, JavaScript tool calls, and that deny and ask rules and PreToolUse hooks still apply. \"Completely changed\" is overstated, since it is experimental and off by default, and in auto mode the classifier reviews the script rather than each call.",
+  "resources": [
+   {
+    "name": "Claude Code docs: Run tool calls from code with Code Mode",
+    "url": "https://code.claude.com/docs/en/code-mode",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Official page with the same variable, JavaScript execution, permission rules and hooks, and listed uses such as repeated edits, filtering search results and parallel commands."
+   },
+   {
+    "name": "InfoQ: Claude Code Adds Experimental Code Mode",
+    "url": "https://www.infoq.com/news/2026/11/claude-code-mode/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Covers the same feature and cites a user's small test (20–25% smaller context, not faster); some of its requirements are narrower than the current docs."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Interest digest/claude - interest digest 2026-11-16.md",
+    "covers": "One line saying Claude Code v2.1.323 adds opt-in Code Mode, with the GitHub release link; no setup steps."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "De6pmMnBu2x",
+    "relation": "similar",
+    "why": "Explains the same idea, the model writing one script instead of calling tools one by one, but for Cloudflare's MCP server rather than Claude Code."
+   }
+  ],
+  "steps": [
+   "Run `claude --version`. You need v2.1.323 or later on the native build (v2.1.331 or later on Bedrock, Google Cloud or Foundry); run `claude update` if older.",
+   "Use Opus 5.5, Sonnet 5.5, Haiku 5.5, Fable 5.2 or later in an interactive terminal session. It doesn't work in the VS Code panel, Desktop app, cloud sessions or through a gateway.",
+   "Try it once with `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 claude`, or add `{\"env\":{\"CLAUDE_CODE_EXPERIMENTAL_CODE_MODE\":\"1\"}}` to `~/.claude/settings.json`. Project settings files are ignored for this variable.",
+   "Choose \"Yes, turn on Code Mode\" and check for the line \"Code Mode (experimental) is on\". Press Ctrl+O to read the JavaScript Claude wrote.",
+   "Test prompt from the docs: \"Read every Markdown file in this project and list the links that point to local files that don't exist.\"",
+   "For subagents with a `tools` list, add `REPL`, for example `tools: Read, Bash, REPL`.",
+   "To approve each script before it runs, add `\"permissions\": {\"ask\": [\"REPL\"]}`. In auto mode, keep rules or hooks on calls you must control, including Grep and Glob if you restrict file searches.",
+   "Resume a Code Mode session only with the variable still set. To turn it off, remove the variable or set it to 0."
+  ],
+  "not_found": "The creator's full use-case list is offered only after commenting CODE MODE; one web search found no public copy.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1631056,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-10_1245_DgvLVVvtrwP/DgvLVVvtrwP_description.md"
  }
 }
