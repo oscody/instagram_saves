@@ -1285,7 +1285,7 @@
    "kind": "digest",
    "key": "digest:https://github.com/mvanhorn/last30days-skill",
    "title": "last30days-skill",
-   "status": "sent",
+   "status": "parked",
    "sends": [
     {
      "at": "2026-12-13T08:00:57-05:00"
@@ -1298,7 +1298,8 @@
     }
    ],
    "replies": [],
-   "added_at": "2026-12-13T08:00:52-05:00"
+   "added_at": "2026-12-13T08:00:52-05:00",
+   "parked_at": "2026-12-23T19:00:52-05:00"
   },
   "focus:Compare your vault library with Karpathy's LLM Wiki": {
    "id": "F9",
@@ -1581,11 +1582,25 @@
    ],
    "replies": [],
    "added_at": "2026-12-23T14:00:52-05:00"
+  },
+  "digest:https://clawvet.vercel.app/": {
+   "id": "D23",
+   "kind": "digest",
+   "key": "digest:https://clawvet.vercel.app/",
+   "title": "ClawVet",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-12-23T19:00:58-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-12-23T19:00:52-05:00"
   }
  },
  "next_number": {
   "P": 21,
-  "D": 23,
+  "D": 24,
   "F": 12,
   "X": 13
  },

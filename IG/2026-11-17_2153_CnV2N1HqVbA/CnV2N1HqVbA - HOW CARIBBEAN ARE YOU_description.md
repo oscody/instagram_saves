@@ -26,3 +26,8 @@ FOLLOW ▶️ @WIMMUZIK & CLICK THE 3 DOTS••• TOP RIGHT OF THIS POST TO TU
 
 .
 CLICK THE LINK IN @west.indimade BIO TO SUBMIT A POST TO GET FEATURED/ INQUIRIES
+
+## Research
+
+* Verdict: Nothing to find. This is an entertainment dance reel with a "How Caribbean Are You" on-screen checklist. It describes no resource and makes no claim to check.
+* Checked: 2026-12-23 by claude-sonnet-5-6

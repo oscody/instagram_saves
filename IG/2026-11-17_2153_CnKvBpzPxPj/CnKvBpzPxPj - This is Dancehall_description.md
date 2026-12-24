@@ -23,3 +23,12 @@ This is Dancehall
 🎶💯💚🙏🏾💃🏾🕺🏿🇯🇲
 
 Dancehall Mecca, Exactly What The Culture Needs💯 @dancehallmeccaja
+
+## Research
+
+* Verdict: Nothing to find. This is a dancehall dance montage with a shout-out to the Dancehall Mecca account (@dancehallmeccaja). It offers no tutorial, tool or claim to check.
+* Checked: 2026-12-23 by claude-sonnet-5-6
+
+### Not found
+
+No web search was run, as this is entertainment. A vault search for the creator and Dancehall Mecca found nothing.

@@ -54,3 +54,20 @@ Battle spectators also available click the link in the bio !!!!! get tickets �
 #eventbrite #dancehallworkshops #dancehallbattle #fullycharge.americas #dancehallbattle #dancehalltitle #dancehallcelebrity #dancehalldancemoves #nycdanceevents #nycdancehall #nycdancehallclass #nycnightlife #nycdanceworkshop #nycdancers #dancehalltoronto #dancehallcolumbia #dancehallchile #dancehallvenezuela #dancehalleurope #dancehallafrica #dancehallasia #dancehallworld #dancehallworldnews #dancehallworldwide #ripleygrier #ripleygrierstudios #moversbodega #modegadancestudio 
 .
 Officially Organized by : @bling_evo_jefe @l.a.s._dancer_bigga @geniusdance @nieka_og
+
+## Research
+
+* Verdict: Promo. This is an ad for the Fully Charge Americas dancehall workshops and battle in NYC. The event was real, but it ran March 25–26, 2023, and Eventbrite shows it has ended with sales closed.
+* Checked: 2026-12-23 by claude-sonnet-5-6
+
+### Resources
+
+* [Fully Charge Americas NYC (Dancehall Workshops and Battles), Eventbrite, ended (eventbrite.com)](https://www.eventbrite.com/e/fully-charge-americas-nyc-dancehall-workshops-and-battles-tickets-510639926767): page, in the post, verified, high confidence. The post's link fullychargeamericastickets.eventbrite.com redirects here, and the event name, March 25–26 dates, Ripley-Grier venue and organizer match the post.
+
+### Already in IG saves
+
+* Similar: Web: [NYC Dancehall Workshop Event Flyer (instagram.com)](https://instagram.com/p/CnSSiBPpEQ2/) (`CnSSiBPpEQ2`). It is another ad for a NYC dancehall workshop at Ripley Grier Studios, held in January 2023 and also over.
+
+### Not found
+
+The Eventbrite page did not show teachers or ticket prices. I did not check for later Fully Charge editions.

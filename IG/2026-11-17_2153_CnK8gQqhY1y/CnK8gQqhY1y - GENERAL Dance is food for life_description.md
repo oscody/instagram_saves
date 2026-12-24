@@ -20,3 +20,8 @@ Written by claude-haiku-5-5.
 ## Caption
 
 🇯🇲🏝🔥🪖GENERAL 🪖🔥🏝🇯🇲 #northcoastboyz #laalee #bountykiller #qraigvoicemail #1northcoast #NCB🏝🇯🇲🔥 Dance is food for life🙏
+
+## Research
+
+* Verdict: Nothing to find. This is an entertainment reel of a group of men dancing outside a gas station, with song lyrics as the audio. It makes no claim and offers no resource or how-to.
+* Checked: 2026-12-23 by claude-sonnet-5-6

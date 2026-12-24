@@ -51847,5 +51847,102 @@
   "cost_usd": 0.06715020000000001,
   "checked_at": "2026-12-23",
   "note": "2026-11-17_2153_Cpf2EScJwL1/Cpf2EScJwL1 - All I want for my Birthday is to see LIVE 2023_description.md"
+ },
+ "CpX3Gr4Dh-i": {
+  "verdict": "promo",
+  "verdict_reason": "This is an ad for the Fully Charge Americas dancehall workshops and battle in NYC. The event was real, but it ran March 25–26, 2023, and Eventbrite shows it has ended with sales closed.",
+  "resources": [
+   {
+    "name": "Fully Charge Americas NYC (Dancehall Workshops and Battles), Eventbrite, ended",
+    "url": "https://www.eventbrite.com/e/fully-charge-americas-nyc-dancehall-workshops-and-battles-tickets-510639926767",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The post's link fullychargeamericastickets.eventbrite.com redirects here, and the event name, March 25–26 dates, Ripley-Grier venue and organizer match the post."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "CnSSiBPpEQ2",
+    "relation": "similar",
+    "why": "It is another ad for a NYC dancehall workshop at Ripley Grier Studios, held in January 2023 and also over."
+   }
+  ],
+  "steps": [],
+  "not_found": "The Eventbrite page did not show teachers or ticket prices. I did not check for later Fully Charge editions.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.08242849999999999,
+  "checked_at": "2026-12-23",
+  "note": "2026-11-17_2153_CpX3Gr4Dh-i/CpX3Gr4Dh-i - Coming This March NYC FIRST STOP FULLY CHARGE_description.md"
+ },
+ "Cozv7ZjMJpO": {
+  "verdict": "promo",
+  "verdict_reason": "This is an ad for @kemoy_martin's April Dubai group trip and the Limitless Voyagers \"travel and wealth\" community, joined by text or bio link. The one named venue, Aura Skypool, is real, but I found no public page for the trip, its price or the free vacation giveaway.",
+  "resources": [
+   {
+    "name": "Aura Skypool, Palm Tower, Palm Jumeirah (The National first look)",
+    "url": "https://www.thenationalnews.com/lifestyle/things-to-do/2021/11/11/first-look-at-aura-skypool-the-worlds-highest-360-infinity-pool-opening-in-dubai/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The reel's on-screen text names Aura Skypool, and the article describes that 360° infinity pool on the 50th floor of The Palm Tower; its 2021 prices and hours may have changed."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Ct0vq_8rYjQ",
+    "relation": "similar",
+    "why": "It is also an ad for a paid group trip to Dubai (Dubai Soca Fest, May 2024, now past)."
+   }
+  ],
+  "steps": [],
+  "not_found": "No public page for Limitless Voyagers, the April Dubai trip, its price or the giveaway terms turned up in one web search. I did not check the creator's bio link or text the number. auraskypool.com returned HTTP 403. \"Dinner in the sky\" was not checked.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.090645,
+  "checked_at": "2026-12-23",
+  "note": "2026-11-17_2153_Cozv7ZjMJpO/Cozv7ZjMJpO - Is Dubai on your bucket list Im going back in_description.md"
+ },
+ "CnV2N1HqVbA": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is an entertainment dance reel with a \"How Caribbean Are You\" on-screen checklist. It describes no resource and makes no claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0128314,
+  "checked_at": "2026-12-23",
+  "note": "2026-11-17_2153_CnV2N1HqVbA/CnV2N1HqVbA - HOW CARIBBEAN ARE YOU_description.md"
+ },
+ "CnKvBpzPxPj": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a dancehall dance montage with a shout-out to the Dancehall Mecca account (@dancehallmeccaja). It offers no tutorial, tool or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No web search was run, as this is entertainment. A vault search for the creator and Dancehall Mecca found nothing.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0185144,
+  "checked_at": "2026-12-23",
+  "note": "2026-11-17_2153_CnKvBpzPxPj/CnKvBpzPxPj - This is Dancehall_description.md"
+ },
+ "CnK8gQqhY1y": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is an entertainment reel of a group of men dancing outside a gas station, with song lyrics as the audio. It makes no claim and offers no resource or how-to.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0110094,
+  "checked_at": "2026-12-23",
+  "note": "2026-11-17_2153_CnK8gQqhY1y/CnK8gQqhY1y - GENERAL Dance is food for life_description.md"
  }
 }
