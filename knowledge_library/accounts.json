@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23",
+ "built": "2026-12-24",
  "accounts": [
   {
    "account": "(unknown)",
@@ -223,7 +223,7 @@
   {
    "account": "githubsignals",
    "saves": 24,
-   "recent": 13,
+   "recent": 12,
    "first_saved": "2026-08-20",
    "last_saved": "2026-11-19",
    "valid": 17,
@@ -6819,39 +6819,6 @@
    ]
   },
   {
-   "account": "onlyrj.tech",
-   "saves": 2,
-   "recent": 1,
-   "first_saved": "2026-09-14",
-   "last_saved": "2026-09-24",
-   "valid": 0,
-   "useful": 1,
-   "noise": 1,
-   "useful_share": 0.5,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 1,
-    "Promo": 1
-   },
-   "topics": [
-    "3D Modeling and World Generation"
-   ],
-   "posts": [
-    {
-     "shortcode": "DdpAqjbOPNv",
-     "saved": "2026-09-24",
-     "note": "2026-09-24_0957_DdpAqjbOPNv/DdpAqjbOPNv - Turning ONE IMAGE into an EDITABLE 3D world_description.md"
-    },
-    {
-     "shortcode": "DdJ3WtSORK9",
-     "saved": "2026-09-14",
-     "note": "2026-09-14_1300_DdJ3WtSORK9/DdJ3WtSORK9 - GPT6 ASTRA BUILDS FULL 3D Fantasy Game_description.md"
-    }
-   ]
-  },
-  {
    "account": "passionateincome",
    "saves": 2,
    "recent": 1,
@@ -8602,6 +8569,39 @@
      "shortcode": "DKPYNExAzlV",
      "saved": "2025-05-31",
      "note": "2025-05-31_1959_DKPYNExAzlV/DKPYNExAzlV - Comment BOOM for the link_description.md"
+    }
+   ]
+  },
+  {
+   "account": "onlyrj.tech",
+   "saves": 2,
+   "recent": 0,
+   "first_saved": "2026-09-14",
+   "last_saved": "2026-09-24",
+   "valid": 0,
+   "useful": 1,
+   "noise": 1,
+   "useful_share": 0.5,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1,
+    "Promo": 1
+   },
+   "topics": [
+    "3D Modeling and World Generation"
+   ],
+   "posts": [
+    {
+     "shortcode": "DdpAqjbOPNv",
+     "saved": "2026-09-24",
+     "note": "2026-09-24_0957_DdpAqjbOPNv/DdpAqjbOPNv - Turning ONE IMAGE into an EDITABLE 3D world_description.md"
+    },
+    {
+     "shortcode": "DdJ3WtSORK9",
+     "saved": "2026-09-14",
+     "note": "2026-09-14_1300_DdJ3WtSORK9/DdJ3WtSORK9 - GPT6 ASTRA BUILDS FULL 3D Fantasy Game_description.md"
     }
    ]
   },
@@ -12969,33 +12969,6 @@
    ]
   },
   {
-   "account": "itstundeanthony",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-09-24",
-   "last_saved": "2026-09-24",
-   "valid": 1,
-   "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Valid": 1
-   },
-   "topics": [
-    "AI Video Generation and Production"
-   ],
-   "posts": [
-    {
-     "shortcode": "DclpFAJiyuv",
-     "saved": "2026-09-24",
-     "note": "2026-09-24_1012_DclpFAJiyuv/DclpFAJiyuv - Comment skill to get a link to it_description.md"
-    }
-   ]
-  },
-  {
    "account": "jadedarmawangsa",
    "saves": 1,
    "recent": 1,
@@ -16635,33 +16608,6 @@
      "shortcode": "DeZgMMzEeIA",
      "saved": "2026-11-01",
      "note": "2026-11-01_2141_DeZgMMzEeIA/DeZgMMzEeIA - subconsciousthinkers If you keep asking the_description.md"
-    }
-   ]
-  },
-  {
-   "account": "sunfounder_official",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-09-24",
-   "last_saved": "2026-09-24",
-   "valid": 1,
-   "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Valid": 1
-   },
-   "topics": [
-    "DIY Hardware and Sensing Prototypes"
-   ],
-   "posts": [
-    {
-     "shortcode": "DdGN9Oig2GI",
-     "saved": "2026-09-24",
-     "note": "2026-09-24_0959_DdGN9Oig2GI/DdGN9Oig2GI_description.md"
     }
    ]
   },
@@ -25636,6 +25582,33 @@
    ]
   },
   {
+   "account": "itstundeanthony",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2026-09-24",
+   "last_saved": "2026-09-24",
+   "valid": 1,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Valid": 1
+   },
+   "topics": [
+    "AI Video Generation and Production"
+   ],
+   "posts": [
+    {
+     "shortcode": "DclpFAJiyuv",
+     "saved": "2026-09-24",
+     "note": "2026-09-24_1012_DclpFAJiyuv/DclpFAJiyuv - Comment skill to get a link to it_description.md"
+    }
+   ]
+  },
+  {
    "account": "izaattamrin",
    "saves": 1,
    "recent": 0,
@@ -32731,6 +32704,33 @@
      "shortcode": "DYiw-evRVmD",
      "saved": "2026-07-31",
      "note": "2026-07-31_2328_DYiw-evRVmD/DYiw-evRVmD - Welcome to my account_description.md"
+    }
+   ]
+  },
+  {
+   "account": "sunfounder_official",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2026-09-24",
+   "last_saved": "2026-09-24",
+   "valid": 1,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Valid": 1
+   },
+   "topics": [
+    "DIY Hardware and Sensing Prototypes"
+   ],
+   "posts": [
+    {
+     "shortcode": "DdGN9Oig2GI",
+     "saved": "2026-09-24",
+     "note": "2026-09-24_0959_DdGN9Oig2GI/DdGN9Oig2GI_description.md"
     }
    ]
   },

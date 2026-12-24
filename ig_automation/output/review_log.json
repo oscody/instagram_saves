@@ -4279,5 +4279,53 @@
   "kind": "playbook",
   "title": "Structured vibe-coding workflow (foundation, vertical slices, review)",
   "times": 1
+ },
+ {
+  "at": "2026-12-24T05:00:52-05:00",
+  "event": "no reply",
+  "id": "P15",
+  "kind": "playbook",
+  "title": "Find and install skills (skills CLI, large libraries)",
+  "sent_at": "2026-12-20T21:00:58-05:00"
+ },
+ {
+  "at": "2026-12-24T05:00:52-05:00",
+  "event": "parked",
+  "id": "P15",
+  "kind": "playbook",
+  "title": "Find and install skills (skills CLI, large libraries)",
+  "times": 3
+ },
+ {
+  "at": "2026-12-24T05:00:59-05:00",
+  "event": "sent",
+  "id": "P22",
+  "kind": "playbook",
+  "title": "Running implementation-notes log for agent decisions",
+  "times": 1
+ },
+ {
+  "at": "2026-12-24T08:00:52-05:00",
+  "event": "no reply",
+  "id": "D17",
+  "kind": "digest",
+  "title": "turbo-browser-mcp",
+  "sent_at": "2026-12-20T19:00:58-05:00"
+ },
+ {
+  "at": "2026-12-24T08:00:52-05:00",
+  "event": "parked",
+  "id": "D17",
+  "kind": "digest",
+  "title": "turbo-browser-mcp",
+  "times": 3
+ },
+ {
+  "at": "2026-12-24T08:00:59-05:00",
+  "event": "sent",
+  "id": "D24",
+  "kind": "digest",
+  "title": "skill-distill",
+  "times": 1
  }
 ]

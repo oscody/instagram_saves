@@ -1347,7 +1347,7 @@
    "kind": "digest",
    "key": "digest:https://github.com/Tthanh2k6/turbo-browser-mcp",
    "title": "turbo-browser-mcp",
-   "status": "sent",
+   "status": "parked",
    "sends": [
     {
      "at": "2026-12-13T19:00:57-05:00"
@@ -1360,14 +1360,15 @@
     }
    ],
    "replies": [],
-   "added_at": "2026-12-13T19:00:52-05:00"
+   "added_at": "2026-12-13T19:00:52-05:00",
+   "parked_at": "2026-12-24T08:00:52-05:00"
   },
   "playbook:Find and install skills (skills CLI, large libraries)": {
    "id": "P15",
    "kind": "playbook",
    "key": "playbook:Find and install skills (skills CLI, large libraries)",
    "title": "Find and install skills (skills CLI, large libraries)",
-   "status": "sent",
+   "status": "parked",
    "sends": [
     {
      "at": "2026-12-13T21:01:01-05:00"
@@ -1380,7 +1381,8 @@
     }
    ],
    "replies": [],
-   "added_at": "2026-12-13T21:00:52-05:00"
+   "added_at": "2026-12-13T21:00:52-05:00",
+   "parked_at": "2026-12-24T05:00:52-05:00"
   },
   "focus:Install find-skills": {
    "id": "F10",
@@ -1611,11 +1613,39 @@
    ],
    "replies": [],
    "added_at": "2026-12-23T21:00:52-05:00"
+  },
+  "playbook:Running implementation-notes log for agent decisions": {
+   "id": "P22",
+   "kind": "playbook",
+   "key": "playbook:Running implementation-notes log for agent decisions",
+   "title": "Running implementation-notes log for agent decisions",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-12-24T05:00:59-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-12-24T05:00:52-05:00"
+  },
+  "digest:https://github.com/sybil-solutions/skill-distill": {
+   "id": "D24",
+   "kind": "digest",
+   "key": "digest:https://github.com/sybil-solutions/skill-distill",
+   "title": "skill-distill",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-12-24T08:00:59-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-12-24T08:00:52-05:00"
   }
  },
  "next_number": {
-  "P": 22,
-  "D": 24,
+  "P": 23,
+  "D": 25,
   "F": 12,
   "X": 13
  },
