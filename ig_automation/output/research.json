@@ -51944,5 +51944,17 @@
   "cost_usd": 0.0110094,
   "checked_at": "2026-12-23",
   "note": "2026-11-17_2153_CnK8gQqhY1y/CnK8gQqhY1y - GENERAL Dance is food for life_description.md"
+ },
+ "Cmby5IbJ7xq": {
+  "error": "claude: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
+  "checked_at": "2026-12-23"
+ },
+ "Cm9jgqrKwYP": {
+  "error": "claude: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
+  "checked_at": "2026-12-23"
+ },
+ "Cm7io67DHDQ": {
+  "error": "claude: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
+  "checked_at": "2026-12-23"
  }
 }

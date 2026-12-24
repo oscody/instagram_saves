@@ -2655,6 +2655,78 @@
   ]
  },
  {
+  "shortcode": "Cmby5IbJ7xq",
+  "list": "other",
+  "stage": "research",
+  "type": "research_failed",
+  "status": "open",
+  "reason": "claude: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/reel/Cmby5IbJ7xq/",
+  "author": "_tim.zz",
+  "title": "Afro leg work basics: base movements and tippy toes",
+  "covered_by": [],
+  "next_retry": null,
+  "attempts": [],
+  "added_at": "2026-12-23T22:14:59-05:00",
+  "updated_at": "2026-12-23T22:14:59-05:00",
+  "history": [
+   {
+    "at": "2026-12-23T22:14:59-05:00",
+    "event": "added: research_failed"
+   }
+  ]
+ },
+ {
+  "shortcode": "Cm9jgqrKwYP",
+  "list": "other",
+  "stage": "research",
+  "type": "research_failed",
+  "status": "open",
+  "reason": "claude: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/reel/Cm9jgqrKwYP/",
+  "author": "frencht0asty",
+  "title": "Free NYC date spot: Pier 35 swings",
+  "covered_by": [],
+  "next_retry": null,
+  "attempts": [],
+  "added_at": "2026-12-23T22:15:00-05:00",
+  "updated_at": "2026-12-23T22:15:00-05:00",
+  "history": [
+   {
+    "at": "2026-12-23T22:15:00-05:00",
+    "event": "added: research_failed"
+   }
+  ]
+ },
+ {
+  "shortcode": "Cm7io67DHDQ",
+  "list": "other",
+  "stage": "research",
+  "type": "research_failed",
+  "status": "open",
+  "reason": "claude: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/reel/Cm7io67DHDQ/",
+  "author": "cjmilan",
+  "title": "Reggae Fest Live New Year's Eve crowd recap",
+  "covered_by": [],
+  "next_retry": null,
+  "attempts": [],
+  "added_at": "2026-12-23T22:15:01-05:00",
+  "updated_at": "2026-12-23T22:15:01-05:00",
+  "history": [
+   {
+    "at": "2026-12-23T22:15:01-05:00",
+    "event": "added: research_failed"
+   }
+  ]
+ },
+ {
   "shortcode": "DeLV__fgBXu",
   "list": "other",
   "stage": "research",

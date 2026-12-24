@@ -3466,7 +3466,7 @@
    "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
-   "not_found": 0,
+   "not_found": 1,
    "verdicts": {
     "Not researched": 1,
     "Valid": 1,
@@ -9572,7 +9572,7 @@
    "useful_share": null,
    "fun": 0,
    "gated": 0,
-   "not_found": 0,
+   "not_found": 1,
    "verdicts": {
     "Not researched": 1
    },
@@ -11179,7 +11179,7 @@
    "useful_share": null,
    "fun": 0,
    "gated": 0,
-   "not_found": 0,
+   "not_found": 1,
    "verdicts": {
     "Not researched": 1
    },

@@ -1265,7 +1265,7 @@
    "kind": "playbook",
    "key": "playbook:Author skills: one agent plus skill folders instead of many agents",
    "title": "Author skills: one agent plus skill folders instead of many agents",
-   "status": "sent",
+   "status": "parked",
    "sends": [
     {
      "at": "2026-12-13T05:01:00-05:00"
@@ -1278,7 +1278,8 @@
     }
    ],
    "replies": [],
-   "added_at": "2026-12-13T05:00:52-05:00"
+   "added_at": "2026-12-13T05:00:52-05:00",
+   "parked_at": "2026-12-23T21:00:52-05:00"
   },
   "digest:https://github.com/mvanhorn/last30days-skill": {
    "id": "D16",
@@ -1596,10 +1597,24 @@
    ],
    "replies": [],
    "added_at": "2026-12-23T19:00:52-05:00"
+  },
+  "playbook:Structured vibe-coding workflow (foundation, vertical slices, review)": {
+   "id": "P21",
+   "kind": "playbook",
+   "key": "playbook:Structured vibe-coding workflow (foundation, vertical slices, review)",
+   "title": "Structured vibe-coding workflow (foundation, vertical slices, review)",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-12-23T21:01:00-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-12-23T21:00:52-05:00"
   }
  },
  "next_number": {
-  "P": 21,
+  "P": 22,
   "D": 24,
   "F": 12,
   "X": 13
