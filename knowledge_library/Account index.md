@@ -249,7 +249,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [j.t.rivard](https://instagram.com/j.t.rivard/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-11-04 |  |
 | [jaketheaioptimist](https://instagram.com/jaketheaioptimist/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-12-17 |  |
 | [jamesokoye_](https://instagram.com/jamesokoye_/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-12-10 |  |
-| [jannehkonneh](https://instagram.com/jannehkonneh/) | 2 | 2 |  | 0 | 0 | 0 | 0 | 2026-11-17 |  |
+| [jannehkonneh](https://instagram.com/jannehkonneh/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-11-17 |  |
 | [justinmendez.ai](https://instagram.com/justinmendez.ai/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-12-22 |  |
 | [kem_glitch](https://instagram.com/kem_glitch/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-11-12 |  |
 | [kemoy_martin](https://instagram.com/kemoy_martin/) | 2 | 2 | 0% | 0 | 1 | 0 | 0 | 2026-11-17 |  |

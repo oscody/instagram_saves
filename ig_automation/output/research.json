@@ -51946,16 +51946,130 @@
   "note": "2026-11-17_2153_CnK8gQqhY1y/CnK8gQqhY1y - GENERAL Dance is food for life_description.md"
  },
  "Cmby5IbJ7xq": {
-  "error": "claude: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
-  "checked_at": "2026-12-24"
+  "verdict": "valid",
+  "verdict_reason": "The reel is itself a short leg work drill, and its only claim, that practice is the key, is reasonable. It names no separate guide, link or paid offer; the tagged brand is for the clothes.",
+  "resources": [
+   {
+    "name": "Afro leg work basics reel by _tim.zz",
+    "url": "https://instagram.com/reel/Cmby5IbJ7xq/",
+    "kind": "video",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The saved note's on-screen text (base movements, tippy toes, 1,2,3) shows the reel is the lesson; I did not open or watch it."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/Dotnet/Dancing  dance.md",
+    "covers": "Old dance links, with a 'leg work' section holding the Instagram #legworktutorial tag page and one Instagram post; it does not mention this reel or creator."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/deadends/IG dead ends - other.md",
+    "covers": "Lists this post as an open dead end, with only the post link."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "C2P36ORi5ic",
+    "relation": "similar",
+    "why": "A short Amapiano legwork tutorial (kick and drop, cross step), a related footwork drill."
+   },
+   {
+    "shortcode": "CxyjsbxIkhB",
+    "relation": "similar",
+    "why": "Another legwork tutorial reel, Amapiano style, billed as five easy steps."
+   }
+  ],
+  "steps": [],
+  "not_found": "One web search found no profile, longer tutorial or written breakdown from _tim.zz. I did not watch the video, so the moves rest on the saved note's on-screen text, which is partly garbled.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.10006509999999999,
+  "checked_at": "2026-12-24",
+  "note": "2026-11-17_2153_Cmby5IbJ7xq/Cmby5IbJ7xq - The key is PRACTICE_description.md"
  },
  "Cm9jgqrKwYP": {
-  "error": "claude: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
-  "checked_at": "2026-12-24"
+  "verdict": "partly_valid",
+  "verdict_reason": "Pier 35 and its four free swings with bridge views are real. But 2026 user reviews say the swings were removed for part of the year, with conflicting reports and no official notice, and I couldn't confirm they are back.",
+  "resources": [
+   {
+    "name": "Why You Should Visit Pier 35 on the East River (NYC Tourism)",
+    "url": "https://www.nyctourism.com/articles/why-you-should-visit-pier-35-on-the-east-river",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened: it describes four swings under a canopy on Pier 35 with views of the Manhattan and Brooklyn bridges; it lists no hours."
+   },
+   {
+    "name": "Pier 35 hidden waterfront swings (Secret NYC, Aug 2025)",
+    "url": "https://secretnyc.co/pier-35-hidden-waterfront-swings/",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Opened: four free swings, entrances at Jefferson and Clinton Streets, but it says dawn to dusk rather than the post's 6AM-12AM."
+   },
+   {
+    "name": "NYC construction advisory: esplanade closure, Market Slip to Pier 35 (issued April 17, 2026)",
+    "url": "https://www.nyc.gov/assets/lmcr/downloads/pdf/260417_BMCR_Esplanade_Access_Limited_Restoration_EN.pdf",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened: the esplanade next to the pier was to be closed from May 4 to mid-autumn 2026, with Pier 35 still reachable via Rutgers Slip."
+   },
+   {
+    "name": "Pier 35 Swings reviews (Tripadvisor)",
+    "url": "https://www.tripadvisor.com/Attraction_Review-g60763-d23881144-Reviews-Pier_35_Swings-New_York_City_New_York.html",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "Search summaries of 2026 reviews report the swings removed, with some conflicting reports; the page returned 403 so I did not read it."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/dating/search - Hinge chats and IG saves review.md",
+    "covers": "Lists this post as a date idea (Pier 35 swings, free, best at night, low pressure second stop), with an open to-do to check it is still open before adding it to the playbook."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/deadends/IG dead ends - other.md",
+    "covers": "Lists this post under 'Research failed' because of an expired Claude login; this research replaces that entry."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DG8XSNSuKdp",
+    "relation": "same",
+    "why": "@purplehighways' list of cheap NYC activities includes the Pier 35 swings as a free spot."
+   }
+  ],
+  "steps": [
+   "Before going, confirm the swings are installed: call 311 or look for a recent photo or review.",
+   "Go to Pier 35 on the East River on the Lower East Side. During the esplanade work, the city's advised way in was via Rutgers Slip.",
+   "Don't count on a late-night visit until you check hours: the post says 6AM-12AM, but Secret NYC says dawn to dusk.",
+   "For fewer crowds, try a weekday; Secret NYC suggests sunset or weekday afternoons."
+  ],
+  "not_found": "No official notice on whether the swings were removed or reinstalled, and no official hours for Pier 35. I also couldn't confirm that the esplanade closure has ended. Tripadvisor pages were blocked (403).",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.18926849999999998,
+  "checked_at": "2026-12-24",
+  "note": "2026-11-17_2153_Cm9jgqrKwYP/Cm9jgqrKwYP - nyc date ideas under 10_description.md"
  },
  "Cm7io67DHDQ": {
-  "error": "claude: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
-  "checked_at": "2026-12-24"
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a thank-you recap of a Reggae Fest Live New Year's Eve show at the Kings Theatre. It is event entertainment and promotion, with no resource, how-to or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.011057399999999998,
+  "checked_at": "2026-12-24",
+  "note": "2026-11-17_2153_Cm7io67DHDQ/Cm7io67DHDQ - The rain didnt stop the vibes I want to say thank_description.md"
  },
  "Deff1_AtlFi": {
   "verdict": "valid",
@@ -53387,5 +53501,183 @@
   "cost_usd": 0.24605739999999998,
   "checked_at": "2026-12-24",
   "note": "2026-12-08_0223_DgqII0BBqzl/DgqII0BBqzl_description.md"
+ },
+ "DfDicvEzz3n": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The creator's free prompt page exists, and Google's Open Knowledge Format (June 12, 2026) does use markdown files with a required type field. \"Same structure\" is overstated, because OKF requires only that field and does not ask for a folder per type or the six folders.",
+  "resources": [
+   {
+    "name": "The Second Brain Schema Mapper (Ev Chapman)",
+    "url": "https://pages.evchapman.com/schema-mapper",
+    "kind": "prompt",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: a free Mapping Brief you paste into your agent to draft a schema doc, matching the reel's 'Map Your Second Brain' offer; the prompt text is only sent after a signup form."
+   },
+   {
+    "name": "How to Build a Second Brain That Organises Itself (Ev Chapman blog)",
+    "url": "https://www.evchapman.com/blog/how-to-build-a-second-brain-that-organises-itself/",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: by the same creator, with a public schema doc prompt covering folders, note types, properties and routing rules."
+   },
+   {
+    "name": "The Second Brain Starter Kit (Ev Chapman)",
+    "url": "https://pages.evchapman.com/second-brain-prompt",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Opened it: a free emailed setup kit where the agent maps your areas, projects and people; related to the reel but not the prompt it names."
+   },
+   {
+    "name": "Google Cloud: How the Open Knowledge Format can improve data sharing",
+    "url": "https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: dated June 12, 2026; markdown with YAML frontmatter, only 'type' required, no fixed folder layout."
+   },
+   {
+    "name": "Open Knowledge Format, current repo (v0.3)",
+    "url": "https://github.com/open-knowledge-format/open-knowledge-format",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The old GoogleCloudPlatform repo, which I opened, says it is deprecated and points here; I did not open this one."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "AGENTS.md",
+    "covers": "Your vault's current agent rules: PARA folders and frontmatter of only name and created, with no type field in the part read."
+   },
+   {
+    "path": "2. Areas/Second Brain/Second Brain guide/Obsidian Second Brain Principles.md",
+    "covers": "Advice to keep folders simple, use links and tags, and track dates in frontmatter; it does not cover a type schema."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DWwq0ZxFWvI",
+    "relation": "similar",
+    "why": "Karpathy's LLM wiki method also organises markdown for an agent, using a schema file that sets the structure."
+   },
+   {
+    "shortcode": "DeKfTg5vIZz",
+    "relation": "similar",
+    "why": "Lays out a second brain as a set folder of text files with a CLAUDE.md that routes the agent to the right one."
+   },
+   {
+    "shortcode": "DfFSZDvN6oV",
+    "relation": "similar",
+    "why": "Covers Interpretable Context Methodology, which uses folder structure to tell an agent what to load."
+   },
+   {
+    "shortcode": "DgtmbIqhhPO",
+    "relation": "similar",
+    "why": "Includes kepano's ready-made Obsidian vault template with set folders and templates."
+   }
+  ],
+  "steps": [
+   "Get the official Mapping Brief from pages.evchapman.com/schema-mapper (signup form), or use the public prompt from the blog, given in the next steps.",
+   "Prompt: \"Look through my second brain and build me a SCHEMA.md document that teaches an agent how my workspace is structured. Document:\"",
+   "Continue the prompt: \"Every folder or area and what belongs inside it. Every note type I use (tasks, ideas, projects, content, people, tools, etc.) including the exact properties, tags, or frontmatter each type requires and a real example from my notes.\"",
+   "Continue the prompt: \"How notes link or relate to each other. Clear routing rules so an agent reading a raw note from my inbox knows which note type to create, how to format it, and where to put it.\"",
+   "End the prompt: \"Ask me clarifying questions about anything that looks inconsistent before you write the final doc.\"",
+   "Correct the draft, then file a few test notes and give the agent feedback.",
+   "Optional: set up an inbox folder and a scheduled router skill that reads it, follows SCHEMA.md and files each note."
+  ],
+  "not_found": "The exact text of the Map Your Second Brain / Mapping Brief prompt is only sent after signup (the reel says to comment SCHEMA), and I found no public copy. The blog prompt is a shorter version by the same creator, not confirmed to be the same text.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.3407176,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-07_1407_DfDicvEzz3n/DfDicvEzz3n_description.md"
+ },
+ "Cm8AvNzoZzp": {
+  "verdict": "partly_valid",
+  "verdict_reason": "QC NY Spa on Governors Island does have a birthday offer of one free entry with one paying guest, but it is weekdays only. The caption's \"within 7 days\" window looks outdated, as newer listings say your birthday month.",
+  "resources": [
+   {
+    "name": "QC NY Spa: Wellness Birthday offer (official page)",
+    "url": "https://www.qcny.com/wellness-birthday",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "This is the spa's own birthday page; it blocked direct access (403), and search summaries of it say birthday month, weekdays, one paying guest and photo ID."
+   },
+   {
+    "name": "The Birthday Freebies: QC Spa New York offer",
+    "url": "https://www.thebirthdayfreebies.com/offers/qc-spa-ny",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Third-party listing, last checked August 6, 2026: book 2 guests, 1 free, Monday to Friday in your birthday month, ID required, blackout periods may apply."
+   },
+   {
+    "name": "The City Edit: QC NY Spa free birthday admission",
+    "url": "https://www.thecityeditnyc.com/birthday/768b34fb-e4e5-4037-8999-5776116a713f",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Third-party listing giving the same birthday-month, weekday, paying-companion terms."
+   },
+   {
+    "name": "Governors Island: QC NY Spa listing",
+    "url": "https://www.govisland.com/things-to-do/recreation/qc-ny-spa",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Confirms the spa on Governors Island with saunas, steam rooms, infrared beds and pools facing the Manhattan skyline; it does not cover the birthday offer."
+   },
+   {
+    "name": "QC NY ferry timetable (PDF)",
+    "url": "https://www.qcny.com/wp-content/uploads/2026/08/Ferry-timetable_July26.pdf",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search summary says ferry tickets are included with spa entry and boats leave from the Battery Maritime Building, 10 South Street."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DdHxfFVKdFT",
+    "relation": "similar",
+    "why": "Also promotes Connexion Spa in Flushing as a spa day option."
+   },
+   {
+    "shortcode": "DfDjgwrq-k1",
+    "relation": "similar",
+    "why": "Bathhouse Atlantic Ave in Brooklyn, another NYC option with a heated outdoor pool and sauna."
+   },
+   {
+    "shortcode": "DgBgN8kNJOF",
+    "relation": "similar",
+    "why": "Another NYC spa day with a heated pool and saunas: Connexion Spa in Flushing, Queens."
+   }
+  ],
+  "steps": [
+   "Check the current terms at qcny.com/wellness-birthday. Plan on a weekday (Monday to Friday) in your birthday month; blackout dates may apply.",
+   "Book the \"Wellness Birthday Entrance\" online for 2 guests: you and one paying companion. One entry is free.",
+   "Bring a government-issued photo ID showing your birth date. Both guests should be 21 or older.",
+   "Don't combine it with gift certificates or other offers; it applies to daily entry tickets only.",
+   "Take the spa's ferry from the Battery Maritime Building, 10 South Street, Manhattan. Search results say it is included with entry."
+  ],
+  "not_found": "The official birthday page and directions page returned 403, so the current terms rest on search summaries and third-party listings. No current official price was confirmed; resellers list about $102 per adult. Elevated tides may delay Governors Island ferries December 23–25, 2026.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1983492,
+  "checked_at": "2026-12-24",
+  "note": "2026-11-17_2153_Cm8AvNzoZzp/Cm8AvNzoZzp - Follow for more nyc birthday recs Details_description.md"
  }
 }

@@ -23,3 +23,8 @@ The rain didn’t stop the vibes!!! I want to say thank you to everyone who came
 
 #reggaefest #reggaefestnyc #theepicleague #reggaefestlive #reggaefestblaze 
 #reggaefest #theepicleague 📹 @izzyperez
+
+## Research
+
+* Verdict: Nothing to find. This is a thank-you recap of a Reggae Fest Live New Year's Eve show at the Kings Theatre. It is event entertainment and promotion, with no resource, how-to or claim to check.
+* Checked: 2026-12-24 by claude-sonnet-5-6
