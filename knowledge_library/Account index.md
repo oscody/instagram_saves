@@ -20,9 +20,9 @@ Accounts with 3 or more saves, ranked by how often their posts held up.
 | [activeprogrammer](https://instagram.com/activeprogrammer/) | 5 | 2 | 100% | 3 | 0 | 0 | 0 | 2026-10-16 | 3D Modeling and World Generation, Game Development and Games Showcase |
 | [evolving.ai](https://instagram.com/evolving.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-12-14 | Game Development and Games Showcase, AI Models, Research and Industry News |
 | [justyn.ai](https://instagram.com/justyn.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-10-07 | AI Services and Business Automation, Coding Agent Configuration and Workflows |
+| [jackroberts___](https://instagram.com/jackroberts___/) | 4 | 3 | 100% | 3 | 0 | 0 | 0 | 2026-12-10 | Agent Skills, Memory and Knowledge Libraries, Coding Agent Configuration and Workflows |
 | [agentic.james](https://instagram.com/agentic.james/) | 3 | 3 | 100% | 3 | 0 | 0 | 0 | 2026-12-10 |  |
 | [lostandlucky](https://instagram.com/lostandlucky/) | 7 | 3 | 100% | 2 | 0 | 0 | 2 | 2026-12-10 | Claude Usage, Settings and Claims, Coding Agent Configuration and Workflows |
-| [billy.coder](https://instagram.com/billy.coder/) | 6 | 4 | 100% | 2 | 0 | 0 | 0 | 2026-11-14 | DIY Hardware and Sensing Prototypes, Video Reconstruction, Motion Capture and Animation |
 
 ## Saving more lately
 
@@ -171,7 +171,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [nocodealex](https://instagram.com/nocodealex/) | 4 | 4 | 75% | 1 | 0 | 1 | 0 | 2026-10-23 | Coding Agent Configuration and Workflows, Resume, Cover Letter and Job Matching |
 | [frencht0asty](https://instagram.com/frencht0asty/) | 4 | 3 | 100% | 1 | 0 | 0 | 0 | 2026-11-17 | NYC and Regional Outings |
 | [gittrend.io](https://instagram.com/gittrend.io/) | 4 | 3 | 100% | 4 | 0 | 0 | 0 | 2026-10-27 | Agent Skills, Memory and Knowledge Libraries, AI Video Generation and Production |
-| [jackroberts___](https://instagram.com/jackroberts___/) | 4 | 3 | 100% | 2 | 0 | 0 | 0 | 2026-12-10 | Agent Skills, Memory and Knowledge Libraries, Coding Agent Configuration and Workflows |
+| [jackroberts___](https://instagram.com/jackroberts___/) | 4 | 3 | 100% | 3 | 0 | 0 | 0 | 2026-12-10 | Agent Skills, Memory and Knowledge Libraries, Coding Agent Configuration and Workflows |
 | [nick_saraev](https://instagram.com/nick_saraev/) | 4 | 3 | 100% | 0 | 0 | 0 | 0 | 2026-12-15 | Game Development and Games Showcase, Coding Agent Configuration and Workflows |
 | [audrey_lunda](https://instagram.com/audrey_lunda/) | 4 | 2 |  | 0 | 0 | 0 | 4 | 2026-11-17 |  |
 | [tancyacambaco](https://instagram.com/tancyacambaco/) | 4 | 2 | 100% | 0 | 0 | 0 | 3 | 2026-11-02 | Conversation Skills and Icebreakers, Dating and Relationship Advice |

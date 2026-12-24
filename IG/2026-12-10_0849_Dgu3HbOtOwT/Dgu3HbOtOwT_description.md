@@ -50,3 +50,37 @@ Like a fence versus a "keep out" sign.
 Set it up once. Let Claude work.
 
 #claudecode #anthropic #claudemd #automode #aiagents
+
+## Research
+
+* Verdict: Valid. The talk exists and public write-ups confirm all three tips. The "RULES" setup guide is only sent by DM, but the talk and Anthropic docs are public.
+* Checked: 2026-12-24 by claude-sonnet-5-5
+
+### Resources
+
+* [Rethinking Claude Code Best Practices – Lydia Hallie (AI Engineer 2026) (youtube.com)](https://www.youtube.com/watch?v=vlfCjWuv4es): video, found by search, not opened, medium confidence. Linked as the talk source in the DevelopersDigest write-up. I did not open the video itself.
+* [DevelopersDigest: Lydia Hallie's talk summary (developersdigest.tech)](https://www.developersdigest.tech/blog/lydia-hallie-rethinking-claude-code-best-practices-ai-engineer-2026): guide, found by search, verified, high confidence. I opened it. It covers lean CLAUDE.md, auto mode, deny rules and sandbox, matching the reel's three points.
+* [Claude blog: auto mode default in Claude Code (claude.com)](https://claude.com/blog/auto-mode-default-in-claude-code): page, found by search, not opened, medium confidence. Linked by the write-up as Anthropic's auto mode announcement. I did not open it.
+
+### Already in IG saves
+
+* Same: Web: [AI engineer roadmap in eight sections (instagram.com)](https://instagram.com/p/DRyb55XDe_a/) (`DRyb55XDe_a`). Same link: Rethinking Claude Code Best Practices – Lydia Hallie (AI Engineer 2026).
+* Same: Web: [Google's guide to building a financial analyst assistant (instagram.com)](https://instagram.com/p/DSawWiYEwNN/) (`DSawWiYEwNN`). Same link: Rethinking Claude Code Best Practices – Lydia Hallie (AI Engineer 2026).
+* Same: Web: [Breaking news: free 4-hour business funding course (instagram.com)](https://instagram.com/p/DVe-JoniaEz/) (`DVe-JoniaEz`). Same link: Rethinking Claude Code Best Practices – Lydia Hallie (AI Engineer 2026).
+* Same: Web: [12 Videos to Master Character Arcs Faster (instagram.com)](https://instagram.com/p/DYuoAY-MVZZ/) (`DYuoAY-MVZZ`). Same link: Rethinking Claude Code Best Practices – Lydia Hallie (AI Engineer 2026).
+* Same: Web: [Diagram for learning any skill (instagram.com)](https://instagram.com/p/DZ36x_YA2op/) (`DZ36x_YA2op`). Same link: Rethinking Claude Code Best Practices – Lydia Hallie (AI Engineer 2026).
+* Same: Web: [Coding is logic building, not syntax (instagram.com)](https://instagram.com/p/DZalExDujId/) (`DZalExDujId`). Same link: Rethinking Claude Code Best Practices – Lydia Hallie (AI Engineer 2026).
+* Same: Web: [Storytelling resources to study in two hours (instagram.com)](https://instagram.com/p/DZpLH93RBgo/) (`DZpLH93RBgo`). Same link: Rethinking Claude Code Best Practices – Lydia Hallie (AI Engineer 2026).
+* Same: Web: [Free six-hour Claude certification course pitch (instagram.com)](https://instagram.com/p/DbRpu01gzLI/) (`DbRpu01gzLI`). Same link: Rethinking Claude Code Best Practices – Lydia Hallie (AI Engineer 2026).
+
+### Key steps
+
+1. Trim CLAUDE.md to what Claude can't learn from the code. Remove emphatic NEVER or IMPORTANT lines written for older models, and run the prompt-audit command to check it.
+2. Switch to auto mode with Shift+Tab. Describe your trusted repos, domains and buckets in plain English in settings, because the classifier reads that text.
+3. Add deny rules for irreversible actions, such as reading .env or discarding uncommitted changes. They are checked before the classifier, so commit them to the repo.
+4. Turn on the sandbox so the limits also apply to child processes. Add explicit rules for sensitive paths like ~/.ssh, and allow only the network domains you need.
+5. Use hooks for checks that must run. A failing hook must exit with code 2 to send Claude back to fix it.
+
+### Not found
+
+The "RULES" setup guide is sent by DM and has no public copy. I didn't open the YouTube talk or Anthropic's blog post, and the sources disagree on some dates and model names. Check exact settings syntax in the Claude Code docs.

@@ -2914,16 +2914,15 @@
    "recent": 3,
    "first_saved": "2026-09-07",
    "last_saved": "2026-12-10",
-   "valid": 2,
-   "useful": 3,
+   "valid": 3,
+   "useful": 4,
    "noise": 0,
    "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1,
-    "Valid": 2,
+    "Valid": 3,
     "Partly valid": 1
    },
    "topics": [
@@ -2960,15 +2959,14 @@
    "first_saved": "2025-12-25",
    "last_saved": "2026-12-15",
    "valid": 0,
-   "useful": 3,
+   "useful": 4,
    "noise": 0,
    "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Partly valid": 3,
-    "Not researched": 1
+    "Partly valid": 4
    },
    "topics": [
     "Game Development and Games Showcase",
@@ -11856,14 +11854,14 @@
    "first_saved": "2026-12-08",
    "last_saved": "2026-12-08",
    "valid": 0,
-   "useful": 0,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Partly valid": 1
    },
    "topics": [],
    "posts": [
@@ -16833,13 +16831,13 @@
    "last_saved": "2026-12-09",
    "valid": 0,
    "useful": 0,
-   "noise": 0,
-   "useful_share": null,
+   "noise": 1,
+   "useful_share": 0.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Promo": 1
    },
    "topics": [],
    "posts": [
@@ -17091,11 +17089,11 @@
    "useful": 0,
    "noise": 0,
    "useful_share": null,
-   "fun": 0,
+   "fun": 1,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Nothing to find": 1
    },
    "topics": [],
    "posts": [

@@ -52902,5 +52902,204 @@
   "cost_usd": 0.2568704,
   "checked_at": "2026-12-24",
   "note": "2026-12-10_0930_DgwOW3gkm-B/DgwOW3gkm-B - simplifyinai Comment AI and well DM you the full_description.md"
+ },
+ "Dgu3HbOtOwT": {
+  "verdict": "valid",
+  "verdict_reason": "The talk exists and public write-ups confirm all three tips. The \"RULES\" setup guide is only sent by DM, but the talk and Anthropic docs are public.",
+  "resources": [
+   {
+    "name": "Rethinking Claude Code Best Practices – Lydia Hallie (AI Engineer 2026)",
+    "url": "https://www.youtube.com/watch?v=vlfCjWuv4es",
+    "kind": "video",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Linked as the talk source in the DevelopersDigest write-up. I did not open the video itself."
+   },
+   {
+    "name": "DevelopersDigest: Lydia Hallie's talk summary",
+    "url": "https://www.developersdigest.tech/blog/lydia-hallie-rethinking-claude-code-best-practices-ai-engineer-2026",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "I opened it. It covers lean CLAUDE.md, auto mode, deny rules and sandbox, matching the reel's three points."
+   },
+   {
+    "name": "Claude blog: auto mode default in Claude Code",
+    "url": "https://claude.com/blog/auto-mode-default-in-claude-code",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Linked by the write-up as Anthropic's auto mode announcement. I did not open it."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DRyb55XDe_a",
+    "relation": "same",
+    "why": "Same link: Rethinking Claude Code Best Practices – Lydia Hallie (AI Engineer 2026)."
+   },
+   {
+    "shortcode": "DSawWiYEwNN",
+    "relation": "same",
+    "why": "Same link: Rethinking Claude Code Best Practices – Lydia Hallie (AI Engineer 2026)."
+   },
+   {
+    "shortcode": "DVe-JoniaEz",
+    "relation": "same",
+    "why": "Same link: Rethinking Claude Code Best Practices – Lydia Hallie (AI Engineer 2026)."
+   },
+   {
+    "shortcode": "DYuoAY-MVZZ",
+    "relation": "same",
+    "why": "Same link: Rethinking Claude Code Best Practices – Lydia Hallie (AI Engineer 2026)."
+   },
+   {
+    "shortcode": "DZ36x_YA2op",
+    "relation": "same",
+    "why": "Same link: Rethinking Claude Code Best Practices – Lydia Hallie (AI Engineer 2026)."
+   },
+   {
+    "shortcode": "DZalExDujId",
+    "relation": "same",
+    "why": "Same link: Rethinking Claude Code Best Practices – Lydia Hallie (AI Engineer 2026)."
+   },
+   {
+    "shortcode": "DZpLH93RBgo",
+    "relation": "same",
+    "why": "Same link: Rethinking Claude Code Best Practices – Lydia Hallie (AI Engineer 2026)."
+   },
+   {
+    "shortcode": "DbRpu01gzLI",
+    "relation": "same",
+    "why": "Same link: Rethinking Claude Code Best Practices – Lydia Hallie (AI Engineer 2026)."
+   }
+  ],
+  "steps": [
+   "Trim CLAUDE.md to what Claude can't learn from the code. Remove emphatic NEVER or IMPORTANT lines written for older models, and run the prompt-audit command to check it.",
+   "Switch to auto mode with Shift+Tab. Describe your trusted repos, domains and buckets in plain English in settings, because the classifier reads that text.",
+   "Add deny rules for irreversible actions, such as reading .env or discarding uncommitted changes. They are checked before the classifier, so commit them to the repo.",
+   "Turn on the sandbox so the limits also apply to child processes. Add explicit rules for sensitive paths like ~/.ssh, and allow only the network domains you need.",
+   "Use hooks for checks that must run. A failing hook must exit with code 2 to send Claude back to fix it."
+  ],
+  "not_found": "The \"RULES\" setup guide is sent by DM and has no public copy. I didn't open the YouTube talk or Anthropic's blog post, and the sources disagree on some dates and model names. Check exact settings syntax in the Claude Code docs.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0811153,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-10_0849_Dgu3HbOtOwT/Dgu3HbOtOwT_description.md"
+ },
+ "DgtmbIqhhPO": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The kepano-obsidian and obsidian-skills repos exist and match the post. Obsidian-wiki is by a third party (Ar9av), not the Obsidian CEO, so \"his stack\" is overstated. Star counts are out of date, now 7.5k and about 60k. I didn't open Obsidian-Templates or obsidian-releases. The \"all 7\" part is comment-for-DM only.",
+  "resources": [
+   {
+    "name": "kepano/kepano-obsidian",
+    "url": "https://github.com/kepano/kepano-obsidian",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: personal vault template with Daily, Clippings, References and Templates folders, 7.5k stars."
+   },
+   {
+    "name": "obsidianmd/obsidian-skills",
+    "url": "https://github.com/obsidianmd/obsidian-skills",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Fetching kepano/obsidian-skills returned this repo's content: skills for Markdown, Bases, JSON Canvas and defuddle web extraction, about 60k stars."
+   },
+   {
+    "name": "Ar9av/obsidian-wiki",
+    "url": "https://github.com/Ar9av/obsidian-wiki",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The search snippet says it ingests docs, PDFs and URLs into a wiki via an AI agent, which matches the post. I didn't open it, and it isn't by kepano."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Vault template: download kepano-obsidian as a ZIP, extract it, then open the folder as a new vault in Obsidian.",
+   "Skills for Claude Code: run `claude plugin marketplace add obsidianmd/obsidian-skills`.",
+   "Then run `claude plugin install obsidian@obsidian-skills`.",
+   "For other agents, run `npx skills add https://github.com/obsidianmd/obsidian-skills`, or copy plugins/obsidian/skills/ into the agent's skills folder.",
+   "Skills included: obsidian-markdown, obsidian-bases, json-canvas, obsidian-cli, obsidian-headless, defuddle (clean web text, fewer tokens), knap.",
+   "Wiki builder: clone Ar9av/obsidian-wiki and follow its README. Ingestion uses commands like /wiki-ingest."
+  ],
+  "not_found": "Obsidian-Templates (Zettelkasten) and obsidian-releases were not opened. The post's repo owner for Obsidian-Templates is unknown. The two repos the post leaves out of its \"seven\" were not identified. The comment-only list can't be checked.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0767088,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-09_1658_DgtmbIqhhPO/DgtmbIqhhPO_description.md"
+ },
+ "DgsgxykSxwV": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a food review of a vegan restaurant, Grilled Plant Based in Bushwick. It has no downloadable resource or how-to. I stopped early and did no searching.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0126755,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-09_1658_DgsgxykSxwV/DgsgxykSxwV_description.md"
+ },
+ "DgmnbgbAOv3": {
+  "verdict": "promo",
+  "verdict_reason": "The carousel is an overview of African names for the divine (Olódùmarè, Nyame, Chukwu and others). These names are well documented. Its main purpose is to advertise a paid Ghana trip (4–10 March 2027) and the Sokan Explore service. No downloadable resource is offered.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "I did not search the vault, the saved posts or the web, because the post is a promo with no resource to find. The trip itinerary is only sent after a comment (GHANA or EXPLORE), and I found no public copy.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0164875,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-09_1658_DgmnbgbAOv3/DgmnbgbAOv3 - sokanafrica Who was God to Africans before_description.md"
+ },
+ "Df7zDg2Pgox": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The method (load sources, ask for consensus and controversies, self-test, AI grading) is sound and uses ordinary AI tools. The \"MIT\" origin comes from an unnamed viral X post that I could not verify.",
+  "resources": [
+   {
+    "name": "CSDN write-up: 'MIT student learns a semester in 48 hours' (analysis of the viral method)",
+    "url": "https://gitcode.csdn.net/69e0c86a54b52172bc6a6013.html",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search snippet says the story came from an unnamed March 2026 social post about NotebookLM, that no MIT source confirms it, and that the method itself is sound. I did not open the page."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DCFTIr2zid-",
+    "relation": "similar",
+    "why": "Also loads your own source material into NotebookLM and prompts it for insights."
+   }
+  ],
+  "steps": [
+   "Upload the best textbooks, papers and lecture notes to NotebookLM, ChatGPT or Claude.",
+   "Prompt 1: What are the core consensuses? Give the foundational concepts, key principles and how everything connects.",
+   "Prompt 2: What are the three biggest current controversies? Show both sides, the evidence and the assumptions.",
+   "Prompt 3: Generate 10 tough test questions, with no answers.",
+   "Close the notes and answer the questions yourself in writing.",
+   "Give the AI your answers and ask it to grade them and point out what you memorized but did not understand.",
+   "Repeat on the weak spots."
+  ],
+  "not_found": "The original X post by @Fred834567 and any MIT source for the \"48 hours\" claim. I found no public copy of either. I did not open the CSDN page.",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.050773,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-08_1040_Df7zDg2Pgox/Df7zDg2Pgox_description.md"
  }
 }

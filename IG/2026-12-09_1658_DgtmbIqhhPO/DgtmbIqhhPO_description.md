@@ -53,3 +53,27 @@ And finally, there's obsidian-releases, the official list of every community plu
 So you can find any plugin or theme in one place.
 
 #obsidian #secondbrain #kepano #claudecode #zettelkasten
+
+## Research
+
+* Verdict: Partly valid. The kepano-obsidian and obsidian-skills repos exist and match the post. Obsidian-wiki is by a third party (Ar9av), not the Obsidian CEO, so "his stack" is overstated. Star counts are out of date, now 7.5k and about 60k. I didn't open Obsidian-Templates or obsidian-releases. The "all 7" part is comment-for-DM only.
+* Checked: 2026-12-24 by claude-sonnet-5-5
+
+### Resources
+
+* [kepano/kepano-obsidian (github.com)](https://github.com/kepano/kepano-obsidian): repo, found by search, verified, high confidence. Opened it: personal vault template with Daily, Clippings, References and Templates folders, 7.5k stars.
+* [obsidianmd/obsidian-skills (github.com)](https://github.com/obsidianmd/obsidian-skills): repo, found by search, verified, high confidence. Fetching kepano/obsidian-skills returned this repo's content: skills for Markdown, Bases, JSON Canvas and defuddle web extraction, about 60k stars.
+* [Ar9av/obsidian-wiki (github.com)](https://github.com/Ar9av/obsidian-wiki): repo, found by search, not opened, medium confidence. The search snippet says it ingests docs, PDFs and URLs into a wiki via an AI agent, which matches the post. I didn't open it, and it isn't by kepano.
+
+### Key steps
+
+1. Vault template: download kepano-obsidian as a ZIP, extract it, then open the folder as a new vault in Obsidian.
+2. Skills for Claude Code: run `claude plugin marketplace add obsidianmd/obsidian-skills`.
+3. Then run `claude plugin install obsidian@obsidian-skills`.
+4. For other agents, run `npx skills add https://github.com/obsidianmd/obsidian-skills`, or copy plugins/obsidian/skills/ into the agent's skills folder.
+5. Skills included: obsidian-markdown, obsidian-bases, json-canvas, obsidian-cli, obsidian-headless, defuddle (clean web text, fewer tokens), knap.
+6. Wiki builder: clone Ar9av/obsidian-wiki and follow its README. Ingestion uses commands like /wiki-ingest.
+
+### Not found
+
+Obsidian-Templates (Zettelkasten) and obsidian-releases were not opened. The post's repo owner for Obsidian-Templates is unknown. The two repos the post leaves out of its "seven" were not identified. The comment-only list can't be checked.

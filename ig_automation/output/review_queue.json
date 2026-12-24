@@ -1204,7 +1204,7 @@
    "kind": "deadend",
    "key": "deadend:DWWhQcFkbS8:research",
    "title": "Dark AI web design landing page showcase",
-   "status": "sent",
+   "status": "parked",
    "sends": [
     {
      "at": "2026-12-12T14:00:58-05:00"
@@ -1217,7 +1217,8 @@
     }
    ],
    "replies": [],
-   "added_at": "2026-12-12T14:00:52-05:00"
+   "added_at": "2026-12-12T14:00:52-05:00",
+   "parked_at": "2026-12-24T14:00:52-05:00"
   },
   "digest:https://www.mindstudio.ai/blog/agentic-operating-system-explained/": {
    "id": "D15",
@@ -1656,13 +1657,27 @@
    ],
    "replies": [],
    "added_at": "2026-12-24T10:00:52-05:00"
+  },
+  "deadend:DM_Bq9lNzFD:research": {
+   "id": "X13",
+   "kind": "deadend",
+   "key": "deadend:DM_Bq9lNzFD:research",
+   "title": "Reddit user's Claude-powered Tinder automation claim",
+   "status": "sent",
+   "sends": [
+    {
+     "at": "2026-12-24T14:01:00-05:00"
+    }
+   ],
+   "replies": [],
+   "added_at": "2026-12-24T14:00:52-05:00"
   }
  },
  "next_number": {
   "P": 23,
   "D": 25,
   "F": 13,
-  "X": 13
+  "X": 14
  },
  "replies_checked_until": 1795023429.0
 }

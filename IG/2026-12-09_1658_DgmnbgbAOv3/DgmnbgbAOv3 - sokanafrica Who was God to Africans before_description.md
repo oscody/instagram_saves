@@ -29,3 +29,12 @@ Save this and share it with someone who should know. 📌
 🇬🇭 Comment GHANA for our 4–10 March 2027 trip itinerary. 🌍 Comment EXPLORE to hear about trips to other African countries.
 
 #AfricanHistory #AfricanSpirituality #AfricanHeritage #AfricanDiaspora #SokanAfrica
+
+## Research
+
+* Verdict: Promo. The carousel is an overview of African names for the divine (Olódùmarè, Nyame, Chukwu and others). These names are well documented. Its main purpose is to advertise a paid Ghana trip (4–10 March 2027) and the Sokan Explore service. No downloadable resource is offered.
+* Checked: 2026-12-24 by claude-sonnet-5-5
+
+### Not found
+
+I did not search the vault, the saved posts or the web, because the post is a promo with no resource to find. The trip itinerary is only sent after a comment (GHANA or EXPLORE), and I found no public copy.

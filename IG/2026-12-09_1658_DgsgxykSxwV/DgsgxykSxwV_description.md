@@ -33,3 +33,8 @@ Whether you’re vegan or just love good food, this spot is absolutely worth che
 Would you try this? Tag someone you’re taking with you, and save this for your next Brooklyn food adventure!
 
 #VeganNYC #VeganBrooklyn #BushwickEats #NYCFoodie #VeganComfortFood BrooklynFoodie PlantBasedNYC NYCVegan VeganFoodie BushwickBrooklyn
+
+## Research
+
+* Verdict: Nothing to find. This is a food review of a vegan restaurant, Grilled Plant Based in Bushwick. It has no downloadable resource or how-to. I stopped early and did no searching.
+* Checked: 2026-12-24 by claude-sonnet-5-5
