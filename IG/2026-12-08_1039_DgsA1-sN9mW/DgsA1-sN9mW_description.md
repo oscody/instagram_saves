@@ -18,3 +18,12 @@ Written by claude-haiku-5-5.
 ## Caption
 
 @ladybird_nyc CLOSES JANUARY 3RD! This restaurant has helped define upscale #vegan dining in New York City since 2016. You have just a few more weeks to enjoy their amazing happy hour food deal, fondue, indulgent weekend brunch, or regular delicious dinner service in this charming space. Everything is 100% vegan. This is your very last chance to visit LADYBIRD…GO!
+
+## Research
+
+* Verdict: Promo. This is a food post urging people to visit Ladybird, a vegan restaurant in New York City, before it closes on January 3. There is no resource to retrieve, and I did not check the closing date or the other claims online.
+* Checked: 2026-12-24 by claude-sonnet-5-6
+
+### Not found
+
+The closing date was not verified, since no web search was run. A vault search for Ladybird's name found nothing.

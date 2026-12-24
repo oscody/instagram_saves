@@ -53101,5 +53101,291 @@
   "cost_usd": 0.050773,
   "checked_at": "2026-12-24",
   "note": "2026-12-08_1040_Df7zDg2Pgox/Df7zDg2Pgox_description.md"
+ },
+ "DgsA1-sN9mW": {
+  "verdict": "promo",
+  "verdict_reason": "This is a food post urging people to visit Ladybird, a vegan restaurant in New York City, before it closes on January 3. There is no resource to retrieve, and I did not check the closing date or the other claims online.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The closing date was not verified, since no web search was run. A vault search for Ladybird's name found nothing.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0351401,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-08_1039_DgsA1-sN9mW/DgsA1-sN9mW_description.md"
+ },
+ "DgqaUTeoebC": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Kloh is a real iMessage app builder, but it's paid with no free trial, and \"almost any GitHub repo\" is unproven. The likely demo repo, Bleak, is a Python library with no listed iOS support, so the app would be a new iOS build based on the repo's idea, not the repo running on your phone.",
+  "resources": [
+   {
+    "name": "Kloh (Endev LLC)",
+    "url": "https://kloh.ai",
+    "kind": "tool",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The site describes a coding assistant in iMessage that builds iOS apps from a text and connects to GitHub, matching the post. It does not describe the paste-a-repo-URL flow."
+   },
+   {
+    "name": "Kloh terms (pricing and requirements)",
+    "url": "https://kloh.ai/terms",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Lists the subscription prices, usage allowance and the Apple developer account needed to publish to the App Store."
+   },
+   {
+    "name": "hbldh/bleak",
+    "url": "https://github.com/hbldh/bleak",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "A cross-platform Python Bluetooth LE library with a scanner, MIT licence and 2.6k stars, which matches the post's figures, though the post's text I have never names it."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Budget first. The terms list Kloh at $99/month or $990/year and 'Kloh by text' at $29/month or $290/year, plus tax, with no free trial.",
+   "Start from kloh.ai with 'Text Kloh' (the site lists +1 518 953-6424).",
+   "Send the GitHub repo URL and say what the iPhone app should do. The site also says you can connect your GitHub account.",
+   "Text follow-up changes. The site says they appear in the app within seconds.",
+   "To publish on the App Store, get an Apple developer account ($99/year) and authorize Kloh to sign in to it. Apple still has to approve the app.",
+   "Each plan has a monthly AI allowance. Pay-as-you-go is off by default; if you turn it on, extra use costs AI cost plus 50%, with a default $25 monthly cap.",
+   "Check the source repo's licence before publishing an app based on it."
+  ],
+  "not_found": "No public source shows how Kloh converts a repo URL, how long it takes, or how a build gets onto your phone before App Store release. I found no independent reviews of Kloh. Bleak as the demo repo is inferred from the matching stars, licence and description. No vault note or other saved post on the same tool turned up.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.11479810000000001,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-08_1039_DgqaUTeoebC/DgqaUTeoebC_description.md"
+ },
+ "DgqGqpBk37R": {
+  "verdict": "valid",
+  "verdict_reason": "Game-Anything is a real MIT-licensed HKUDS repo with the three named games, AGX and GameHub. It is not a standalone AI, though: it is a toolkit your own coding assistant (such as Claude Code or Codex) uses to build browser games, and I did not test how well it handles \"any topic\".",
+  "resources": [
+   {
+    "name": "HKUDS/Game-Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The README lists Big-O Warehouse, Street Band, Objection!, AGX and GameHub; the GitHub API shows MIT, about 9.3k stars, created 2026-12-06, homepage agx.cool."
+   },
+   {
+    "name": "AGX (Agent-native Gaming Platform for Learning)",
+    "url": "https://agx.cool",
+    "kind": "tool",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "It is the repo's listed homepage, but the fetched page showed only the title and a privacy link, so its features could not be checked on the site."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DdxhFHTR8cm",
+    "relation": "similar",
+    "why": "A list of websites that teach Python, SQL and AI topics through games, so it serves learning by playing with ready-made games."
+   },
+   {
+    "shortcode": "Dgng-ZIyQNA",
+    "relation": "similar",
+    "why": "A free Claude Code template with AI agents that builds games from a prompt, though it is aimed at game development rather than learning."
+   }
+  ],
+  "steps": [
+   "Install Node.js 20.10 or later (Python 3.10+ only for the Python agent API). On Windows, use Git Bash or WSL.",
+   "In a new folder, run: npx --yes game-anything@latest init (this also downloads Chromium; if that fails, run npx --no-install playwright install chromium).",
+   "Check the setup in that workspace: npx --no-install ga doctor --require-browser",
+   "Open the workspace in a supported coding assistant (Claude Code, Codex, Gemini CLI, Cursor, OpenCode, Copilot and others).",
+   "Describe what you want to learn and the game you want; the assistant builds it as a browser game.",
+   "To try games without installing, or to share one, use GameHub; community games are published by pull request to the repo.",
+   "Optional: external asset generation needs your own provider key, for example Meshy for ga assets gen --provider meshy."
+  ],
+  "not_found": "The README does not name Chao Huang, so the personal attribution was not checked against it. agx.cool's content did not load in the fetch. No games were played or generated. The \"comment Game for the link\" offer is unnecessary, as the repo is public.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.095045,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-08_1038_DgqGqpBk37R/DgqGqpBk37R - askgpts Someone just built an AI that turns almost_description.md"
+ },
+ "Dgg4zbJAGtU": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The list is usable and Dirt Candy does hold one Michelin star, but the map gives old addresses for Avant Garden and Soda Club. Both are now at 95 Avenue A.",
+  "resources": [
+   {
+    "name": "MICHELIN Guide: vegetarian restaurants in New York",
+    "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurants/vegetarian",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened: it lists Dirt Candy (1 star), Superiority Burger and HanGawi (Bib Gourmand) and abcV (no distinction shown)."
+   },
+   {
+    "name": "Dirt Candy (MICHELIN Guide page)",
+    "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/dirt-candy",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened: 86 Allen St, matching the post's map, with one star icon."
+   },
+   {
+    "name": "Superiority Burger, About page",
+    "url": "http://www.superiorityburger.com/about",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official site gives 119 Avenue A and describes it as lacto-ovo vegetarian with many vegan options."
+   },
+   {
+    "name": "Avant Garden move (EV Grieve)",
+    "url": "https://evgrieve.com/search/label/Avant%20Garden",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened: it moved from 130 E 7th St, the address on the post's map, to 95 Avenue A in 2023."
+   },
+   {
+    "name": "Soda Club move (EV Grieve)",
+    "url": "https://evgrieve.com/search/label/Soda%20Club",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened: it moved from 155 Avenue B, the address on the post's map, to 95 Avenue A in 2025."
+   },
+   {
+    "name": "Jajaja Mexicana, Lower East Side (OpenTable)",
+    "url": "https://www.opentable.com/r/jajaja-lower-east-side-new-york",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Came up in a search that placed the restaurant at 162 E Broadway, as on the map; not opened."
+   },
+   {
+    "name": "Beyond Sushi, 56th St (MenuPages)",
+    "url": "https://menupages.com/beyond-sushi-56th-st/62-w-56th-st-new-york",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "Lists 62 W 56th St, as on the map, but its current opening status is unclear; not opened."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DeAWO3bBqID",
+    "relation": "similar",
+    "why": "A list of 10 all-vegan Manhattan restaurants that also includes Spicy Moon and Jajaja Mexicana."
+   }
+  ],
+  "steps": [
+   "Go to 95 Avenue A for Avant Garden, not 130 E 7th St.",
+   "Go to 95 Avenue A for Soda Club, not 155 Avenue B.",
+   "For Michelin picks: Dirt Candy has one star (86 Allen St, tasting menu); Superiority Burger (119 Avenue A) and HanGawi (12 E 32nd St) are Bib Gourmand.",
+   "Other addresses from the post: abcV 38 E 19th St, Beyond Sushi 62 W 56th St, Spicy Moon 328 E 6th St, Jajaja 162 E Broadway, Buddha Bodai 5 Mott St.",
+   "Check hours and reservations with each restaurant before going."
+  ],
+  "not_found": "The current status of Beyond Sushi's 56th St branch isn't confirmed. Spicy Moon, Buddha Bodai, abcV and Jajaja weren't checked on their own sites; I saw no closure notices for them in searches.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.32569109999999996,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-08_0224_Dgg4zbJAGtU/Dgg4zbJAGtU - youonchelin 10 NYC Vegetarian Spots_description.md"
+ },
+ "DgqII0BBqzl": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The tools on screen are real and support the phone, Tailscale and agent-team habits. That these are what the sharpest builders do is the creator's opinion with no evidence, and the full list is only sent after commenting \"guide\".",
+  "resources": [
+   {
+    "name": "T3 Code (pingdotgg/t3code)",
+    "url": "https://github.com/pingdotgg/t3code",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Its README calls it an open-source control plane for coding agents, matching the on-screen headline, and lists phone apps and Tailscale access."
+   },
+   {
+    "name": "T3 Code remote access guide",
+    "url": "https://raw.githubusercontent.com/pingdotgg/t3code/main/docs/user/remote-access.md",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Gives the steps for pairing a phone to a host over Tailscale, which is the post's first habit."
+   },
+   {
+    "name": "Agent Trace spec (v0.1.0 RFC, January 2026)",
+    "url": "https://agent-trace.dev",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Title and January 2026 date match the on-screen page; it records which code was AI-written and does not define where traces are stored."
+   },
+   {
+    "name": "Claude Code docs: Orchestrate teams of Claude Code sessions",
+    "url": "https://code.claude.com/docs/en/agent-teams",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The page title and subtitle match the on-screen text about orchestrating and coordinating teams of Claude Code sessions."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/claude - Telegram and Remote Control access on the Pi 2026-11-17.md",
+    "covers": "Ways to reach Claude Code on the Pi from a phone (Remote Control and Telegram), marked as not yet set up; it does not cover T3 Code."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DejwNU7sKwd",
+    "relation": "similar",
+    "why": "Tips for running a Claude Code agent team, including overnight runs with decisions logged for review."
+   },
+   {
+    "shortcode": "Df5IvwcDzjb",
+    "relation": "similar",
+    "why": "Uses cass to index coding agent session logs across machines over Tailscale, which does the trace-backup habit."
+   },
+   {
+    "shortcode": "DfFsY3aA91z",
+    "relation": "similar",
+    "why": "Shows a team of Grok Bots building an app in the cloud, the post's bots-as-a-team habit."
+   },
+   {
+    "shortcode": "Dg9IlKuh1BK",
+    "relation": "similar",
+    "why": "Claude Code Projects splits one objective across coordinated agents with shared memory."
+   }
+  ],
+  "steps": [
+   "Install T3 Code on the host: `curl -fsSL https://t3.codes/install.sh | sh` (or `npx t3@latest`), with at least one agent signed in, such as `claude auth login` or `codex login`.",
+   "Put the host and phone on the same tailnet and enable MagicDNS and HTTPS certificates. On Linux, also grant the Tailscale operator permission.",
+   "On the host run `t3 serve --tailscale-serve`, then `t3 pair --tailscale` in a second terminal.",
+   "Scan the QR code with the T3 Code phone app. Keep the host awake, and treat pairing codes like passwords.",
+   "For Claude Code agent teams (experimental), set `CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1` in settings.json or the environment.",
+   "Ask for the team in plain language, for example \"Spawn three teammates to review PR #142\" with one each on security, performance and tests.",
+   "Start with 3 to 5 teammates and give each separate files. Token use rises with each one."
+  ],
+  "not_found": "The creator's \"guide\" list is sent only after commenting, and two searches found no public copy. I found or checked no specific resource for the screenshot and video reporting, trace backup or overnight maintenance prompt habits.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.24605739999999998,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-08_0223_DgqII0BBqzl/DgqII0BBqzl_description.md"
  }
 }

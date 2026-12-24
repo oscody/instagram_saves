@@ -3334,6 +3334,42 @@
    ]
   },
   {
+   "account": "askgpts",
+   "saves": 3,
+   "recent": 3,
+   "first_saved": "2026-10-27",
+   "last_saved": "2026-12-15",
+   "valid": 2,
+   "useful": 3,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1,
+    "Valid": 2
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "Dg8csk6T-_P",
+     "saved": "2026-12-15",
+     "note": "2026-12-15_0841_Dg8csk6T-_P/Dg8csk6T-_P_description.md"
+    },
+    {
+     "shortcode": "DgqGqpBk37R",
+     "saved": "2026-12-08",
+     "note": "2026-12-08_1038_DgqGqpBk37R/DgqGqpBk37R - askgpts Someone just built an AI that turns almost_description.md"
+    },
+    {
+     "shortcode": "DfAYKU-EwIK",
+     "saved": "2026-10-27",
+     "note": "2026-10-27_1755_DfAYKU-EwIK/DfAYKU-EwIK - askgpts A DEVELOPER WATCHED HIS WIFE STRUGGLE TO_description.md"
+    }
+   ]
+  },
+  {
    "account": "ayoships",
    "saves": 3,
    "recent": 3,
@@ -5384,37 +5420,6 @@
    ]
   },
   {
-   "account": "askgpts",
-   "saves": 2,
-   "recent": 2,
-   "first_saved": "2026-10-27",
-   "last_saved": "2026-12-15",
-   "valid": 1,
-   "useful": 2,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 1,
-    "Valid": 1
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "Dg8csk6T-_P",
-     "saved": "2026-12-15",
-     "note": "2026-12-15_0841_Dg8csk6T-_P/Dg8csk6T-_P_description.md"
-    },
-    {
-     "shortcode": "DfAYKU-EwIK",
-     "saved": "2026-10-27",
-     "note": "2026-10-27_1755_DfAYKU-EwIK/DfAYKU-EwIK - askgpts A DEVELOPER WATCHED HIS WIFE STRUGGLE TO_description.md"
-    }
-   ]
-  },
-  {
    "account": "avigrondin",
    "saves": 2,
    "recent": 2,
@@ -5734,15 +5739,14 @@
    "first_saved": "2026-12-08",
    "last_saved": "2026-12-17",
    "valid": 0,
-   "useful": 1,
+   "useful": 2,
    "noise": 0,
    "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Partly valid": 1,
-    "Not researched": 1
+    "Partly valid": 2
    },
    "topics": [],
    "posts": [
@@ -12350,6 +12354,31 @@
    ]
   },
   {
+   "account": "evielynchapman",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-07",
+   "last_saved": "2026-12-07",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DfDicvEzz3n",
+     "saved": "2026-12-07",
+     "note": "2026-12-07_1407_DfDicvEzz3n/DfDicvEzz3n_description.md"
+    }
+   ]
+  },
+  {
    "account": "fabrizio_espindola",
    "saves": 1,
    "recent": 1,
@@ -16849,6 +16878,31 @@
    ]
   },
   {
+   "account": "sourcetms",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-08",
+   "last_saved": "2026-12-08",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DgqII0BBqzl",
+     "saved": "2026-12-08",
+     "note": "2026-12-08_0223_DgqII0BBqzl/DgqII0BBqzl_description.md"
+    }
+   ]
+  },
+  {
    "account": "southsidemoves",
    "saves": 1,
    "recent": 1,
@@ -18521,13 +18575,13 @@
    "last_saved": "2026-12-08",
    "valid": 0,
    "useful": 0,
-   "noise": 0,
-   "useful_share": null,
+   "noise": 1,
+   "useful_share": 0.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Promo": 1
    },
    "topics": [],
    "posts": [
@@ -18993,6 +19047,31 @@
      "shortcode": "Dduwae6oEFC",
      "saved": "2026-11-15",
      "note": "2026-11-15_0652_Dduwae6oEFC/Dduwae6oEFC_description.md"
+    }
+   ]
+  },
+  {
+   "account": "youon_chelin",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-08",
+   "last_saved": "2026-12-08",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "Dgg4zbJAGtU",
+     "saved": "2026-12-08",
+     "note": "2026-12-08_0224_Dgg4zbJAGtU/Dgg4zbJAGtU - youonchelin 10 NYC Vegetarian Spots_description.md"
     }
    ]
   },
