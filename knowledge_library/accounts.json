@@ -516,19 +516,19 @@
   },
   {
    "account": "simplifyinai",
-   "saves": 19,
-   "recent": 14,
+   "saves": 20,
+   "recent": 15,
    "first_saved": "2026-08-05",
    "last_saved": "2026-12-13",
    "valid": 11,
-   "useful": 19,
+   "useful": 20,
    "noise": 0,
    "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Partly valid": 8,
+    "Partly valid": 9,
     "Valid": 11
    },
    "topics": [
@@ -546,6 +546,11 @@
      "shortcode": "Dgu3GW8EkoW",
      "saved": "2026-12-10",
      "note": "2026-12-10_1245_Dgu3GW8EkoW/Dgu3GW8EkoW - simplifyinai Comment AI and well DM you the full_description.md"
+    },
+    {
+     "shortcode": "DgwOW3gkm-B",
+     "saved": "2026-12-10",
+     "note": "2026-12-10_0930_DgwOW3gkm-B/DgwOW3gkm-B - simplifyinai Comment AI and well DM you the full_description.md"
     },
     {
      "shortcode": "DervxTtx79i",
@@ -2904,6 +2909,95 @@
    ]
   },
   {
+   "account": "jackroberts___",
+   "saves": 4,
+   "recent": 3,
+   "first_saved": "2026-09-07",
+   "last_saved": "2026-12-10",
+   "valid": 2,
+   "useful": 3,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1,
+    "Valid": 2,
+    "Partly valid": 1
+   },
+   "topics": [
+    "Agent Skills, Memory and Knowledge Libraries",
+    "Coding Agent Configuration and Workflows"
+   ],
+   "posts": [
+    {
+     "shortcode": "Dgu3HbOtOwT",
+     "saved": "2026-12-10",
+     "note": "2026-12-10_0849_Dgu3HbOtOwT/Dgu3HbOtOwT_description.md"
+    },
+    {
+     "shortcode": "Deo8i2rEQi5",
+     "saved": "2026-10-28",
+     "note": "2026-10-28_0809_Deo8i2rEQi5/Deo8i2rEQi5_description.md"
+    },
+    {
+     "shortcode": "DePtyBoAOPd",
+     "saved": "2026-10-09",
+     "note": "2026-10-09_0849_DePtyBoAOPd/DePtyBoAOPd_description.md"
+    },
+    {
+     "shortcode": "Dc84Z0-iY5s",
+     "saved": "2026-09-07",
+     "note": "2026-09-07_0002_Dc84Z0-iY5s/Dc84Z0-iY5s - Comment SMART and Ill send you the link to make_description.md"
+    }
+   ]
+  },
+  {
+   "account": "nick_saraev",
+   "saves": 4,
+   "recent": 3,
+   "first_saved": "2025-12-25",
+   "last_saved": "2026-12-15",
+   "valid": 0,
+   "useful": 3,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 3,
+    "Not researched": 1
+   },
+   "topics": [
+    "Game Development and Games Showcase",
+    "Coding Agent Configuration and Workflows"
+   ],
+   "posts": [
+    {
+     "shortcode": "Dg9Xu1vv-ni",
+     "saved": "2026-12-15",
+     "note": "2026-12-15_0548_Dg9Xu1vv-ni/Dg9Xu1vv-ni_description.md"
+    },
+    {
+     "shortcode": "DgtmbIqhhPO",
+     "saved": "2026-12-09",
+     "note": "2026-12-09_1658_DgtmbIqhhPO/DgtmbIqhhPO_description.md"
+    },
+    {
+     "shortcode": "DeZfbS8P3hN",
+     "saved": "2026-10-12",
+     "note": "2026-10-12_1630_DeZfbS8P3hN/DeZfbS8P3hN_description.md"
+    },
+    {
+     "shortcode": "DRrzloXD26X",
+     "saved": "2025-12-25",
+     "note": "2025-12-25_1052_DRrzloXD26X/DRrzloXD26X - Comment GOOGLE to get this New Free AI Tool from_description.md"
+    }
+   ]
+  },
+  {
    "account": "audrey_lunda",
    "saves": 4,
    "recent": 2,
@@ -3653,45 +3747,6 @@
    ]
   },
   {
-   "account": "jackroberts___",
-   "saves": 3,
-   "recent": 2,
-   "first_saved": "2026-09-07",
-   "last_saved": "2026-10-28",
-   "valid": 2,
-   "useful": 3,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Valid": 2,
-    "Partly valid": 1
-   },
-   "topics": [
-    "Agent Skills, Memory and Knowledge Libraries",
-    "Coding Agent Configuration and Workflows"
-   ],
-   "posts": [
-    {
-     "shortcode": "Deo8i2rEQi5",
-     "saved": "2026-10-28",
-     "note": "2026-10-28_0809_Deo8i2rEQi5/Deo8i2rEQi5_description.md"
-    },
-    {
-     "shortcode": "DePtyBoAOPd",
-     "saved": "2026-10-09",
-     "note": "2026-10-09_0849_DePtyBoAOPd/DePtyBoAOPd_description.md"
-    },
-    {
-     "shortcode": "Dc84Z0-iY5s",
-     "saved": "2026-09-07",
-     "note": "2026-09-07_0002_Dc84Z0-iY5s/Dc84Z0-iY5s - Comment SMART and Ill send you the link to make_description.md"
-    }
-   ]
-  },
-  {
    "account": "liddellfitness",
    "saves": 3,
    "recent": 2,
@@ -3726,44 +3781,6 @@
      "shortcode": "Dc6j2_Si2RH",
      "saved": "2026-09-09",
      "note": "2026-09-09_1802_Dc6j2_Si2RH/Dc6j2_Si2RH_description.md"
-    }
-   ]
-  },
-  {
-   "account": "nick_saraev",
-   "saves": 3,
-   "recent": 2,
-   "first_saved": "2025-12-25",
-   "last_saved": "2026-12-15",
-   "valid": 0,
-   "useful": 3,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 3
-   },
-   "topics": [
-    "Game Development and Games Showcase",
-    "Coding Agent Configuration and Workflows"
-   ],
-   "posts": [
-    {
-     "shortcode": "Dg9Xu1vv-ni",
-     "saved": "2026-12-15",
-     "note": "2026-12-15_0548_Dg9Xu1vv-ni/Dg9Xu1vv-ni_description.md"
-    },
-    {
-     "shortcode": "DeZfbS8P3hN",
-     "saved": "2026-10-12",
-     "note": "2026-10-12_1630_DeZfbS8P3hN/DeZfbS8P3hN_description.md"
-    },
-    {
-     "shortcode": "DRrzloXD26X",
-     "saved": "2025-12-25",
-     "note": "2025-12-25_1052_DRrzloXD26X/DRrzloXD26X - Comment GOOGLE to get this New Free AI Tool from_description.md"
     }
    ]
   },
@@ -5434,6 +5451,39 @@
    ]
   },
   {
+   "account": "booksopedia_",
+   "saves": 2,
+   "recent": 2,
+   "first_saved": "2026-10-16",
+   "last_saved": "2026-12-10",
+   "valid": 0,
+   "useful": 0,
+   "noise": 1,
+   "useful_share": 0.0,
+   "fun": 0,
+   "gated": 1,
+   "not_found": 0,
+   "verdicts": {
+    "Not valid": 1,
+    "Unresolved": 1
+   },
+   "topics": [
+    "Motivation and Mindset Commentary"
+   ],
+   "posts": [
+    {
+     "shortcode": "Dgr5osdSj2q",
+     "saved": "2026-12-10",
+     "note": "2026-12-10_1025_Dgr5osdSj2q/Dgr5osdSj2q_description.md"
+    },
+    {
+     "shortcode": "DeWr8XPjXTJ",
+     "saved": "2026-10-16",
+     "note": "2026-10-16_0722_DeWr8XPjXTJ/DeWr8XPjXTJ - booksopedia Comment RESET for book links_description.md"
+    }
+   ]
+  },
+  {
    "account": "circuit_digest",
    "saves": 2,
    "recent": 2,
@@ -5676,6 +5726,37 @@
      "shortcode": "De-BmHeKTMd",
      "saved": "2026-11-02",
      "note": "2026-11-02_1857_De-BmHeKTMd/De-BmHeKTMd_description.md"
+    }
+   ]
+  },
+  {
+   "account": "jaketheaioptimist",
+   "saves": 2,
+   "recent": 2,
+   "first_saved": "2026-12-08",
+   "last_saved": "2026-12-17",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1,
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DhEwyqUA7NP",
+     "saved": "2026-12-17",
+     "note": "2026-12-17_2325_DhEwyqUA7NP/DhEwyqUA7NP_description.md"
+    },
+    {
+     "shortcode": "DgqaUTeoebC",
+     "saved": "2026-12-08",
+     "note": "2026-12-08_1039_DgqaUTeoebC/DgqaUTeoebC_description.md"
     }
    ]
   },
@@ -10947,33 +11028,6 @@
    ]
   },
   {
-   "account": "booksopedia_",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-10-16",
-   "last_saved": "2026-10-16",
-   "valid": 0,
-   "useful": 0,
-   "noise": 0,
-   "useful_share": 0.0,
-   "fun": 0,
-   "gated": 1,
-   "not_found": 0,
-   "verdicts": {
-    "Unresolved": 1
-   },
-   "topics": [
-    "Motivation and Mindset Commentary"
-   ],
-   "posts": [
-    {
-     "shortcode": "DeWr8XPjXTJ",
-     "saved": "2026-10-16",
-     "note": "2026-10-16_0722_DeWr8XPjXTJ/DeWr8XPjXTJ - booksopedia Comment RESET for book links_description.md"
-    }
-   ]
-  },
-  {
    "account": "brandandukethedj",
    "saves": 1,
    "recent": 1,
@@ -11792,6 +11846,31 @@
      "shortcode": "Dg5eTeKxw_W",
      "saved": "2026-12-13",
      "note": "2026-12-13_2136_Dg5eTeKxw_W/Dg5eTeKxw_W_description.md"
+    }
+   ]
+  },
+  {
+   "account": "degenrsc",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-08",
+   "last_saved": "2026-12-08",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "Df7zDg2Pgox",
+     "saved": "2026-12-08",
+     "note": "2026-12-08_1040_Df7zDg2Pgox/Df7zDg2Pgox_description.md"
     }
    ]
   },
@@ -13335,31 +13414,6 @@
    ]
   },
   {
-   "account": "jaketheaioptimist",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-12-17",
-   "last_saved": "2026-12-17",
-   "valid": 0,
-   "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 1
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "DhEwyqUA7NP",
-     "saved": "2026-12-17",
-     "note": "2026-12-17_2325_DhEwyqUA7NP/DhEwyqUA7NP_description.md"
-    }
-   ]
-  },
-  {
    "account": "jasonbellcoaching",
    "saves": 1,
    "recent": 1,
@@ -14615,6 +14669,31 @@
    ]
   },
   {
+   "account": "meghana.ai",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-10",
+   "last_saved": "2026-12-10",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DgufPrqItsj",
+     "saved": "2026-12-10",
+     "note": "2026-12-10_1240_DgufPrqItsj/DgufPrqItsj_description.md"
+    }
+   ]
+  },
+  {
    "account": "mellimonaco",
    "saves": 1,
    "recent": 1,
@@ -15045,15 +15124,15 @@
    "recent": 1,
    "first_saved": "2026-12-10",
    "last_saved": "2026-12-10",
-   "valid": 0,
-   "useful": 0,
+   "valid": 1,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Valid": 1
    },
    "topics": [],
    "posts": [
@@ -16088,15 +16167,15 @@
    "recent": 1,
    "first_saved": "2026-12-10",
    "last_saved": "2026-12-10",
-   "valid": 0,
-   "useful": 0,
+   "valid": 1,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Valid": 1
    },
    "topics": [],
    "posts": [
@@ -16747,6 +16826,31 @@
    ]
   },
   {
+   "account": "sokanafrica",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-09",
+   "last_saved": "2026-12-09",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DgmnbgbAOv3",
+     "saved": "2026-12-09",
+     "note": "2026-12-09_1658_DgmnbgbAOv3/DgmnbgbAOv3 - sokanafrica Who was God to Africans before_description.md"
+    }
+   ]
+  },
+  {
    "account": "southsidemoves",
    "saves": 1,
    "recent": 1,
@@ -16974,6 +17078,31 @@
      "shortcode": "DeZgMMzEeIA",
      "saved": "2026-11-01",
      "note": "2026-11-01_2141_DeZgMMzEeIA/DeZgMMzEeIA - subconsciousthinkers If you keep asking the_description.md"
+    }
+   ]
+  },
+  {
+   "account": "sunny4earth",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-09",
+   "last_saved": "2026-12-09",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DgsgxykSxwV",
+     "saved": "2026-12-09",
+     "note": "2026-12-09_1658_DgsgxykSxwV/DgsgxykSxwV_description.md"
     }
    ]
   },
@@ -18383,6 +18512,31 @@
      "shortcode": "Deff1_AtlFi",
      "saved": "2026-12-24",
      "note": "2026-12-24_0647_Deff1_AtlFi/Deff1_AtlFi_description.md"
+    }
+   ]
+  },
+  {
+   "account": "vegan.nyx",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-08",
+   "last_saved": "2026-12-08",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DgsA1-sN9mW",
+     "saved": "2026-12-08",
+     "note": "2026-12-08_1039_DgsA1-sN9mW/DgsA1-sN9mW_description.md"
     }
    ]
   },

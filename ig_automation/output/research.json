@@ -52625,5 +52625,282 @@
   "cost_usd": 0.2346045,
   "checked_at": "2026-12-24",
   "note": "2026-12-10_1241_DguwqFakV3Z/DguwqFakV3Z - theaiautomationsociety Anthropic says rules_description.md"
+ },
+ "DgoN56gBGm7": {
+  "verdict": "valid",
+  "verdict_reason": "This is an enthusiastic recommendation of Circle of Inevitability Vol. 1, the Lord of Mysteries sequel by Cuttlefish That Loves Diving, and the book is real. \"Better than\" the other novels is opinion, and I did not check the plot twists against the chapters; the post is full of spoilers for the volume's ending.",
+  "resources": [
+   {
+    "name": "Lord of the Mysteries Book Two: Circle of Inevitability (Goodreads)",
+    "url": "https://goodreads.com/book/show/204834988",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The opened page shows the Lord of Mysteries sequel by Cuttlefish, which matches the #coi and #lotm tags and the caption's \"Cuttlefish\"."
+   },
+   {
+    "name": "Circle of Inevitability (Novel), Lord of the Mysteries Wiki",
+    "url": "https://lordofthemysteries.fandom.com/wiki/Circle_of_Inevitability_(Novel)",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search results say it gives the official English edition as Webnovel, translated by CKTalon; the page itself returned HTTP 402."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/Library/_toread to read.md",
+    "covers": "Circle of Inevitability is on the to-read list, unchecked, with the remark \"books are confusing\", just below Lord of the Mysteries."
+   },
+   {
+    "path": "2. Areas/Library/Fantasy books read.md",
+    "covers": "Lists Lord of the Mysteries Book 1, the predecessor series."
+   },
+   {
+    "path": "2. Areas/Library/Favorite Fantasy opinions.md",
+    "covers": "Your opinion of Lord of the Mysteries: liked the beginning, then stopped partway."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [
+   "Read Lord of the Mysteries first, since Circle of Inevitability is its sequel.",
+   "Search \"Circle of Inevitability\" on Webnovel for the official English translation (CKTalon).",
+   "Start with Volume 1, the one the reel praises. Skip the rest of the reel if you want to avoid spoilers."
+  ],
+  "not_found": "No direct link to the official Webnovel book page turned up, and the Webnovel listing returned HTTP 403. The Volume 1 twists were not checked against the chapter text.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1539303,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-10_1241_DgoN56gBGm7/DgoN56gBGm7_description.md"
+ },
+ "DgufPrqItsj": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Karpathy's autoresearch and its keep-or-revert loop are real, but it is an LLM training repo from March 2026 that needs an NVIDIA GPU, not a new prompt for Gemini 4 Neon. The 13-section prompt appears to be the creator's own adaptation, is sent only after commenting \"AI\", and I found no public copy.",
+  "resources": [
+   {
+    "name": "karpathy/autoresearch",
+    "url": "https://github.com/karpathy/autoresearch",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: an agent edits train.py, runs a 5-minute training, and keeps or discards the change by val_bpb; MIT license, needs an NVIDIA GPU, and the page has no Gemini or 13-section prompt."
+   },
+   {
+    "name": "supratikpm/gemini-autoresearch (skill for Gemini CLI and Antigravity)",
+    "url": "https://github.com/supratikpm/gemini-autoresearch",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "A public alternative for Gemini with goal, scope, metric, verify and revert-on-worse; it is not the creator's prompt and names no Gemini 4 model."
+   },
+   {
+    "name": "uditgoenka/autoresearch (skill for Claude Code, Codex, OpenCode and others)",
+    "url": "https://github.com/uditgoenka/autoresearch",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Takes the same four inputs as the reel (goal, scope, metric, iterations) and reverts worse changes; it is not the creator's prompt."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Karpathy’s autoresearch project.md",
+    "covers": "Repo link, how the loop works, how to apply it beyond model training, and an outer-loop script design for tuning agent prompts."
+   },
+   {
+    "path": "2. Areas/Botstack/Pi/pi todo/research - autoresearch on the pi.md",
+    "covers": "Why the original repo can't run on the Pi, and a plan to copy the loop to tune Hailo prompts against hand-labeled vault notes, with a small test run."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DWTw4T4EtjV",
+    "relation": "same",
+    "why": "Same link: karpathy/autoresearch."
+   },
+   {
+    "shortcode": "DaAbZf9lYh2",
+    "relation": "similar",
+    "why": "Has a copy-paste self-checking loop prompt (plan, do, score, iterate) with a stop condition."
+   },
+   {
+    "shortcode": "Dffx-ftNj0Q",
+    "relation": "similar",
+    "why": "Covers Claude Code loops, including /goal runs that stop at a target score or try limit."
+   },
+   {
+    "shortcode": "DhQlB5uoT57",
+    "relation": "similar",
+    "why": "Harness² is a repo that loops through proposing, testing and keeping improvements to an agent's harness."
+   }
+  ],
+  "steps": [
+   "You don't need the gated prompt. For Gemini, clone https://github.com/supratikpm/gemini-autoresearch and copy skills/autoresearch to ~/.gemini/skills/.",
+   "In Gemini CLI, turn on Agent Skills under /settings, then check that /skills lists autoresearch.",
+   "For Claude Code instead, run `npx skills add uditgoenka/autoresearch` and start a new session.",
+   "Work in a git repo, then run /autoresearch with Goal, Scope (files it may edit), Metric (and whether higher or lower is better) and Verify (a command that prints the number).",
+   "Add a Guard command for things that must keep passing, such as tests.",
+   "Set a round limit. The Claude Code skill takes `Iterations: N` (default 25). The Gemini skill's page gives no fixed count and runs until you stop it or the goal is met.",
+   "Each round makes one change, commits it, scores it and reverts it if it is worse. The Gemini skill logs to autoresearch-results.tsv.",
+   "Avoid `gemini --yolo` unless the run is isolated, because it skips all confirmation prompts."
+  ],
+  "not_found": "The creator's 13-section prompt is sent only after commenting \"AI\", and two web searches found no public copy. I did not install or run either skill. Gemini 4 Neon appears in search results as released on November 18, 2026, but I did not open those pages or test any loop with it.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.25742059999999994,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-10_1240_DgufPrqItsj/DgufPrqItsj_description.md"
+ },
+ "DfVuzxLANsX": {
+  "verdict": "valid",
+  "verdict_reason": "Bam Kazam at American Dream is real, and its official page confirms game rooms, unlimited retries and one ticket covering play, within a one-hour session. The $34.99 is the Friday–Sunday and holiday rate seen in a search snippet of that page, and I couldn't confirm the wristband.",
+  "resources": [
+   {
+    "name": "Bam Kazam American Dream (official page)",
+    "url": "https://bamkazam.com/americandream/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official page matches the venue at American Dream, with multiple game rooms, unlimited retries and one-hour sessions."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "CzOlfKprEei",
+    "relation": "similar",
+    "why": "Its activity date-night list includes Beat The Bomb, a team game-room experience that does a similar job."
+   }
+  ],
+  "steps": [
+   "Go to Section A, Level 2, Suite G211 at American Dream in East Rutherford, NJ. Park in the A lots for validation at standard rates (not on special-event pricing days).",
+   "Book at least 2 players. Online booking was unavailable when checked, so call or text 908-882-2647.",
+   "Price per player plus tax varies by date. A search snippet of the official page showed $27.99 Monday–Thursday and $34.99 Friday–Sunday and holidays, so confirm when booking.",
+   "Each session lasts one hour, with unlimited retries on available games.",
+   "Players under 14 need an adult with their own ticket. Wear closed-toe shoes and clothes you can move in.",
+   "Sign the waiver from the link texted after booking.",
+   "Hours: opens 11 AM daily. Last entry is 9 PM Monday–Thursday, 10 PM Friday–Saturday and 8 PM Sunday.",
+   "Refunds or free rescheduling are available up to 24 hours before your session."
+  ],
+  "not_found": "The wristband is not mentioned on the official page. The current price could not be confirmed on the fetched page, which only said it varies by date. The OnlyInYourState and NJBIZ articles returned 403.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.12464320000000001,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-10_1240_DfVuzxLANsX/DfVuzxLANsX_description.md"
+ },
+ "Dgr5osdSj2q": {
+  "verdict": "not_valid",
+  "verdict_reason": "The two books with visible covers are real, but the pages I opened for them don't mention ADHD, and the covers pitch them as mind-control and stress books. No book can \"permanently fix\" ADHD, which is a long-term condition with no known cure; the third book is unidentified.",
+  "resources": [
+   {
+    "name": "The 5 Resets: Rewire Your Brain and Body for Less Stress and More Resilience (Aditi Nerurkar, MD)",
+    "url": "https://www.draditi.com/the-five-resets-book",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The author's site shows The 5 Resets, matching the cover in the reel; it is a stress book and the page does not mention ADHD."
+   },
+   {
+    "name": "Your Biggest Enemy Is Your Uncontrolled Mind (Sourabh Dubey), Google Books listing",
+    "url": "https://books.google.com/books/about/Your_Biggest_Enemy_Is_Your_Uncontrolled.html?id=zUF-0gEACAAJ",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Title and author match the cover, though this listing is a 66-page KDP edition with a different subtitle; it does not mention ADHD."
+   },
+   {
+    "name": "Your Biggest Enemy Is Your Uncontrolled Mind, Amazon.in paperback (cover subtitle edition)",
+    "url": "https://www.amazon.in/Your-Biggest-Enemy-Uncontrolled-Mind/dp/9359161217",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The search listing has the same 'Master These 7 Laws Before Your Mind Masters You' subtitle as the cover, but the page returned a 503 error."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Skip the 'comment ADHD' step for the two visible books: search them by title and author.",
+   "For the Dubey book, check the edition before buying. The cover in the reel reads 'Master These 7 Laws Before Your Mind Masters You'; another edition is only 66 pages with a different subtitle.",
+   "Read The 5 Resets as a stress and resilience book, not an ADHD treatment.",
+   "For ADHD itself, talk to a clinician rather than relying on these books."
+  ],
+  "not_found": "The third book: its cover is not in the saved frames (only page edges show), and I did not extract more frames from the video. The creator's book links are sent after commenting \"ADHD\", and my search found no public copy. The Amazon.in page could not be opened.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2150158,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-10_1025_Dgr5osdSj2q/Dgr5osdSj2q_description.md"
+ },
+ "DgwOW3gkm-B": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The renderer is real, free and Apache-2.0, and no DM is needed. Portals are an example demo, recoloring or hiding parts is done in code (not \"without writing code\"), and I found no documented general per-splat physics feature.",
+  "resources": [
+   {
+    "name": "WilliamLiu-1997/Gaussian-Splat-Lite",
+    "url": "https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Same name, Three.js, WebGPU with WebGL2 fallback, streaming, SDF recolor/hide, install command and Apache-2.0; the repo also has a bubble-portals example."
+   },
+   {
+    "name": "gaussian-splat-lite (npm package)",
+    "url": "https://registry.npmjs.org/gaussian-splat-lite",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The registry lists latest version 2.0.0, Apache-2.0, pointing to the same GitHub repo."
+   },
+   {
+    "name": "Docs, live viewer and examples",
+    "url": "https://gaussian-splat-lite.vercel.app/docs/",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Linked from the README, next to /examples/, /viewer/ and /converter/; I did not open the docs, and the examples page showed no list without a browser."
+   },
+   {
+    "name": "Three.js forum announcement (version 1.0)",
+    "url": "https://discourse.threejs.org/t/gaussian-splat-lite-1-0-webgpu-streaming-lod-and-depth-rendering-for-three-js/94234",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The author's announcement links the repo and lists the WebGPU, streaming and editing features."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DgGqstiNhfq",
+    "relation": "similar",
+    "why": "It mentions Arrival Space's Animated SOG, which also plays Gaussian splats in the browser, though for 4D captures."
+   }
+  ],
+  "steps": [
+   "Install: npm install gaussian-splat-lite three. Version 2.0 needs Three.js r188 or later and has breaking API changes from 1.x.",
+   "Create a Three.js WebGPURenderer and await renderer.init(). It falls back to WebGL2 when WebGPU is unavailable.",
+   "Add a GaussianSplatRenderer to the scene, then add a SplatMesh loaded from a PLY, SPZ, SOG or RAD file.",
+   "For large scenes, convert PLY or SPZ to streamable RAD or SOG with the converter at gaussian-splat-lite.vercel.app/converter/, then load it with addSource().",
+   "To recolor or hide parts, use SDF edits (SplatEdit) in code. To move or recolor splats while rendering, use shader modifiers (GLSL, WGSL or TSL).",
+   "For portals, start from the code in examples/examples/bubble-portals/ in the repo.",
+   "To try your own capture without coding, open gaussian-splat-lite.vercel.app/viewer/."
+  ],
+  "not_found": "No documented general physics feature: the interactive-deform example is a shader deformation, and I couldn't confirm whether the water simulation works on individual splats. I did not run the library or open the live demos. The DM content was not seen. v2.0.0 is dated 21 Dec, after the post's recorded share date of 10 Dec, and the on-screen badge shows v1.11.1; I couldn't explain the mismatch.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2568704,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-10_0930_DgwOW3gkm-B/DgwOW3gkm-B - simplifyinai Comment AI and well DM you the full_description.md"
  }
 }
