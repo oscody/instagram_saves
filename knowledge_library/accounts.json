@@ -520,8 +520,8 @@
    "recent": 14,
    "first_saved": "2026-08-05",
    "last_saved": "2026-12-13",
-   "valid": 10,
-   "useful": 18,
+   "valid": 11,
+   "useful": 19,
    "noise": 0,
    "useful_share": 1.0,
    "fun": 0,
@@ -529,8 +529,7 @@
    "not_found": 0,
    "verdicts": {
     "Partly valid": 8,
-    "Not researched": 1,
-    "Valid": 10
+    "Valid": 11
    },
    "topics": [
     "Video Reconstruction, Motion Capture and Animation",
@@ -3546,17 +3545,16 @@
    "recent": 3,
    "first_saved": "2026-12-10",
    "last_saved": "2026-12-23",
-   "valid": 1,
-   "useful": 1,
+   "valid": 2,
+   "useful": 2,
    "noise": 0,
    "useful_share": 1.0,
    "fun": 1,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Valid": 1,
-    "Nothing to find": 1,
-    "Not researched": 1
+    "Valid": 2,
+    "Nothing to find": 1
    },
    "topics": [],
    "posts": [
@@ -6215,14 +6213,14 @@
    "first_saved": "2026-11-12",
    "last_saved": "2026-12-10",
    "valid": 1,
-   "useful": 1,
+   "useful": 2,
    "noise": 0,
    "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1,
+    "Partly valid": 1,
     "Valid": 1
    },
    "topics": [],
@@ -10627,13 +10625,13 @@
    "last_saved": "2026-12-10",
    "valid": 0,
    "useful": 0,
-   "noise": 0,
-   "useful_share": null,
+   "noise": 1,
+   "useful_share": 0.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Promo": 1
    },
    "topics": [],
    "posts": [
@@ -15042,6 +15040,31 @@
    ]
   },
   {
+   "account": "mysticforalt",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-10",
+   "last_saved": "2026-12-10",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DgoN56gBGm7",
+     "saved": "2026-12-10",
+     "note": "2026-12-10_1241_DgoN56gBGm7/DgoN56gBGm7_description.md"
+    }
+   ]
+  },
+  {
    "account": "nafisfaysal",
    "saves": 1,
    "recent": 1,
@@ -16056,6 +16079,31 @@
      "shortcode": "Df-rrGbOiaa",
      "saved": "2026-11-22",
      "note": "2026-11-22_1606_Df-rrGbOiaa/Df-rrGbOiaa_description.md"
+    }
+   ]
+  },
+  {
+   "account": "raysa_explore_nyc",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-10",
+   "last_saved": "2026-12-10",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DfVuzxLANsX",
+     "saved": "2026-12-10",
+     "note": "2026-12-10_1240_DfVuzxLANsX/DfVuzxLANsX_description.md"
     }
    ]
   },
@@ -17294,14 +17342,14 @@
    "first_saved": "2026-12-10",
    "last_saved": "2026-12-10",
    "valid": 0,
-   "useful": 0,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Partly valid": 1
    },
    "topics": [],
    "posts": [

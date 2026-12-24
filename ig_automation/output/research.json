@@ -52252,5 +52252,378 @@
   "cost_usd": 0.1631056,
   "checked_at": "2026-12-24",
   "note": "2026-12-10_1245_DgvLVVvtrwP/DgvLVVvtrwP_description.md"
+ },
+ "Dgu3GW8EkoW": {
+  "verdict": "valid",
+  "verdict_reason": "book-to-skill is a real MIT-licensed public repo that generates the files the post lists. You don't need to comment \"AI\", and although the tool is free, the model usage for converting a book is not (the project estimates about $0.88 for a 244-page book).",
+  "resources": [
+   {
+    "name": "virgiliojr94/book-to-skill",
+    "url": "https://github.com/virgiliojr94/book-to-skill",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened: it is MIT-licensed and generates SKILL.md, per-chapter files, glossary.md, patterns.md and cheatsheet.md, as the post describes."
+   },
+   {
+    "name": "book-to-skill performance notes",
+    "url": "https://raw.githubusercontent.com/virgiliojr94/book-to-skill/master/docs/performance.md",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Its Think Python 2 row (244 pages, 19 chapters, 119K tokens, about $0.88) matches the table on screen; the cost is an estimate, not a measurement."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/Focus topics - coding agents and agent skills by claude.md",
+    "covers": "Has the repo link and a to-do to turn one study book into a skill with it."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/Curriculum - coding agents and agent skills by claude.md",
+    "covers": "Lists book-to-skill among your saved skill-building ideas."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/IG review queue by claude.md",
+    "covers": "F11, the book-to-skill task: sent once on Dec 23, no reply, due back Dec 26."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
+    "covers": "Unchecked item: convert a book into a chapter-by-chapter skill."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/Focus topics - saves map and gaps by claude.md",
+    "covers": "Counts book-to-skill under 'Turn content into skills'."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DbWSx9QnNzs",
+    "relation": "same",
+    "why": "Same link: virgiliojr94/book-to-skill."
+   },
+   {
+    "shortcode": "Db1USzsMNnZ",
+    "relation": "similar",
+    "why": "Turns source material into a skill or agent, but from a YouTube tutorial instead of a book."
+   },
+   {
+    "shortcode": "DcqQO4Kp4f9",
+    "relation": "similar",
+    "why": "Turns a research paper into a reusable Claude skill."
+   },
+   {
+    "shortcode": "Dd35zfeq9bR",
+    "relation": "similar",
+    "why": "Turns saved reels into Claude skills, with a public guide."
+   }
+  ],
+  "steps": [
+   "Install: `npx skills add virgiliojr94/book-to-skill`, or `git clone https://github.com/virgiliojr94/book-to-skill.git ~/.claude/skills/book-to-skill`.",
+   "From the skill folder, run `python3 scripts/extract.py --check` to see which text extractors you have.",
+   "OCR scanned PDFs first, for example `ocrmypdf input.pdf output.pdf`. MOBI and AZW files need Calibre.",
+   "Convert: `/book-to-skill <path|folder|glob> [skill-name]`. It accepts PDF, EPUB, DOCX, HTML, Markdown, TXT and more.",
+   "Query the new skill with `/<skill-name> <topic>`. Chapters load only when needed.",
+   "Keep skills made from copyrighted books private; the MIT license covers the converter, not the books."
+  ],
+  "not_found": "The creator's DM material was not seen; it isn't needed, since the repo is public. Answer accuracy of the generated skills is not measured, according to the README.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1341425,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-10_1245_Dgu3GW8EkoW/Dgu3GW8EkoW - simplifyinai Comment AI and well DM you the full_description.md"
+ },
+ "DgrnhEgBft4": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The repo is real and does what the reel describes: a LiDAR capture app plus an agent skill that rebuilds a room in Three.js. The money claims are overstated, since it is an iterative reconstruction and not a photo-real Matterport-style tour, and the caption's \"not on the App Store\" is out of date.",
+  "resources": [
+   {
+    "name": "wesbos/3d-model-anything",
+    "url": "https://github.com/wesbos/3d-model-anything",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The README matches: iPhone LiDAR capture app, scan-to-threejs agent skill and browser viewer, with MIT code (office assets have separate terms). The link is also in the vault."
+   },
+   {
+    "name": "3D Model Anything (free iPhone app, by Wes Bos)",
+    "url": "https://apps.apple.com/app/3d-model-anything/id6825843398",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Linked from the repo README; the listing names Wes Bos, is free and needs a LiDAR iPhone Pro or iPad Pro to scan."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/repos - 3d.md",
+    "covers": "Has the wesbos/3d-model-anything link and a pointer to the Quest 3 scan note, with no setup steps. Also links related 3D scan posts and repos."
+   },
+   {
+    "path": "ZAIHub/claude - Quest 3 room scan and photo capture 2026-11-14.md",
+    "covers": "Your own Quest 3 room export app and a plan to save photos with camera positions so an agent can rebuild the room's appearance. It is a related project, not this repo."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "De1_l4EsOSO",
+    "relation": "same",
+    "why": "Same link: wesbos/3d-model-anything."
+   },
+   {
+    "shortcode": "DfJtUg1EZGt",
+    "relation": "same",
+    "why": "Same link: wesbos/3d-model-anything."
+   },
+   {
+    "shortcode": "DeAIlHrClCu",
+    "relation": "similar",
+    "why": "PolyLayout turns posed photos of a house into a 3D floor-plan layout, pitched as a Matterport alternative."
+   },
+   {
+    "shortcode": "Df2pmnUKkLQ",
+    "relation": "similar",
+    "why": "DA3 Studio turns phone video into a walkable 3D scene without LiDAR."
+   }
+  ],
+  "steps": [
+   "Use a LiDAR iPhone Pro or iPad Pro (iOS/iPadOS 17+) and install the free 3D Model Anything app from the App Store. Building it in Xcode is optional.",
+   "In the app, tap Scan a room, name it, and move around until coverage is good. Photos are taken automatically; use the shutter for close-ups, then tap Finish room.",
+   "Check 'Review saved room in 3D' for gaps in photo coverage.",
+   "Clone the repo, then run `npm ci` and `npm run dev` (Node 22.12+) and open http://localhost:5188.",
+   "In the app, tap Share room (.zip) and extract it into `data/captures-in/<room>/`. Keep captures private.",
+   "Install the helpers you need: Python 3, Pillow for photo comparisons, the agent-browser CLI for captures, and optionally NumPy and Open3D for depth reconstruction.",
+   "Prompt your agent: \"Use scan-to-threejs to rebuild the room in data/captures-in/my-room.\" Have it compare renders with the photos and fix differences over several rounds.",
+   "Register new rooms in `demos/index.ts` (each goes in `demos/<id>/`)."
+  ],
+  "not_found": "The \"full setup\" sent after commenting ROOM is DM-only and I saw no public copy; the repo README covers setup. The \"$400 average\" per tour is not confirmed: search results ranged from about $224 to $800+. The Matterport Pro3 price also conflicts between sources ($3,995 vs $5,995). I found no evidence that anyone has earned money with this repo.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1739039,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-10_1245_DgrnhEgBft4/DgrnhEgBft4_description.md"
+ },
+ "DgZZMF3hBUf": {
+  "verdict": "promo",
+  "verdict_reason": "This is an ad for the webnovel Omniscient Resonator, apparently posted by its own author (handle author_steve_hero, Webnovel author steve_hero). Search listings show the book exists and match the Varun premise, but WebNovel blocked direct opening.",
+  "resources": [
+   {
+    "name": "Omniscient Resonator: ORV if. (spinoff by steve_hero, chapter 22 page)",
+    "url": "https://www.webnovel.com/book/35825762700940305/97939643160390662",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "This is a fanfic spinoff by steve_hero that search results describe as linked to Omniscient Resonator; it is not the main novel, and the page returned HTTP 403."
+   },
+   {
+    "name": "WebNovel search listing for 'omniscient' (where the main novel surfaced)",
+    "url": "https://www.webnovel.com/search?keywords=omniscient",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "Search snippets showed a steve_hero 'Omniscient Resonator' listing with the same 19-year-old Varun synopsis, but gave no direct book URL and the mobile version of this search returned HTTP 403."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/claude - IG saves anime manga and novel picks.md",
+    "covers": "Collects picks from other saves, including Shadow Slave, Reverend Insanity, Omniscient Reader's Viewpoint and Lord of the Mysteries; no match for Omniscient Resonator."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/Reverend Insanity.md",
+    "covers": "Note on Reverend Insanity, one of the novels the caption compares against."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/Omniscient Reader's Viewpoint.md",
+    "covers": "Note on Omniscient Reader's Viewpoint, another compared novel."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/Lotm v1.md",
+    "covers": "Note on Lord of the Mysteries, another compared novel."
+   },
+   {
+    "path": "2. Areas/Library/shadow slave.md",
+    "covers": "Note on Shadow Slave, another compared novel."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [
+   "On WebNovel, search 'Omniscient Resonator' and pick the book by steve_hero with the Varun synopsis.",
+   "'Omniscient Resonator: ORV if.' is a separate fanfic spinoff, so don't mistake it for the main novel."
+  ],
+  "not_found": "No direct URL for the main novel was found, and WebNovel returned HTTP 403, so chapter count, status and ratings are unchecked. The link between the Instagram handle and the WebNovel author rests on the matching name and synopsis. Nothing turned up on Royal Road or Wattpad in search.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.145603,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-10_1245_DgZZMF3hBUf/DgZZMF3hBUf_description.md"
+ },
+ "Dgv5zTestYB": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Claude Explore is real: it launched in beta on December 9, 2026, with company pages for Team and Enterprise and a public gallery. The video's idea of reaching thousands by posting your own artifacts there is overstated, because Anthropic picks what appears on the public page and you can't submit to it.",
+  "resources": [
+   {
+    "name": "Claude Explore",
+    "url": "https://claude.ai/explore",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Anthropic's changelog and help article give this address for Explore, but opening it returned only footer text, so the page itself wasn't checked."
+   },
+   {
+    "name": "Claude Help Center: Use Explore to find and make your own artifacts",
+    "url": "https://support.claude.com/en/articles/18944521",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it; it covers browsing, 'Make your own', sharing, and states the public 'Everyone' collection is selected by Anthropic."
+   },
+   {
+    "name": "Explore is now in beta (Claude changelog)",
+    "url": "https://claude.com/changelog/explore-is-now-in-beta",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Dated December 9, 2026, it matches the post: web and desktop beta, Team and Enterprise company pages, public page and 'Make your own'."
+   },
+   {
+    "name": "Find and build on artifacts your coworkers share (Claude article)",
+    "url": "https://claude.com/resources/articles/explore-artifacts",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it; it says the public page's featured work comes from Anthropic staff and a few invited creators."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Open claude.ai/explore, or Explore in the Claude sidebar (it may be under More). The public 'Everyone' collection can be browsed without signing in, but not from the EU or UK.",
+   "Pick an artifact and select 'Make your own' (or 'Duplicate'), then choose Chat and describe your changes. You need a Claude account, and your copy is private.",
+   "Anthropic doesn't verify other people's artifacts, so check one before entering information or connecting apps.",
+   "On Team or Enterprise, to list yours for coworkers: Share, set General access to your organization or anyone with the link, then turn on 'Show on Explore'. Enterprise owners must enable Explore first.",
+   "Before sharing, remove customer data, personal details and passwords. Coworkers' copies can include your files and any saved data they can see.",
+   "To promote your own brand publicly: on Ultra, claim a username and add the artifact to your public profile (claude.ai/u/username). Anthropic may feature it on Explore, but there is no submission route."
+  ],
+  "not_found": "The material offered for commenting EXPLORE, and the creator's Super Intelligent Labs link, were not looked up. I found no public way to submit to the public Explore page. The launch notice says web and desktop only, while the current help article also lists the latest iOS and Android apps.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1250841,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-10_1241_Dgv5zTestYB/Dgv5zTestYB_description.md"
+ },
+ "DguwqFakV3Z": {
+  "verdict": "valid",
+  "verdict_reason": "The source is Lance Martin's Dec 8 post on claude.dev, and the carousel's figures and commands match it. The cost and accuracy numbers come from Anthropic's own support-desk benchmark, so treat them as illustrative, not as what you will save.",
+  "resources": [
+   {
+    "name": "Unhobbling Agent Harnesses (Lance Martin, claude.dev, Dec 8, 2026)",
+    "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: it has the same figures (23%, 11%, 55%, 80%, 41% vs 100%), the same audit commands and the Opus 5.5 note about writing out reasoning."
+   },
+   {
+    "name": "anthropics/skills claude-api skill (prompt-audit and harness-audit)",
+    "url": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The blog links it as the source of the commands, and its SKILL.md lists both prompt-audit and harness-audit subcommands."
+   },
+   {
+    "name": "Refusals and fallback (Claude docs)",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Supports the last slide: asking Claude to write out its reasoning can be refused (category reasoning_extraction). I reached it by its docs address rather than from a search result."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/claude-api prompt-audit 2026-10-24.md",
+    "covers": "Your own run of /claude-api prompt-audit on the vault instruction files, with fixes and open decisions."
+   },
+   {
+    "path": "ZAIHub/Claude Code doctor cleanup 2026-10-24.md",
+    "covers": "A /doctor cleanup of your Claude Code setup, linked to the prompt-audit note."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/Focus topics - coding agents and agent skills by claude.md",
+    "covers": "Item F2 describes /claude-api prompt-audit, how to install the skill and the repo link."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/IG review queue by claude.md",
+    "covers": "Marks F2 (prompt-audit) done on Nov 11, and shows the related playbook item P9 parked on Dec 21."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DVRu6GlDNHO",
+    "relation": "same",
+    "why": "Same link: anthropics/skills claude-api skill (prompt-audit and harness-audit)."
+   },
+   {
+    "shortcode": "Dd15NcHvlNl",
+    "relation": "same",
+    "why": "Same link: anthropics/skills claude-api skill (prompt-audit and harness-audit)."
+   },
+   {
+    "shortcode": "DefIicBgCiv",
+    "relation": "same",
+    "why": "Uses /doctor to trim CLAUDE.md, including the /doctor prompt-audit subcommand."
+   },
+   {
+    "shortcode": "Dg22EtwmD9x",
+    "relation": "same",
+    "why": "Same link: anthropics/skills claude-api skill (prompt-audit and harness-audit)."
+   },
+   {
+    "shortcode": "DgNz0W3ExGF",
+    "relation": "same",
+    "why": "Same link: anthropics/skills claude-api skill (prompt-audit and harness-audit)."
+   },
+   {
+    "shortcode": "DfkyVD2MWT4",
+    "relation": "similar",
+    "why": "Cleans up a Claude Code setup by loosening hard rules and resolving conflicting instructions."
+   },
+   {
+    "shortcode": "DfnNdhBj5yA",
+    "relation": "similar",
+    "why": "Prompting changes for newer models (Fable 5.2) from Anthropic's guide, including effort level and removing outdated 'never' rules."
+   },
+   {
+    "shortcode": "DhMinfEAp49",
+    "relation": "similar",
+    "why": "Advises pruning CLAUDE.md or agents.md rules written for weaker models."
+   }
+  ],
+  "steps": [
+   "Claude Code instructions (CLAUDE.md, skills): run `claude update`, start `claude`, then `/doctor prompt-audit`.",
+   "Your own agents' prompts, tool descriptions or skills: run `/claude-api prompt-audit` in the agent's working directory.",
+   "Harness code (loop limits, tools, context, sub-agents): run `/claude-api harness-audit`. You ran prompt-audit before, but I saw no harness-audit run in the vault.",
+   "Run your evals before and after applying the suggested diffs, and compare score and cost.",
+   "Replace boosters (IMPORTANT, MUST) and scripted reasoning with the effort setting. If work looks shallow, raise effort before adding instructions.",
+   "Give the goal, the reasons and the completion criteria. Prescribe steps only when order or completeness matters.",
+   "Show Claude the real time and token limits, keeping hard limits as backstops.",
+   "In unattended runs, give Claude a tool to report problems such as a missing file or a failing credential."
+  ],
+  "not_found": "The benchmark figures are Anthropic's own and I could not reproduce them. In the post's audit test, the anti-patterns were planted on purpose (cost down about 23%, accuracy up 0.8 points).",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2346045,
+  "checked_at": "2026-12-24",
+  "note": "2026-12-10_1241_DguwqFakV3Z/DguwqFakV3Z - theaiautomationsociety Anthropic says rules_description.md"
  }
 }
