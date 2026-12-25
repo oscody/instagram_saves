@@ -54265,5 +54265,270 @@
   "cost_usd": 0.0119054,
   "checked_at": "2026-12-25",
   "note": "2026-11-17_2153_CiBGdSLD-cD/CiBGdSLD-cD - MARLIANS come forward comment ur fav_description.md"
+ },
+ "DhLpttro3Ni": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is part 1 of a Yoruba folklore story film, tagged #aimovie, made for entertainment. It offers no tool, guide, product or factual claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.013729400000000001,
+  "checked_at": "2026-12-25",
+  "note": "2026-12-24_1835_DhLpttro3Ni/DhLpttro3Ni_description.md"
+ },
+ "DhWAojYq-_8": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a cultural, conversation-starting reel about the board game Oware and how upbringing shapes beliefs. It points to no tool, guide, product or link, so I did not search the web or check the game rules it describes.",
+  "resources": [],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
+    "covers": "Does not cover Oware. It has an unchecked item from the same creator: build an African mythology, religion and history reading list (Adeche Atelier library)."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.024206000000000002,
+  "checked_at": "2026-12-25",
+  "note": "2026-12-24_1829_DhWAojYq-_8/DhWAojYq-_description.md"
+ },
+ "DhV80ZthRn_": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Lexicon MCP is real, free and publicly set up, so no comment is needed. The before/after is not a fair test: the site shows the Lexicon build had a different brief, about 8 hours instead of 18 minutes, extra review passes and a different engine (Babylon.js vs Three.js).",
+  "resources": [
+   {
+    "name": "Lexicon MCP setup page",
+    "url": "https://letazancode.com/mcp",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Reached from the case-studies page's 'Set up Lexicon MCP' link; it gives free one-command setup for Claude Code, Codex and other agents. The server itself was not connected or tested."
+   },
+   {
+    "name": "Case study: Wildbound without and with Lexicon MCP",
+    "url": "https://letazancode.com/case-studies",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The page named in the post compares both builds, with play links, about 18 minutes against about 8 hours."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DbORY7-OLjT",
+    "relation": "similar",
+    "why": "Open-source game-development skills (MengTo/Skills) that guide an agent building Three.js games, including camera, VFX and combat."
+   },
+   {
+    "shortcode": "DfdBBafjmj2",
+    "relation": "similar",
+    "why": "3Dviz Pro Max is an open-source agent skill for 3D scenes that also makes the agent screenshot and check its own work."
+   },
+   {
+    "shortcode": "Dg9sZJkjK7l",
+    "relation": "similar",
+    "why": "An open-source agent skill that supplies lighting, post-processing and look-dev technique for better Three.js scenes."
+   }
+  ],
+  "steps": [
+   "Claude Code: run `claude mcp add --transport http --scope user lexicon https://letazancode.com/api/mcp`",
+   "Codex: run `codex mcp add lexicon --url https://letazancode.com/api/mcp`",
+   "Other agents: add https://letazancode.com/api/mcp as a Streamable HTTP server named `lexicon`, with authentication off. No account or download is needed.",
+   "Check the connection with the prompt: `Get the web-design pack from Lexicon.`",
+   "To get closer to the demo, describe the feeling you want (the site's example: \"I want to feel the weight of every wingbeat\"), then have the agent run several review passes, including a blind visual review.",
+   "It is a third-party remote server whose text goes into your agent's context, so review what it returns before letting the agent act on it."
+  ],
+  "not_found": "The '240 design techniques' figure is not stated on the pages opened. No GitHub repo or source code is linked. The server was not connected and the two builds were not played.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1767417,
+  "checked_at": "2026-12-25",
+  "note": "2026-12-24_1825_DhV80ZthRn_/DhV80ZthRn__description.md"
+ },
+ "DhTjBuizhH_": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The repo is real, free and MIT licensed, and Higgsfield can generate images, textured 3D models and video from Claude Code. But the repo holds three specific film workflows (city drone shot, forest with a car, snowy car story), not a general modeling and cinematography kit, and Higgsfield generations cost credits.",
+  "resources": [
+   {
+    "name": "mromidev/claude-blender-skills",
+    "url": "https://github.com/mromidev/claude-blender-skills",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Same owner and name as in the caption; the README describes Claude skills for Blender animation (blender-film, blender-forest, blender-car-film)."
+   },
+   {
+    "name": "Higgsfield MCP & CLI",
+    "url": "https://higgsfield.ai/mcp",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Official page for connecting Higgsfield to Claude Code, which is the post's first system."
+   },
+   {
+    "name": "higgsfield-generate skill (higgsfield-ai/skills)",
+    "url": "https://raw.githubusercontent.com/higgsfield-ai/skills/main/higgsfield-generate/SKILL.md",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Documents multi_image_to_3d with texturing and video models that take reference video and images; it does not list Kling 4.5 or Seedance 2.6."
+   },
+   {
+    "name": "Higgsfield Blender plugin and Bridge",
+    "url": "https://higgsfield.ai/blog/higgsfield-blender-plugin",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "An official alternative that lets Claude work in an open Blender scene and makes 3D models from a reference image; the reel does not mention it."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/VR Work/z-xr/higgsfield x chatgpt.md",
+    "covers": "Only two links (Higgsfield ChatGPT plugin and its blog post); nothing on Claude Code or Blender."
+   },
+   {
+    "path": "2. Areas/VR Work/blender/codex blender.md",
+    "covers": "A link on coding agents driving Blender and a Codex launch command; nothing on this repo or Higgsfield."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DcwBKAtIkcp",
+    "relation": "same",
+    "why": "Same link: Higgsfield Blender plugin and Bridge."
+   },
+   {
+    "shortcode": "DeqBxOIkfq0",
+    "relation": "similar",
+    "why": "A different free tool (MCP for Blender) that lets Claude build and light 3D scenes inside Blender."
+   },
+   {
+    "shortcode": "DgvKeWmxESR",
+    "relation": "similar",
+    "why": "Claude builds a scene in Blender and finishes the shot with a video model on Higgsfield."
+   }
+  ],
+  "steps": [
+   "Connect Higgsfield in Claude Code: `npm i -g @higgsfield/cli`, then `higgsfield auth login`, then `npx skills add higgsfield-ai/skills`.",
+   "Generate character and environment images, then make a textured model from 1–4 views: `higgsfield generate create multi_image_to_3d --image ./front.png --image ./side.png --should_texture true --wait`.",
+   "Check the repo's requirements: Blender 4.4+, a GPU for Cycles, Python 3 and ffmpeg on PATH, plus numpy and scipy for blender-film.",
+   "Clone https://github.com/mromidev/claude-blender-skills, copy the contents of `skills/` into `~/.claude/skills`, and restart Claude Code.",
+   "Review the scripts, then run `tools/bridge.py` inside Blender so Claude can send scripts through `tools/send.py` (local port 9876).",
+   "Import the models and ask Claude to block out the scene, set cameras and lights, and render key frames.",
+   "Use the frames or render as a reference in a Higgsfield video model, for example `seedance_2_5` with `--image-references` or `--video-references`. Every generation costs credits."
+  ],
+  "not_found": "The creator's step-by-step guide is only sent after commenting \"OPUS\", and I found no public copy. Kling 4.5 and Seedance 2.6 appear in a search summary of Higgsfield's API catalog, but I did not confirm either can be used from Claude Code. I did not check the OpenAI comparison or how the reel's fight scene was made.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2819497000000001,
+  "checked_at": "2026-12-25",
+  "note": "2026-12-24_1815_DhTjBuizhH_/DhTjBuizhH__description.md"
+ },
+ "DhVl0mGhh9i": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The game appears to be MOONSLAM, and a browser copy is online. The three-prompt build is Berman's own claim with no prompts published that I found, and online multiplayer has not been independently tested.",
+  "resources": [
+   {
+    "name": "MOONSLAM (playable browser game)",
+    "url": "https://hazy-urchin-75d5.here.now/",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "The page shows a moon-slamming hero game called MoonSlam, and Game Shelf lists this URL as Matthew Berman's Claude Opus 5.6 game; I did not play it, and did not see the gopher or brush on the page."
+   },
+   {
+    "name": "Game Shelf: Claude Opus 5.6 games listing",
+    "url": "https://gameshelf.top/claude-opus-5-6-games/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "This third-party list credits MOONSLAM to Matthew Berman, gives the play URL, and notes that online multiplayer and touch were not tested."
+   },
+   {
+    "name": "Claude Built This 3v3 Multiplayer Game in 3 Prompts (YouTube)",
+    "url": "https://www.youtube.com/watch?v=ImwWIVOLttw",
+    "kind": "video",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The title matches the reel, but the page loaded without its description or channel name."
+   },
+   {
+    "name": "planetis-m/moonslam (native remake by Antonis Geralis)",
+    "url": "https://github.com/planetis-m/moonslam",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The README credits Berman's browser game MOONSLAM and lists the heroes, including Digby, a burrowing mole who is probably the reel's \"gopher\"; it is not Berman's own code."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DRyb55XDe_a",
+    "relation": "same",
+    "why": "Same link: Claude Built This 3v3 Multiplayer Game in 3 Prompts (YouTube)."
+   },
+   {
+    "shortcode": "DSawWiYEwNN",
+    "relation": "same",
+    "why": "Same link: Claude Built This 3v3 Multiplayer Game in 3 Prompts (YouTube)."
+   },
+   {
+    "shortcode": "DVe-JoniaEz",
+    "relation": "same",
+    "why": "Same link: Claude Built This 3v3 Multiplayer Game in 3 Prompts (YouTube)."
+   },
+   {
+    "shortcode": "DYuoAY-MVZZ",
+    "relation": "same",
+    "why": "Same link: Claude Built This 3v3 Multiplayer Game in 3 Prompts (YouTube)."
+   },
+   {
+    "shortcode": "DZ36x_YA2op",
+    "relation": "same",
+    "why": "Same link: Claude Built This 3v3 Multiplayer Game in 3 Prompts (YouTube)."
+   },
+   {
+    "shortcode": "DZalExDujId",
+    "relation": "same",
+    "why": "Same link: Claude Built This 3v3 Multiplayer Game in 3 Prompts (YouTube)."
+   },
+   {
+    "shortcode": "DZpLH93RBgo",
+    "relation": "same",
+    "why": "Same link: Claude Built This 3v3 Multiplayer Game in 3 Prompts (YouTube)."
+   },
+   {
+    "shortcode": "DbRpu01gzLI",
+    "relation": "same",
+    "why": "Same link: Claude Built This 3v3 Multiplayer Game in 3 Prompts (YouTube)."
+   }
+  ],
+  "steps": [
+   "Open https://hazy-urchin-75d5.here.now/ on a desktop, and enlarge or zoom out the window if it asks.",
+   "Read \"How it works\", pick a hero and press Play.",
+   "Slam the moon into the enemy base; three slams win.",
+   "Optional: the planetis-m/moonslam remake needs nimony, SDL3 (with ttf and net) and a Vulkan driver, and you play with bots only, with no online play."
+  ],
+  "not_found": "Berman's original prompts and source code were not found. I did not find an official link from Berman himself; the play URL comes from a third-party listing. Online multiplayer and the brush invisibility were not checked.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1323985,
+  "checked_at": "2026-12-25",
+  "note": "2026-12-24_1810_DhVl0mGhh9i/DhVl0mGhh9i_description.md"
  }
 }

@@ -1,11 +1,11 @@
 # Account index
 
-Built 2026-12-25 by `ig_automation/accounts.py` from 1866 posts across 1271 accounts.
+Built 2026-12-25 by `ig_automation/accounts.py` from 1876 posts across 1279 accounts.
 
 * **Useful** is the share of researched posts with a Valid or Partly valid verdict, out of the posts that had something to find. **Fun** posts (verdict Nothing to find: music, comedy, personal) are not counted against it.
 * **Comment to get it** counts posts that only send the resource after a comment or DM, and that research could not find anywhere else (from `ig_automation/output/dead_ends.json`).
 * **Last 90 days** counts saves since 2026-09-26.
-* 239 accounts have 2 or more saves and are listed below. 1032 accounts have a single save (see `accounts.json`).
+* 241 accounts have 2 or more saves and are listed below. 1038 accounts have a single save (see `accounts.json`).
 
 ## Best sources
 
@@ -275,6 +275,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [veedaily19.ai](https://instagram.com/veedaily19.ai/) | 2 | 2 | 50% | 1 | 1 | 0 | 0 | 2026-12-21 |  |
 | [wimmuzik](https://instagram.com/wimmuzik/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |
 | [zoe.isong](https://instagram.com/zoe.isong/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-29 |  |
+| [adeche.atelier](https://instagram.com/adeche.atelier/) | 2 | 1 | 100% | 1 | 0 | 0 | 1 | 2026-12-24 | African History, Culture and Folklore |
 | [beyondthebuildpodcast](https://instagram.com/beyondthebuildpodcast/) | 2 | 1 | 100% | 1 | 0 | 0 | 1 | 2026-10-11 | Prompting and AI Output Evaluation, AI Study, Analysis and Reflection Prompts |
 | [bklynmavens](https://instagram.com/bklynmavens/) | 2 | 1 | 0% | 0 | 1 | 0 | 1 | 2026-11-17 |  |
 | [chase.h.ai](https://instagram.com/chase.h.ai/) | 2 | 1 | 100% | 2 | 0 | 0 | 0 | 2026-10-23 | Resume, Cover Letter and Job Matching |
@@ -285,6 +286,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [getintoai](https://instagram.com/getintoai/) | 2 | 1 | 50% | 0 | 1 | 0 | 0 | 2026-12-13 | Web and App Development Practices |
 | [globalaiforce](https://instagram.com/globalaiforce/) | 2 | 1 | 100% | 2 | 0 | 0 | 0 | 2026-10-03 | 3D Modeling and World Generation, Game Development and Games Showcase |
 | [goodeatsonlynyc](https://instagram.com/goodeatsonlynyc/) | 2 | 1 | 100% | 1 | 0 | 0 | 0 | 2026-11-17 |  |
+| [jens.heitmann](https://instagram.com/jens.heitmann/) | 2 | 1 | 100% | 1 | 0 | 0 | 0 | 2026-12-24 | Agent Skills, Memory and Knowledge Libraries |
 | [joansonofficial](https://instagram.com/joansonofficial/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-12-15 | Music, DJ and Dance |
 | [john_.sstyl3](https://instagram.com/john_.sstyl3/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |
 | [jordanpowery](https://instagram.com/jordanpowery/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-11-05 | Conversation Skills and Icebreakers |
