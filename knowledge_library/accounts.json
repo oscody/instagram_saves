@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24",
+ "built": "2026-12-25",
  "accounts": [
   {
    "account": "(unknown)",
@@ -223,7 +223,7 @@
   {
    "account": "githubsignals",
    "saves": 24,
-   "recent": 12,
+   "recent": 11,
    "first_saved": "2026-08-20",
    "last_saved": "2026-11-19",
    "valid": 17,
@@ -517,7 +517,7 @@
   {
    "account": "simplifyinai",
    "saves": 20,
-   "recent": 15,
+   "recent": 14,
    "first_saved": "2026-08-05",
    "last_saved": "2026-12-13",
    "valid": 11,
@@ -6988,38 +6988,6 @@
    ]
   },
   {
-   "account": "lauraegocheaga",
-   "saves": 2,
-   "recent": 1,
-   "first_saved": "2026-07-19",
-   "last_saved": "2026-09-25",
-   "valid": 0,
-   "useful": 0,
-   "noise": 2,
-   "useful_share": 0.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Not valid": 2
-   },
-   "topics": [
-    "Health and Wellness Claims Review"
-   ],
-   "posts": [
-    {
-     "shortcode": "DdsODaiMTft",
-     "saved": "2026-09-25",
-     "note": "2026-09-25_1800_DdsODaiMTft/DdsODaiMTft - Russian researchers proved DNA is a crystalline_description.md"
-    },
-    {
-     "shortcode": "DXmf23jkRO5",
-     "saved": "2026-07-19",
-     "note": "2026-07-19_1523_DXmf23jkRO5/DXmf23jkRO5 - Russian researchers proved DNA is a crystalline_description.md"
-    }
-   ]
-  },
-  {
    "account": "layup.digital",
    "saves": 2,
    "recent": 1,
@@ -8578,6 +8546,38 @@
      "shortcode": "DWU0u2aEd8y",
      "saved": "2026-04-01",
      "note": "2026-04-01_1548_DWU0u2aEd8y/DWU0u2aEd8y - Everyone is focused on building something new with_description.md"
+    }
+   ]
+  },
+  {
+   "account": "lauraegocheaga",
+   "saves": 2,
+   "recent": 0,
+   "first_saved": "2026-07-19",
+   "last_saved": "2026-09-25",
+   "valid": 0,
+   "useful": 0,
+   "noise": 2,
+   "useful_share": 0.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not valid": 2
+   },
+   "topics": [
+    "Health and Wellness Claims Review"
+   ],
+   "posts": [
+    {
+     "shortcode": "DdsODaiMTft",
+     "saved": "2026-09-25",
+     "note": "2026-09-25_1800_DdsODaiMTft/DdsODaiMTft - Russian researchers proved DNA is a crystalline_description.md"
+    },
+    {
+     "shortcode": "DXmf23jkRO5",
+     "saved": "2026-07-19",
+     "note": "2026-07-19_1523_DXmf23jkRO5/DXmf23jkRO5 - Russian researchers proved DNA is a crystalline_description.md"
     }
    ]
   },
@@ -10646,33 +10646,6 @@
    ]
   },
   {
-   "account": "atlasberry008",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-09-25",
-   "last_saved": "2026-09-25",
-   "valid": 1,
-   "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Valid": 1
-   },
-   "topics": [
-    "AI Career Training, Certifications and Roadmaps"
-   ],
-   "posts": [
-    {
-     "shortcode": "DdruMItuwtD",
-     "saved": "2026-09-25",
-     "note": "2026-09-25_1750_DdruMItuwtD/DdruMItuwtD - Comment ACADEMY and Ill send you the application_description.md"
-    }
-   ]
-  },
-  {
    "account": "austin.marchese",
    "saves": 1,
    "recent": 1,
@@ -11138,15 +11111,15 @@
    "recent": 1,
    "first_saved": "2026-12-21",
    "last_saved": "2026-12-21",
-   "valid": 0,
-   "useful": 0,
+   "valid": 1,
+   "useful": 1,
    "noise": 0,
-   "useful_share": 0.0,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
-   "not_found": 1,
+   "not_found": 0,
    "verdicts": {
-    "Unresolved": 1
+    "Valid": 1
    },
    "topics": [],
    "posts": [
@@ -17310,33 +17283,6 @@
    ]
   },
   {
-   "account": "tech.explain1",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-09-25",
-   "last_saved": "2026-09-25",
-   "valid": 0,
-   "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 1
-   },
-   "topics": [
-    "DIY Hardware and Sensing Prototypes"
-   ],
-   "posts": [
-    {
-     "shortcode": "Ddt_E-QJbzD",
-     "saved": "2026-09-25",
-     "note": "2026-09-25_1753_Ddt_E-QJbzD/Ddt_E-QJbzD - Can you build a real heartbeat sensor_description.md"
-    }
-   ]
-  },
-  {
    "account": "temi_ajao",
    "saves": 1,
    "recent": 1,
@@ -20526,6 +20472,33 @@
      "shortcode": "DThNJczkuoz",
      "saved": "2026-01-22",
      "note": "2026-01-22_0322_DThNJczkuoz/DThNJczkuoz - STOP ASKING AI TO SUMMARISE_description.md"
+    }
+   ]
+  },
+  {
+   "account": "atlasberry008",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2026-09-25",
+   "last_saved": "2026-09-25",
+   "valid": 1,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Valid": 1
+   },
+   "topics": [
+    "AI Career Training, Certifications and Roadmaps"
+   ],
+   "posts": [
+    {
+     "shortcode": "DdruMItuwtD",
+     "saved": "2026-09-25",
+     "note": "2026-09-25_1750_DdruMItuwtD/DdruMItuwtD - Comment ACADEMY and Ill send you the application_description.md"
     }
    ]
   },
@@ -33620,6 +33593,33 @@
      "shortcode": "DbbVwOGNxBF",
      "saved": "2026-08-12",
      "note": "2026-08-12_0953_DbbVwOGNxBF/DbbVwOGNxBF - What Makes You INTERESTING_description.md"
+    }
+   ]
+  },
+  {
+   "account": "tech.explain1",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2026-09-25",
+   "last_saved": "2026-09-25",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [
+    "DIY Hardware and Sensing Prototypes"
+   ],
+   "posts": [
+    {
+     "shortcode": "Ddt_E-QJbzD",
+     "saved": "2026-09-25",
+     "note": "2026-09-25_1753_Ddt_E-QJbzD/Ddt_E-QJbzD - Can you build a real heartbeat sensor_description.md"
     }
    ]
   },

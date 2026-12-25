@@ -49891,26 +49891,71 @@
   "note": "2026-11-17_2153_CrJi0ifo9_u/CrJi0ifo9_u - When me say bogle move everybody fi a move big_description.md"
  },
  "Dg8Xtx2Byw6": {
-  "verdict": "unresolved",
-  "verdict_reason": "The post cites an X document by Mark Santos on building games with AI, with example builds by @kurorosage and @chrisdimarco. I couldn't find any of these publicly. The advice is plausible, but I couldn't check it against the source.",
-  "resources": [],
-  "vault_notes": [],
+  "verdict": "valid",
+  "verdict_reason": "Both X posts behind the clip exist and match: @kurorosage recommends in-game control panels, and @chrisjdimarco shares the open-ended \"best possible version\" prompt. They are two separate creators' tips rather than one document, and how much they improve a game is their own experience, not something tested.",
+  "resources": [
+   {
+    "name": "@kurorosage (Jose) X post: control panels and testing menus, with a Sumi Washi demo video",
+    "url": "https://x.com/kurorosage/status/2125327344797614479",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened via the api.fxtwitter.com mirror (X blocked direct access): Nov 24 2026 post recommending buttons to summon and kill enemies and to change camera, filters, shaders and lighting."
+   },
+   {
+    "name": "@chrisjdimarco (Chris DiMarco) X post: the open-ended /goal prompt",
+    "url": "https://x.com/chrisjdimarco/status/2125691951290651022",
+    "kind": "prompt",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened via the fxtwitter mirror: Nov 25 2026 post with the same wording as the clip (\"elevate this to its best possible version\" and the same three priorities), for use with /goal in Codex or Claude."
+   },
+   {
+    "name": "Highrise Dynasty changelog (Google Doc linked from DiMarco's post)",
+    "url": "https://docs.google.com/document/d/1qCzpQ3ScwRM4o97Ktv5mJUmTVr33cIOC1-HprumOcE4/edit?usp=sharing",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened: release notes for versions 0.7.0 to 0.7.2 showing what that day's work produced; it contains no prompts or how-to."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/deadends/IG dead ends - other.md",
+    "covers": "Lists this post as a dead end with the X source and both example posts not found. Both posts are now found, so this entry is out of date."
+   }
+  ],
   "ig_posts": [
    {
-    "shortcode": "Db5t4WOjF4Q",
+    "shortcode": "Dax3y2AjzNP",
     "relation": "similar",
-    "why": "Open-source Three.js VFX playground with an in-browser control panel, so it's loosely related to the control-panel idea. It isn't the same resource."
+    "why": "Uses Claude Code's /goal loop with prompts that include building games."
+   },
+   {
+    "shortcode": "Dgng-ZIyQNA",
+    "relation": "similar",
+    "why": "Claude Code game studio template with agents that design, build and test a game."
+   },
+   {
+    "shortcode": "DhPMQi0xO18",
+    "relation": "similar",
+    "why": "Open-source skill pack that helps an AI agent build and improve games."
    }
   ],
   "steps": [
-   "Ask the AI to build an in-game control panel first, with sliders and buttons to spawn and clear enemies and to change the camera, lighting and filters while you play.",
-   "Get the base game working and solid.",
-   "Give one open-ended goal, quoted from the clip: \"Elevate this to its best possible version, keep building it out with a focus on three priorities: top-tier visuals, deeper simulation mechanics, and maximally fun gameplay.\""
+   "Early on, ask the AI to build an in-game control panel or testing menu into your game.",
+   "Include buttons to summon enemies and \"kill all\", plus toggles for camera angle, filters, shaders and lighting, then tune the look while playing.",
+   "Get the base game or app to a solid foundation.",
+   "In Codex or Claude Code, use /goal with an open-ended prompt. DiMarco's wording: \"Elevate this to its best possible version. Keep building it out with a focus on three priorities: top-tier visuals, deeper simulation mechanics, and maximally fun gameplay.\"",
+   "Play-test and direct the results yourself. @kurorosage says curation, testing and direction matter most."
   ],
-  "not_found": "The original X document, which the post credits to Mark Santos, wasn't found. Neither were the example posts by @kurorosage and @chrisdimarco. Two web searches returned nothing relevant, and the vault has no matching note. I didn't search GitHub or the creators' X profiles directly. The post gives no link.",
-  "model": "claude-sonnet-5-5",
-  "cost_usd": 0.0829011,
-  "checked_at": "2026-12-21",
+  "not_found": "No separate how-to \"document\" by the clip's \"guy on X\" turned up beyond these two posts. \"Mark Santos\" from the on-screen text couldn't be identified; it may be a name label or misread caption, not the source author. I didn't watch either X video or look up the full podcast episode.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2579149,
+  "checked_at": "2026-12-25",
   "note": "2026-12-21_0757_Dg8Xtx2Byw6/Dg8Xtx2Byw6_description.md"
  },
  "DhIwTrXO55K": {

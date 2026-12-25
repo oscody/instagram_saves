@@ -4407,5 +4407,37 @@
   "kind": "playbook",
   "title": "Engineering-discipline skill pack (addyosmani/agent-skills)",
   "times": 2
+ },
+ {
+  "at": "2026-12-25T05:00:52-05:00",
+  "event": "no reply",
+  "id": "P17",
+  "kind": "playbook",
+  "title": "Claude Code starter stack: official skills, subagent library, Superpowers, file-based planning",
+  "sent_at": "2026-12-21T21:00:59-05:00"
+ },
+ {
+  "at": "2026-12-25T05:00:58-05:00",
+  "event": "sent",
+  "id": "P17",
+  "kind": "playbook",
+  "title": "Claude Code starter stack: official skills, subagent library, Superpowers, file-based planning",
+  "times": 2
+ },
+ {
+  "at": "2026-12-25T08:00:52-05:00",
+  "event": "no reply",
+  "id": "D19",
+  "kind": "digest",
+  "title": "claudes-workbench",
+  "sent_at": "2026-12-21T19:01:01-05:00"
+ },
+ {
+  "at": "2026-12-25T08:00:58-05:00",
+  "event": "sent",
+  "id": "D19",
+  "kind": "digest",
+  "title": "claudes-workbench",
+  "times": 2
  }
 ]
