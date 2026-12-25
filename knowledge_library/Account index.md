@@ -51,6 +51,7 @@ Half or more of their saves were promo or did not hold up. Candidates to stop sa
 | [stridejosh.ai](https://instagram.com/stridejosh.ai/) | 3 | 3 | 33% | 1 | 2 | 0 | 0 | 2026-12-22 | Game Development and Games Showcase |
 | [diane.maximum.wage](https://instagram.com/diane.maximum.wage/) | 3 | 0 | 0% | 0 | 2 | 1 | 0 | 2026-01-22 | Job Search Strategy and Outreach, Resume, Cover Letter and Job Matching |
 | [emilianofilm](https://instagram.com/emilianofilm/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-12-13 |  |
+| [kemoy_martin](https://instagram.com/kemoy_martin/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-11-17 |  |
 | [lauraegocheaga](https://instagram.com/lauraegocheaga/) | 2 | 1 | 0% | 0 | 2 | 0 | 0 | 2026-09-25 | Health and Wellness Claims Review |
 | [audible](https://instagram.com/audible/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2026-05-04 | Book and Reading Recommendations |
 | [expressionztravels](https://instagram.com/expressionztravels/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2024-10-23 |  |
@@ -59,10 +60,10 @@ Half or more of their saves were promo or did not hold up. Candidates to stop sa
 | [levelupinnyc](https://instagram.com/levelupinnyc/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2025-04-24 |  |
 | [andrewcodesmith](https://instagram.com/andrewcodesmith/) | 2 | 2 | 50% | 0 | 1 | 0 | 0 | 2026-11-30 |  |
 | [booksopedia_](https://instagram.com/booksopedia_/) | 2 | 2 | 0% | 0 | 1 | 1 | 0 | 2026-12-10 | Motivation and Mindset Commentary |
-| [kemoy_martin](https://instagram.com/kemoy_martin/) | 2 | 2 | 0% | 0 | 1 | 0 | 0 | 2026-11-17 |  |
 | [newyorkcity.explore](https://instagram.com/newyorkcity.explore/) | 2 | 2 | 0% | 0 | 1 | 0 | 1 | 2026-11-17 |  |
 | [shonenpumpparty](https://instagram.com/shonenpumpparty/) | 2 | 2 | 0% | 0 | 1 | 0 | 1 | 2026-11-17 |  |
 | [veedaily19.ai](https://instagram.com/veedaily19.ai/) | 2 | 2 | 50% | 1 | 1 | 0 | 0 | 2026-12-21 |  |
+| [bklynmavens](https://instagram.com/bklynmavens/) | 2 | 1 | 0% | 0 | 1 | 0 | 1 | 2026-11-17 |  |
 | [getintoai](https://instagram.com/getintoai/) | 2 | 1 | 50% | 0 | 1 | 0 | 0 | 2026-12-13 | Web and App Development Practices |
 | [japanesecarlos](https://instagram.com/japanesecarlos/) | 2 | 1 | 50% | 0 | 1 | 0 | 0 | 2026-11-17 |  |
 | [rewirewithjake](https://instagram.com/rewirewithjake/) | 2 | 1 | 0% | 0 | 1 | 1 | 0 | 2026-11-04 | Focus, Habits and Self-Regulation |
@@ -169,7 +170,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [justyn.ai](https://instagram.com/justyn.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-10-07 | AI Services and Business Automation, Coding Agent Configuration and Workflows |
 | [asharasjad](https://instagram.com/asharasjad/) | 4 | 4 | 100% | 1 | 0 | 0 | 0 | 2026-12-18 |  |
 | [nocodealex](https://instagram.com/nocodealex/) | 4 | 4 | 75% | 1 | 0 | 1 | 0 | 2026-10-23 | Coding Agent Configuration and Workflows, Resume, Cover Letter and Job Matching |
-| [frencht0asty](https://instagram.com/frencht0asty/) | 4 | 3 | 100% | 1 | 0 | 0 | 0 | 2026-11-17 | NYC and Regional Outings |
+| [frencht0asty](https://instagram.com/frencht0asty/) | 4 | 3 | 75% | 1 | 1 | 0 | 0 | 2026-11-17 | NYC and Regional Outings |
 | [gittrend.io](https://instagram.com/gittrend.io/) | 4 | 3 | 100% | 4 | 0 | 0 | 0 | 2026-10-27 | Agent Skills, Memory and Knowledge Libraries, AI Video Generation and Production |
 | [jackroberts___](https://instagram.com/jackroberts___/) | 4 | 3 | 100% | 3 | 0 | 0 | 0 | 2026-12-10 | Agent Skills, Memory and Knowledge Libraries, Coding Agent Configuration and Workflows |
 | [nick_saraev](https://instagram.com/nick_saraev/) | 4 | 3 | 100% | 0 | 0 | 0 | 0 | 2026-12-15 | Game Development and Games Showcase, Coding Agent Configuration and Workflows |
@@ -249,10 +250,10 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [j.t.rivard](https://instagram.com/j.t.rivard/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-11-04 |  |
 | [jaketheaioptimist](https://instagram.com/jaketheaioptimist/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-12-17 |  |
 | [jamesokoye_](https://instagram.com/jamesokoye_/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-12-10 |  |
-| [jannehkonneh](https://instagram.com/jannehkonneh/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-11-17 |  |
+| [jannehkonneh](https://instagram.com/jannehkonneh/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-11-17 |  |
 | [justinmendez.ai](https://instagram.com/justinmendez.ai/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-12-22 |  |
 | [kem_glitch](https://instagram.com/kem_glitch/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-11-12 |  |
-| [kemoy_martin](https://instagram.com/kemoy_martin/) | 2 | 2 | 0% | 0 | 1 | 0 | 0 | 2026-11-17 |  |
+| [kemoy_martin](https://instagram.com/kemoy_martin/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-11-17 |  |
 | [newyorkcity.explore](https://instagram.com/newyorkcity.explore/) | 2 | 2 | 0% | 0 | 1 | 0 | 1 | 2026-11-17 |  |
 | [nickiniique](https://instagram.com/nickiniique/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-04 |  |
 | [openaidevs](https://instagram.com/openaidevs/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-12-15 |  |
@@ -272,7 +273,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [wimmuzik](https://instagram.com/wimmuzik/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |
 | [zoe.isong](https://instagram.com/zoe.isong/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-29 |  |
 | [beyondthebuildpodcast](https://instagram.com/beyondthebuildpodcast/) | 2 | 1 | 100% | 1 | 0 | 0 | 1 | 2026-10-11 | Prompting and AI Output Evaluation, AI Study, Analysis and Reflection Prompts |
-| [bklynmavens](https://instagram.com/bklynmavens/) | 2 | 1 |  | 0 | 0 | 0 | 1 | 2026-11-17 |  |
+| [bklynmavens](https://instagram.com/bklynmavens/) | 2 | 1 | 0% | 0 | 1 | 0 | 1 | 2026-11-17 |  |
 | [chase.h.ai](https://instagram.com/chase.h.ai/) | 2 | 1 | 100% | 2 | 0 | 0 | 0 | 2026-10-23 | Resume, Cover Letter and Job Matching |
 | [chopdaily](https://instagram.com/chopdaily/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-11-17 | Music, DJ and Dance |
 | [danielacebak](https://instagram.com/danielacebak/) | 2 | 1 | 50% | 0 | 0 | 1 | 0 | 2026-12-18 | Focus, Habits and Self-Regulation |

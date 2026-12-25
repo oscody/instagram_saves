@@ -53679,5 +53679,218 @@
   "cost_usd": 0.1983492,
   "checked_at": "2026-12-24",
   "note": "2026-11-17_2153_Cm8AvNzoZzp/Cm8AvNzoZzp - Follow for more nyc birthday recs Details_description.md"
+ },
+ "Cm-m6GfoAUx": {
+  "verdict": "valid",
+  "verdict_reason": "Bocca di Bacco is a real Italian restaurant in NYC, and third-party listings show weekend bottomless brunch with the dishes in the reel. The price is from an undated menu listing, and the welcome shot is backed only by a third-party guide in search results.",
+  "resources": [
+   {
+    "name": "Bocca di Bacco (Chelsea location page, official site)",
+    "url": "https://www.boccadibacconyc.com/location/bocca-di-bacco-chelsea",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official page confirms the restaurant at 169 9th Ave and lists Theater District and Hell's Kitchen locations; it shows no brunch details, and the post doesn't say which location was filmed."
+   },
+   {
+    "name": "Bocca di Bacco menu on SinglePlatform",
+    "url": "http://places.singleplatform.com/bocca-di-bacco/menu",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "It lists weekend brunch with $26 bottomless drinks, avocado Benedict, a crispy chicken sandwich with fries and cacio e pepe, though the page is undated."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Go on Saturday or Sunday between 12 and 4 pm.",
+   "Expect about $26 per person for bottomless drinks, with a 2-hour limit per table; food appears to be charged separately (avocado Benedict and crispy chicken sandwich listed at $19 each).",
+   "Drink choices listed: Screwdriver, Bloody Mary, Champagne, Mimosa, Sangria, Bellini.",
+   "Before going, confirm the price and location by phone or on the restaurant's site (Chelsea: 169 9th Ave, (212) 989-8400)."
+  ],
+  "not_found": "No current official brunch menu or price: the Chelsea page has no brunch details, the /menus address I tried returned 404, and OpenTable did not respond. The location shown in the reel could not be identified.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.12488339999999998,
+  "checked_at": "2026-12-24",
+  "note": "2026-11-17_2153_Cm-m6GfoAUx/Cm-m6GfoAUx - Follow for more nyc spots_description.md"
+ },
+ "CltxtwZjsPo": {
+  "verdict": "promo",
+  "verdict_reason": "This is an ad for a weekly dancehall class at Peridance Center, not a tutorial or downloadable resource. Peridance's faculty page confirms Korie Genius teaches Dancehall there, but the posted class times could not be confirmed as current.",
+  "resources": [
+   {
+    "name": "Korie Genius, Peridance faculty page",
+    "url": "https://peridance.com/faculty/korie-genius",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The page lists Korie Genius as a Dancehall instructor at Peridance from Brooklyn, matching the post's #koriegenius, #geniusdance and @peridancecenter tags; it shows no class times."
+   },
+   {
+    "name": "Peridance open classes (daily schedule)",
+    "url": "https://www.peridance.com/open-classes",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The faculty page points here for the schedule, but the fetched page listed neither Korie Genius nor any dancehall class or times."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "CpX3Gr4Dh-i",
+    "relation": "similar",
+    "why": "An ad for the Fully Charge NYC dancehall workshops (March 2023, now over) that features @geniusdance as a teacher and co-organizer."
+   }
+  ],
+  "steps": [],
+  "not_found": "No current timetable confirms the Wednesday, Friday and Sunday times in the caption. Check Peridance's daily schedule or email frontdesk@peridance.com before going.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0633509,
+  "checked_at": "2026-12-24",
+  "note": "2026-11-17_2153_CltxtwZjsPo/CltxtwZjsPo - Weekly flow_description.md"
+ },
+ "ClRf19kJwTE": {
+  "verdict": "promo",
+  "verdict_reason": "The reel is mainly an ad for @kemoy_martin's paid Limitless Travel Hacking program. The $53 (Guatemala) and $51 (Ecuador) daily figures have no breakdown, though search summaries of Budget Your Trip put both between its budget and mid-range averages ($23–$59 for Guatemala, $29–$75 for Ecuador), so they are plausible.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "C_DgPr7Odom",
+    "relation": "similar",
+    "why": "Gives typical travel costs for budget destinations, including Ecuador."
+   },
+   {
+    "shortcode": "Cozv7ZjMJpO",
+    "relation": "similar",
+    "why": "Same creator promoting a paid-style travel community that teaches travel hacking, joined by bio link or text to the same number."
+   }
+  ],
+  "steps": [],
+  "not_found": "One web search found no public page for the Limitless Travel Hacking program or its price; I did not check the bio link or text the number. The post doesn't say what the daily figures include (flights, lodging) or when they were spent. The Budget Your Trip page I tried to open returned HTTP 403, so those comparison figures come from search summaries only.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.08399459999999999,
+  "checked_at": "2026-12-24",
+  "note": "2026-11-17_2153_ClRf19kJwTE/ClRf19kJwTE - Share this with a friend_description.md"
+ },
+ "Cl46maSPJGQ": {
+  "verdict": "promo",
+  "verdict_reason": "This is a ticket giveaway that closed on Sunday, December 11, which points to 2022. Ferox is a real ninja gym in Greenpoint, but its site now lists an 18+ Adult Night, not the post's 21+ Thursdays.",
+  "resources": [
+   {
+    "name": "Ferox Athletics / Ferox Ninja Park (72 Noble Street, Greenpoint)",
+    "url": "https://feroxathletics.com/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official site lists the Greenpoint ninja park at 72 Noble Street and an Adult Night (18+), matching the venue tagged in the post."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
+    "covers": "Has an unchecked item for Ferox Ninja Park Adult Night in Greenpoint."
+   },
+   {
+    "path": "ZAIHub/dating/search - Hinge chats and IG saves review.md",
+    "covers": "Lists Ferox adult night as a date idea (72 Noble St, Fridays 8 to 11 pm, $32), with a to-do to check it is still open."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Cktnd_GpXm5",
+    "relation": "same",
+    "why": "Promotes ninja warrior classes at Ferox Athletics."
+   },
+   {
+    "shortcode": "DLsIqUpMx8s",
+    "relation": "same",
+    "why": "Promotes adult night at the same Ferox Ninja Park, with Friday hours and a $32 price that may be out of date."
+   }
+  ],
+  "steps": [
+   "Skip the giveaway, which has closed.",
+   "To visit, go to feroxathletics.com and use the booking button for the Greenpoint park or its Adult Night (18+).",
+   "Check the night, hours and price on the booking page before going."
+  ],
+  "not_found": "The official home page gives no hours or prices and no 21+ Thursday night. I did not open the booking pages, and I did not look up who won the giveaway.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.08440380000000001,
+  "checked_at": "2026-12-24",
+  "note": "2026-11-17_2153_Cl46maSPJGQ/Cl46maSPJGQ - Issa Giveaway_description.md"
+ },
+ "Cktnd_GpXm5": {
+  "verdict": "promo",
+  "verdict_reason": "This is a promo for ninja classes at Ferox, a real gym at 72 Noble Street that still lists an adult Ninja Class. The claim that two instructors were on American Ninja Warrior is unconfirmed: News12 says only that the founder competed. The post's weekday hours are also out of date.",
+  "resources": [
+   {
+    "name": "Ferox Athletics / Ferox Ninja Park, adult classes",
+    "url": "https://feroxathletics.com/adult/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official page lists an adult Ninja Class and the 72 Noble Street, Brooklyn 11222 address from the post."
+   },
+   {
+    "name": "Ferox Ninja Park, Ninja Park page",
+    "url": "https://feroxathletics.com/adult-classes/ninja/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It shows the same address, ninja courses including a pro course, current hours, open play prices and booking links."
+   },
+   {
+    "name": "News12: Road Trip Close to Home, Ferox Ninja Park",
+    "url": "https://brooklyn.news12.com/road-trip-close-to-home-ferox-ninja-park",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "It says founder Zack Eichenstein competed on American Ninja Warrior, which only partly supports the post's claim about two instructors."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
+    "covers": "Has an unchecked item for Ferox Ninja Park Adult Night in Greenpoint."
+   },
+   {
+    "path": "ZAIHub/dating/search - Hinge chats and IG saves review.md",
+    "covers": "Lists Ferox adult night as a date idea (72 Noble St, Fridays 8 to 11 pm, $32, from another reel), with a to-do to check it is still open."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Cl46maSPJGQ",
+    "relation": "same",
+    "why": "A closed ticket giveaway for the same Ferox ninja gym in Greenpoint."
+   },
+   {
+    "shortcode": "DLsIqUpMx8s",
+    "relation": "same",
+    "why": "Same creator promoting adult night at the same Ferox park on 72 Noble Street."
+   }
+  ],
+  "steps": [
+   "Go to feroxathletics.com/adult/ and use \"See All Classes\" to find the adult Ninja Class and its current time and price.",
+   "Go to the Greenpoint location at 72 Noble Street, Brooklyn 11222, or call (347) 305-7448.",
+   "Check the hours before going. The site now lists Mon–Thu 2–8pm, Fri 2–11pm, Sat 10am–10pm and Sun 10am–8pm.",
+   "Sign the Greenpoint waiver, linked on the site.",
+   "To try the courses without a class, book 2-hour open play. The Ninja Park page lists $34.14 off-peak and $41.39 peak, including fees."
+  ],
+  "not_found": "The official pages I opened show no price for the Ninja Class. A third-party listing suggests about $40, which I did not open or confirm. I found no instructor list, so the claim that two instructors appeared on American Ninja Warrior is unconfirmed.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1355911,
+  "checked_at": "2026-12-24",
+  "note": "2026-11-17_2153_Cktnd_GpXm5/Cktnd_GpXm5 - are you ready to live your ninja warrior dreams_description.md"
  }
 }
