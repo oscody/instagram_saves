@@ -1,6 +1,6 @@
 # Account index
 
-Built 2026-12-25 by `ig_automation/accounts.py` from 1876 posts across 1279 accounts.
+Built 2026-12-25 by `ig_automation/accounts.py` from 1878 posts across 1279 accounts.
 
 * **Useful** is the share of researched posts with a Valid or Partly valid verdict, out of the posts that had something to find. **Fun** posts (verdict Nothing to find: music, comedy, personal) are not counted against it.
 * **Comment to get it** counts posts that only send the resource after a comment or DM, and that research could not find anywhere else (from `ig_automation/output/dead_ends.json`).
@@ -39,7 +39,7 @@ Accounts with 2 or more saves in the last 90 days.
 | [theaifield](https://instagram.com/theaifield/) | 19 | 6 | 84% | 4 | 0 | 3 | 0 | 2026-12-19 | AI Models, Research and Industry News, AI Study, Analysis and Reflection Prompts |
 | [nateherkai](https://instagram.com/nateherkai/) | 7 | 5 | 71% | 2 | 0 | 2 | 0 | 2026-12-22 | Web and App Development Practices, AI Video Generation and Production |
 | [benkimball.ai](https://instagram.com/benkimball.ai/) | 6 | 5 | 83% | 2 | 0 | 1 | 0 | 2026-12-15 | Agent Frameworks and AI Tool References, AI Video Generation and Production |
-| [index.opensource](https://instagram.com/index.opensource/) | 5 | 5 | 100% | 5 | 0 | 0 | 0 | 2026-10-13 | Video Reconstruction, Motion Capture and Animation, 3D Modeling and World Generation |
+| [asharasjad](https://instagram.com/asharasjad/) | 5 | 5 | 100% | 1 | 0 | 0 | 0 | 2026-12-24 |  |
 
 ## Mostly promo or not valid
 
@@ -160,6 +160,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [nybucketlist](https://instagram.com/nybucketlist/) | 6 | 0 | 50% | 0 | 1 | 0 | 0 | 2026-09-14 | NYC and Regional Outings |
 | [purplehighways](https://instagram.com/purplehighways/) | 6 | 0 | 80% | 1 | 1 | 0 | 1 | 2025-05-14 |  |
 | [techtalkuk](https://instagram.com/techtalkuk/) | 6 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-04-18 | Resume, Cover Letter and Job Matching |
+| [asharasjad](https://instagram.com/asharasjad/) | 5 | 5 | 100% | 1 | 0 | 0 | 0 | 2026-12-24 |  |
 | [index.opensource](https://instagram.com/index.opensource/) | 5 | 5 | 100% | 5 | 0 | 0 | 0 | 2026-10-13 | Video Reconstruction, Motion Capture and Animation, 3D Modeling and World Generation |
 | [thedigitalkinggg](https://instagram.com/thedigitalkinggg/) | 5 | 3 | 100% | 0 | 0 | 0 | 0 | 2026-12-19 | Coding Agent Configuration and Workflows, AI Study, Analysis and Reflection Prompts |
 | [activeprogrammer](https://instagram.com/activeprogrammer/) | 5 | 2 | 100% | 3 | 0 | 0 | 0 | 2026-10-16 | 3D Modeling and World Generation, Game Development and Games Showcase |
@@ -169,7 +170,6 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [wutronicai](https://instagram.com/wutronicai/) | 5 | 2 | 80% | 2 | 0 | 0 | 0 | 2026-12-20 | Game Development and Games Showcase, Video Reconstruction, Motion Capture and Animation |
 | [evolving.ai](https://instagram.com/evolving.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-12-14 | Game Development and Games Showcase, AI Models, Research and Industry News |
 | [justyn.ai](https://instagram.com/justyn.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-10-07 | AI Services and Business Automation, Coding Agent Configuration and Workflows |
-| [asharasjad](https://instagram.com/asharasjad/) | 4 | 4 | 100% | 1 | 0 | 0 | 0 | 2026-12-18 |  |
 | [nocodealex](https://instagram.com/nocodealex/) | 4 | 4 | 75% | 1 | 0 | 1 | 0 | 2026-10-23 | Coding Agent Configuration and Workflows, Resume, Cover Letter and Job Matching |
 | [frencht0asty](https://instagram.com/frencht0asty/) | 4 | 3 | 75% | 1 | 1 | 0 | 0 | 2026-11-17 | NYC and Regional Outings |
 | [gittrend.io](https://instagram.com/gittrend.io/) | 4 | 3 | 100% | 4 | 0 | 0 | 0 | 2026-10-27 | Agent Skills, Memory and Knowledge Libraries, AI Video Generation and Production |
@@ -183,6 +183,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [mylifeordebt](https://instagram.com/mylifeordebt/) | 4 | 0 | 75% | 0 | 0 | 1 | 0 | 2026-07-02 | Grants, Funding and Business Credit |
 | [trending__teen](https://instagram.com/trending__teen/) | 4 | 0 |  | 0 | 0 | 0 | 4 | 2026-07-24 | Dating and Relationship Advice, Conversation Skills and Icebreakers |
 | [agentic.james](https://instagram.com/agentic.james/) | 3 | 3 | 100% | 3 | 0 | 0 | 0 | 2026-12-10 |  |
+| [alex_prompter](https://instagram.com/alex_prompter/) | 3 | 3 | 100% | 0 | 0 | 0 | 0 | 2026-12-24 |  |
 | [askgpts](https://instagram.com/askgpts/) | 3 | 3 | 100% | 2 | 0 | 0 | 0 | 2026-12-15 |  |
 | [ayoships](https://instagram.com/ayoships/) | 3 | 3 | 67% | 1 | 0 | 0 | 0 | 2026-11-03 | Web and App Development Practices |
 | [dubshowcase](https://instagram.com/dubshowcase/) | 3 | 3 |  | 0 | 0 | 0 | 3 | 2026-10-07 | Caribbean and Jamaican Culture and History |
@@ -238,7 +239,6 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [aiproductlabs](https://instagram.com/aiproductlabs/) | 2 | 2 | 50% | 1 | 0 | 0 | 0 | 2026-10-12 | Video Reconstruction, Motion Capture and Animation, Robotics Learning and Research |
 | [aja_is_saxy](https://instagram.com/aja_is_saxy/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |
 | [alamin.8020ai](https://instagram.com/alamin.8020ai/) | 2 | 2 | 100% | 2 | 0 | 0 | 0 | 2026-12-18 |  |
-| [alex_prompter](https://instagram.com/alex_prompter/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-12-21 |  |
 | [andrewcodesmith](https://instagram.com/andrewcodesmith/) | 2 | 2 | 50% | 0 | 1 | 0 | 0 | 2026-11-30 |  |
 | [artem.novitckii](https://instagram.com/artem.novitckii/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-12-19 |  |
 | [avigrondin](https://instagram.com/avigrondin/) | 2 | 2 | 50% | 0 | 0 | 1 | 0 | 2026-10-12 | Paid Offers and Promotions Review, Claude Usage, Settings and Claims |

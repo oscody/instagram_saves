@@ -2290,6 +2290,53 @@
    ]
   },
   {
+   "account": "asharasjad",
+   "saves": 5,
+   "recent": 5,
+   "first_saved": "2026-11-12",
+   "last_saved": "2026-12-24",
+   "valid": 1,
+   "useful": 4,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1,
+    "Partly valid": 3,
+    "Valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DhVjAPztgKA",
+     "saved": "2026-12-24",
+     "note": "2026-12-24_1300_DhVjAPztgKA/DhVjAPztgKA_description.md"
+    },
+    {
+     "shortcode": "DhGNFa4AAt3",
+     "saved": "2026-12-18",
+     "note": "2026-12-18_1516_DhGNFa4AAt3/DhGNFa4AAt3_description.md"
+    },
+    {
+     "shortcode": "DfxPDrdyTgZ",
+     "saved": "2026-11-16",
+     "note": "2026-11-16_0821_DfxPDrdyTgZ/DfxPDrdyTgZ_description.md"
+    },
+    {
+     "shortcode": "DfshY4BpD5I",
+     "saved": "2026-11-13",
+     "note": "2026-11-13_1723_DfshY4BpD5I/DfshY4BpD5I_description.md"
+    },
+    {
+     "shortcode": "DfoRhzMFVGb",
+     "saved": "2026-11-12",
+     "note": "2026-11-12_0458_DfoRhzMFVGb/DfoRhzMFVGb_description.md"
+    }
+   ]
+  },
+  {
    "account": "index.opensource",
    "saves": 5,
    "recent": 5,
@@ -2735,47 +2782,6 @@
      "shortcode": "DYXnPw5OtD0",
      "saved": "2026-05-16",
      "note": "2026-05-16_1511_DYXnPw5OtD0/DYXnPw5OtD0 - Drop DESIGN below and Ill send you the full setup_description.md"
-    }
-   ]
-  },
-  {
-   "account": "asharasjad",
-   "saves": 4,
-   "recent": 4,
-   "first_saved": "2026-11-12",
-   "last_saved": "2026-12-18",
-   "valid": 1,
-   "useful": 4,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 3,
-    "Valid": 1
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "DhGNFa4AAt3",
-     "saved": "2026-12-18",
-     "note": "2026-12-18_1516_DhGNFa4AAt3/DhGNFa4AAt3_description.md"
-    },
-    {
-     "shortcode": "DfxPDrdyTgZ",
-     "saved": "2026-11-16",
-     "note": "2026-11-16_0821_DfxPDrdyTgZ/DfxPDrdyTgZ_description.md"
-    },
-    {
-     "shortcode": "DfshY4BpD5I",
-     "saved": "2026-11-13",
-     "note": "2026-11-13_1723_DfshY4BpD5I/DfshY4BpD5I_description.md"
-    },
-    {
-     "shortcode": "DfoRhzMFVGb",
-     "saved": "2026-11-12",
-     "note": "2026-11-12_0458_DfoRhzMFVGb/DfoRhzMFVGb_description.md"
     }
    ]
   },
@@ -3335,6 +3341,42 @@
      "shortcode": "DfnNdhBj5yA",
      "saved": "2026-11-12",
      "note": "2026-11-12_0513_DfnNdhBj5yA/DfnNdhBj5yA_description.md"
+    }
+   ]
+  },
+  {
+   "account": "alex_prompter",
+   "saves": 3,
+   "recent": 3,
+   "first_saved": "2026-12-18",
+   "last_saved": "2026-12-24",
+   "valid": 0,
+   "useful": 2,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1,
+    "Partly valid": 2
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DhTiav0o1mC",
+     "saved": "2026-12-24",
+     "note": "2026-12-24_1300_DhTiav0o1mC/DhTiav0o1mC - alexprompter Comment AI to get weekly AI_description.md"
+    },
+    {
+     "shortcode": "DgrBC7zEaLp",
+     "saved": "2026-12-21",
+     "note": "2026-12-21_1510_DgrBC7zEaLp/DgrBC7zEaLp - alexprompter Comment AI to get your weekly AI_description.md"
+    },
+    {
+     "shortcode": "DhGeuQOHkl-",
+     "saved": "2026-12-18",
+     "note": "2026-12-18_2035_DhGeuQOHkl-/DhGeuQOHkl- - alexprompter Comment AI to get weekly AI_description.md"
     }
    ]
   },
@@ -5405,36 +5447,6 @@
      "shortcode": "Dg2hLhAmGi2",
      "saved": "2026-12-13",
      "note": "2026-12-13_2137_Dg2hLhAmGi2/Dg2hLhAmGi2 - alamin8020ai Comment CLAUDE if you want this list_description.md"
-    }
-   ]
-  },
-  {
-   "account": "alex_prompter",
-   "saves": 2,
-   "recent": 2,
-   "first_saved": "2026-12-18",
-   "last_saved": "2026-12-21",
-   "valid": 0,
-   "useful": 2,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 2
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "DgrBC7zEaLp",
-     "saved": "2026-12-21",
-     "note": "2026-12-21_1510_DgrBC7zEaLp/DgrBC7zEaLp - alexprompter Comment AI to get your weekly AI_description.md"
-    },
-    {
-     "shortcode": "DhGeuQOHkl-",
-     "saved": "2026-12-18",
-     "note": "2026-12-18_2035_DhGeuQOHkl-/DhGeuQOHkl- - alexprompter Comment AI to get weekly AI_description.md"
     }
    ]
   },
@@ -12618,13 +12630,13 @@
    "last_saved": "2026-12-24",
    "valid": 0,
    "useful": 0,
-   "noise": 0,
-   "useful_share": null,
+   "noise": 1,
+   "useful_share": 0.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Promo": 1
    },
    "topics": [],
    "posts": [
@@ -15281,15 +15293,15 @@
    "recent": 1,
    "first_saved": "2026-12-24",
    "last_saved": "2026-12-24",
-   "valid": 0,
-   "useful": 0,
+   "valid": 1,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Valid": 1
    },
    "topics": [],
    "posts": [
@@ -18363,14 +18375,14 @@
    "first_saved": "2026-12-24",
    "last_saved": "2026-12-24",
    "valid": 0,
-   "useful": 0,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Partly valid": 1
    },
    "topics": [],
    "posts": [
@@ -19128,15 +19140,15 @@
    "recent": 1,
    "first_saved": "2026-12-24",
    "last_saved": "2026-12-24",
-   "valid": 0,
-   "useful": 0,
+   "valid": 1,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Valid": 1
    },
    "topics": [],
    "posts": [
@@ -19512,12 +19524,12 @@
    "valid": 0,
    "useful": 0,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 0.0,
    "fun": 0,
-   "gated": 0,
+   "gated": 1,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Unresolved": 1
    },
    "topics": [],
    "posts": [

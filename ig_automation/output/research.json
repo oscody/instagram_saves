@@ -54530,5 +54530,296 @@
   "cost_usd": 0.1323985,
   "checked_at": "2026-12-25",
   "note": "2026-12-24_1810_DhVl0mGhh9i/DhVl0mGhh9i_description.md"
+ },
+ "DemP6LfRbug": {
+  "verdict": "valid",
+  "verdict_reason": "The reel is itself the guide, and its tricks are standard game-feel techniques; a written health bar guide backs the lagging bar, colour thresholds and heal sparkles. \"White pops, red blends in\" is a design choice that depends on your palette, and I found no project or code from the creator.",
+  "resources": [
+   {
+    "name": "Abratabia: Health bars and indicators (game UI design)",
+    "url": "https://www.abratabia.com/game-ui-design/health-bars-indicators.php",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Third-party guide, not by the creator, covering the trailing ghost bar, green/yellow/red thresholds, shake and heal sparkles; it does not cover floating damage numbers."
+   },
+   {
+    "name": "Feel: MMProgressBar (More Mountains, Unity)",
+    "url": "https://feel-docs.moremountains.com/mm-progress-bar.html",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "A Unity asset with delayed lagging bars and bump effects on value change, sold through the Asset Store; it is an alternative way to build this, not something the reel names."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/search - competition ideas by claude.md",
+    "covers": "Saves the related juicy damage numbers reel (DcDs7f9uaqo) as RTSVR polish; it does not cover this reel or the health bar tricks."
+   },
+   {
+    "path": "2. Areas/VR Work/iwsdk/RTSVR/dev log rtsvr.md",
+    "covers": "RTSVR's health bars (RTSVR/src/systems/healthBar.ts), hiding them at full health and their geometry and material cost; this is where these tricks could be applied."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DcDs7f9uaqo",
+    "relation": "similar",
+    "why": "A tutorial on juicy damage numbers (pop, float, fade, arc, size, colour, crit, stack), matching this reel's number half."
+   },
+   {
+    "shortcode": "Deff1_AtlFi",
+    "relation": "similar",
+    "why": "A game-feel checklist for making a hit satisfying, including hit flash and damage numbers, applied to a spell."
+   }
+  ],
+  "steps": [
+   "Keep separate values for current health and the trailing 'ghost' bar, with the ghost starting at the previous health.",
+   "Drop the main fill, hold the lighter ghost bar briefly, then ease it down over about 0.5–1 s.",
+   "Use green above 60%, yellow or orange from 25–60% and red below 25%.",
+   "Don't rely on colour alone: add a pulse, shake, icon or border change at the danger level.",
+   "For heals, fill with the same interpolation and add a green flash or sparkles at the fill edge."
+  ],
+  "not_found": "No repo, project file or written version from motionbykrit turned up in one web search. I did not open the creator's profile, search GitHub or watch the video.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1303627,
+  "checked_at": "2026-12-25",
+  "note": "2026-12-24_1355_DemP6LfRbug/DemP6LfRbug_description.md"
+ },
+ "DgsOaHcAY1w": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The six lines are usable motion direction and are all given in the post. The claim that they alone make the difference rests only on the creator's own side-by-side, and no full prompt, code or setup was found to reproduce it.",
+  "resources": [
+   {
+    "name": "Six-line motion direction for the stone giant landing (in the reel itself)",
+    "url": "https://instagram.com/reel/DgsOaHcAY1w/",
+    "kind": "prompt",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The transcript and on-screen text give the base prompt and all six direction lines; I worked from the saved note and did not open the reel."
+   },
+   {
+    "name": "Fliki: Claude animation prompts guide",
+    "url": "https://fliki.ai/blog/claude-animation-prompts",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Not the creator's material, but it gives the same core advice to state what moves, in what order and with what easing, plus beat timings; it does not cover impact or weight."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DgrBC7zEaLp",
+    "relation": "similar",
+    "why": "A Claude prompt for making movement look physical, using real simulations, motion reference, varied timing and a slight camera shake on impacts."
+   },
+   {
+    "shortcode": "DhV9r4SnKLJ",
+    "relation": "similar",
+    "why": "Claude prompts for a code-only animated film that direct motion with specific values, such as step rate, ease in/out and camera shake."
+   }
+  ],
+  "steps": [],
+  "not_found": "No public copy of the creator's full prompt, code or render setup, and nothing on the thinxai.channel creator turned up in web searches. The before-and-after result was not reproduced, and the Claude model version is not named in the saved note. No vault note covering this was found.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1633504,
+  "checked_at": "2026-12-25",
+  "note": "2026-12-24_1354_DgsOaHcAY1w/DgsOaHcAY1w_description.md"
+ },
+ "DhS5uC_RkS-": {
+  "verdict": "promo",
+  "verdict_reason": "This is a motivational animation that works as an ad for the FlashQuest flashcard app, which the caption plugs. The candle story is a metaphor, not a factual claim or how-to.",
+  "resources": [
+   {
+    "name": "FlashQuest (flashcard app for iPhone and Android)",
+    "url": "https://flashquest.net",
+    "kind": "product",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The caption names FlashQuest and flashquest.net, and the site describes a flashcard app with iOS and Android links; the video itself was not matched to anything on the site."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The site page fetched lists no specific Pro prices; it says the first match is free and continuing requires a Pro plan shown in the app.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.023446,
+  "checked_at": "2026-12-25",
+  "note": "2026-12-24_1353_DhS5uC_RkS-/DhS5uC_RkS-_description.md"
+ },
+ "DgbhHpAOuI2": {
+  "verdict": "valid",
+  "verdict_reason": "WASD Engine is real, free and GPL-3.0, and it bundles MakeHuman (the MPFB add-on) plus Quaternius animation libraries. The ready-made clips come from those libraries, not from MakeHuman itself, and I found no public copy of the prompt or fight scene to reproduce the comparison.",
+  "resources": [
+   {
+    "name": "WASD Engine (website)",
+    "url": "https://wasdengine.com",
+    "kind": "tool",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The post's link; the site lists the MPFB (MakeHuman) add-on and two Quaternius animation packs with 87 clips."
+   },
+   {
+    "name": "WASDEngine/WASD-Engine",
+    "url": "https://github.com/WASDEngine/WASD-Engine",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Linked from the site; the repo page describes an AI game harness for Godot 4 and Blender with MakeHuman and the animation libraries, under GPL-3.0."
+   },
+   {
+    "name": "WASD Engine download page",
+    "url": "https://wasdengine.com/download/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Offers macOS (Apple silicon, macOS 13+) and 64-bit Windows builds."
+   },
+   {
+    "name": "Quaternius Universal Animation Library",
+    "url": "https://quaternius.com/packs/universalanimationlibrary.html",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Named on the WASD site as a bundled clip source; CC0, with only part of the kit free. The post doesn't say which clips the fight uses."
+   },
+   {
+    "name": "Quaternius Universal Animation Library 2",
+    "url": "https://quaternius.com/packs/universalanimationlibrary2.html",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "The second bundled pack, with melee combos; CC0, with only part of the kit free."
+   },
+   {
+    "name": "MPFB (MakeHuman for Blender)",
+    "url": "https://static.makehumancommunity.org/mpfb.html",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The WASD site links it as the MakeHuman add-on; I didn't open it."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/chat gpt - animate four legs.md",
+    "covers": "Quaternius (CC0 animated animals) and Mesh2Motion as free animation sources; nothing on WASD Engine or MakeHuman."
+   },
+   {
+    "path": "2. Areas/VR Work/3d assets.md",
+    "covers": "Has a Mixamo link, another source of ready-made animations; nothing on WASD Engine."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Dbu2kBzBcf8",
+    "relation": "similar",
+    "why": "Lists Mixamo and other free asset sites for ready-made character animations."
+   },
+   {
+    "shortcode": "Dgng-ZIyQNA",
+    "relation": "similar",
+    "why": "An open-source setup for building games with AI agents."
+   },
+   {
+    "shortcode": "DhGNFa4AAt3",
+    "relation": "similar",
+    "why": "charbaby makes rigged game characters and also relies on MPFB2 in Blender."
+   },
+   {
+    "shortcode": "DhKGl6-v15O",
+    "relation": "similar",
+    "why": "Another way to animate AI-made game characters, using motion recreated from generated video."
+   }
+  ],
+  "steps": [
+   "Download WASD Engine from https://wasdengine.com/download/ (Apple silicon Mac with macOS 13+, or 64-bit Windows; Windows Smart App Control may block it). The desktop app sets up Godot, Blender, MakeHuman and the animation libraries.",
+   "Sign in or create the free account when the app opens your browser.",
+   "Use the built-in AI (free trial credits, then paid plans from $10/month) or connect your own agent, such as Claude Code or Codex, over MCP.",
+   "Ask the agent to build the character as a MakeHuman (MPFB) body, not to model or pose it in code.",
+   "Ask it to retarget the bundled Quaternius Universal Animation Library clips (sword attacks, block, roll, hit reactions) onto that body instead of hand-writing poses.",
+   "To run from source instead: install Node.js 24.9+ and pnpm, then run pnpm install, pnpm run build and pnpm dsh web."
+  ],
+  "not_found": "The prompt and project files for the side-by-side fight, and the list of the roughly 30 clips used. The latest GitHub release (1.3.1) showed only Mac files among its visible assets, though the download page offers Windows. The repo page mentions a waitlist for new accounts and the download page doesn't. I didn't install or test the app.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1842204,
+  "checked_at": "2026-12-25",
+  "note": "2026-12-24_1353_DgbhHpAOuI2/DgbhHpAOuI2_description.md"
+ },
+ "DhSUrboT79Q": {
+  "verdict": "unresolved",
+  "verdict_reason": "The reel's skill is unnamed and only sent by DM after commenting \"VFX\", and I found no public copy. The claims (same AI, no paid packs, 60 FPS, built in minutes) could not be checked.",
+  "resources": [
+   {
+    "name": "Flubberschnub/stylized-unity-vfx-skills",
+    "url": "https://github.com/Flubberschnub/stylized-unity-vfx-skills",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "A substitute, not the reel's skill: Claude Code and Codex skills for stylized Unity VFX, with a Blender 3D smoke generator, but the README covers no energy beam, impact flash or lava crack."
+   },
+   {
+    "name": "MRRengi/rng-vfx",
+    "url": "https://github.com/MRRengi/rng-vfx",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "A substitute, not the reel's skill: a game VFX agent skill with an anime style and Unity support, with references on explosions and smoke but no beam example named."
+   },
+   {
+    "name": "kanaworksai-hue/effekseer-vfx-skill",
+    "url": "https://github.com/kanaworksai-hue/effekseer-vfx-skill",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "A substitute, not the reel's skill: it has a held beam function and a Unity 6 URP runtime, but uses Effekseer and the page mentions no custom HLSL."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DbORY7-OLjT",
+    "relation": "similar",
+    "why": "Open-source agent skills that include game VFX, for Three.js rather than Unity."
+   },
+   {
+    "shortcode": "DfKG9Ycwtk_",
+    "relation": "similar",
+    "why": "Its saved note covers Scenario agent skills that include Unity, and that collection has a Unity VFX skill according to web search."
+   },
+   {
+    "shortcode": "DhPMQi0xO18",
+    "relation": "similar",
+    "why": "An open-source pack of 82 game-dev agent skills that covers Unity."
+   }
+  ],
+  "steps": [
+   "To get the reel's own skill, comment \"VFX\" on the post and wait for the DM.",
+   "Public substitute for Claude Code (not the reel's skill): run /plugin marketplace add MRRengi/rng-vfx, then /plugin install rng-vfx@rng-vfx.",
+   "Other substitute: copy the folders in claude-code/skills/ from Flubberschnub/stylized-unity-vfx-skills into your Unity project's .claude/skills/, then run /stylized-unity-vfx.",
+   "Read any third-party skill's SKILL.md and scripts before installing it."
+  ],
+  "not_found": "The exact skill shown in the reel, and any public page or repo for yourguy.studio. I searched the web and GitHub repository search. The substitutes were judged from their README pages and were not installed or tested.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.20604549999999994,
+  "checked_at": "2026-12-25",
+  "note": "2026-12-24_1352_DhSUrboT79Q/DhSUrboT79Q_description.md"
  }
 }

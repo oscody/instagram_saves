@@ -32,3 +32,16 @@ Get FlashQuest for iPhone and Android · flashquest.net
 AI-generated voices.
 
 #Motivation #Discipline #Boxing #Animation #FlashQuest
+
+## Research
+
+* Verdict: Promo. This is a motivational animation that works as an ad for the FlashQuest flashcard app, which the caption plugs. The candle story is a metaphor, not a factual claim or how-to.
+* Checked: 2026-12-25 by claude-sonnet-5-6
+
+### Resources
+
+* [FlashQuest (flashcard app for iPhone and Android) (flashquest.net)](https://flashquest.net): product, in the post, verified, high confidence. The caption names FlashQuest and flashquest.net, and the site describes a flashcard app with iOS and Android links; the video itself was not matched to anything on the site.
+
+### Not found
+
+The site page fetched lists no specific Pro prices; it says the first match is free and continuing requires a Pro plan shown in the app.
