@@ -54821,5 +54821,311 @@
   "cost_usd": 0.20604549999999994,
   "checked_at": "2026-12-25",
   "note": "2026-12-24_1352_DhSUrboT79Q/DhSUrboT79Q_description.md"
+ },
+ "DhVjAPztgKA": {
+  "verdict": "valid",
+  "verdict_reason": "The MIT-licensed repo exists and does what the reel says, including the measured, estimated and guessed labels. \"Very accurate\" needs a caveat: the roughly 5% figure is the creator's own, from one real clip and compared with a hand-tuned solve, and building a room takes agent iteration, sometimes an hour or more.",
+  "resources": [
+   {
+    "name": "TiElixir/blender-anything",
+    "url": "https://github.com/TiElixir/blender-anything",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The README matches the reel: phone video to a to-scale Blender scene, one known size, measured/estimated/guessed labels and about 5% accuracy on a real clip."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/claude - Quest 3 room scan and photo capture 2026-11-14.md",
+    "covers": "A related room-capture project (Quest 3 export app, compared with Wes Bos's 3d-model-anything); it does not mention blender-anything."
+   },
+   {
+    "path": "ZAIHub/repos - 3d.md",
+    "covers": "A list of 3D repos and posts, including wesbos/3d-model-anything and phone-video-to-point-cloud; blender-anything did not turn up in a vault search."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Dd18lXRDfrY",
+    "relation": "similar",
+    "why": "Aha 3D also turns an indoor video into an editable Blender scene, adds people's motion, and needs Linux with an NVIDIA GPU."
+   },
+   {
+    "shortcode": "De1_l4EsOSO",
+    "relation": "similar",
+    "why": "3D Model Anything uses an agent skill to rebuild a room as an editable Three.js scene from an iPhone LiDAR capture."
+   },
+   {
+    "shortcode": "DfJtUg1EZGt",
+    "relation": "similar",
+    "why": "Wes Bos's workflow has a coding agent turn a LiDAR room scan into an editable 3D room in the browser."
+   }
+  ],
+  "steps": [
+   "Install Blender 5, ffmpeg and Python 3.10 or newer.",
+   "In Claude Code run: /plugin marketplace add TiElixir/blender-anything",
+   "Then run: /plugin install blender-anything@blender-anything (the agent puts its Python packages in a .venv in your project).",
+   "Film slowly with the lights on. Walk around rather than only turning, keep each area in view for a few seconds, include the floor and an object of known size, and finish where you started.",
+   "Prompt: \"Rebuild this room in Blender from living-room.mp4. The floor tiles are 60 cm.\"",
+   "Optionally give a floor plan, a LiDAR or 3D scan, or both, as checks.",
+   "To test it first, clone the repo and ask the agent to rebuild examples/courtyard/clip.mp4 (paving slabs are 80 by 50 cm).",
+   "Expect weak results with mirrors, glass, trees, water and crowds. Your AI provider sees the frames the agent processes."
+  ],
+  "not_found": "The accuracy figures were not independently checked, and the tool was not run. The README says only Claude Code has been tried, and iPhone exports are untested.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1493538,
+  "checked_at": "2026-12-25",
+  "note": "2026-12-24_1300_DhVjAPztgKA/DhVjAPztgKA_description.md"
+ },
+ "DhVKMwOzeMP": {
+  "verdict": "unresolved",
+  "verdict_reason": "The 12 prompts, flat race and game are offered only after commenting NITRO, and I found no public copy. The reel's terms are standard graphics techniques, but I found nothing to show that adding the words alone produces the before-and-after shown.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Dg9sZJkjK7l",
+    "relation": "similar",
+    "why": "An open-source agent skill that supplies lighting and post-processing technique for more cinematic Three.js scenes."
+   },
+   {
+    "shortcode": "DgrBC7zEaLp",
+    "relation": "similar",
+    "why": "A prompt for more realistic code-built 3D scenes that assigns named techniques to specific elements and reviews the result in stages."
+   },
+   {
+    "shortcode": "DhIxDTipAzn",
+    "relation": "similar",
+    "why": "It uses the same method, naming graphics terms and tying each to a visible target in a Three.js scene (a jungle), with its guide also sent only by DM."
+   },
+   {
+    "shortcode": "DhO8tDmxNhI",
+    "relation": "similar",
+    "why": "A prompting tip for better visuals in AI-built 3D scenes, using a general line instead of named techniques."
+   }
+  ],
+  "steps": [],
+  "not_found": "The NITRO prompt pack, flat race file and playable game were not found. I ran three web searches, two GitHub repository searches and one GitHub user search, and saw no creator site or repo. The vault searches showed no note on this post or creator. The demo itself could not be tested.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1868182,
+  "checked_at": "2026-12-25",
+  "note": "2026-12-24_1300_DhVKMwOzeMP/DhVKMwOzeMP_description.md"
+ },
+ "DhTiav0o1mC": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The prompt and the first-versus-final video are real, but two public galleries credit them to Semichenko (@semichenkko on X), not alex_prompter. The author reportedly called it the final prompt after changes, so pasting it once may not reproduce the result, and I did not test it.",
+  "resources": [
+   {
+    "name": "Semichenko's desert traveler prompt (AgentPlugins, with copy button)",
+    "url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/desert-traveler-two-prompts/",
+    "kind": "prompt",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened: same Dune-inspired traveler, cape, crashed spacecraft, 2560×1440 at 60 FPS, AgX and first-versus-final 15-second video."
+   },
+   {
+    "name": "EvalCases: Dune-Inspired Desert Traveler Blender Scene",
+    "url": "https://www.evalcases.com/cases/dune-desert-traveler-blender-scene-opus-5-6",
+    "kind": "prompt",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened: the opening words and details match the carousel, it credits @semichenkko and it shows a 1,173-character prompt."
+   },
+   {
+    "name": "Semichenko's original video post on X",
+    "url": "https://x.com/semichenkko/status/2135450436022817118",
+    "kind": "video",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Both galleries give it as the source of the comparison video; I did not open it."
+   },
+   {
+    "name": "Semichenko's prompt reply on X",
+    "url": "https://x.com/semichenkko/status/2135451390851846419",
+    "kind": "prompt",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "AgentPlugins gives this as the post the prompt came from; I did not open it."
+   },
+   {
+    "name": "MCP for Blender (ahujasid/blender-mcp)",
+    "url": "https://github.com/ahujasid/blender-mcp",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Found in your saved-post notes and opened; it connects Claude to Blender, though the post does not say which connector was used."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/Botstack/openclaw - research.md",
+    "covers": "Only two alex_prompter X links from newsletters; nothing on this prompt."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/IG saves - AI game development posts.md",
+    "covers": "Links a saved post on Claude building 3D worlds in Blender (DeqBxOIkfq0); not this prompt."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Ddp8_uQGW5-",
+    "relation": "same",
+    "why": "Same link: MCP for Blender (ahujasid/blender-mcp)."
+   },
+   {
+    "shortcode": "DeqBxOIkfq0",
+    "relation": "same",
+    "why": "Same link: MCP for Blender (ahujasid/blender-mcp)."
+   },
+   {
+    "shortcode": "Dg-_O-mCUu8",
+    "relation": "same",
+    "why": "Same link: MCP for Blender (ahujasid/blender-mcp)."
+   },
+   {
+    "shortcode": "Dg9Xu1vv-ni",
+    "relation": "same",
+    "why": "Same link: MCP for Blender (ahujasid/blender-mcp)."
+   },
+   {
+    "shortcode": "DhH8MMeoh3G",
+    "relation": "same",
+    "why": "Same link: MCP for Blender (ahujasid/blender-mcp)."
+   },
+   {
+    "shortcode": "DgrBC7zEaLp",
+    "relation": "similar",
+    "why": "Another alex_prompter prompt for more realistic code-built 3D scenes, using named techniques and staged review."
+   },
+   {
+    "shortcode": "DhVKMwOzeMP",
+    "relation": "similar",
+    "why": "Uses named rendering terms to make an Opus 5.6 and Blender desert race look realistic."
+   }
+  ],
+  "steps": [
+   "Install Blender 3.0+, Python 3.10+ and uv, then run `uvx mcp-for-blender setup`. For Claude Code by hand: `claude mcp add blender uvx mcp-for-blender`, then `uvx mcp-for-blender install-addon`.",
+   "In Blender, enable 'Interface: MCP for Blender' under Edit → Preferences → Add-ons. Press N in the 3D viewport, open the MCP for Blender tab and click Start MCP Server. Restart your AI app.",
+   "Save your work first: the connector runs any Python code inside Blender. `BLENDER_MCP_SAFE_MODE=1` screens risky scripts.",
+   "Copy the full prompt from the AgentPlugins page, or paste the carousel's five parts in order: scene and traveler, movement and cloth, terrain, light and camera, render and self-review.",
+   "Keep the closing instruction to inspect test renders and improve them, and expect several rounds of changes.",
+   "Check low-resolution stills before the full Cycles render at 2560×1440 and 60 FPS, which is likely to be slow (about 900 frames for 15 seconds)."
+  ],
+  "not_found": "I did not open the X posts, so the author's replies and any follow-up changes are unchecked. I found no .blend file or code from the creator, and nothing showing how long the run took or what it cost.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.28892,
+  "checked_at": "2026-12-25",
+  "note": "2026-12-24_1300_DhTiav0o1mC/DhTiav0o1mC - alexprompter Comment AI to get weekly AI_description.md"
+ },
+ "DhVezV2GEmo": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "The carousel is a self-contained list of study topics in neuroscience, technology, finance and psychology. It names no repo, guide, tool or product, and makes no factual claim that needs testing.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No web search was run because there is no external resource to find. A name search of the vault found no note on this post or its creator.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.029321,
+  "checked_at": "2026-12-25",
+  "note": "2026-12-24_1259_DhVezV2GEmo/DhVezV2GEmo - businessdrivendreams The next time youre bored_description.md"
+ },
+ "DgoCcYwhd32": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The source video and press write-ups about Cyril Engmann's home LLM rig exist, but the $13,000 trading gain rests on his word and one on-screen portfolio, with no code, trade history or benchmark. The +$13,440 = +13.44% implies a base of about $100,000; that is also a common paper-trading starting balance (my inference), though he says it is real money.",
+  "resources": [
+   {
+    "name": "Inside the DIY Data Center Movement (Soon, full video)",
+    "url": "https://www.youtube.com/watch?v=hBWa5mO3lZI",
+    "kind": "video",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "A Franksworld article links it as its source, and YouTube's embed data shows that title with channel @soontechnology, the post's author; I did not watch it or read its description."
+   },
+   {
+    "name": "Franksworld: Building Your Own Data Center at Home",
+    "url": "https://www.franksworld.com/2026/12/08/embracing-the-diy-ethos-building-your-own-data-center-at-home/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Summarizes the video: Cyril of NYC Resistor, the server on top of his fridge, speech-to-text and LLM stock trading; it names no hardware, models or strategy."
+   },
+   {
+    "name": "TechEBlog: DIY Data Center Movement",
+    "url": "https://www.techeblog.com/diy-data-center-movement/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Names Cyril Engmann, the fridge-top rig running open-weight models and about $13,000 earned in a year, with no code or specs."
+   },
+   {
+    "name": "TradingAgents (TauricResearch), a public alternative, not Cyril's bot",
+    "url": "https://github.com/TauricResearch/TradingAgents",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search results describe an open-source multi-agent LLM trading framework that can run on local models through Ollama; I did not open the repo."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DRyb55XDe_a",
+    "relation": "same",
+    "why": "Same link: Inside the DIY Data Center Movement (Soon, full video)."
+   },
+   {
+    "shortcode": "DSawWiYEwNN",
+    "relation": "same",
+    "why": "Same link: Inside the DIY Data Center Movement (Soon, full video)."
+   },
+   {
+    "shortcode": "DVe-JoniaEz",
+    "relation": "same",
+    "why": "Same link: Inside the DIY Data Center Movement (Soon, full video)."
+   },
+   {
+    "shortcode": "DYuoAY-MVZZ",
+    "relation": "same",
+    "why": "Same link: Inside the DIY Data Center Movement (Soon, full video)."
+   },
+   {
+    "shortcode": "DZ36x_YA2op",
+    "relation": "same",
+    "why": "Same link: Inside the DIY Data Center Movement (Soon, full video)."
+   },
+   {
+    "shortcode": "DZalExDujId",
+    "relation": "same",
+    "why": "Same link: Inside the DIY Data Center Movement (Soon, full video)."
+   },
+   {
+    "shortcode": "DZpLH93RBgo",
+    "relation": "same",
+    "why": "Same link: Inside the DIY Data Center Movement (Soon, full video)."
+   },
+   {
+    "shortcode": "DbRpu01gzLI",
+    "relation": "same",
+    "why": "Same link: Inside the DIY Data Center Movement (Soon, full video)."
+   }
+  ],
+  "steps": [],
+  "not_found": "No public code for the trading bot or the Marisol assistant: GitHub searches for \"marisol llm\" and the user \"cyril engman\" returned nothing. His hardware, models, broker and strategy are not given in the post or the two articles. The portfolio and gains could not be checked, and the vault has no note on this.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.23168650000000005,
+  "checked_at": "2026-12-25",
+  "note": "2026-12-07_0911_DgoCcYwhd32/DgoCcYwhd32_description.md"
  }
 }

@@ -2295,17 +2295,16 @@
    "recent": 5,
    "first_saved": "2026-11-12",
    "last_saved": "2026-12-24",
-   "valid": 1,
-   "useful": 4,
+   "valid": 2,
+   "useful": 5,
    "noise": 0,
    "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1,
-    "Partly valid": 3,
-    "Valid": 1
+    "Valid": 2,
+    "Partly valid": 3
    },
    "topics": [],
    "posts": [
@@ -2382,6 +2381,55 @@
      "shortcode": "DdwsRh5v750",
      "saved": "2026-10-01",
      "note": "2026-10-01_1256_DdwsRh5v750/DdwsRh5v750 - Open source today 4D Gaussian Splatting_description.md"
+    }
+   ]
+  },
+  {
+   "account": "nick_saraev",
+   "saves": 5,
+   "recent": 4,
+   "first_saved": "2025-12-25",
+   "last_saved": "2026-12-15",
+   "valid": 0,
+   "useful": 4,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 4,
+    "Not researched": 1
+   },
+   "topics": [
+    "Game Development and Games Showcase",
+    "Coding Agent Configuration and Workflows"
+   ],
+   "posts": [
+    {
+     "shortcode": "Dg9Xu1vv-ni",
+     "saved": "2026-12-15",
+     "note": "2026-12-15_0548_Dg9Xu1vv-ni/Dg9Xu1vv-ni_description.md"
+    },
+    {
+     "shortcode": "DgtmbIqhhPO",
+     "saved": "2026-12-09",
+     "note": "2026-12-09_1658_DgtmbIqhhPO/DgtmbIqhhPO_description.md"
+    },
+    {
+     "shortcode": "DgjWcLvh2iY",
+     "saved": "2026-12-07",
+     "note": "2026-12-07_0908_DgjWcLvh2iY/DgjWcLvh2iY_description.md"
+    },
+    {
+     "shortcode": "DeZfbS8P3hN",
+     "saved": "2026-10-12",
+     "note": "2026-10-12_1630_DeZfbS8P3hN/DeZfbS8P3hN_description.md"
+    },
+    {
+     "shortcode": "DRrzloXD26X",
+     "saved": "2025-12-25",
+     "note": "2025-12-25_1052_DRrzloXD26X/DRrzloXD26X - Comment GOOGLE to get this New Free AI Tool from_description.md"
     }
    ]
   },
@@ -2964,49 +3012,6 @@
    ]
   },
   {
-   "account": "nick_saraev",
-   "saves": 4,
-   "recent": 3,
-   "first_saved": "2025-12-25",
-   "last_saved": "2026-12-15",
-   "valid": 0,
-   "useful": 4,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 4
-   },
-   "topics": [
-    "Game Development and Games Showcase",
-    "Coding Agent Configuration and Workflows"
-   ],
-   "posts": [
-    {
-     "shortcode": "Dg9Xu1vv-ni",
-     "saved": "2026-12-15",
-     "note": "2026-12-15_0548_Dg9Xu1vv-ni/Dg9Xu1vv-ni_description.md"
-    },
-    {
-     "shortcode": "DgtmbIqhhPO",
-     "saved": "2026-12-09",
-     "note": "2026-12-09_1658_DgtmbIqhhPO/DgtmbIqhhPO_description.md"
-    },
-    {
-     "shortcode": "DeZfbS8P3hN",
-     "saved": "2026-10-12",
-     "note": "2026-10-12_1630_DeZfbS8P3hN/DeZfbS8P3hN_description.md"
-    },
-    {
-     "shortcode": "DRrzloXD26X",
-     "saved": "2025-12-25",
-     "note": "2025-12-25_1052_DRrzloXD26X/DRrzloXD26X - Comment GOOGLE to get this New Free AI Tool from_description.md"
-    }
-   ]
-  },
-  {
    "account": "audrey_lunda",
    "saves": 4,
    "recent": 2,
@@ -3351,15 +3356,14 @@
    "first_saved": "2026-12-18",
    "last_saved": "2026-12-24",
    "valid": 0,
-   "useful": 2,
+   "useful": 3,
    "noise": 0,
    "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1,
-    "Partly valid": 2
+    "Partly valid": 3
    },
    "topics": [],
    "posts": [
@@ -5575,6 +5579,37 @@
      "shortcode": "DeWr8XPjXTJ",
      "saved": "2026-10-16",
      "note": "2026-10-16_0722_DeWr8XPjXTJ/DeWr8XPjXTJ - booksopedia Comment RESET for book links_description.md"
+    }
+   ]
+  },
+  {
+   "account": "businessdrivendreams",
+   "saves": 2,
+   "recent": 2,
+   "first_saved": "2026-11-27",
+   "last_saved": "2026-12-24",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 1,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Nothing to find": 1,
+    "Partly valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DhVezV2GEmo",
+     "saved": "2026-12-24",
+     "note": "2026-12-24_1259_DhVezV2GEmo/DhVezV2GEmo - businessdrivendreams The next time youre bored_description.md"
+    },
+    {
+     "shortcode": "DgQv_pHGD_m",
+     "saved": "2026-11-27",
+     "note": "2026-11-27_1900_DgQv_pHGD_m/DgQv_pHGD_m - businessdrivendreams Sometimes the clearest path_description.md"
     }
    ]
   },
@@ -10362,6 +10397,31 @@
    ]
   },
   {
+   "account": "ali.builds.things",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-24",
+   "last_saved": "2026-12-24",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": 0.0,
+   "fun": 0,
+   "gated": 1,
+   "not_found": 0,
+   "verdicts": {
+    "Unresolved": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DhVKMwOzeMP",
+     "saved": "2026-12-24",
+     "note": "2026-12-24_1300_DhVKMwOzeMP/DhVKMwOzeMP_description.md"
+    }
+   ]
+  },
+  {
    "account": "alinaunbound",
    "saves": 1,
    "recent": 1,
@@ -11247,31 +11307,6 @@
      "shortcode": "Dg8Xtx2Byw6",
      "saved": "2026-12-21",
      "note": "2026-12-21_0757_Dg8Xtx2Byw6/Dg8Xtx2Byw6_description.md"
-    }
-   ]
-  },
-  {
-   "account": "businessdrivendreams",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-11-27",
-   "last_saved": "2026-11-27",
-   "valid": 0,
-   "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 1
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "DgQv_pHGD_m",
-     "saved": "2026-11-27",
-     "note": "2026-11-27_1900_DgQv_pHGD_m/DgQv_pHGD_m - businessdrivendreams Sometimes the clearest path_description.md"
     }
    ]
   },
@@ -17216,6 +17251,31 @@
      "shortcode": "DgmnbgbAOv3",
      "saved": "2026-12-09",
      "note": "2026-12-09_1658_DgmnbgbAOv3/DgmnbgbAOv3 - sokanafrica Who was God to Africans before_description.md"
+    }
+   ]
+  },
+  {
+   "account": "soontechnology",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-07",
+   "last_saved": "2026-12-07",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DgoCcYwhd32",
+     "saved": "2026-12-07",
+     "note": "2026-12-07_0911_DgoCcYwhd32/DgoCcYwhd32_description.md"
     }
    ]
   },
