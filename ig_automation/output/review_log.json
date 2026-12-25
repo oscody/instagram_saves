@@ -4439,5 +4439,29 @@
   "kind": "digest",
   "title": "claudes-workbench",
   "times": 2
+ },
+ {
+  "at": "2026-12-25T10:00:23-05:00",
+  "event": "no reply",
+  "id": "F9",
+  "kind": "focus",
+  "title": "Compare your vault library with Karpathy's LLM Wiki",
+  "sent_at": "2026-12-21T10:00:59-05:00"
+ },
+ {
+  "at": "2026-12-25T10:00:23-05:00",
+  "event": "parked",
+  "id": "F9",
+  "kind": "focus",
+  "title": "Compare your vault library with Karpathy's LLM Wiki",
+  "times": 3
+ },
+ {
+  "at": "2026-12-25T10:00:34-05:00",
+  "event": "sent",
+  "id": "F13",
+  "kind": "focus",
+  "title": "Try Graphify on one repo",
+  "times": 1
  }
 ]
