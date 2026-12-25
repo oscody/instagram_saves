@@ -194,7 +194,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [tash.putyouon](https://instagram.com/tash.putyouon/) | 3 | 3 | 100% | 2 | 0 | 0 | 0 | 2026-11-17 |  |
 | [theaiautomationsociety](https://instagram.com/theaiautomationsociety/) | 3 | 3 | 100% | 2 | 0 | 0 | 1 | 2026-12-23 |  |
 | [devilco.nitin](https://instagram.com/devilco.nitin/) | 3 | 2 | 100% | 2 | 0 | 0 | 0 | 2026-10-08 | Game Development and Games Showcase, 3D Modeling and World Generation |
-| [fetefinders](https://instagram.com/fetefinders/) | 3 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-11-17 | Travel and Adventure Experiences |
+| [fetefinders](https://instagram.com/fetefinders/) | 3 | 2 | 100% | 0 | 0 | 0 | 1 | 2026-11-17 | Travel and Adventure Experiences |
 | [hey_molombo](https://instagram.com/hey_molombo/) | 3 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-10-27 | Game Development and Games Showcase |
 | [japanesecarlos](https://instagram.com/japanesecarlos/) | 3 | 2 | 33% | 0 | 2 | 0 | 0 | 2026-11-17 |  |
 | [liddellfitness](https://instagram.com/liddellfitness/) | 3 | 2 | 100% | 0 | 0 | 0 | 1 | 2026-12-18 | Dating and Relationship Advice |

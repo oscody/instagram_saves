@@ -54200,5 +54200,70 @@
   "cost_usd": 0.0123394,
   "checked_at": "2026-12-25",
   "note": "2026-11-17_2153_CiycpIRgN-r/CiycpIRgN-r - WHO WINS THIS BATTLE BIGGIE OR 2PAC_description.md"
+ },
+ "Cik4nvGgfAJ": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is an entertainment reel giving the creator's opinion on the overplayed soca songs at carnival fetes and the order they're played in. There is no tool, guide or product to find, so I did not search.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The five songs were not all identified. The only track cover in the post's on-screen text appears to be Freezy's \"Split in di Middle\". The other songs seem to be played as audio clips, and the transcript does not clearly name them.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.035032,
+  "checked_at": "2026-12-25",
+  "note": "2026-11-17_2153_Cik4nvGgfAJ/Cik4nvGgfAJ - We see no lies being told here We all know the_description.md"
+ },
+ "CiitT9ijOTQ": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a music entertainment reel: DJ Riddim Master plays a soca and bouyon mix and asks viewers how many songs they know. It offers no resource, how-to or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No searches were run. The on-screen titles include Iwer George \"Blessings\", Zeek \"Wet It Up\" (Riddim Master Edit) and Dose Up \"Spray It\"; this may not be the full tracklist.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0123954,
+  "checked_at": "2026-12-25",
+  "note": "2026-11-17_2153_CiitT9ijOTQ/CiitT9ijOTQ - How many songs do you know miamicarnival2022_description.md"
+ },
+ "CiP96cLjM7j": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a music giveaway quiz asking viewers to name and tag the artists of 11 soca songs. It is entertainment, with no resource, guide or product to track down.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The song artists were not looked up, and no web, vault text or saved-post searches were run.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0145314,
+  "checked_at": "2026-12-25",
+  "note": "2026-11-17_2153_CiP96cLjM7j/CiP96cLjM7j - Giveaway Calling real Soca lovers only_description.md"
+ },
+ "CiKeQGZJhtE": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a DJ's amapiano mix clip (part 2), so it is music entertainment with no tool, guide or product to find. \"Has Amapiano taken over the world?\" is a rhetorical hook, not a claim that was checked.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No searches were run. The caption credits Konke, Mavuthela, @bl_zero, Swiss Panache, Ribby, @djtarico_yababuluku, @feloletee and @unclewaffles_. The on-screen text shows Kancane, Shayimpempe, Batista and Yaba Buluku, apparently track names.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0137574,
+  "checked_at": "2026-12-25",
+  "note": "2026-11-17_2153_CiKeQGZJhtE/CiKeQGZJhtE - Heres part2 Amapiano its all about the 808s hittin_description.md"
+ },
+ "CiBGdSLD-cD": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "A street dance reel asking viewers to comment their favourite Marlian song and tag @nairamarley. It is entertainment, with no resource or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0119054,
+  "checked_at": "2026-12-25",
+  "note": "2026-11-17_2153_CiBGdSLD-cD/CiBGdSLD-cD - MARLIANS come forward comment ur fav_description.md"
  }
 }

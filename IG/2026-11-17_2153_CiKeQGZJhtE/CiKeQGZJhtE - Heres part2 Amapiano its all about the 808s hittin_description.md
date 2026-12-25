@@ -31,3 +31,12 @@ Ribby
 @unclewaffles_ 
 
 #amapiano #amapiano🎹🎹🎹🎹🎹🎹 #djmix #dj #sydneydj #djingismylife #southafrica #pinkbackground #djsetup
+
+## Research
+
+* Verdict: Nothing to find. This is a DJ's amapiano mix clip (part 2), so it is music entertainment with no tool, guide or product to find. "Has Amapiano taken over the world?" is a rhetorical hook, not a claim that was checked.
+* Checked: 2026-12-25 by claude-sonnet-5-6
+
+### Not found
+
+No searches were run. The caption credits Konke, Mavuthela, @bl_zero, Swiss Panache, Ribby, @djtarico_yababuluku, @feloletee and @unclewaffles_. The on-screen text shows Kancane, Shayimpempe, Batista and Yaba Buluku, apparently track names.

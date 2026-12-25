@@ -30,3 +30,8 @@ Pls tag @nairamarley till he sees this🙂
 .
 .
 #marlians #marlian #nairamarley #viral #viralpost #afro #viralvideos #tiktokdance #trend #trending #reels #reelsinstagram #explore #exploremore #explorepage ** #tiktokchallenge #afrodance #afrobeat #afrobeats #butterflylegwork #legwork #chopdaily #dancechallenge #dance #dancers  #footwork
+
+## Research
+
+* Verdict: Nothing to find. A street dance reel asking viewers to comment their favourite Marlian song and tag @nairamarley. It is entertainment, with no resource or claim to check.
+* Checked: 2026-12-25 by claude-sonnet-5-6

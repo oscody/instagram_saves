@@ -38,3 +38,12 @@ Lets see who knows their Soca and who is just here for a good time 🤣
 🎵Call My Mother by?
 
 #LiveLoveSoca #soca
+
+## Research
+
+* Verdict: Nothing to find. This is a music giveaway quiz asking viewers to name and tag the artists of 11 soca songs. It is entertainment, with no resource, guide or product to track down.
+* Checked: 2026-12-25 by claude-sonnet-5-6
+
+### Not found
+
+The song artists were not looked up, and no web, vault text or saved-post searches were run.

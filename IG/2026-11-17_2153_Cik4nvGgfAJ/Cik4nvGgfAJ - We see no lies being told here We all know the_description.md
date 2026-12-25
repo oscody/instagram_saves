@@ -22,3 +22,12 @@ Written by claude-haiku-5-5.
 We see no lies being told here…. We all know the order!!
 
 #Carnival #truth #facts #love #order #listen #caribbeanmusic #Caribbean
+
+## Research
+
+* Verdict: Nothing to find. This is an entertainment reel giving the creator's opinion on the overplayed soca songs at carnival fetes and the order they're played in. There is no tool, guide or product to find, so I did not search.
+* Checked: 2026-12-25 by claude-sonnet-5-6
+
+### Not found
+
+The five songs were not all identified. The only track cover in the post's on-screen text appears to be Freezy's "Split in di Middle". The other songs seem to be played as audio clips, and the transcript does not clearly name them.
