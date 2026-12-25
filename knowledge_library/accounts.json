@@ -221,6 +221,158 @@
    ]
   },
   {
+   "account": "godofprompt",
+   "saves": 24,
+   "recent": 14,
+   "first_saved": "2026-02-01",
+   "last_saved": "2026-12-25",
+   "valid": 5,
+   "useful": 23,
+   "noise": 1,
+   "useful_share": 0.96,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 18,
+    "Valid": 5,
+    "Promo": 1
+   },
+   "topics": [
+    "Prompting and AI Output Evaluation",
+    "AI Study, Analysis and Reflection Prompts",
+    "Coding Agent Configuration and Workflows",
+    "AI Image Generation and Creative Showcases",
+    "Agent Frameworks and AI Tool References",
+    "Agent Skills, Memory and Knowledge Libraries",
+    "Career Direction and Tech Market Commentary",
+    "Resume, Cover Letter and Job Matching",
+    "Job Interview and Offer Negotiation"
+   ],
+   "posts": [
+    {
+     "shortcode": "DhV9r4SnKLJ",
+     "saved": "2026-12-25",
+     "note": "2026-12-25_0800_DhV9r4SnKLJ/DhV9r4SnKLJ - godofprompt Comment CLAUDE and Ill DM you the full_description.md"
+    },
+    {
+     "shortcode": "Dg5mSRFHM92",
+     "saved": "2026-12-18",
+     "note": "2026-12-18_1618_Dg5mSRFHM92/Dg5mSRFHM92 - godofprompt Comment ASTRA and Ill DM you the full_description.md"
+    },
+    {
+     "shortcode": "DhD7NKRkQp-",
+     "saved": "2026-12-17",
+     "note": "2026-12-17_1456_DhD7NKRkQp-/DhD7NKRkQp- - godofprompt Comment 3D and Ill DM you the free AI_description.md"
+    },
+    {
+     "shortcode": "Dg8OnMJHK_m",
+     "saved": "2026-12-14",
+     "note": "2026-12-14_1608_Dg8OnMJHK_m/Dg8OnMJHK_m - godofprompt Comment 3D and Ill DM you the free AI_description.md"
+    },
+    {
+     "shortcode": "Dgsy2tjnCoB",
+     "saved": "2026-12-10",
+     "note": "2026-12-10_1246_Dgsy2tjnCoB/Dgsy2tjnCoB - godofprompt Comment ASTRA and Ill DM you the full_description.md"
+    },
+    {
+     "shortcode": "Dgvp7m8EeO5",
+     "saved": "2026-12-10",
+     "note": "2026-12-10_1245_Dgvp7m8EeO5/Dgvp7m8EeO5 - godofprompt Comment FABLE and Ill DM you the_description.md"
+    },
+    {
+     "shortcode": "DfnkeLJDhFU",
+     "saved": "2026-11-11",
+     "note": "2026-11-11_1941_DfnkeLJDhFU/DfnkeLJDhFU - godofprompt Comment FABLE and Ill DM you our free_description.md"
+    },
+    {
+     "shortcode": "DfnUu81HL6w",
+     "saved": "2026-11-11",
+     "note": "2026-11-11_1935_DfnUu81HL6w/DfnUu81HL6w - godofprompt Comment GEMINI and Ill DM you the full_description.md"
+    },
+    {
+     "shortcode": "DfgALTjDsSG",
+     "saved": "2026-11-09",
+     "note": "2026-11-09_0335_DfgALTjDsSG/DfgALTjDsSG - godofprompt Comment CLAUDE and Ill DM you the_description.md"
+    },
+    {
+     "shortcode": "DfaV3s0DuSq",
+     "saved": "2026-11-06",
+     "note": "2026-11-06_1624_DfaV3s0DuSq/DfaV3s0DuSq - godofprompt Comment CLAUDE and Ill DM you the_description.md"
+    },
+    {
+     "shortcode": "DfDTqN4jke_",
+     "saved": "2026-10-29",
+     "note": "2026-10-29_0925_DfDTqN4jke_/DfDTqN4jke_ - godofprompt Comment GPT56 and Ill DM you our GPT_description.md"
+    },
+    {
+     "shortcode": "DeIG6hAHI8I",
+     "saved": "2026-10-07",
+     "note": "2026-10-07_2149_DeIG6hAHI8I/DeIG6hAHI8I - godofprompt Comment midjourney and Ill send you_description.md"
+    },
+    {
+     "shortcode": "DdxHbXvHEL_",
+     "saved": "2026-10-07",
+     "note": "2026-10-07_0943_DdxHbXvHEL_/DdxHbXvHEL_ - godofprompt Comment claude and Ill send you the_description.md"
+    },
+    {
+     "shortcode": "DeF0y--HLPy",
+     "saved": "2026-10-04",
+     "note": "2026-10-04_2149_DeF0y--HLPy/DeF0y--HLPy - Comment prompting and Ill send you the full guide_description.md"
+    },
+    {
+     "shortcode": "Ddmuz8lHJe0",
+     "saved": "2026-09-23",
+     "note": "2026-09-23_0421_Ddmuz8lHJe0/Ddmuz8lHJe0 - Comment claude and Ill send you the full Claude_description.md"
+    },
+    {
+     "shortcode": "DchcCBYHNcL",
+     "saved": "2026-08-28",
+     "note": "2026-08-28_1149_DchcCBYHNcL/DchcCBYHNcL - Comment course and Ill send you the link_description.md"
+    },
+    {
+     "shortcode": "DbzLnfRnJwd",
+     "saved": "2026-08-11",
+     "note": "2026-08-11_1408_DbzLnfRnJwd/DbzLnfRnJwd - Comment Github and Ill send you the link_description.md"
+    },
+    {
+     "shortcode": "Db37Gy2HHXr",
+     "saved": "2026-08-11",
+     "note": "2026-08-11_0530_Db37Gy2HHXr/Db37Gy2HHXr - Comment Github and Ill send you the link_description.md"
+    },
+    {
+     "shortcode": "DbwmInXHFgH",
+     "saved": "2026-08-08",
+     "note": "2026-08-08_1035_DbwmInXHFgH/DbwmInXHFgH - Comment CLAUDE and Ill send you the link_description.md"
+    },
+    {
+     "shortcode": "DbWSx9QnNzs",
+     "saved": "2026-07-28",
+     "note": "2026-07-28_1758_DbWSx9QnNzs/DbWSx9QnNzs - Using a full book as context can burn hundreds of_description.md"
+    },
+    {
+     "shortcode": "DWTw4T4EtjV",
+     "saved": "2026-04-06",
+     "note": "2026-04-06_1833_DWTw4T4EtjV/DWTw4T4EtjV - 30 of your AI outputs are failing silently Andrej_description.md"
+    },
+    {
+     "shortcode": "DWL3mRSEniw",
+     "saved": "2026-04-04",
+     "note": "2026-04-04_0839_DWL3mRSEniw/DWL3mRSEniw - BREAKING Claude can now think like Tim Ferriss and_description.md"
+    },
+    {
+     "shortcode": "DWg4h7Cko9R",
+     "saved": "2026-04-02",
+     "note": "2026-04-02_1558_DWg4h7Cko9R/DWg4h7Cko9R - Claude can now rebuild your profile like a highend_description.md"
+    },
+    {
+     "shortcode": "DT23suDEm40",
+     "saved": "2026-02-01",
+     "note": "2026-02-01_1826_DT23suDEm40/DT23suDEm40 - RIP LinkedIn and job boards_description.md"
+    }
+   ]
+  },
+  {
    "account": "githubsignals",
    "saves": 24,
    "recent": 11,
@@ -364,153 +516,6 @@
      "shortcode": "DcNOMyTCXmO",
      "saved": "2026-08-20",
      "note": "2026-08-20_0948_DcNOMyTCXmO/DcNOMyTCXmO - Turn Any Video Into a 3D Character Animation With_description.md"
-    }
-   ]
-  },
-  {
-   "account": "godofprompt",
-   "saves": 23,
-   "recent": 13,
-   "first_saved": "2026-02-01",
-   "last_saved": "2026-12-18",
-   "valid": 5,
-   "useful": 22,
-   "noise": 1,
-   "useful_share": 0.96,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 17,
-    "Valid": 5,
-    "Promo": 1
-   },
-   "topics": [
-    "Prompting and AI Output Evaluation",
-    "AI Study, Analysis and Reflection Prompts",
-    "Coding Agent Configuration and Workflows",
-    "AI Image Generation and Creative Showcases",
-    "Agent Frameworks and AI Tool References",
-    "Agent Skills, Memory and Knowledge Libraries",
-    "Career Direction and Tech Market Commentary",
-    "Resume, Cover Letter and Job Matching",
-    "Job Interview and Offer Negotiation"
-   ],
-   "posts": [
-    {
-     "shortcode": "Dg5mSRFHM92",
-     "saved": "2026-12-18",
-     "note": "2026-12-18_1618_Dg5mSRFHM92/Dg5mSRFHM92 - godofprompt Comment ASTRA and Ill DM you the full_description.md"
-    },
-    {
-     "shortcode": "DhD7NKRkQp-",
-     "saved": "2026-12-17",
-     "note": "2026-12-17_1456_DhD7NKRkQp-/DhD7NKRkQp- - godofprompt Comment 3D and Ill DM you the free AI_description.md"
-    },
-    {
-     "shortcode": "Dg8OnMJHK_m",
-     "saved": "2026-12-14",
-     "note": "2026-12-14_1608_Dg8OnMJHK_m/Dg8OnMJHK_m - godofprompt Comment 3D and Ill DM you the free AI_description.md"
-    },
-    {
-     "shortcode": "Dgsy2tjnCoB",
-     "saved": "2026-12-10",
-     "note": "2026-12-10_1246_Dgsy2tjnCoB/Dgsy2tjnCoB - godofprompt Comment ASTRA and Ill DM you the full_description.md"
-    },
-    {
-     "shortcode": "Dgvp7m8EeO5",
-     "saved": "2026-12-10",
-     "note": "2026-12-10_1245_Dgvp7m8EeO5/Dgvp7m8EeO5 - godofprompt Comment FABLE and Ill DM you the_description.md"
-    },
-    {
-     "shortcode": "DfnkeLJDhFU",
-     "saved": "2026-11-11",
-     "note": "2026-11-11_1941_DfnkeLJDhFU/DfnkeLJDhFU - godofprompt Comment FABLE and Ill DM you our free_description.md"
-    },
-    {
-     "shortcode": "DfnUu81HL6w",
-     "saved": "2026-11-11",
-     "note": "2026-11-11_1935_DfnUu81HL6w/DfnUu81HL6w - godofprompt Comment GEMINI and Ill DM you the full_description.md"
-    },
-    {
-     "shortcode": "DfgALTjDsSG",
-     "saved": "2026-11-09",
-     "note": "2026-11-09_0335_DfgALTjDsSG/DfgALTjDsSG - godofprompt Comment CLAUDE and Ill DM you the_description.md"
-    },
-    {
-     "shortcode": "DfaV3s0DuSq",
-     "saved": "2026-11-06",
-     "note": "2026-11-06_1624_DfaV3s0DuSq/DfaV3s0DuSq - godofprompt Comment CLAUDE and Ill DM you the_description.md"
-    },
-    {
-     "shortcode": "DfDTqN4jke_",
-     "saved": "2026-10-29",
-     "note": "2026-10-29_0925_DfDTqN4jke_/DfDTqN4jke_ - godofprompt Comment GPT56 and Ill DM you our GPT_description.md"
-    },
-    {
-     "shortcode": "DeIG6hAHI8I",
-     "saved": "2026-10-07",
-     "note": "2026-10-07_2149_DeIG6hAHI8I/DeIG6hAHI8I - godofprompt Comment midjourney and Ill send you_description.md"
-    },
-    {
-     "shortcode": "DdxHbXvHEL_",
-     "saved": "2026-10-07",
-     "note": "2026-10-07_0943_DdxHbXvHEL_/DdxHbXvHEL_ - godofprompt Comment claude and Ill send you the_description.md"
-    },
-    {
-     "shortcode": "DeF0y--HLPy",
-     "saved": "2026-10-04",
-     "note": "2026-10-04_2149_DeF0y--HLPy/DeF0y--HLPy - Comment prompting and Ill send you the full guide_description.md"
-    },
-    {
-     "shortcode": "Ddmuz8lHJe0",
-     "saved": "2026-09-23",
-     "note": "2026-09-23_0421_Ddmuz8lHJe0/Ddmuz8lHJe0 - Comment claude and Ill send you the full Claude_description.md"
-    },
-    {
-     "shortcode": "DchcCBYHNcL",
-     "saved": "2026-08-28",
-     "note": "2026-08-28_1149_DchcCBYHNcL/DchcCBYHNcL - Comment course and Ill send you the link_description.md"
-    },
-    {
-     "shortcode": "DbzLnfRnJwd",
-     "saved": "2026-08-11",
-     "note": "2026-08-11_1408_DbzLnfRnJwd/DbzLnfRnJwd - Comment Github and Ill send you the link_description.md"
-    },
-    {
-     "shortcode": "Db37Gy2HHXr",
-     "saved": "2026-08-11",
-     "note": "2026-08-11_0530_Db37Gy2HHXr/Db37Gy2HHXr - Comment Github and Ill send you the link_description.md"
-    },
-    {
-     "shortcode": "DbwmInXHFgH",
-     "saved": "2026-08-08",
-     "note": "2026-08-08_1035_DbwmInXHFgH/DbwmInXHFgH - Comment CLAUDE and Ill send you the link_description.md"
-    },
-    {
-     "shortcode": "DbWSx9QnNzs",
-     "saved": "2026-07-28",
-     "note": "2026-07-28_1758_DbWSx9QnNzs/DbWSx9QnNzs - Using a full book as context can burn hundreds of_description.md"
-    },
-    {
-     "shortcode": "DWTw4T4EtjV",
-     "saved": "2026-04-06",
-     "note": "2026-04-06_1833_DWTw4T4EtjV/DWTw4T4EtjV - 30 of your AI outputs are failing silently Andrej_description.md"
-    },
-    {
-     "shortcode": "DWL3mRSEniw",
-     "saved": "2026-04-04",
-     "note": "2026-04-04_0839_DWL3mRSEniw/DWL3mRSEniw - BREAKING Claude can now think like Tim Ferriss and_description.md"
-    },
-    {
-     "shortcode": "DWg4h7Cko9R",
-     "saved": "2026-04-02",
-     "note": "2026-04-02_1558_DWg4h7Cko9R/DWg4h7Cko9R - Claude can now rebuild your profile like a highend_description.md"
-    },
-    {
-     "shortcode": "DT23suDEm40",
-     "saved": "2026-02-01",
-     "note": "2026-02-01_1826_DT23suDEm40/DT23suDEm40 - RIP LinkedIn and job boards_description.md"
     }
    ]
   },
@@ -3744,6 +3749,44 @@
    ]
   },
   {
+   "account": "fetefinders",
+   "saves": 3,
+   "recent": 2,
+   "first_saved": "2026-08-26",
+   "last_saved": "2026-11-17",
+   "valid": 0,
+   "useful": 2,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1,
+    "Partly valid": 2
+   },
+   "topics": [
+    "Travel and Adventure Experiences"
+   ],
+   "posts": [
+    {
+     "shortcode": "Cik4nvGgfAJ",
+     "saved": "2026-11-17",
+     "note": "2026-11-17_2153_Cik4nvGgfAJ/Cik4nvGgfAJ - We see no lies being told here We all know the_description.md"
+    },
+    {
+     "shortcode": "C1FSTbBA7zN",
+     "saved": "2026-11-17",
+     "note": "2026-11-17_2153_C1FSTbBA7zN/C1FSTbBA7zN - Get ready to embark on a vibrant journey as we_description.md"
+    },
+    {
+     "shortcode": "DcWJqAexob4",
+     "saved": "2026-08-26",
+     "note": "2026-08-26_0857_DcWJqAexob4/DcWJqAexob4 - Caribbean trips dont always have to break the bank_description.md"
+    }
+   ]
+  },
+  {
    "account": "hey_molombo",
    "saves": 3,
    "recent": 2,
@@ -3777,6 +3820,43 @@
      "shortcode": "DZ004wWNNJX",
      "saved": "2026-06-21",
      "note": "2026-06-21_1452_DZ004wWNNJX/DZ004wWNNJX - Have you ever wondered what warriors mages and_description.md"
+    }
+   ]
+  },
+  {
+   "account": "japanesecarlos",
+   "saves": 3,
+   "recent": 2,
+   "first_saved": "2024-06-29",
+   "last_saved": "2026-11-17",
+   "valid": 0,
+   "useful": 1,
+   "noise": 2,
+   "useful_share": 0.33,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not valid": 1,
+    "Promo": 1,
+    "Partly valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "CtKtoTiOqLa",
+     "saved": "2026-11-17",
+     "note": "2026-11-17_2153_CtKtoTiOqLa/CtKtoTiOqLa - Cheap Date Ideas In NYC_description.md"
+    },
+    {
+     "shortcode": "CjIkj_qPuEA",
+     "saved": "2026-11-17",
+     "note": "2026-11-17_2153_CjIkj_qPuEA/CjIkj_qPuEA - If youre looking for a fun date idea or a great_description.md"
+    },
+    {
+     "shortcode": "CdgE-mVt0YE",
+     "saved": "2024-06-29",
+     "note": "2024-06-29_0851_CdgE-mVt0YE/CdgE-mVt0YE - Heres 10 things to do in NYC this weekend May 13_description.md"
     }
    ]
   },
@@ -6702,38 +6782,6 @@
    ]
   },
   {
-   "account": "fetefinders",
-   "saves": 2,
-   "recent": 1,
-   "first_saved": "2026-08-26",
-   "last_saved": "2026-11-17",
-   "valid": 0,
-   "useful": 2,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 2
-   },
-   "topics": [
-    "Travel and Adventure Experiences"
-   ],
-   "posts": [
-    {
-     "shortcode": "C1FSTbBA7zN",
-     "saved": "2026-11-17",
-     "note": "2026-11-17_2153_C1FSTbBA7zN/C1FSTbBA7zN - Get ready to embark on a vibrant journey as we_description.md"
-    },
-    {
-     "shortcode": "DcWJqAexob4",
-     "saved": "2026-08-26",
-     "note": "2026-08-26_0857_DcWJqAexob4/DcWJqAexob4 - Caribbean trips dont always have to break the bank_description.md"
-    }
-   ]
-  },
-  {
    "account": "getintoai",
    "saves": 2,
    "recent": 1,
@@ -6827,37 +6875,6 @@
      "shortcode": "C8u_VRsRZJ2",
      "saved": "2024-10-03",
      "note": "2024-10-03_0540_C8u_VRsRZJ2/C8u_VRsRZJ2 - Jamaican AND Nigerian Fusion_description.md"
-    }
-   ]
-  },
-  {
-   "account": "japanesecarlos",
-   "saves": 2,
-   "recent": 1,
-   "first_saved": "2024-06-29",
-   "last_saved": "2026-11-17",
-   "valid": 0,
-   "useful": 1,
-   "noise": 1,
-   "useful_share": 0.5,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Not valid": 1,
-    "Partly valid": 1
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "CtKtoTiOqLa",
-     "saved": "2026-11-17",
-     "note": "2026-11-17_2153_CtKtoTiOqLa/CtKtoTiOqLa - Cheap Date Ideas In NYC_description.md"
-    },
-    {
-     "shortcode": "CdgE-mVt0YE",
-     "saved": "2024-06-29",
-     "note": "2024-06-29_0851_CdgE-mVt0YE/CdgE-mVt0YE - Heres 10 things to do in NYC this weekend May 13_description.md"
     }
    ]
   },
@@ -10750,6 +10767,31 @@
    ]
   },
   {
+   "account": "bambamevent",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-11-17",
+   "last_saved": "2026-11-17",
+   "valid": 0,
+   "useful": 0,
+   "noise": 1,
+   "useful_share": 0.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Promo": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "CjlnyTSvcCV",
+     "saved": "2026-11-17",
+     "note": "2026-11-17_2153_CjlnyTSvcCV/CjlnyTSvcCV - Stay tuned for our next event going down Friday_description.md"
+    }
+   ]
+  },
+  {
    "account": "bashi_fuirkashi",
    "saves": 1,
    "recent": 1,
@@ -11974,6 +12016,31 @@
    ]
   },
   {
+   "account": "djgallixc",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-11-17",
+   "last_saved": "2026-11-17",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 1,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Nothing to find": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "CiycpIRgN-r",
+     "saved": "2026-11-17",
+     "note": "2026-11-17_2153_CiycpIRgN-r/CiycpIRgN-r - WHO WINS THIS BATTLE BIGGIE OR 2PAC_description.md"
+    }
+   ]
+  },
+  {
    "account": "djramylive",
    "saves": 1,
    "recent": 1,
@@ -11995,6 +12062,31 @@
      "shortcode": "DeHiTdpuBJQ",
      "saved": "2026-11-15",
      "note": "2026-11-15_0520_DeHiTdpuBJQ/DeHiTdpuBJQ_description.md"
+    }
+   ]
+  },
+  {
+   "account": "djriddimmaster",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-11-17",
+   "last_saved": "2026-11-17",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "CiitT9ijOTQ",
+     "saved": "2026-11-17",
+     "note": "2026-11-17_2153_CiitT9ijOTQ/CiitT9ijOTQ - How many songs do you know miamicarnival2022_description.md"
     }
    ]
   },
@@ -12399,6 +12491,31 @@
      "shortcode": "C6VMqiBrw46",
      "saved": "2026-11-17",
      "note": "2026-11-17_2153_C6VMqiBrw46/C6VMqiBrw46_description.md"
+    }
+   ]
+  },
+  {
+   "account": "fetemasters",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-11-17",
+   "last_saved": "2026-11-17",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "Cg2KmErvhER",
+     "saved": "2026-11-17",
+     "note": "2026-11-17_2153_Cg2KmErvhER/Cg2KmErvhER - WHAT MAKES LESSIZBEST UNLIKE ANY OTHER NYC JOUVERT_description.md"
     }
    ]
   },
@@ -12903,6 +13020,31 @@
      "shortcode": "Dfr2KjLhQvz",
      "saved": "2026-11-14",
      "note": "2026-11-14_1216_Dfr2KjLhQvz/Dfr2KjLhQvz_description.md"
+    }
+   ]
+  },
+  {
+   "account": "harlemnightmarket",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-11-17",
+   "last_saved": "2026-11-17",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "CaQBUnpl8bB",
+     "saved": "2026-11-17",
+     "note": "2026-11-17_2153_CaQBUnpl8bB/CaQBUnpl8bB - has always been a hit at the Harlem Night Market_description.md"
     }
    ]
   },
@@ -14287,6 +14429,31 @@
    ]
   },
   {
+   "account": "livelovesoca",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-11-17",
+   "last_saved": "2026-11-17",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "CiP96cLjM7j",
+     "saved": "2026-11-17",
+     "note": "2026-11-17_2153_CiP96cLjM7j/CiP96cLjM7j - Giveaway Calling real Soca lovers only_description.md"
+    }
+   ]
+  },
+  {
    "account": "lizthedeveloper",
    "saves": 1,
    "recent": 1,
@@ -14764,6 +14931,31 @@
      "shortcode": "Dcz5HyCNZLS",
      "saved": "2026-11-15",
      "note": "2026-11-15_0651_Dcz5HyCNZLS/Dcz5HyCNZLS_description.md"
+    }
+   ]
+  },
+  {
+   "account": "mistah__cee",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-11-17",
+   "last_saved": "2026-11-17",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "CiKeQGZJhtE",
+     "saved": "2026-11-17",
+     "note": "2026-11-17_2153_CiKeQGZJhtE/CiKeQGZJhtE - Heres part2 Amapiano its all about the 808s hittin_description.md"
     }
    ]
   },
@@ -17310,6 +17502,31 @@
    ]
   },
   {
+   "account": "tenekekafalar",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-25",
+   "last_saved": "2026-12-25",
+   "valid": 1,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DeRzWGRJT5X",
+     "saved": "2026-12-25",
+     "note": "2026-12-25_0802_DeRzWGRJT5X/DeRzWGRJT5X_description.md"
+    }
+   ]
+  },
+  {
    "account": "tenniswithdylan",
    "saves": 1,
    "recent": 1,
@@ -18305,6 +18522,31 @@
      "shortcode": "Dc8zv-nz-AE",
      "saved": "2026-11-16",
      "note": "2026-11-16_0824_Dc8zv-nz-AE/Dc8zv-nz-AE_description.md"
+    }
+   ]
+  },
+  {
+   "account": "trophy.bwoy",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-11-17",
+   "last_saved": "2026-11-17",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "CiBGdSLD-cD",
+     "saved": "2026-11-17",
+     "note": "2026-11-17_2153_CiBGdSLD-cD/CiBGdSLD-cD - MARLIANS come forward comment ur fav_description.md"
     }
    ]
   },
