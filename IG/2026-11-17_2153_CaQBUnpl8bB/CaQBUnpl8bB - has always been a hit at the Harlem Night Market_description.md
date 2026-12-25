@@ -23,3 +23,12 @@ Written by claude-haiku-5-5.
 Pro-Tip: Heating them up, along with a serving of @sugarhillicecream, is absolute heaven. ☺️☺️☺️
 -
 #harlem #harlemworld #uptown #nyc #newyork #newyorkcity  #tboharlem #harlemeats #harlemfoodie #foodie #foodporn #food #foodstagram #foodgram #NomNom #tboharlem #tboeats #harlemnyc #eeeeeats #igersofnyc #instafood #instagood #visitharlem #harlemnightmarket #allenspie #sugarhillcreamery
+
+## Research
+
+* Verdict: Promo. This is the Harlem Night Market account promoting a vendor's food, Allen's Pie (@allenspie), with a serving tip to warm it and add Sugar Hill Creamery ice cream. There is no guide, tool or other resource to find, and I did not check the "year-round" claim.
+* Checked: 2026-12-25 by claude-sonnet-5-6
+
+### Not found
+
+I did no web search, as this is a food promo. Current availability, prices and market dates are unchecked. The vault lookup by name and link found no notes.

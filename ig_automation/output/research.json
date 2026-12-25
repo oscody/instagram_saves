@@ -55127,5 +55127,172 @@
   "cost_usd": 0.23168650000000005,
   "checked_at": "2026-12-25",
   "note": "2026-12-07_0911_DgoCcYwhd32/DgoCcYwhd32_description.md"
+ },
+ "DgjWcLvh2iY": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The five named repos are real and open source, and Jolt's README confirms both games. \"AAA-style games\" from Claude Code plus these libraries is overstated, and the other five repos are only sent after commenting \"GAME\".",
+  "resources": [
+   {
+    "name": "Jolt Physics",
+    "url": "https://github.com/jrouwe/JoltPhysics",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: MIT license, and the README names Horizon Forbidden West and Death Stranding 2."
+   },
+   {
+    "name": "Terrain3D",
+    "url": "https://github.com/TokisanGames/Terrain3D",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: a Godot 4 terrain add-on with sculpting, texture painting and foliage instancing."
+   },
+   {
+    "name": "Effekseer",
+    "url": "https://github.com/effekseer/Effekseer",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: a particle effect editor and runtime for games, with Godot support."
+   },
+   {
+    "name": "Effekseer for Godot 4",
+    "url": "https://github.com/effekseer/EffekseerForGodot4",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: the official plugin for playing Effekseer effects in Godot 4.x (the main repo's link appears to point to the Godot 3 plugin)."
+   },
+   {
+    "name": "Voxel Tools for Godot (godot_voxel)",
+    "url": "https://github.com/Zylann/godot_voxel",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: editable voxel terrain for Godot 4 with tunnels and chunks that page in and out."
+   },
+   {
+    "name": "Recast Navigation",
+    "url": "https://github.com/recastnavigation/recastnavigation",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: navmesh generation, with DetourCrowd for collision avoidance and crowds."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/IG saves - AI game development posts.md",
+    "covers": "Lists the related ricky_sigmaflowai post (DgtnfX_i0nd) on free repos for AAA-style Claude Code games. It does not name the repos or include this post."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Dg-IFAHT8XT",
+    "relation": "same",
+    "why": "Same link: Voxel Tools for Godot (godot_voxel)."
+   },
+   {
+    "shortcode": "Dg-adBzuD8X",
+    "relation": "same",
+    "why": "Same link: Jolt Physics."
+   },
+   {
+    "shortcode": "DgtnfX_i0nd",
+    "relation": "same",
+    "why": "Same link: Jolt Physics."
+   },
+   {
+    "shortcode": "DhIEZmkPY1J",
+    "relation": "same",
+    "why": "Same link: Jolt Physics."
+   },
+   {
+    "shortcode": "De8q9xDETx-",
+    "relation": "similar",
+    "why": "Gives coding agents game development ability through installable skills, including a Godot bundle."
+   }
+  ],
+  "steps": [
+   "Use Godot 4 as the base engine for Terrain3D, Voxel Tools and the Effekseer plugin.",
+   "Terrain3D: follow the Installation & Upgrade guide linked from its README.",
+   "Voxel Tools: follow the install guide at voxel-tools.readthedocs.io. It is a C++ module/extension, and the roadmap still lists GDExtension support as a goal.",
+   "Effekseer: make effects in the Effekseer editor, then play them with EffekseerForGodot4.",
+   "Jolt: Godot integration is linked from the Jolt README. For standalone C++ use, start with the HelloWorld example.",
+   "Recast: generate a navmesh from level geometry and use DetourCrowd for crowd avoidance. It is a C++ library, and its README says it already powers navigation in Godot.",
+   "Read each repo's license files before shipping a game. Effekseer has separate files for some runtimes and its tool."
+  ],
+  "not_found": "The other five repos (textures, character animation, faster 3D models, procedural terrain, custom engine) are only sent after commenting \"GAME\", and I found no public copy. The related post Dg-IFAHT8XT names Material Maker, ozz-animation and Wicked Engine, but it is by a different creator, so these may not be on this list.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2482041,
+  "checked_at": "2026-12-25",
+  "note": "2026-12-07_0908_DgjWcLvh2iY/DgjWcLvh2iY_description.md"
+ },
+ "Cg2KmErvhER": {
+  "verdict": "promo",
+  "verdict_reason": "This is a ticket promo for Less Iz Best J'ouvert on Sunday, August 14, 2022. The event is real, but its Eventbrite page shows it has ended and sales are closed.",
+  "resources": [
+   {
+    "name": "LESS IZ BEST JOUVERT 2022 (Eventbrite)",
+    "url": "https://www.eventbrite.com/e/less-iz-best-jouvert-2022-tickets-356936746417",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The caption link Lessizbest2022.eventbrite.com redirects here; the page shows FeteMasters as organizer, August 14, 2022, South Jamaica Multi Service Center in Queens, and 'Event ended'."
+   },
+   {
+    "name": "Less Iz Best J'ouvert 2024 ticket link (Frontline Ticketing)",
+    "url": "https://frontlineticketing.com/event/view/lessizbestjouvert2024",
+    "kind": "page",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "A later edition saved in a vault note; the page returned 403, and it is also a past year."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/ToDo/June 2024 to do.md",
+    "covers": "Has the Frontline Ticketing link for Less Iz Best J'ouvert 2024."
+   },
+   {
+    "path": "4. Archives/Evernote/ToDo/the plan travel, trips , vacation.md",
+    "covers": "Has the Frontline Ticketing link for LESSIZBEST2023."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Crj6t8CP-IU",
+    "relation": "similar",
+    "why": "A ticket promo for another paint-and-powder J'ouvert fete (First Jab, Brooklyn) from @captainjbenn, who is also tagged as a presenter on this post."
+   }
+  ],
+  "steps": [],
+  "not_found": "No ticket price was shown for the 2022 event. The 2024 ticket page returned 403. Two web searches turned up no listing for a current edition; I did not check the organizers' Instagram accounts.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.10634690000000001,
+  "checked_at": "2026-12-25",
+  "note": "2026-11-17_2153_Cg2KmErvhER/Cg2KmErvhER - WHAT MAKES LESSIZBEST UNLIKE ANY OTHER NYC JOUVERT_description.md"
+ },
+ "CaQBUnpl8bB": {
+  "verdict": "promo",
+  "verdict_reason": "This is the Harlem Night Market account promoting a vendor's food, Allen's Pie (@allenspie), with a serving tip to warm it and add Sugar Hill Creamery ice cream. There is no guide, tool or other resource to find, and I did not check the \"year-round\" claim.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "I did no web search, as this is a food promo. Current availability, prices and market dates are unchecked. The vault lookup by name and link found no notes.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0147434,
+  "checked_at": "2026-12-25",
+  "note": "2026-11-17_2153_CaQBUnpl8bB/CaQBUnpl8bB - has always been a hit at the Harlem Night Market_description.md"
  }
 }
