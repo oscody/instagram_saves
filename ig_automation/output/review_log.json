@@ -4391,5 +4391,21 @@
   "kind": "digest",
   "title": "agent-mcts",
   "times": 2
+ },
+ {
+  "at": "2026-12-24T21:00:52-05:00",
+  "event": "no reply",
+  "id": "P16",
+  "kind": "playbook",
+  "title": "Engineering-discipline skill pack (addyosmani/agent-skills)",
+  "sent_at": "2026-12-21T05:01:03-05:00"
+ },
+ {
+  "at": "2026-12-24T21:00:58-05:00",
+  "event": "sent",
+  "id": "P16",
+  "kind": "playbook",
+  "title": "Engineering-discipline skill pack (addyosmani/agent-skills)",
+  "times": 2
  }
 ]

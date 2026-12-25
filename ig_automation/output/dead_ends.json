@@ -4325,5 +4325,45 @@
     "event": "resolved: verdict nothing_to_find"
    }
   ]
+ },
+ {
+  "shortcode": "Cj5XtvKvuJ1",
+  "list": "other",
+  "stage": "research",
+  "type": "unnamed",
+  "status": "resolved",
+  "reason": "The restaurant's name is not confirmed. No source showed oxtail mac and cheese, stuffed snapper or chicken and waffles at The Taco Bar, or that it is Black-owned. Brooklyn Beso lists oxtail mac and cheese, but I found nothing showing it is a taco spot. The TikTok page did not load, and Yelp and order.online refused access.",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/reel/Cj5XtvKvuJ1/",
+  "author": "tash.putyouon",
+  "title": "Bed-Stuy hidden gem: Caribbean Tex-Mex menu highlights",
+  "covered_by": [],
+  "next_retry": null,
+  "attempts": [
+   {
+    "at": "2026-12-24T22:11:15-05:00",
+    "kind": "deep",
+    "verdict": "partly_valid",
+    "model": "claude-opus-5-6",
+    "cost_usd": 0.40100480000000005
+   }
+  ],
+  "added_at": "2026-12-24T22:10:12-05:00",
+  "updated_at": "2026-12-24T22:11:15-05:00",
+  "history": [
+   {
+    "at": "2026-12-24T22:10:12-05:00",
+    "event": "added: unnamed"
+   },
+   {
+    "at": "2026-12-24T22:11:15-05:00",
+    "event": "resolved: verdict partly_valid"
+   },
+   {
+    "at": "2026-12-24T22:11:15-05:00",
+    "event": "second look: partly_valid"
+   }
+  ]
  }
 ]

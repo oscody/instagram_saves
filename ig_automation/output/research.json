@@ -53892,5 +53892,86 @@
   "cost_usd": 0.1355911,
   "checked_at": "2026-12-24",
   "note": "2026-11-17_2153_Cktnd_GpXm5/Cktnd_GpXm5 - are you ready to live your ninja warrior dreams_description.md"
+ },
+ "Cjq4M8TN3Tt": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is an entertainment dance reel of two men on a city sidewalk. It makes no claim and offers no tool, guide or product.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.030598,
+  "checked_at": "2026-12-24",
+  "note": "2026-11-17_2153_Cjq4M8TN3Tt/Cjq4M8TN3Tt - Dlegends styledem_description.md"
+ },
+ "Cj5XtvKvuJ1": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The restaurant is Breuklyn Tequila & Taco Bar, 1177 Bedford Avenue, Brooklyn; the first image shows its neon sign, name and address. It was a real Bed-Stuy taco spot, but listings now mark it permanently closed, so the recommendation is out of date.",
+  "resources": [
+   {
+    "name": "Breuklyn Tequila & Taco Bar (Restaurantji listing)",
+    "url": "https://www.restaurantji.com/ny/brooklyn/breuklyn-tequila-and-taco-bar-/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Name and 1177 Bedford Ave address match the text in image 1; it mentions chicken and waffles and oxtail tacos, and is marked closed."
+   },
+   {
+    "name": "Breuklyn Tequila & Taco Bar (Restaurant Guru listing)",
+    "url": "https://restaurantguru.com/Breuklyn-Tequila-and-Taco-Bar-New-York",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Same name and address as image 1, with oxtail tacos listed; the page says permanently closed."
+   },
+   {
+    "name": "Same review on the creator's TikTok",
+    "url": "https://www.tiktok.com/@tashputyouon/video/7156193923046722862",
+    "kind": "video",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The search result shows the same caption as this post from @tashputyouon; I did not open the video."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "Black ownership is stated in the post, but no listing I opened confirms it. I also did not find the oxtail mac and cheese, oxtail empanadas or stuffed snapper on those listings. Yelp, Toast and Zmenu refused access, though Yelp's search result title also says closed. I found no closing date or new location; the restaurant's own site (breuklyntequila.com) still shows hours but looks outdated.",
+  "model": "claude-opus-5-6",
+  "cost_usd": 0.40100480000000005,
+  "deep": true,
+  "checked_at": "2026-12-24",
+  "note": "2026-11-17_2153_Cj5XtvKvuJ1/Cj5XtvKvuJ1 - This hidden gem is right in Bedstuy Yall Ive been_description.md"
+ },
+ "ChSFvqsj9OH": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a dance video of two people doing a #dripchallenge to Burna Boy's \"Last Last\". It is entertainment, with no resource or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0113454,
+  "checked_at": "2026-12-24",
+  "note": "2026-11-17_2153_ChSFvqsj9OH/ChSFvqsj9OH - with the lovely_description.md"
+ },
+ "CI_TbrAA0vN": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a dancehall performance reel of a group dancing in a studio, for entertainment. It makes no claim and offers no tool, guide or product.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.011113399999999999,
+  "checked_at": "2026-12-24",
+  "note": "2026-11-17_2153_CI_TbrAA0vN/CI_TbrAA0vN - ISSA VIBES STAY LOCKED_description.md"
  }
 }

@@ -112,6 +112,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [fitsbyryan](https://instagram.com/fitsbyryan/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-10-22 | Fashion, Grooming and Style |
 | [jamesokoye_](https://instagram.com/jamesokoye_/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-12-10 |  |
 | [nickiniique](https://instagram.com/nickiniique/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-04 |  |
+| [toohypee_hq](https://instagram.com/toohypee_hq/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |
 | [wimmuzik](https://instagram.com/wimmuzik/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |
 | [zoe.isong](https://instagram.com/zoe.isong/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-29 |  |
 | [chopdaily](https://instagram.com/chopdaily/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-11-17 | Music, DJ and Dance |
@@ -267,7 +268,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [thetropixs](https://instagram.com/thetropixs/) | 2 | 2 | 100% | 1 | 0 | 0 | 1 | 2026-12-22 |  |
 | [timessqkungfu](https://instagram.com/timessqkungfu/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-10-27 | Anime, Manga, Comics and Webnovels |
 | [tism.maxxing](https://instagram.com/tism.maxxing/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-12-10 |  |
-| [toohypee_hq](https://instagram.com/toohypee_hq/) | 2 | 2 |  | 0 | 0 | 0 | 1 | 2026-11-17 |  |
+| [toohypee_hq](https://instagram.com/toohypee_hq/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |
 | [tuba.captures](https://instagram.com/tuba.captures/) | 2 | 2 | 50% | 1 | 0 | 1 | 0 | 2026-10-14 | Software Engineering Learning and Projects |
 | [veedaily19.ai](https://instagram.com/veedaily19.ai/) | 2 | 2 | 50% | 1 | 1 | 0 | 0 | 2026-12-21 |  |
 | [wimmuzik](https://instagram.com/wimmuzik/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |

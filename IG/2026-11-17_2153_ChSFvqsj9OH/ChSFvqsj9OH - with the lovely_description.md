@@ -24,3 +24,8 @@ Written by claude-haiku-5-5.
 Song by @burnaboygram “last last” 
 
 #dancehall #afrobeat #dancehallsteps #nycdancehall #harlem #queens #demdead #dripchallenge
+
+## Research
+
+* Verdict: Nothing to find. This is a dance video of two people doing a #dripchallenge to Burna Boy's "Last Last". It is entertainment, with no resource or claim to check.
+* Checked: 2026-12-24 by claude-sonnet-5-6
