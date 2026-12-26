@@ -4503,5 +4503,21 @@
   "kind": "digest",
   "title": "Claude Code verification approach",
   "times": 2
+ },
+ {
+  "at": "2026-12-25T21:00:23-05:00",
+  "event": "no reply",
+  "id": "P18",
+  "kind": "playbook",
+  "title": "Everything Claude Code (ECC) harness bundle",
+  "sent_at": "2026-12-22T05:01:00-05:00"
+ },
+ {
+  "at": "2026-12-25T21:00:28-05:00",
+  "event": "sent",
+  "id": "P18",
+  "kind": "playbook",
+  "title": "Everything Claude Code (ECC) harness bundle",
+  "times": 2
  }
 ]
