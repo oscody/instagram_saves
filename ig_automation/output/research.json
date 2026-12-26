@@ -56200,5 +56200,18 @@
   "cost_usd": 0.15689770000000003,
   "checked_at": "2026-12-26",
   "note": "2026-12-04_0656_DgWL69AIjpY/DgWL69AIjpY_description.md"
+ },
+ "Cc75fm5gquF": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a costumed Afro dance performance clip, with only an emoji and hashtags as its caption. It makes no claim and points to no resource; the on-screen text is a TikTok watermark and handle (@baskotydjonz).",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.030736,
+  "checked_at": "2026-12-26",
+  "note": "2026-11-17_2153_Cc75fm5gquF/Cc75fm5gquF_description.md"
  }
 }

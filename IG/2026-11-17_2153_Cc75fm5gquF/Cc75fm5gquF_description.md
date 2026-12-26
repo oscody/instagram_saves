@@ -22,3 +22,8 @@ Written by claude-haiku-5-5.
 💡🙏🏿
 
 #africa #afro #ancestors #dancelessons #amapiano #afrobeat #afrodance #afrobeats #dance #afro #afrobeat #africa #afrohouse #dancer #music #africandance #afromusic #afrodaily #afrofusion #africanmusic #explorepage #explore #dancers #love #afrodancer #afrovibes #southafrica
+
+## Research
+
+* Verdict: Nothing to find. This is a costumed Afro dance performance clip, with only an emoji and hashtags as its caption. It makes no claim and points to no resource; the on-screen text is a TikTok watermark and handle (@baskotydjonz).
+* Checked: 2026-12-26 by claude-sonnet-5-6
