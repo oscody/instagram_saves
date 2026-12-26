@@ -55294,5 +55294,106 @@
   "cost_usd": 0.0147434,
   "checked_at": "2026-12-25",
   "note": "2026-11-17_2153_CaQBUnpl8bB/CaQBUnpl8bB - has always been a hit at the Harlem Night Market_description.md"
+ },
+ "C4SZYburO5n": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a sentimental quote reel showing a bridge banner that reads \"I'm already excited thinking about the next time I'll see you,\" with a \"tag someone\" caption. It names no resource and makes no claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.029456,
+  "checked_at": "2026-12-26",
+  "note": "2026-12-26_0809_C4SZYburO5n/C4SZYburO5n - Tag someone_description.md"
+ },
+ "DgnL8g4oUtE": {
+  "verdict": "promo",
+  "verdict_reason": "This is Nomadeos's own ad for a real two-box product (€179.99 one-off on its site). Routing through home to keep your home IP is technically sound, but it depends on your home line and the network abroad, and it doesn't make working abroad allowed or undetectable.",
+  "resources": [
+   {
+    "name": "Nomadeos official site (home box and travel box)",
+    "url": "https://nomadeos.com",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The French page describes two green boxes, one plugged into the home router and one carried, joined by an encrypted tunnel that keeps the home IP, which matches the reel."
+   },
+   {
+    "name": "Nomadeos reviews on Trustpilot",
+    "url": "https://www.trustpilot.com/review/nomadeos.com",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "It showed 4.8 from 224 reviews, mostly praising support, with a complaint about hard setup and a push toward paid premium support; Trustpilot does not fact-check reviews."
+   },
+   {
+    "name": "Tailscale exit nodes (do-it-yourself alternative)",
+    "url": "https://tailscale.com/kb/1103/exit-nodes",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Not named in the post, but it does the same job by sending your traffic out through a device left at home, though it needs Tailscale on the device you use."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Before ordering, check that your home internet line has a public IPv4 address. Nomadeos says 4G/5G and Starlink home connections usually don't, so ask them first.",
+   "Plug the home box into your internet router with a network cable and leave it powered on.",
+   "When away, connect the travel box to hotel Wi-Fi, a wall Ethernet port or your phone's 4G tethering. It opens the encrypted tunnel home.",
+   "Connect your work computer to the travel box by Wi-Fi or cable. Nothing is installed on the computer.",
+   "Check that the public IP shown on the work computer matches your home IP, and test your work VPN. Returns are accepted within 30 days if it doesn't work with your work network.",
+   "Get your employer's written approval before working abroad. A home IP does not settle contract, tax or data rules, and other signals can still reveal your location.",
+   "Do-it-yourself option: set a home device as a Tailscale exit node, approve it in the admin console, then select it on the device you travel with."
+  ],
+  "not_found": "The site did not name the VPN protocol or hardware model. I found no independent test of the boxes, and nothing showing whether a given employer could detect this setup. The vault has no note on it, and I saw no other saved post doing the same job.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1403955,
+  "checked_at": "2026-12-26",
+  "note": "2026-12-07_0908_DgnL8g4oUtE/DgnL8g4oUtE_description.md"
+ },
+ "CgxvCGnqheo": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a short afrosalsa dance clip to save and practise, reposted by afromundos.dance from @pedroklingerking. The video is the whole tutorial: the caption and on-screen text point to no outside resource.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No web, vault-wide or saved-post search was run, since the post names no resource. The video itself was not viewed; this is based on the note's description, caption and on-screen text.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.013787399999999998,
+  "checked_at": "2026-12-26",
+  "note": "2026-11-17_2153_CgxvCGnqheo/CgxvCGnqheo - Posted guarda y repasa_description.md"
+ },
+ "Cguc4Z6oGXo": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a personal fashion reel with a playful confidence voiceover and no how-to, claim or resource. The outfit is credited to @fashionnova, but no specific item or link is given.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0112794,
+  "checked_at": "2026-12-26",
+  "note": "2026-11-17_2153_Cguc4Z6oGXo/Cguc4Z6oGXo - And thats on thatttttttttt_description.md"
+ },
+ "CgYnGRxAQn1": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a rooftop party photo thanking @funkboxnyc and @djtonytouch for a night of music. It makes no claim and points to no resource.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0107094,
+  "checked_at": "2026-12-26",
+  "note": "2026-11-17_2153_CgYnGRxAQn1/CgYnGRxAQn1 - Another great night with_description.md"
  }
 }

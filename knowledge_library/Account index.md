@@ -1,11 +1,11 @@
 # Account index
 
-Built 2026-12-26 by `ig_automation/accounts.py` from 1882 posts across 1281 accounts.
+Built 2026-12-26 by `ig_automation/accounts.py` from 1893 posts across 1291 accounts.
 
 * **Useful** is the share of researched posts with a Valid or Partly valid verdict, out of the posts that had something to find. **Fun** posts (verdict Nothing to find: music, comedy, personal) are not counted against it.
 * **Comment to get it** counts posts that only send the resource after a comment or DM, and that research could not find anywhere else (from `ig_automation/output/dead_ends.json`).
 * **Last 90 days** counts saves since 2026-09-27.
-* 242 accounts have 2 or more saves and are listed below. 1039 accounts have a single save (see `accounts.json`).
+* 243 accounts have 2 or more saves and are listed below. 1048 accounts have a single save (see `accounts.json`).
 
 ## Best sources
 
@@ -272,6 +272,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [timessqkungfu](https://instagram.com/timessqkungfu/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-10-27 | Anime, Manga, Comics and Webnovels |
 | [tism.maxxing](https://instagram.com/tism.maxxing/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-12-10 |  |
 | [toohypee_hq](https://instagram.com/toohypee_hq/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |
+| [trophy.bwoy](https://instagram.com/trophy.bwoy/) | 2 | 2 |  | 0 | 0 | 0 | 1 | 2026-11-17 |  |
 | [tuba.captures](https://instagram.com/tuba.captures/) | 2 | 2 | 50% | 1 | 0 | 1 | 0 | 2026-10-14 | Software Engineering Learning and Projects |
 | [veedaily19.ai](https://instagram.com/veedaily19.ai/) | 2 | 2 | 50% | 1 | 1 | 0 | 0 | 2026-12-21 |  |
 | [wimmuzik](https://instagram.com/wimmuzik/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |
