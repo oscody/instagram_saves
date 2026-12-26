@@ -55395,5 +55395,133 @@
   "cost_usd": 0.0107094,
   "checked_at": "2026-12-26",
   "note": "2026-11-17_2153_CgYnGRxAQn1/CgYnGRxAQn1 - Another great night with_description.md"
+ },
+ "CgCl1-DuIuI": {
+  "verdict": "promo",
+  "verdict_reason": "This is a discount-code and giveaway promo for Tents at Ramsden Lake in Stone Mountain, near Atlanta, and the place is real and still listed. The giveaway is closed, and the ASIPOFTEE code was only advertised until 7/21 (the post ID suggests 2022), so treat it as expired.",
+  "resources": [
+   {
+    "name": "Ramsden Lake (official site)",
+    "url": "https://www.ramsdenlake.com/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It is a tent and treehouse camping site in Stone Mountain, GA, whose name matches the caption's @tentsatramsdenlake (the site lists that handle for TikTok)."
+   },
+   {
+    "name": "Ramsden Lake Boutique Camping on Hipcamp",
+    "url": "https://hipcamp.com/en-US/land/georgia-ramsden-lake-boutique-camping-wz6ho999",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Same property, with a reviewer describing an outdoor hot shower and listed rates of $180 to $205 a night when checked."
+   },
+   {
+    "name": "Lakeside tent at Ramsden Lake on Airbnb",
+    "url": "https://www.airbnb.com/rooms/43317419",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "A tent at the same property with portable air conditioning, rated 4.97 from 371 reviews; it may not be the tent shown in the reel."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Pick a tent at ramsdenlake.com and use \"Book a Room\" to see dates and prices, or compare the Hipcamp and Airbnb listings.",
+   "Before booking, confirm that your chosen tent has AC and an outdoor shower, since amenities may differ by tent.",
+   "Do not count on the ASIPOFTEE code. For questions, email info@ramsdenlake.com or text 404-882-5426."
+  ],
+  "not_found": "No public page confirms the ASIPOFTEE code or whether it still works. Open dates were not checked, and I did not identify which tent appears in the reel.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.10735760000000001,
+  "checked_at": "2026-12-26",
+  "note": "2026-11-17_2153_CgCl1-DuIuI/CgCl1-DuIuI - Use my code ASIPOFTEE until 721 to get 10 off the_description.md"
+ },
+ "CfrT21OAWSW": {
+  "verdict": "promo",
+  "verdict_reason": "This is a ticket flyer for a J'Ouvert paint party in New York on Saturday, August 20. The link (\"jamishness22\") and the weekday point to 2022, so the offer has long expired.",
+  "resources": [
+   {
+    "name": "J'Ouvert Jamishness ticket page (Frontline Ticketing)",
+    "url": "https://frontlineticketing.com/event/view/jamishness22",
+    "kind": "page",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The flyer's link jamishness22.frontlineticketing.com (without www) redirects (302) to this page, which returned 403, so its contents were not checked."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Cg2KmErvhER",
+    "relation": "similar",
+    "why": "A promo for a different NYC J'ouvert paint and powder fete (Less Iz Best) in August 2022."
+   },
+   {
+    "shortcode": "Crj6t8CP-IU",
+    "relation": "similar",
+    "why": "A promo for another paint and powder J'ouvert party (First Jab, Brooklyn), also ticketed through Frontline Ticketing."
+   }
+  ],
+  "steps": [],
+  "not_found": "The ticket page returned 403, so the venue and price are unconfirmed. Two web searches showed no listing for \"Jamishness\" or \"Soca Warriors\", and the vault searches found no note on this event.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.10619350000000001,
+  "checked_at": "2026-12-26",
+  "note": "2026-11-17_2153_CfrT21OAWSW/CfrT21OAWSW_description.md"
+ },
+ "CfcgT_ZJ3t0": {
+  "verdict": "promo",
+  "verdict_reason": "This is an ad for a paid Juvé party in Brooklyn on Saturday, August 6, 2022. The event has passed and Eventbrite shows ticket sales as ended.",
+  "resources": [
+   {
+    "name": "Juz Juve Meets Diablo (Eventbrite ticket page)",
+    "url": "https://www.eventbrite.com/e/juz-juve-meets-diablo-tickets-370420596977",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The post's link Juzjuvemeetsdiablo.eventbrite.com redirects here, with the same event name and date (Aug 6, 2022, 1025 Crescent St, Brooklyn); the page lists 2–8 PM, while the post says 11am–5pm."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The ticket page does not show the price or organizer, so the $20 flash sale and VIP package could not be checked.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0286914,
+  "checked_at": "2026-12-26",
+  "note": "2026-11-17_2153_CfcgT_ZJ3t0/CfcgT_ZJ3t0 - This event juz got Bigger_description.md"
+ },
+ "CeHWia-j7pT": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is an entertainment reel of four dancers doing an Afro dance routine in a parking lot, asking viewers which song is their favourite. It offers no resource or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The songs in the reel were not identified. No search was run.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0114734,
+  "checked_at": "2026-12-26",
+  "note": "2026-11-17_2153_CeHWia-j7pT/CeHWia-j7pT - Lemme know your favorite in the comments_description.md"
+ },
+ "CeHN1qgpfmv": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a recap reel of a club night with DJ Suav, @dj_tunez and @afrobeatnights, shared for music and entertainment. It names no resource and makes no claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0108074,
+  "checked_at": "2026-12-26",
+  "note": "2026-11-17_2153_CeHN1qgpfmv/CeHN1qgpfmv - Last night was_description.md"
  }
 }

@@ -48,3 +48,16 @@ VIP TICKETS - Comes with a signature Juzvybz x Elle Hydration Backpack loaded wi
 There will be custom Juz Juve attire that will be made to order specifically for this event! More info on that soon ! 🚨🚨
 
 #juzjuve #ellexperience
+
+## Research
+
+* Verdict: Promo. This is an ad for a paid Juvé party in Brooklyn on Saturday, August 6, 2022. The event has passed and Eventbrite shows ticket sales as ended.
+* Checked: 2026-12-26 by claude-sonnet-5-6
+
+### Resources
+
+* [Juz Juve Meets Diablo (Eventbrite ticket page) (eventbrite.com)](https://www.eventbrite.com/e/juz-juve-meets-diablo-tickets-370420596977): page, in the post, verified, high confidence. The post's link Juzjuvemeetsdiablo.eventbrite.com redirects here, with the same event name and date (Aug 6, 2022, 1025 Crescent St, Brooklyn); the page lists 2–8 PM, while the post says 11am–5pm.
+
+### Not found
+
+The ticket page does not show the price or organizer, so the $20 flash sale and VIP package could not be checked.

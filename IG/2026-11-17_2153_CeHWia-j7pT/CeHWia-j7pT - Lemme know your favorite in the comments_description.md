@@ -31,3 +31,12 @@ Lemme know your favorite in the comments 🤩🔥
 #explorepage✨ #tiktokchallenge #happyfeet #afrodance #afrobeat #afrobeats #legwork #chopdaily
 #nweworldwide #amapianodance #amapiano #dancechallenge #challenge #zanku #dancer #afromusic 
 #footwork
+
+## Research
+
+* Verdict: Nothing to find. This is an entertainment reel of four dancers doing an Afro dance routine in a parking lot, asking viewers which song is their favourite. It offers no resource or claim to check.
+* Checked: 2026-12-26 by claude-sonnet-5-6
+
+### Not found
+
+The songs in the reel were not identified. No search was run.

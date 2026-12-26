@@ -29,3 +29,8 @@ I told y’all before and I’ll told (tell) y’all again…. It’s an ASAKE S
 🎥 @drdrummerd 
 
 #KeepItSuav
+
+## Research
+
+* Verdict: Nothing to find. This is a recap reel of a club night with DJ Suav, @dj_tunez and @afrobeatnights, shared for music and entertainment. It names no resource and makes no claim to check.
+* Checked: 2026-12-26 by claude-sonnet-5-6
