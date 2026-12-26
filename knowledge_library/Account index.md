@@ -1,11 +1,11 @@
 # Account index
 
-Built 2026-12-26 by `ig_automation/accounts.py` from 1893 posts across 1291 accounts.
+Built 2026-12-26 by `ig_automation/accounts.py` from 1903 posts across 1297 accounts.
 
 * **Useful** is the share of researched posts with a Valid or Partly valid verdict, out of the posts that had something to find. **Fun** posts (verdict Nothing to find: music, comedy, personal) are not counted against it.
 * **Comment to get it** counts posts that only send the resource after a comment or DM, and that research could not find anywhere else (from `ig_automation/output/dead_ends.json`).
 * **Last 90 days** counts saves since 2026-09-27.
-* 243 accounts have 2 or more saves and are listed below. 1048 accounts have a single save (see `accounts.json`).
+* 244 accounts have 2 or more saves and are listed below. 1053 accounts have a single save (see `accounts.json`).
 
 ## Best sources
 
@@ -22,7 +22,7 @@ Accounts with 3 or more saves, ranked by how often their posts held up.
 | [justyn.ai](https://instagram.com/justyn.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-10-07 | AI Services and Business Automation, Coding Agent Configuration and Workflows |
 | [jackroberts___](https://instagram.com/jackroberts___/) | 4 | 3 | 100% | 3 | 0 | 0 | 0 | 2026-12-10 | Agent Skills, Memory and Knowledge Libraries, Coding Agent Configuration and Workflows |
 | [agentic.james](https://instagram.com/agentic.james/) | 3 | 3 | 100% | 3 | 0 | 0 | 0 | 2026-12-10 |  |
-| [lostandlucky](https://instagram.com/lostandlucky/) | 7 | 3 | 100% | 2 | 0 | 0 | 2 | 2026-12-10 | Claude Usage, Settings and Claims, Coding Agent Configuration and Workflows |
+| [lostandlucky](https://instagram.com/lostandlucky/) | 8 | 4 | 100% | 2 | 0 | 0 | 2 | 2026-12-10 | Claude Usage, Settings and Claims, Coding Agent Configuration and Workflows |
 
 ## Saving more lately
 
@@ -145,10 +145,11 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [michellescomputer](https://instagram.com/michellescomputer/) | 10 | 3 | 90% | 3 | 0 | 1 | 0 | 2026-12-19 | Software Engineering Learning and Projects, Coding Agent Configuration and Workflows |
 | [graystonetrading](https://instagram.com/graystonetrading/) | 9 | 9 | 11% | 0 | 8 | 0 | 0 | 2026-12-22 | Paid Offers and Promotions Review, Personal Finance and Investing |
 | [theexcursiondoctor](https://instagram.com/theexcursiondoctor/) | 9 | 1 | 89% | 4 | 1 | 0 | 0 | 2026-10-23 | NYC and Regional Outings |
+| [lostandlucky](https://instagram.com/lostandlucky/) | 8 | 4 | 100% | 2 | 0 | 0 | 2 | 2026-12-10 | Claude Usage, Settings and Claims, Coding Agent Configuration and Workflows |
 | [nateherkai](https://instagram.com/nateherkai/) | 7 | 5 | 71% | 2 | 0 | 2 | 0 | 2026-12-22 | Web and App Development Practices, AI Video Generation and Production |
 | [donalleniii](https://instagram.com/donalleniii/) | 7 | 4 | 71% | 2 | 0 | 2 | 0 | 2026-12-22 | Video Reconstruction, Motion Capture and Animation, Writing and Storytelling |
-| [lostandlucky](https://instagram.com/lostandlucky/) | 7 | 3 | 100% | 2 | 0 | 0 | 2 | 2026-12-10 | Claude Usage, Settings and Claims, Coding Agent Configuration and Workflows |
 | [simplydigital.gr](https://instagram.com/simplydigital.gr/) | 7 | 1 | 57% | 2 | 0 | 3 | 0 | 2026-12-18 | AI Image Generation and Creative Showcases, Business Ideas, Startups and Management |
+| [techtalkuk](https://instagram.com/techtalkuk/) | 7 | 1 | 100% | 0 | 0 | 0 | 0 | 2026-12-04 | Resume, Cover Letter and Job Matching |
 | [vee_daily19](https://instagram.com/vee_daily19/) | 7 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-09-23 | Resume, Cover Letter and Job Matching, Job Interview and Offer Negotiation |
 | [benkimball.ai](https://instagram.com/benkimball.ai/) | 6 | 5 | 83% | 2 | 0 | 1 | 0 | 2026-12-15 | Agent Frameworks and AI Tool References, AI Video Generation and Production |
 | [angus.sewell](https://instagram.com/angus.sewell/) | 6 | 4 | 20% | 0 | 0 | 4 | 1 | 2026-12-15 | Paid Offers and Promotions Review, AI Study, Analysis and Reflection Prompts |
@@ -160,7 +161,6 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [itsscoachk](https://instagram.com/itsscoachk/) | 6 | 0 | 67% | 0 | 1 | 1 | 0 | 2026-07-02 | Grants, Funding and Business Credit |
 | [nybucketlist](https://instagram.com/nybucketlist/) | 6 | 0 | 50% | 0 | 1 | 0 | 0 | 2026-09-14 | NYC and Regional Outings |
 | [purplehighways](https://instagram.com/purplehighways/) | 6 | 0 | 80% | 1 | 1 | 0 | 1 | 2025-05-14 |  |
-| [techtalkuk](https://instagram.com/techtalkuk/) | 6 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-04-18 | Resume, Cover Letter and Job Matching |
 | [asharasjad](https://instagram.com/asharasjad/) | 5 | 5 | 100% | 2 | 0 | 0 | 0 | 2026-12-24 |  |
 | [index.opensource](https://instagram.com/index.opensource/) | 5 | 5 | 100% | 5 | 0 | 0 | 0 | 2026-10-13 | Video Reconstruction, Motion Capture and Animation, 3D Modeling and World Generation |
 | [nick_saraev](https://instagram.com/nick_saraev/) | 5 | 4 | 100% | 0 | 0 | 0 | 0 | 2026-12-15 | Game Development and Games Showcase, Coding Agent Configuration and Workflows |
@@ -172,6 +172,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [wutronicai](https://instagram.com/wutronicai/) | 5 | 2 | 80% | 2 | 0 | 0 | 0 | 2026-12-20 | Game Development and Games Showcase, Video Reconstruction, Motion Capture and Animation |
 | [evolving.ai](https://instagram.com/evolving.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-12-14 | Game Development and Games Showcase, AI Models, Research and Industry News |
 | [justyn.ai](https://instagram.com/justyn.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-10-07 | AI Services and Business Automation, Coding Agent Configuration and Workflows |
+| [askgpts](https://instagram.com/askgpts/) | 4 | 4 | 100% | 2 | 0 | 0 | 0 | 2026-12-15 |  |
 | [nocodealex](https://instagram.com/nocodealex/) | 4 | 4 | 75% | 1 | 0 | 1 | 0 | 2026-10-23 | Coding Agent Configuration and Workflows, Resume, Cover Letter and Job Matching |
 | [frencht0asty](https://instagram.com/frencht0asty/) | 4 | 3 | 75% | 1 | 1 | 0 | 0 | 2026-11-17 | NYC and Regional Outings |
 | [gittrend.io](https://instagram.com/gittrend.io/) | 4 | 3 | 100% | 4 | 0 | 0 | 0 | 2026-10-27 | Agent Skills, Memory and Knowledge Libraries, AI Video Generation and Production |
@@ -185,7 +186,6 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [trending__teen](https://instagram.com/trending__teen/) | 4 | 0 |  | 0 | 0 | 0 | 4 | 2026-07-24 | Dating and Relationship Advice, Conversation Skills and Icebreakers |
 | [agentic.james](https://instagram.com/agentic.james/) | 3 | 3 | 100% | 3 | 0 | 0 | 0 | 2026-12-10 |  |
 | [alex_prompter](https://instagram.com/alex_prompter/) | 3 | 3 | 100% | 0 | 0 | 0 | 0 | 2026-12-24 |  |
-| [askgpts](https://instagram.com/askgpts/) | 3 | 3 | 100% | 2 | 0 | 0 | 0 | 2026-12-15 |  |
 | [ayoships](https://instagram.com/ayoships/) | 3 | 3 | 67% | 1 | 0 | 0 | 0 | 2026-11-03 | Web and App Development Practices |
 | [dubshowcase](https://instagram.com/dubshowcase/) | 3 | 3 |  | 0 | 0 | 0 | 3 | 2026-10-07 | Caribbean and Jamaican Culture and History |
 | [emorybookeryaps](https://instagram.com/emorybookeryaps/) | 3 | 3 | 33% | 0 | 1 | 1 | 0 | 2026-11-15 |  |
@@ -242,6 +242,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [alamin.8020ai](https://instagram.com/alamin.8020ai/) | 2 | 2 | 100% | 2 | 0 | 0 | 0 | 2026-12-18 |  |
 | [andrewcodesmith](https://instagram.com/andrewcodesmith/) | 2 | 2 | 50% | 0 | 1 | 0 | 0 | 2026-11-30 |  |
 | [artem.novitckii](https://instagram.com/artem.novitckii/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-12-19 |  |
+| [artificialintelligencewing](https://instagram.com/artificialintelligencewing/) | 2 | 2 | 100% | 2 | 0 | 0 | 0 | 2026-12-18 |  |
 | [avigrondin](https://instagram.com/avigrondin/) | 2 | 2 | 50% | 0 | 0 | 1 | 0 | 2026-10-12 | Paid Offers and Promotions Review, Claude Usage, Settings and Claims |
 | [booksopedia_](https://instagram.com/booksopedia_/) | 2 | 2 | 0% | 0 | 1 | 1 | 0 | 2026-12-10 | Motivation and Mindset Commentary |
 | [businessdrivendreams](https://instagram.com/businessdrivendreams/) | 2 | 2 | 100% | 0 | 0 | 0 | 1 | 2026-12-24 |  |

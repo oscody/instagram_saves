@@ -1383,6 +1383,72 @@
    ]
   },
   {
+   "account": "lostandlucky",
+   "saves": 8,
+   "recent": 4,
+   "first_saved": "2026-04-08",
+   "last_saved": "2026-12-10",
+   "valid": 2,
+   "useful": 6,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 2,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 4,
+    "Valid": 2,
+    "Nothing to find": 2
+   },
+   "topics": [
+    "Claude Usage, Settings and Claims",
+    "Coding Agent Configuration and Workflows",
+    "AI Models, Research and Industry News"
+   ],
+   "posts": [
+    {
+     "shortcode": "DgjOSQ3oj-4",
+     "saved": "2026-12-10",
+     "note": "2026-12-10_1246_DgjOSQ3oj-4/DgjOSQ3oj-4_description.md"
+    },
+    {
+     "shortcode": "Dgkmm3yIXNy",
+     "saved": "2026-12-05",
+     "note": "2026-12-05_2212_Dgkmm3yIXNy/Dgkmm3yIXNy_description.md"
+    },
+    {
+     "shortcode": "DeSsCPAO771",
+     "saved": "2026-11-01",
+     "note": "2026-11-01_2140_DeSsCPAO771/DeSsCPAO771_description.md"
+    },
+    {
+     "shortcode": "DeWuGEKDTJi",
+     "saved": "2026-10-12",
+     "note": "2026-10-12_0215_DeWuGEKDTJi/DeWuGEKDTJi_description.md"
+    },
+    {
+     "shortcode": "Da0m_d6xLbZ",
+     "saved": "2026-07-16",
+     "note": "2026-07-16_0555_Da0m_d6xLbZ/Da0m_d6xLbZ - Everything you automate can become just a tool in_description.md"
+    },
+    {
+     "shortcode": "DYXWNTERFhZ",
+     "saved": "2026-05-16",
+     "note": "2026-05-16_1509_DYXWNTERFhZ/DYXWNTERFhZ - just your friendly neighborhood antihype post of_description.md"
+    },
+    {
+     "shortcode": "DYAGJr9Rf-X",
+     "saved": "2026-05-06",
+     "note": "2026-05-06_2001_DYAGJr9Rf-X/DYAGJr9Rf-X - If you look on your computer right now one of the_description.md"
+    },
+    {
+     "shortcode": "DWXHdPuD7l-",
+     "saved": "2026-04-08",
+     "note": "2026-04-08_1423_DWXHdPuD7l-/DWXHdPuD7l- - Its wild how few people really grasp the last_description.md"
+    }
+   ]
+  },
+  {
    "account": "nateherkai",
    "saves": 7,
    "recent": 5,
@@ -1503,67 +1569,6 @@
    ]
   },
   {
-   "account": "lostandlucky",
-   "saves": 7,
-   "recent": 3,
-   "first_saved": "2026-04-08",
-   "last_saved": "2026-12-10",
-   "valid": 2,
-   "useful": 5,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 2,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 3,
-    "Valid": 2,
-    "Nothing to find": 2
-   },
-   "topics": [
-    "Claude Usage, Settings and Claims",
-    "Coding Agent Configuration and Workflows",
-    "AI Models, Research and Industry News"
-   ],
-   "posts": [
-    {
-     "shortcode": "DgjOSQ3oj-4",
-     "saved": "2026-12-10",
-     "note": "2026-12-10_1246_DgjOSQ3oj-4/DgjOSQ3oj-4_description.md"
-    },
-    {
-     "shortcode": "DeSsCPAO771",
-     "saved": "2026-11-01",
-     "note": "2026-11-01_2140_DeSsCPAO771/DeSsCPAO771_description.md"
-    },
-    {
-     "shortcode": "DeWuGEKDTJi",
-     "saved": "2026-10-12",
-     "note": "2026-10-12_0215_DeWuGEKDTJi/DeWuGEKDTJi_description.md"
-    },
-    {
-     "shortcode": "Da0m_d6xLbZ",
-     "saved": "2026-07-16",
-     "note": "2026-07-16_0555_Da0m_d6xLbZ/Da0m_d6xLbZ - Everything you automate can become just a tool in_description.md"
-    },
-    {
-     "shortcode": "DYXWNTERFhZ",
-     "saved": "2026-05-16",
-     "note": "2026-05-16_1509_DYXWNTERFhZ/DYXWNTERFhZ - just your friendly neighborhood antihype post of_description.md"
-    },
-    {
-     "shortcode": "DYAGJr9Rf-X",
-     "saved": "2026-05-06",
-     "note": "2026-05-06_2001_DYAGJr9Rf-X/DYAGJr9Rf-X - If you look on your computer right now one of the_description.md"
-    },
-    {
-     "shortcode": "DWXHdPuD7l-",
-     "saved": "2026-04-08",
-     "note": "2026-04-08_1423_DWXHdPuD7l-/DWXHdPuD7l- - Its wild how few people really grasp the last_description.md"
-    }
-   ]
-  },
-  {
    "account": "simplydigital.gr",
    "saves": 7,
    "recent": 1,
@@ -1623,6 +1628,64 @@
      "shortcode": "DOLKfq9AmlA",
      "saved": "2025-09-04",
      "note": "2025-09-04_1418_DOLKfq9AmlA/DOLKfq9AmlA - 4 websites to job your loveremotely_description.md"
+    }
+   ]
+  },
+  {
+   "account": "techtalkuk",
+   "saves": 7,
+   "recent": 1,
+   "first_saved": "2024-10-17",
+   "last_saved": "2026-12-04",
+   "valid": 0,
+   "useful": 6,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1,
+    "Partly valid": 6
+   },
+   "topics": [
+    "Resume, Cover Letter and Job Matching"
+   ],
+   "posts": [
+    {
+     "shortcode": "DgfxjTZsH2X",
+     "saved": "2026-12-04",
+     "note": "2026-12-04_0827_DgfxjTZsH2X/DgfxjTZsH2X_description.md"
+    },
+    {
+     "shortcode": "DXM2eg3iGgk",
+     "saved": "2026-04-18",
+     "note": "2026-04-18_1143_DXM2eg3iGgk/DXM2eg3iGgk - Prompt below_description.md"
+    },
+    {
+     "shortcode": "DRxZb7jCI41",
+     "saved": "2026-01-23",
+     "note": "2026-01-23_0636_DRxZb7jCI41/DRxZb7jCI41 - Comment TEMPLATE to get access to this exact CV_description.md"
+    },
+    {
+     "shortcode": "DJkH9vJqR3g",
+     "saved": "2025-05-15",
+     "note": "2025-05-15_1548_DJkH9vJqR3g/DJkH9vJqR3g - I landed 10 interview in a week by doing this_description.md"
+    },
+    {
+     "shortcode": "DF8VmM0oB9h",
+     "saved": "2025-02-13",
+     "note": "2025-02-13_2151_DF8VmM0oB9h/DF8VmM0oB9h - Message templates_description.md"
+    },
+    {
+     "shortcode": "DBrZqQtIlHC",
+     "saved": "2024-11-05",
+     "note": "2024-11-05_0954_DBrZqQtIlHC/DBrZqQtIlHC - Are you applying for hundreds of jobs without_description.md"
+    },
+    {
+     "shortcode": "DA37tgDIx-0",
+     "saved": "2024-10-17",
+     "note": "2024-10-17_1223_DA37tgDIx-0/DA37tgDIx-0 - Message templates_description.md"
     }
    ]
   },
@@ -2238,58 +2301,6 @@
    ]
   },
   {
-   "account": "techtalkuk",
-   "saves": 6,
-   "recent": 0,
-   "first_saved": "2024-10-17",
-   "last_saved": "2026-04-18",
-   "valid": 0,
-   "useful": 6,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 6
-   },
-   "topics": [
-    "Resume, Cover Letter and Job Matching"
-   ],
-   "posts": [
-    {
-     "shortcode": "DXM2eg3iGgk",
-     "saved": "2026-04-18",
-     "note": "2026-04-18_1143_DXM2eg3iGgk/DXM2eg3iGgk - Prompt below_description.md"
-    },
-    {
-     "shortcode": "DRxZb7jCI41",
-     "saved": "2026-01-23",
-     "note": "2026-01-23_0636_DRxZb7jCI41/DRxZb7jCI41 - Comment TEMPLATE to get access to this exact CV_description.md"
-    },
-    {
-     "shortcode": "DJkH9vJqR3g",
-     "saved": "2025-05-15",
-     "note": "2025-05-15_1548_DJkH9vJqR3g/DJkH9vJqR3g - I landed 10 interview in a week by doing this_description.md"
-    },
-    {
-     "shortcode": "DF8VmM0oB9h",
-     "saved": "2025-02-13",
-     "note": "2025-02-13_2151_DF8VmM0oB9h/DF8VmM0oB9h - Message templates_description.md"
-    },
-    {
-     "shortcode": "DBrZqQtIlHC",
-     "saved": "2024-11-05",
-     "note": "2024-11-05_0954_DBrZqQtIlHC/DBrZqQtIlHC - Are you applying for hundreds of jobs without_description.md"
-    },
-    {
-     "shortcode": "DA37tgDIx-0",
-     "saved": "2024-10-17",
-     "note": "2024-10-17_1223_DA37tgDIx-0/DA37tgDIx-0 - Message templates_description.md"
-    }
-   ]
-  },
-  {
    "account": "asharasjad",
    "saves": 5,
    "recent": 5,
@@ -2829,6 +2840,47 @@
      "shortcode": "DYXnPw5OtD0",
      "saved": "2026-05-16",
      "note": "2026-05-16_1511_DYXnPw5OtD0/DYXnPw5OtD0 - Drop DESIGN below and Ill send you the full setup_description.md"
+    }
+   ]
+  },
+  {
+   "account": "askgpts",
+   "saves": 4,
+   "recent": 4,
+   "first_saved": "2026-10-27",
+   "last_saved": "2026-12-15",
+   "valid": 2,
+   "useful": 4,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 2,
+    "Valid": 2
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "Dg8csk6T-_P",
+     "saved": "2026-12-15",
+     "note": "2026-12-15_0841_Dg8csk6T-_P/Dg8csk6T-_P_description.md"
+    },
+    {
+     "shortcode": "DgqGqpBk37R",
+     "saved": "2026-12-08",
+     "note": "2026-12-08_1038_DgqGqpBk37R/DgqGqpBk37R - askgpts Someone just built an AI that turns almost_description.md"
+    },
+    {
+     "shortcode": "Dghuu4lk-nR",
+     "saved": "2026-12-04",
+     "note": "2026-12-04_1150_Dghuu4lk-nR/Dghuu4lk-nR - askgpts Someone just built an opensource_description.md"
+    },
+    {
+     "shortcode": "DfAYKU-EwIK",
+     "saved": "2026-10-27",
+     "note": "2026-10-27_1755_DfAYKU-EwIK/DfAYKU-EwIK - askgpts A DEVELOPER WATCHED HIS WIFE STRUGGLE TO_description.md"
     }
    ]
   },
@@ -3380,42 +3432,6 @@
      "shortcode": "DhGeuQOHkl-",
      "saved": "2026-12-18",
      "note": "2026-12-18_2035_DhGeuQOHkl-/DhGeuQOHkl- - alexprompter Comment AI to get weekly AI_description.md"
-    }
-   ]
-  },
-  {
-   "account": "askgpts",
-   "saves": 3,
-   "recent": 3,
-   "first_saved": "2026-10-27",
-   "last_saved": "2026-12-15",
-   "valid": 2,
-   "useful": 3,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 1,
-    "Valid": 2
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "Dg8csk6T-_P",
-     "saved": "2026-12-15",
-     "note": "2026-12-15_0841_Dg8csk6T-_P/Dg8csk6T-_P_description.md"
-    },
-    {
-     "shortcode": "DgqGqpBk37R",
-     "saved": "2026-12-08",
-     "note": "2026-12-08_1038_DgqGqpBk37R/DgqGqpBk37R - askgpts Someone just built an AI that turns almost_description.md"
-    },
-    {
-     "shortcode": "DfAYKU-EwIK",
-     "saved": "2026-10-27",
-     "note": "2026-10-27_1755_DfAYKU-EwIK/DfAYKU-EwIK - askgpts A DEVELOPER WATCHED HIS WIFE STRUGGLE TO_description.md"
     }
    ]
   },
@@ -5511,6 +5527,36 @@
      "shortcode": "Dg-IFAHT8XT",
      "saved": "2026-12-19",
      "note": "2026-12-19_1315_Dg-IFAHT8XT/Dg-IFAHT8XT_description.md"
+    }
+   ]
+  },
+  {
+   "account": "artificialintelligencewing",
+   "saves": 2,
+   "recent": 2,
+   "first_saved": "2026-12-04",
+   "last_saved": "2026-12-18",
+   "valid": 2,
+   "useful": 2,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Valid": 2
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DhFqTKKII1k",
+     "saved": "2026-12-18",
+     "note": "2026-12-18_1259_DhFqTKKII1k/DhFqTKKII1k - artificialintelligencewing Anthropic has published_description.md"
+    },
+    {
+     "shortcode": "DgaGaAYIKzX",
+     "saved": "2026-12-04",
+     "note": "2026-12-04_0910_DgaGaAYIKzX/DgaGaAYIKzX - artificialintelligencewing OpenAI Academys Codex_description.md"
     }
    ]
   },
@@ -10755,31 +10801,6 @@
    ]
   },
   {
-   "account": "artificialintelligencewing",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-12-18",
-   "last_saved": "2026-12-18",
-   "valid": 1,
-   "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Valid": 1
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "DhFqTKKII1k",
-     "saved": "2026-12-18",
-     "note": "2026-12-18_1259_DhFqTKKII1k/DhFqTKKII1k - artificialintelligencewing Anthropic has published_description.md"
-    }
-   ]
-  },
-  {
    "account": "asaelreyns",
    "saves": 1,
    "recent": 1,
@@ -11975,6 +11996,31 @@
      "shortcode": "Dc_mVnhovy5",
      "saved": "2026-11-28",
      "note": "2026-11-28_1129_Dc_mVnhovy5/Dc_mVnhovy5_description.md"
+    }
+   ]
+  },
+  {
+   "account": "cybertalktv",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-04",
+   "last_saved": "2026-12-04",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DgWL69AIjpY",
+     "saved": "2026-12-04",
+     "note": "2026-12-04_0656_DgWL69AIjpY/DgWL69AIjpY_description.md"
     }
    ]
   },
@@ -14948,6 +14994,31 @@
    ]
   },
   {
+   "account": "luxmeagram",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-04",
+   "last_saved": "2026-12-04",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "Df3yarXka_l",
+     "saved": "2026-12-04",
+     "note": "2026-12-04_0758_Df3yarXka_l/Df3yarXka_l - luxmeagram If you listen to Eurocentric accounts_description.md"
+    }
+   ]
+  },
+  {
    "account": "male",
    "saves": 1,
    "recent": 1,
@@ -16108,6 +16179,31 @@
    ]
   },
   {
+   "account": "oenart.store",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-07",
+   "last_saved": "2026-12-07",
+   "valid": 0,
+   "useful": 0,
+   "noise": 1,
+   "useful_share": 0.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Promo": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DfGRK6Ys3a4",
+     "saved": "2026-12-07",
+     "note": "2026-12-07_0906_DfGRK6Ys3a4/DfGRK6Ys3a4_description.md"
+    }
+   ]
+  },
+  {
    "account": "officialjulisa",
    "saves": 1,
    "recent": 1,
@@ -16949,6 +17045,31 @@
    ]
   },
   {
+   "account": "reyhanmerekar",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-06",
+   "last_saved": "2026-12-06",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DgniRosT82b",
+     "saved": "2026-12-06",
+     "note": "2026-12-06_2045_DgniRosT82b/DgniRosT82b_description.md"
+    }
+   ]
+  },
+  {
    "account": "ri_shah21",
    "saves": 1,
    "recent": 1,
@@ -17786,6 +17907,31 @@
      "shortcode": "DeZgMMzEeIA",
      "saved": "2026-11-01",
      "note": "2026-11-01_2141_DeZgMMzEeIA/DeZgMMzEeIA - subconsciousthinkers If you keep asking the_description.md"
+    }
+   ]
+  },
+  {
+   "account": "sudo.howell",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-04",
+   "last_saved": "2026-12-04",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DgeOjkqBRA0",
+     "saved": "2026-12-04",
+     "note": "2026-12-04_0800_DgeOjkqBRA0/DgeOjkqBRA0_description.md"
     }
    ]
   },
@@ -19064,6 +19210,31 @@
      "shortcode": "Dc8zv-nz-AE",
      "saved": "2026-11-16",
      "note": "2026-11-16_0824_Dc8zv-nz-AE/Dc8zv-nz-AE_description.md"
+    }
+   ]
+  },
+  {
+   "account": "truejackofalltrades",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-04",
+   "last_saved": "2026-12-04",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DfpbW-vgP4b",
+     "saved": "2026-12-04",
+     "note": "2026-12-04_0807_DfpbW-vgP4b/DfpbW-vgP4b_description.md"
     }
    ]
   },

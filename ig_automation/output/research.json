@@ -55523,5 +55523,319 @@
   "cost_usd": 0.0108074,
   "checked_at": "2026-12-26",
   "note": "2026-11-17_2153_CeHN1qgpfmv/CeHN1qgpfmv - Last night was_description.md"
+ },
+ "DfGRK6Ys3a4": {
+  "verdict": "promo",
+  "verdict_reason": "This is an ad in story form, posted by the store's own account (oenart.store). Oenart does sell anime paint-by-number kits, including several Luffy designs, but I could not confirm the \"over 1,500 designs\" figure.",
+  "resources": [
+   {
+    "name": "Oenart One Piece: Monkey D. Luffy anime paint-by-numbers kit",
+    "url": "https://oenart.com/product/one-piece-monkey-d-luffy-anime-paint-by-numbers-kit/",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The domain matches the poster's brand and search shows several Luffy kits, but the site returned 403, and the exact design in the video is not identified."
+   },
+   {
+    "name": "Oenart reviews on Trustpilot",
+    "url": "https://www.trustpilot.com/review/oenart.com",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "When opened it showed 4.2/5 from 256 reviews, with praise for canvas and paint quality and complaints about slow shipping from overseas, tracking and support."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "On oenart.com, search for the character and check the exact image on the product page. Several Luffy styles exist (Gear 5, Wano, pop art, geometric).",
+   "Choose size (listings mention 30×40 cm and 40×50 cm), color count and frame option. Search snippets showed roughly $21–61, varying by kit.",
+   "Plan on more than one evening: the site's listing text, as shown in search, says a 16×20 in canvas takes about 6–12 hours.",
+   "Order well ahead of any gift date. Listings quote about 1–2 weeks for standard delivery, and Trustpilot reviewers report longer waits.",
+   "Paint each numbered area with the matching paint number."
+  ],
+  "not_found": "The 1,500+ design count was not confirmed. oenart.com blocked direct fetching (403), so product details, prices and shipping times come from search results only. No general return policy turned up, only a 30-day guarantee on damaged kits. I did not check whether the character designs are officially licensed.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.13534829999999998,
+  "checked_at": "2026-12-26",
+  "note": "2026-12-07_0906_DfGRK6Ys3a4/DfGRK6Ys3a4_description.md"
+ },
+ "DgniRosT82b": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Several third-party write-ups confirm an 11-course, roughly 9.5-hour Claude FDE path that matches the reel, but I couldn't open the official page (403). The reel leaves out that the path is reportedly only for people at Claude Partner Network companies, though seven of the courses are free to anyone on Claude Academy.",
+  "resources": [
+   {
+    "name": "Claude Forward Deployed Engineer learning path (Anthropic Partner Academy)",
+    "url": "https://anthropic-partners.skilljar.com/path/claude-fde",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search results and third-party write-ups give this as the path page with the same 11 courses, but it returned HTTP 403 when I tried to open it."
+   },
+   {
+    "name": "Claude Academy course catalogue (the free public courses)",
+    "url": "https://academy.claude.com/courses",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The catalogue lists AI capabilities and limitations, AI Fluency for builders, Claude Platform 101, Claude Code 101, Claude Code in action, Introduction to MCP and Introduction to agent skills."
+   },
+   {
+    "name": "Claude Forward Deployed Engineer Path: 11 Courses (Build AI Careers)",
+    "url": "https://buildaicareers.com/blog/claude-forward-deployed-engineer-learning-path/",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "A third-party write-up listing all 11 courses with times and which are public or partner-only, in the same structure as the reel."
+   }
+  ],
+  "steps": [
+   "Check access first: the full path reportedly needs a work email on a domain registered to a Claude Partner Network company. Membership is free, but the employer applies, not an individual.",
+   "Without partner access, start at academy.claude.com/courses with AI capabilities and limitations (/ai-capabilities-and-limitations) and AI Fluency for builders (/ai-fluency-for-builders).",
+   "Then take Claude Platform 101 (/claude-platform-101), Claude Code 101 (/claude-code-101) and Claude Code in action (/claude-code-in-action).",
+   "Then take Introduction to Model Context Protocol (/introduction-to-model-context-protocol) and Introduction to agent skills (/introduction-to-agent-skills).",
+   "Partner-only: Claude Platform and Model Foundations, Delivery Methodology, and Driving enterprise adoption of Claude. 'Choosing the right Claude model' was not found in the public catalogue.",
+   "Finish with a written pilot plan: baseline numbers, success measures agreed before building, the first part to ship and how users will be onboarded."
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/Curriculum - coding agents and agent skills by claude.md",
+    "covers": "Links Claude Code in Action (permission modes, hooks, gating on tests) and Introduction to agent skills, two courses in this path. It does not cover the FDE path."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/Focus topics - saves map and gaps by claude.md",
+    "covers": "Lists the same two courses as free Anthropic Academy lessons with what each covers."
+   },
+   {
+    "path": "2. Areas/Career Development/Career Job/ModernFi/Forward Deployed Engineer/Forward Deployed Engineer.md",
+    "covers": "An FDE role from your job search, found by name match and not read. It is context for why this path may matter, not a copy of it."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DWsRhw6E2P_",
+    "relation": "similar",
+    "why": "Lists a set of Claude courses, including Anthropic Academy ones, as a learning path."
+   },
+   {
+    "shortcode": "Dbkee2MsWcl",
+    "relation": "similar",
+    "why": "Pitches a paid FDE coaching program for software engineers."
+   },
+   {
+    "shortcode": "Dfe8YY2Bz-K",
+    "relation": "similar",
+    "why": "Offers a 120-day FDE study roadmap, sent only by DM."
+   },
+   {
+    "shortcode": "DhFqTKKII1k",
+    "relation": "similar",
+    "why": "Points to a public Anthropic article on how its FDEs take agents from use case to production, which covers much of the delivery part."
+   }
+  ],
+  "not_found": "The official path page could not be opened (403), so the course list, times and access rules come from third-party write-ups. The creator's \"FDE starter kit\" is sent only after commenting \"PLAN\", and one search found no public copy. The \"founding FDE\" claim was not checked.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1855445,
+  "checked_at": "2026-12-26",
+  "note": "2026-12-06_2045_DgniRosT82b/DgniRosT82b_description.md"
+ },
+ "Dgkmm3yIXNy": {
+  "verdict": "partly_valid",
+  "verdict_reason": "openai/mcpfs is real and does mount MCP servers as a filesystem with tools run as shell commands. It is a read-only, Linux-only developer demo that says it is not production ready, and the README I opened gives no figures for token savings.",
+  "resources": [
+   {
+    "name": "openai/mcpfs",
+    "url": "https://github.com/openai/mcpfs",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The README describes MCP servers mounted as a filesystem with tools/, resources/ and skills/ folders, matching the reel's MCPFS repo from OpenAI."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/Botstack/Openclaw hub skills v1 12-30-26.md",
+    "covers": "Does not cover mcpfs; it has a short entry for mcporter, a CLI that lists and calls MCP server tools from the shell, which is a related approach."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "De6pmMnBu2x",
+    "relation": "similar",
+    "why": "It tackles the same problem of MCP tool definitions filling the context, using Cloudflare's Code Mode with search and execute tools instead of a filesystem."
+   },
+   {
+    "shortcode": "Df0mCKGBmIq",
+    "relation": "similar",
+    "why": "CLI-Anything also lets agents drive software through command-line tools, though it generates CLIs for apps instead of mounting MCP servers."
+   }
+  ],
+  "steps": [
+   "Use Linux with Rust and Cargo, a C compiler, pkg-config, OpenSSL dev headers, Bash, /dev/fuse and FUSE 3 (fusermount3). Only connect MCP servers you trust.",
+   "Clone https://github.com/openai/mcpfs and run: cargo build --workspace --locked --release",
+   "Mount one server: mkdir -p /tmp/openai-docs && target/release/mcpfs-fusefs mount https://developers.openai.com/mcp /tmp/openai-docs",
+   "Mount several: target/release/mcpfs-fusefs mount /tmp/mcp --server docs https://developers.openai.com/mcp --server local stdio:// --command /path/to/mcp-server",
+   "Browse the mount with ls and cat: tools are Bash scripts under tools/, and resources and skills appear as files under resources/ and skills/.",
+   "For servers that need a bearer token, set MCPFS_BEARER_TOKEN or use --bearer-token-env, and connect over https. Interactive OAuth is not supported.",
+   "Unmount from another terminal: fusermount3 -u -- /tmp/openai-docs",
+   "Note the limits: the mount is read-only, and tool calls time out after 5 seconds without a response but may already have changed remote data."
+  ],
+  "not_found": "The creator's closed-alpha platform and YouTube videos were not checked, and mcpfs was not installed or run.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1267365,
+  "checked_at": "2026-12-26",
+  "note": "2026-12-05_2212_Dgkmm3yIXNy/Dgkmm3yIXNy_description.md"
+ },
+ "Dghuu4lk-nR": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The engine is real, free and GPL-3.0, now renamed from Forma to Sculta. The speed, size and token figures are the developer's own benchmarks, and the headline 77x and 15.5x are best cases (the README averages about 3.5x fewer completion tokens).",
+  "resources": [
+   {
+    "name": "Sculta (formerly Forma), wrong-nebula/sculta",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The old wrong-nebula/forma address now resolves to this repo: a pure-Rust 3D modelling engine for AI agents with CLI and MCP, GLB/STL/OBJ/STEP export, GPL-3.0, created 2026-12-02."
+   },
+   {
+    "name": "Hands-on check of Forma's claims (Magica)",
+    "url": "https://magica.com/news/forma-rust-headless-modeling-ai-agents",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Its test on one part found about 7x faster and about 6.5x less peak memory than Blender via the npm route, and it calls the 77x and 15.5x figures company-reported."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DdhgEIeAqzY",
+    "relation": "similar",
+    "why": "Procedura also lets an AI agent build editable 3D models from code (OpenSCAD), with an MCP install route."
+   },
+   {
+    "shortcode": "DeqBxOIkfq0",
+    "relation": "similar",
+    "why": "MCP for Blender is the Blender-based way for an agent to model in 3D, which Sculta aims to replace for headless work."
+   },
+   {
+    "shortcode": "Df4tZ_rAGo_",
+    "relation": "similar",
+    "why": "Crucible is a 3D engine driven by AI agents over MCP, aimed at scenes and rendering more than modelling."
+   },
+   {
+    "shortcode": "DfaV3s0DuSq",
+    "relation": "similar",
+    "why": "Covers Claude driving Blender through the Blender connector to make 3D product models and videos."
+   }
+  ],
+  "steps": [
+   "Try it without installing (needs Node): npx -y sculta-3d eval --strict --out part.glb script.sculta",
+   "Or install the native binary on Linux/macOS: curl -fsSL https://raw.githubusercontent.com/wrong-nebula/sculta/main/scripts/install.sh | sh (read the script first). Windows has a PowerShell script in scripts/; Cargo builds need Rust 1.82+.",
+   "Add it to an MCP client with command npx and args [\"-y\",\"-p\",\"sculta-3d\",\"sculta-mcp\",\"--root\",\"/path/to/project\"]. --root limits file access to that folder.",
+   "The MCP server has four tools: eval, inspect, tx and export. See docs/agent-setup.md for agent setup.",
+   "Use --strict: an approximate boolean result then rolls back and exits with code 3.",
+   "For CAD work, check STEP output first: the Magica review says it uses flat faces, with no true cylinders or NURBS."
+  ],
+  "not_found": "I did not run Sculta or reproduce the benchmarks. I found no announcement explaining the rename, only the GitHub redirect and the Sculta-named releases. The DM link was not needed.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2659475,
+  "checked_at": "2026-12-26",
+  "note": "2026-12-04_1150_Dghuu4lk-nR/Dghuu4lk-nR - askgpts Someone just built an opensource_description.md"
+ },
+ "DgaGaAYIKzX": {
+  "verdict": "valid",
+  "verdict_reason": "OpenAI Academy's event pages confirm the sessions: 101 on Dec 3 and 301 on Dec 17 were opened directly, as was 201 on Dec 10, all at 6–7 PM GMT (10–11 AM PST). All three have finished, so the Register countdown is out of date; replays are listed but appear to need sign-in.",
+  "resources": [
+   {
+    "name": "Codex bootcamp 101: Agentic coding (event page)",
+    "url": "https://academy.openai.com/public/clubs/builders-etkn1/events/codex-bootcamp-101-agentic-coding-v0jlg6j694",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Same title, date and time as the post; marked finished, with replay and slides listed."
+   },
+   {
+    "name": "Codex bootcamp 201: Team workflows (event page)",
+    "url": "https://academy.openai.com/public/clubs/builders-etkn1/events/codex-bootcamp-201-team-workflows-d1w8vdodq7",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Shows December 10, 2026, 6–7 PM GMT, with a replay link and a slide file."
+   },
+   {
+    "name": "Codex bootcamp 301: Advanced automation (event page)",
+    "url": "https://academy.openai.com/public/clubs/builders-etkn1/events/codex-bootcamp-301-advanced-automation-mj6yly0sj7",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Shows December 17, 2026, 6–7 PM GMT, with a replay link and slides."
+   },
+   {
+    "name": "Replay: Codex bootcamp 101 (Dec 3)",
+    "url": "https://academy.openai.com/home/videos/december-03-codex-bootcamp-101-2026-12-03",
+    "kind": "video",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Linked from the 101 event page and titled to match; asks for sign-in, so playback was not checked."
+   },
+   {
+    "name": "Replay: Codex bootcamp 201 (Dec 10)",
+    "url": "https://academy.openai.com/home/videos/december-10-codex-bootcamp-201-2026-12-11",
+    "kind": "video",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Linked from the 201 event page; not opened."
+   },
+   {
+    "name": "Replay: Codex bootcamp 301 (Dec 17)",
+    "url": "https://academy.openai.com/home/videos/december-17-codex-bootcamp-301-2026-12-18",
+    "kind": "video",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Titled '[December 17] Codex bootcamp 301' and asks for sign-in; its description wrongly mentions December 10 and agentic coding, so check the video's content."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DObu5_5kV16",
+    "relation": "similar",
+    "why": "Recommends joining OpenAI Academy for courses and workshops, though not this Codex bootcamp."
+   },
+   {
+    "shortcode": "DfZ6wM7uT91",
+    "relation": "similar",
+    "why": "Includes Anthropic Academy's free Claude Code in Action course, which is also vendor training on a coding agent."
+   }
+  ],
+  "steps": [
+   "The live dates have passed, so use the replays rather than waiting to register.",
+   "Sign in to or join OpenAI Academy (academy.openai.com) to open the replays.",
+   "101: scope tasks, give context, steer the work and review changes before applying them.",
+   "201: build repeatable team workflows with reusable skills, shared repository context, subagents, Goal Mode and output checks.",
+   "301: cover permissions and sandboxing, sub-agents, plan mode, memory, execution rules, the Codex SDK and Codex exec.",
+   "Get the slide PDFs from each event page."
+  ],
+  "not_found": "Video playback and slide downloads were not checked: the replays appear to need an Academy sign-in, and no direct slide links were shown. The 201 replay page was not opened.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.13494219999999998,
+  "checked_at": "2026-12-26",
+  "note": "2026-12-04_0910_DgaGaAYIKzX/DgaGaAYIKzX - artificialintelligencewing OpenAI Academys Codex_description.md"
  }
 }
