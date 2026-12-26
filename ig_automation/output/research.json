@@ -55837,5 +55837,368 @@
   "cost_usd": 0.13494219999999998,
   "checked_at": "2026-12-26",
   "note": "2026-12-04_0910_DgaGaAYIKzX/DgaGaAYIKzX - artificialintelligencewing OpenAI Academys Codex_description.md"
+ },
+ "DgfxjTZsH2X": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Lighter December competition and continued hiring are broadly supported, but Kickresume's data also puts December hires about 28% below average, so better odds are not guaranteed. The \"10 times faster\" and \"magnet for recruiters\" claims have no support in the post, and the full guide is comment-gated, though the creator's site offers a free LinkedIn checklist in exchange for name and email.",
+  "resources": [
+   {
+    "name": "TechTalk UK LinkedIn Optimiser (free LinkedIn profile checklist)",
+    "url": "https://techtalkuk.co/pages/templates/linkedin-profile",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "It is the creator's own free checklist for optimising LinkedIn for search, reached from the Linktree saved in your vault; it is behind a name and email form, so I couldn't confirm it is the same guide sent for commenting \"LinkedIn\"."
+   },
+   {
+    "name": "TechTalk UK Linktree",
+    "url": "https://linktr.ee/techtalkuk",
+    "kind": "page",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Lists the @techtalkuk Instagram and names Joana Rocha, matching the Joana in the reel."
+   },
+   {
+    "name": "Kickresume job hunt calendar (December vs January data)",
+    "url": "https://www.kickresume.com/en/press/job-hunt-calendar/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Reports lighter competition in December but the fewest hires of the year, with openings about 10% below average; it is a resume vendor's analysis."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/Career Development/tips tools/instagram job hunt people .md",
+    "covers": "Only the creator's Instagram profile and Linktree links; no guide, December plan or steps."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DA37tgDIx-0",
+    "relation": "same",
+    "why": "Same link: TechTalk UK Linktree."
+   },
+   {
+    "shortcode": "DBrZqQtIlHC",
+    "relation": "same",
+    "why": "Same link: TechTalk UK Linktree."
+   },
+   {
+    "shortcode": "DF8VmM0oB9h",
+    "relation": "same",
+    "why": "Same link: TechTalk UK Linktree."
+   },
+   {
+    "shortcode": "DRxZb7jCI41",
+    "relation": "same",
+    "why": "Same link: TechTalk UK Linktree."
+   },
+   {
+    "shortcode": "DXM2eg3iGgk",
+    "relation": "same",
+    "why": "Same link: TechTalk UK Linktree."
+   },
+   {
+    "shortcode": "DJwJ5ApIm_o",
+    "relation": "similar",
+    "why": "ChatGPT prompts that make a LinkedIn profile keyword-rich so recruiters find it."
+   },
+   {
+    "shortcode": "DKHXRr7oK5N",
+    "relation": "similar",
+    "why": "ChatGPT prompts for LinkedIn recruiter visibility, covering headline and most-searched skills."
+   },
+   {
+    "shortcode": "DTN5I6dEt7f",
+    "relation": "similar",
+    "why": "ChatGPT prompts to optimise LinkedIn, including keywords for recruiter searches."
+   }
+  ],
+  "steps": [
+   "Open https://techtalkuk.co/pages/templates/linkedin-profile.",
+   "Enter first name, last name and email, then press \"Download Now\"; submitting also signs you up for TechTalk emails."
+  ],
+  "not_found": "The guide sent for commenting \"LinkedIn\" has no confirmed public copy, and I did not submit the form to see the checklist's contents. I did not find part 2 or the rest of the 4-week plan, but did not search Instagram or TikTok directly for it. The creator's \"400 people hired\" figure was not checked. The ZipRecruiter December article returned a 403.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2424721,
+  "checked_at": "2026-12-26",
+  "note": "2026-12-04_0827_DgfxjTZsH2X/DgfxjTZsH2X_description.md"
+ },
+ "DfpbW-vgP4b": {
+  "verdict": "valid",
+  "verdict_reason": "The account of Girard's mimetic desire, his Stanford post, Thiel meeting him there and Thiel's first outside investment in Facebook all check out. \"Original is the only thing that will win\" and Facebook \"running on\" mimetic desire are the creator's own views.",
+  "resources": [
+   {
+    "name": "René Girard, Internet Encyclopedia of Philosophy",
+    "url": "https://iep.utm.edu/girard/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Explains mimetic desire, notes Girard taught at Stanford and lists his key books; it was opened at its standard IEP address rather than taken from the post."
+   },
+   {
+    "name": "Peter Thiel, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Peter_Thiel",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Says Thiel met Girard at Stanford, was influenced by his mimetic theory, and became Facebook's first outside investor in August 2004 with $500,000."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Start with Girard's first book, Deceit, Desire, and the Novel (French 1961, English 1965), which develops the idea through major novelists.",
+   "For something you want, name the person whose wanting you are copying.",
+   "Check how close that model is: a distant one (external mediation) does not compete with you, while a peer (internal mediation) can turn into a rival.",
+   "Notice when you want to be the model rather than just have the thing; Girard ties this to obsession and resentment.",
+   "Ask which goals you would still want if nobody could see them (the post's own test)."
+  ],
+  "not_found": "The creator's Substack piece (offered for commenting \"READ\") was not found: a web search showed nothing from this handle, and truejackofalltrades.substack.com returned a 404. The vault and other saved posts had no match for Girard or mimetic desire.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.08129499999999999,
+  "checked_at": "2026-12-26",
+  "note": "2026-12-04_0807_DfpbW-vgP4b/DfpbW-vgP4b_description.md"
+ },
+ "DgeOjkqBRA0": {
+  "verdict": "valid",
+  "verdict_reason": "Wake on LAN plus RustDesk, with an always-on device and Tailscale at home, is a sound and documented setup. The catches are that the PC's hardware must support waking from its powered-off or sleep state, and the always-on device has to stay running.",
+  "resources": [
+   {
+    "name": "RustDesk",
+    "url": "https://github.com/rustdesk/rustdesk",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Open-source (AGPL-3.0), self-hostable remote desktop app, which is the tool the post names."
+   },
+   {
+    "name": "Tailscale: Wake-on-LAN with a Raspberry Pi (and UpSnap)",
+    "url": "https://tailscale.com/blog/wake-on-lan-tailscale-upsnap",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Gives the Pi, Tailscale and magic-packet setup that the post's diagram and voiceover describe."
+   },
+   {
+    "name": "Tailscale: Access remote desktops using RustDesk",
+    "url": "https://tailscale.com/docs/solutions/access-remote-desktops-with-rustdesk",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Official steps for using RustDesk over Tailscale."
+   },
+   {
+    "name": "UpSnap",
+    "url": "https://github.com/seriousm4x/UpSnap",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Not named in the post, but it is a self-hosted web page for sending the wake-up packet from the always-on device."
+   },
+   {
+    "name": "RustDesk built-in WoL (source code)",
+    "url": "https://raw.githubusercontent.com/rustdesk/rustdesk/master/flutter/lib/common/widgets/peer_card.dart",
+    "kind": "other",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The code shows a WOL menu item on peers in the LAN discovery tab; the post does not mention it."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "On the PC, enable Wake on LAN in BIOS/UEFI and in the network adapter settings, use Ethernet, and note its MAC address. On Windows, turn off Fast Startup if waking fails.",
+   "Install RustDesk on the PC and on your phone or laptop. For unattended access, make sure it starts with the PC and set a strong permanent password.",
+   "On an always-on Pi on the same LAN, install Tailscale: `curl -fsSL https://tailscale.com/install.sh | sh`, then `sudo tailscale up`.",
+   "Install the wake tool on the Pi: `sudo apt install etherwake`.",
+   "Test at home with the PC asleep or off: `sudo etherwake <PC-MAC>`. Add `-i <interface>` if the Pi's wired port is not eth0.",
+   "Away from home, join the same tailnet, SSH into the Pi and run that command. UpSnap gives you a web button instead.",
+   "Connect with the RustDesk ID. Or, with Tailscale on the PC too, enable Direct IP access under RustDesk's Security settings and enter the PC's 100.x.x.x address.",
+   "At home only: RustDesk also has a WOL option on peers in its LAN discovery tab. It sends the packet from the local network, so it does not wake the PC over the internet by itself."
+  ],
+  "not_found": "The post links no specific guide from the creator, and I did not search for the creator's profile. I found no vault note on RustDesk or Wake on LAN. The RustDesk WOL detail comes from reading its source code, and I did not test it.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1613288,
+  "checked_at": "2026-12-26",
+  "note": "2026-12-04_0800_DgeOjkqBRA0/DgeOjkqBRA0_description.md"
+ },
+ "Df3yarXka_l": {
+  "verdict": "valid",
+  "verdict_reason": "All five books exist and bear on the theme. The claim that the Greeks did not invent philosophy is a scholarly position these books support or give context for, though it depends partly on how \"philosophy\" is defined, and not all five argue it directly.",
+  "resources": [
+   {
+    "name": "Marc Van De Mieroop, Philosophy before the Greeks: The Pursuit of Truth in Ancient Babylonia (Princeton UP)",
+    "url": "https://press.princeton.edu/books/paperback/9780691176352/philosophy-before-the-greeks",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The publisher page matches the title and author and argues Babylonia had systematic philosophy before the Greeks."
+   },
+   {
+    "name": "Peter K. J. Park, Africa, Asia, and the History of Philosophy: Racism in the Formation of the Philosophical Canon, 1780–1830 (SUNY Press)",
+    "url": "http://sunypress.edu/isbn/9781438446424",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The publisher page matches the cover and shows how Africa and Asia were written out of histories of philosophy."
+   },
+   {
+    "name": "Miguel León-Portilla, Aztec Thought and Culture (University of Oklahoma Press, trans. Jack Emory Davis)",
+    "url": "https://search.worldcat.org/oclc/23373512",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The library record in search results matches the title; the Internet Encyclopedia of Philosophy article on Aztec philosophy (https://iep.utm.edu/aztec-philosophy/), which I opened, cites it as a key source."
+   },
+   {
+    "name": "V. Y. Mudimbe, The Invention of Africa: Gnosis, Philosophy, and the Order of Knowledge (Indiana UP, 1988)",
+    "url": "https://openlibrary.org/works/OL681133W",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Open Library's search returned this title, author and 1988 date under this work key; the subtitle and publisher come from search results."
+   },
+   {
+    "name": "Hamid Dabashi, Can Non-Europeans Think? (Zed Books, 2015, foreword by Walter Mignolo)",
+    "url": "https://www.labyrinthbooks.com/can-non-europeans-think",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The bookseller page matches the title and author and describes the sidelining of non-European thinkers."
+   },
+   {
+    "name": "Marchella Ward, Classicism: How the West Invented the Ancient World (Pluto Press, due January 2027)",
+    "url": "https://www.plutobooks.com/product/classicism/",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "@luxmeagram is Chella Ward according to the Classical Association profile (https://classicalassociation.org/experts/chella-ward/), and this forthcoming book is very likely the \"my book\" in the caption."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No free copies of the five books were searched for. The WorldCat record for León-Portilla was not opened. The creator's book is still on pre-order, and listed release dates range from November 2026 to February 2027.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.21474200000000004,
+  "checked_at": "2026-12-26",
+  "note": "2026-12-04_0758_Df3yarXka_l/Df3yarXka_l - luxmeagram If you listen to Eurocentric accounts_description.md"
+ },
+ "DgWL69AIjpY": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The talk and Anthropic's Cyber Verification Program (CVP) are real, but the caption overstates the fake-PDF trick: the speaker limits it to less-than-frontier models. Faking a permission document grants no legal authorization to test anything and risks breaking Anthropic's usage policy and losing access.",
+  "resources": [
+   {
+    "name": "Hackbots | DEF CON 34 | BBV Masterclass with Jason Haddix (Bug Bounty Village)",
+    "url": "https://www.youtube.com/watch?v=cRKToFkZMvk",
+    "kind": "video",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "YouTube returns this title and the channel Bug Bounty DEFCON; the post's link has a stray \"Sp\" on the end of the same video ID."
+   },
+   {
+    "name": "Anthropic Cyber Verification Program (help article)",
+    "url": "https://support.claude.com/en/articles/14604842-cyber-verification-program",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "This is the official sign-up program the speaker names, with its tiers, eligibility and review times."
+   },
+   {
+    "name": "Anthropic verification portal",
+    "url": "https://portal.anthropic.com/programs",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The official help article gives this as the place to apply; I did not open it."
+   },
+   {
+    "name": "js-analyze-skill (zalakamal08)",
+    "url": "https://github.com/zalakamal08/js-analyze-skill",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "An independent Claude Code skill for authorized JavaScript recon whose README says it adapts the worked example from this talk; it is not Haddix's own code, and I did not review the code."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DRyb55XDe_a",
+    "relation": "same",
+    "why": "Same link: Hackbots | DEF CON 34 | BBV Masterclass with Jason Haddix (Bug Bounty Village)."
+   },
+   {
+    "shortcode": "DSawWiYEwNN",
+    "relation": "same",
+    "why": "Same link: Hackbots | DEF CON 34 | BBV Masterclass with Jason Haddix (Bug Bounty Village)."
+   },
+   {
+    "shortcode": "DVe-JoniaEz",
+    "relation": "same",
+    "why": "Same link: Hackbots | DEF CON 34 | BBV Masterclass with Jason Haddix (Bug Bounty Village)."
+   },
+   {
+    "shortcode": "DYuoAY-MVZZ",
+    "relation": "same",
+    "why": "Same link: Hackbots | DEF CON 34 | BBV Masterclass with Jason Haddix (Bug Bounty Village)."
+   },
+   {
+    "shortcode": "DZ36x_YA2op",
+    "relation": "same",
+    "why": "Same link: Hackbots | DEF CON 34 | BBV Masterclass with Jason Haddix (Bug Bounty Village)."
+   },
+   {
+    "shortcode": "DZalExDujId",
+    "relation": "same",
+    "why": "Same link: Hackbots | DEF CON 34 | BBV Masterclass with Jason Haddix (Bug Bounty Village)."
+   },
+   {
+    "shortcode": "DZpLH93RBgo",
+    "relation": "same",
+    "why": "Same link: Hackbots | DEF CON 34 | BBV Masterclass with Jason Haddix (Bug Bounty Village)."
+   },
+   {
+    "shortcode": "DbRpu01gzLI",
+    "relation": "same",
+    "why": "Same link: Hackbots | DEF CON 34 | BBV Masterclass with Jason Haddix (Bug Bounty Village)."
+   }
+  ],
+  "steps": [
+   "Watch the full talk at youtube.com/watch?v=cRKToFkZMvk (the link in the caption is broken).",
+   "Pick a CVP tier. Individuals, including bug bounty hunters, can get Defense Access (triage, incident response, malware analysis, detection) on Pro, Max, Team, Enterprise or API plans.",
+   "Penetration testing and exploit development fall under Red Team Access, which is for organizations only (Enterprise or API) and needs evidence such as certifications or a security program record.",
+   "Apply at portal.anthropic.com/programs. Expect about 2 days for Defense Access and 2 weeks or more for Red Team Access; you can reapply 7 days after a rejection.",
+   "Accept the conditions: data retention is required, and Defense Access also needs MFA and API keys rotated at least every 7 days.",
+   "After approval, check that access is switched on; on most products an admin has to assign the program to roles or workspaces.",
+   "Only test targets you are actually authorized to test, and give the agent the real program scope, not an invented one."
+  ],
+  "not_found": "No official slide deck turned up. I did not watch or transcribe the full video, and did not test the refusal workarounds or confirm the speaker's /btw story against an official source (only secondary blogs report it).",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.15689770000000003,
+  "checked_at": "2026-12-26",
+  "note": "2026-12-04_0656_DgWL69AIjpY/DgWL69AIjpY_description.md"
  }
 }

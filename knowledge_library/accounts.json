@@ -1638,15 +1638,14 @@
    "first_saved": "2024-10-17",
    "last_saved": "2026-12-04",
    "valid": 0,
-   "useful": 6,
+   "useful": 7,
    "noise": 0,
    "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1,
-    "Partly valid": 6
+    "Partly valid": 7
    },
    "topics": [
     "Resume, Cover Letter and Job Matching"
@@ -12006,14 +12005,14 @@
    "first_saved": "2026-12-04",
    "last_saved": "2026-12-04",
    "valid": 0,
-   "useful": 0,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Partly valid": 1
    },
    "topics": [],
    "posts": [
@@ -14999,15 +14998,15 @@
    "recent": 1,
    "first_saved": "2026-12-04",
    "last_saved": "2026-12-04",
-   "valid": 0,
-   "useful": 0,
+   "valid": 1,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Valid": 1
    },
    "topics": [],
    "posts": [
@@ -17916,15 +17915,15 @@
    "recent": 1,
    "first_saved": "2026-12-04",
    "last_saved": "2026-12-04",
-   "valid": 0,
-   "useful": 0,
+   "valid": 1,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Valid": 1
    },
    "topics": [],
    "posts": [
@@ -19219,15 +19218,15 @@
    "recent": 1,
    "first_saved": "2026-12-04",
    "last_saved": "2026-12-04",
-   "valid": 0,
-   "useful": 0,
+   "valid": 1,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Valid": 1
    },
    "topics": [],
    "posts": [

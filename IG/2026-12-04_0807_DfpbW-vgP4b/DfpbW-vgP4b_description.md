@@ -32,3 +32,25 @@ A canon event every man needs: reading René Girard for the first time. You real
 Comment "READ" for more of my thoughts on Substack, then follow @truejackofalltrades for more.
 
 #renegirard #mimeticdesire #philosophy #books
+
+## Research
+
+* Verdict: Valid. The account of Girard's mimetic desire, his Stanford post, Thiel meeting him there and Thiel's first outside investment in Facebook all check out. "Original is the only thing that will win" and Facebook "running on" mimetic desire are the creator's own views.
+* Checked: 2026-12-26 by claude-sonnet-5-6
+
+### Resources
+
+* [René Girard, Internet Encyclopedia of Philosophy (iep.utm.edu)](https://iep.utm.edu/girard/): page, found by search, verified, high confidence. Explains mimetic desire, notes Girard taught at Stanford and lists his key books; it was opened at its standard IEP address rather than taken from the post.
+* [Peter Thiel, Wikipedia (en.wikipedia.org)](https://en.wikipedia.org/wiki/Peter_Thiel): page, found by search, verified, high confidence. Says Thiel met Girard at Stanford, was influenced by his mimetic theory, and became Facebook's first outside investor in August 2004 with $500,000.
+
+### Key steps
+
+1. Start with Girard's first book, Deceit, Desire, and the Novel (French 1961, English 1965), which develops the idea through major novelists.
+2. For something you want, name the person whose wanting you are copying.
+3. Check how close that model is: a distant one (external mediation) does not compete with you, while a peer (internal mediation) can turn into a rival.
+4. Notice when you want to be the model rather than just have the thing; Girard ties this to obsession and resentment.
+5. Ask which goals you would still want if nobody could see them (the post's own test).
+
+### Not found
+
+The creator's Substack piece (offered for commenting "READ") was not found: a web search showed nothing from this handle, and truejackofalltrades.substack.com returned a 404. The vault and other saved posts had no match for Girard or mimetic desire.
