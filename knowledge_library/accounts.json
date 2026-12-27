@@ -2848,8 +2848,8 @@
    "recent": 4,
    "first_saved": "2026-12-03",
    "last_saved": "2026-12-24",
-   "valid": 0,
-   "useful": 3,
+   "valid": 1,
+   "useful": 4,
    "noise": 0,
    "useful_share": 1.0,
    "fun": 0,
@@ -2857,7 +2857,7 @@
    "not_found": 0,
    "verdicts": {
     "Partly valid": 3,
-    "Not researched": 1
+    "Valid": 1
    },
    "topics": [],
    "posts": [

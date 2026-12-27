@@ -56546,5 +56546,82 @@
   "cost_usd": 0.25957240000000004,
   "checked_at": "2026-12-26",
   "note": "2026-12-03_1403_Dgfhe1gEVNx/Dgfhe1gEVNx - longliveai Stop telling Claude to analyze this_description.md"
+ },
+ "DgfDttVkZ3-": {
+  "verdict": "valid",
+  "verdict_reason": "Karpathy's LLM Wiki gist is real and matches the post's three layers, ingest, query and lint workflow, and index and log files. Any saving in effort or cost is not measured, and a saved reel (DfFSZDvN6oV) disputes that LLM wikis beat plain Claude Code.",
+  "resources": [
+   {
+    "name": "Karpathy – LLM Wiki gist",
+    "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+    "kind": "guide",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: raw sources, an LLM-maintained markdown wiki, a CLAUDE.md or AGENTS.md schema, ingest, query and lint, index.md and log.md, as the carousel describes."
+   },
+   {
+    "name": "LLM Wiki – Personal Knowledge Base playbook (Claude Code HQ)",
+    "url": "https://www.claudecodehq.com/playbooks/llm-wiki",
+    "kind": "guide",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Opened it: a community guide based on Karpathy's pattern with a ready CLAUDE.md template and setup steps; it is not the carousel author's prompt."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Karpathy’s - LLM Wiki.md",
+    "covers": "Only the two links (the Karpathy gist and the Claude Code HQ playbook) with a #karpathy tag; no steps."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/IG review queue by claude.md",
+    "covers": "Item F9, comparing your vault library with Karpathy's LLM Wiki, marked sent 3x and parked Dec 25."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/follow - karpathy.md",
+    "covers": "A note on following Karpathy that links to the LLM Wiki note."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DWwq0ZxFWvI",
+    "relation": "same",
+    "why": "Same link: Karpathy – LLM Wiki gist."
+   },
+   {
+    "shortcode": "Df1qpMcjNc2",
+    "relation": "same",
+    "why": "Lists Karpathy's LLM wiki gist as one of seven Claude second-brain repos."
+   },
+   {
+    "shortcode": "DfFSZDvN6oV",
+    "relation": "same",
+    "why": "Same link: Karpathy – LLM Wiki gist."
+   },
+   {
+    "shortcode": "DfhS6NYsfPS",
+    "relation": "same",
+    "why": "Same link: Karpathy – LLM Wiki gist."
+   },
+   {
+    "shortcode": "DfTRiosCq6u",
+    "relation": "similar",
+    "why": "claude-obsidian is a ready-made Claude Code plugin built on the LLM Wiki pattern."
+   }
+  ],
+  "steps": [
+   "Create a folder with sources/ (originals, never edited) and wiki/ (pages Claude writes).",
+   "Copy the CLAUDE.md template from the Claude Code HQ playbook into the folder, or give Claude the gist text and ask it to draft the schema with you.",
+   "Add one document to sources/ and ask Claude to ingest it, then check the pages, index.md and log.md before adding more.",
+   "Optional: clip web articles with Obsidian Web Clipper and keep the folder in git for version history.",
+   "Add a local search tool such as qmd only when index.md is no longer enough; the gist says the index works to roughly 100 sources."
+  ],
+  "not_found": "I did not open the carousel images, so the author's condensed prompt wording was not checked against the gist. I did not check whether commenting \"AI\" sends anything beyond the newsletter.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.16468860000000002,
+  "checked_at": "2026-12-26",
+  "note": "2026-12-03_1302_DgfDttVkZ3-/DgfDttVkZ3- - alexprompter Comment AI to get weekly AI_description.md"
  }
 }

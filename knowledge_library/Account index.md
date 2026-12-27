@@ -173,7 +173,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [wutronicai](https://instagram.com/wutronicai/) | 5 | 2 | 80% | 2 | 0 | 0 | 0 | 2026-12-20 | Game Development and Games Showcase, Video Reconstruction, Motion Capture and Animation |
 | [evolving.ai](https://instagram.com/evolving.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-12-14 | Game Development and Games Showcase, AI Models, Research and Industry News |
 | [justyn.ai](https://instagram.com/justyn.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-10-07 | AI Services and Business Automation, Coding Agent Configuration and Workflows |
-| [alex_prompter](https://instagram.com/alex_prompter/) | 4 | 4 | 100% | 0 | 0 | 0 | 0 | 2026-12-24 |  |
+| [alex_prompter](https://instagram.com/alex_prompter/) | 4 | 4 | 100% | 1 | 0 | 0 | 0 | 2026-12-24 |  |
 | [askgpts](https://instagram.com/askgpts/) | 4 | 4 | 100% | 2 | 0 | 0 | 0 | 2026-12-15 |  |
 | [nocodealex](https://instagram.com/nocodealex/) | 4 | 4 | 75% | 1 | 0 | 1 | 0 | 2026-10-23 | Coding Agent Configuration and Workflows, Resume, Cover Letter and Job Matching |
 | [frencht0asty](https://instagram.com/frencht0asty/) | 4 | 3 | 75% | 1 | 1 | 0 | 0 | 2026-11-17 | NYC and Regional Outings |
