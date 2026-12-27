@@ -57501,5 +57501,41 @@
   "cost_usd": 0.0290503,
   "checked_at": "2026-12-27",
   "note": "2026-11-17_2153_CeMNbqBuT4i/CeMNbqBuT4i - Chicago ulls_description.md"
+ },
+ "CeG5FeLOu7c": {
+  "verdict": "promo",
+  "verdict_reason": "This is a restaurant post from barveganatl promoting its chicken sandwich \"burger\" for National Burger Day. It points to no recipe, guide or other resource.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.029976000000000003,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-17_2153_CeG5FeLOu7c/CeG5FeLOu7c - Yea its and all but were feelin our chicken_description.md"
+ },
+ "Ce9sHVggv6n": {
+  "verdict": "valid",
+  "verdict_reason": "This is a simple shrimp scampi recipe, and the ingredients are in the caption with the method in the video's narration, so there is nothing else to track down. It's a plausible quick recipe, though the shrimp bag size and pasta amount aren't given.",
+  "resources": [
+   {
+    "name": "Shrimp scampi with angel hair (recipe in the post itself)",
+    "url": "https://instagram.com/reel/Ce9sHVggv6n/",
+    "kind": "video",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The saved note holds the full ingredient list from the caption and the method from the transcript; the reel itself was not reopened."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No web search was done because the recipe is already in the post. The garlic confit video the creator offers in exchange for a comment was not looked for; plain minced garlic and olive oil is the stated substitute.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0261505,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-17_2153_Ce9sHVggv6n/Ce9sHVggv6n - Shrimp Scampi Recipe_description.md"
  }
 }

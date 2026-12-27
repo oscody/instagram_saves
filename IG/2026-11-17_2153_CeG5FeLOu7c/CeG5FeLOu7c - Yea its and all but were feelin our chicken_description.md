@@ -19,3 +19,8 @@ Written by claude-haiku-5-5.
 ## Caption
 
 Yea it’s #NationalBurgerDay and all but we’re feelin our chicken sandwich “burger” instead. Come try one!
+
+## Research
+
+* Verdict: Promo. This is a restaurant post from barveganatl promoting its chicken sandwich "burger" for National Burger Day. It points to no recipe, guide or other resource.
+* Checked: 2026-12-27 by claude-sonnet-5-6

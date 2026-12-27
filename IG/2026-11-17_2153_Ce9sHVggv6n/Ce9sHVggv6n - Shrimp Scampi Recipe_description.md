@@ -47,3 +47,16 @@ Angel Hair Pasta
 •
 •
 #shrimprecipes #shrimp @seafood_network #pasta #reels #reelsinstagram #reelsofinstagram #pasta #seafood #seafoodpasta #foodie #foodiesofinstagram #foodiegram #foodielife #foodie #blackfoodie #blackfoodies #blackfoodiesmatter #shrimpscampi #shrimpscampipasta #shrimppasta
+
+## Research
+
+* Verdict: Valid. This is a simple shrimp scampi recipe, and the ingredients are in the caption with the method in the video's narration, so there is nothing else to track down. It's a plausible quick recipe, though the shrimp bag size and pasta amount aren't given.
+* Checked: 2026-12-27 by claude-sonnet-5-6
+
+### Resources
+
+* [Shrimp scampi with angel hair (recipe in the post itself) (instagram.com)](https://instagram.com/reel/Ce9sHVggv6n/): video, in the post, not opened, high confidence. The saved note holds the full ingredient list from the caption and the method from the transcript; the reel itself was not reopened.
+
+### Not found
+
+No web search was done because the recipe is already in the post. The garlic confit video the creator offers in exchange for a comment was not looked for; plain minced garlic and olive oil is the stated substitute.
