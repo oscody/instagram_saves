@@ -52,3 +52,23 @@ And you'll never know you made it.
 👉 I created "Decoding Her Thoughts" so you can understand the psychology behind those moments before you repeat the same mistake.
 
 ✅️ CHECK THE LINK IN MY BIO...if you want to know what you might be missing.
+
+## Research
+
+* Verdict: Promo. The carousel is a funnel for the paid ebook "Decoding Her Thoughts". Asking real questions and opening up gradually are reasonable advice, but nothing shows these tactics "lead to sex", and step 10's no-question invitation skips checking that she actually wants to.
+* Checked: 2026-12-27 by claude-sonnet-5-6
+
+### Resources
+
+* [Decoding Her Thoughts: What Women Will Never Tell You (Masculine Magnetism ebook, Gumroad) (masculinemagnetism.gumroad.com)](https://masculinemagnetism.gumroad.com/l/Decoding-Her-Thoughts): product, found by search, verified, high confidence. The opened page's title and seller subdomain match the guide and creator; only the title loaded, and the $48+ price and six ratings come from a search summary.
+* [Huang et al. (2017), It Doesn't Hurt to Ask: Question-Asking Increases Liking (hks.harvard.edu)](https://www.hks.harvard.edu/centers/cpl/publications/it-doesnt-hurt-ask-question-asking-increases-liking): paper, found by search, not opened, medium confidence. Supports the curiosity advice only: follow-up questions went with more liking and second-date offers, not sex, and the speed-dating analysis has been disputed (seen in search results, not opened).
+
+### Already in IG saves
+
+* Similar: Web: [Seven deep questions for late night talk (instagram.com)](https://instagram.com/p/C7R1FHiS10o/) (`C7R1FHiS10o`). Seven deep late-night questions, including one about chemistry, for the same kind of intimate conversation.
+* Similar: Web: [10 Questions That Make Her Trust You Faster (instagram.com)](https://instagram.com/p/DXKChfPC_u3/) (`DXKChfPC_u3`). Ten questions to ask a woman to build trust, covering the same curiosity and vulnerability tactics.
+* Similar: Web: [Five conversation openers for approaching women (instagram.com)](https://instagram.com/p/DehXHtWvpWY/) (`DehXHtWvpWY`). Conversation lines for approaching women that also promote a creator's manual, sent after a comment.
+
+### Not found
+
+No free public copy of the ebook turned up. Its contents, refund terms and current price could not be checked on the sales page.

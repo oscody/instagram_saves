@@ -89,3 +89,12 @@ I highly recommend you follow them all: 👇
 23) @luxurylifestylemagazine
 
 Comment your favorite! 👇❤️💬
+
+## Research
+
+* Verdict: Nothing to find. This is a motivational habit checklist that is complete in the post itself, with no tool, guide, product or testable claim behind it. The caption's 23 accounts are a follow list, not a resource the slides depend on.
+* Checked: 2026-12-27 by claude-sonnet-5-6
+
+### Not found
+
+No web search was run and the recommended accounts were not checked. A vault search found no note on this post or its creator.
