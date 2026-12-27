@@ -50,3 +50,8 @@ An action-packed fantasy adventure filled with magic, powerful warriors, and an 
 ━━━━━━━━━━━━━━━━━━
 
 #DungeonAndFighter #AradSenki #FantasyAnime #ActionAnime #AnimeRecommendations
+
+## Research
+
+* Verdict: Nothing to find. This is an anime recommendation reel about Dungeon & Fighter: Slap-Up Party (Arad Senki), so it is entertainment with no tool, guide or product to find. The title, studios and episode count are the post's own and were not checked.
+* Checked: 2026-12-27 by claude-sonnet-5-6

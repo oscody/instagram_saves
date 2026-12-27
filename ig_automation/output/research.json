@@ -57954,5 +57954,358 @@
   "cost_usd": 0.2881341,
   "checked_at": "2026-12-27",
   "note": "2026-11-26_0914_DgJhBPvhO_g/DgJhBPvhO_g_description.md"
+ },
+ "DgK4YNiu1Yz": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The OpenMed psychiatric GWAS release and Google's MedGemma are real, but the OpenMed dataset pages now return 401 and the data carries PGC use limits. \"The medical revolution has begun\" is hype: these are summary statistics and developer starting-point models, not clinical tools.",
+  "resources": [
+   {
+    "name": "PGC download page (original source of the GWAS summary statistics)",
+    "url": "https://pgc.unc.edu/for-researchers/download-results/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Official source of the psychiatric genetics data in the post; it limits use to research, requires permission for commercial use and bans reposting the data."
+   },
+   {
+    "name": "OpenMed PGC Psychiatric GWAS Summary Statistics (Hugging Face collection)",
+    "url": "https://huggingface.co/collections/OpenMed/pgc-psychiatric-gwas-summary-statistics",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Describes about 1 billion rows of GWAS data as in the post, but it now shows no items and says the datasets are being transferred to the PGC."
+   },
+   {
+    "name": "Maziyar Panahi's X post announcing the data",
+    "url": "https://x.com/MaziyarPanahi/status/2041501396692873308",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The search result text matches the on-screen post (over 1 billion rows, now on Hugging Face, 12 disorder groups, 52 publications); not opened."
+   },
+   {
+    "name": "1.14 Billion Rows of Psychiatric Genetics Data (The Menon Lab write-up)",
+    "url": "https://themenonlab.blog/blog/pgc-psychiatric-gwas-huggingface-openmed",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Lists the 12 datasets and load command, though its per-dataset rows add to about 915 million, not 1.14 billion."
+   },
+   {
+    "name": "lighteternal/pgc-psychiatric-gwas-harmonized (third-party copy)",
+    "url": "https://huggingface.co/datasets/lighteternal/pgc-psychiatric-gwas-harmonized",
+    "kind": "other",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Public dataset of 226M harmonized rows that cites OpenMed repos as its source; it is not the full official release, and PGC terms forbid reposting."
+   },
+   {
+    "name": "MedGemma 1.5 4B (Hugging Face model card)",
+    "url": "https://huggingface.co/google/medgemma-1.5-4b-it",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Google's open medical text and image model named in the post; you must accept the Health AI Developer Foundations terms to download it."
+   },
+   {
+    "name": "Google DeepMind Gemma models page",
+    "url": "https://deepmind.google/models/gemma/",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The link shown in the post; it lists Gemma and MedGemma, including a newer MedGemma 2."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "GWAS data: get it from the PGC download page, choose the disorder and study (for example mdd2025 or scz2022), and tick the box agreeing to the terms. Most links go to figshare.",
+   "Follow the PGC terms: research use only unless the Data Access Committee approves commercial use, cite the publications, don't try to identify participants, and don't repost the data.",
+   "The post's \"one command\" was load_dataset(\"OpenMed/pgc-schizophrenia\") from the Python datasets library. The OpenMed pages returned 401 on 2026-12-27, so expect it to fail.",
+   "MedGemma: log in to Hugging Face and accept the Health AI Developer Foundations terms on the model page (approval is immediate).",
+   "Install transformers 4.50.0 or later plus accelerate, then load google/medgemma-1.5-4b-it with the image-text-to-text pipeline, or with AutoModelForImageTextToText and AutoProcessor.",
+   "CT, MRI and whole-slide images need preprocessing first; use the example notebooks linked on the model card.",
+   "Treat MedGemma output as preliminary. Validate it on your own representative data and don't use it directly for diagnosis or treatment."
+  ],
+  "not_found": "No official new home for the OpenMed datasets under a PGC Hugging Face account turned up. I couldn't open the OpenMed dataset cards (401), so the 1.14 billion row total is unconfirmed. I didn't open the X post or the Google en español post, and didn't download or run any data or model. No vault note or other saved post covers this.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.18329779999999996,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-26_0907_DgK4YNiu1Yz/DgK4YNiu1Yz_description.md"
+ },
+ "DeZwNTwCCsj": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Most tips are sound and match Anthropic's docs or real tools, but \"plan mode is being actively removed\" is overstated: the team floated the idea in September 2026 and plan mode still exists. The \"better than 99%\" and \"100 times easier\" claims are hype, and the reel offers no file or repo.",
+  "resources": [
+   {
+    "name": "Claude Code docs: How Claude remembers your project (CLAUDE.md)",
+    "url": "https://code.claude.com/docs/en/memory",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Gives the user-level file as ~/.claude/CLAUDE.md and advises under 200 lines per file, which supports tips 1-3 (the reel says 150)."
+   },
+   {
+    "name": "Claude Code docs: Best practices",
+    "url": "https://code.claude.com/docs/en/best-practices",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Says to keep CLAUDE.md short and hold only what Claude cannot work out from the code."
+   },
+   {
+    "name": "danyuchn/asd-ste100-skill",
+    "url": "https://github.com/danyuchn/asd-ste100-skill",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "MIT skill that applies ASD-STE100 rules; it is not the creator's rule, and it is aimed at rewriting text for agents more than at how Claude talks to you."
+   },
+   {
+    "name": "Wispr Flow",
+    "url": "https://wisprflow.ai",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The dictation tool named in the reel; the vendor claims 4x faster than typing. I used the known official domain and opened it."
+   },
+   {
+    "name": "Aqua Voice",
+    "url": "https://aquavoice.com",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The second dictation tool named in the reel, with a free tier of 2,000 words. I used the known official domain and opened it."
+   },
+   {
+    "name": "explainx: Claude Code may kill plan mode",
+    "url": "https://explainx.ai/blog/claude-code-kill-plan-mode-shift-tab-effort-levels-thariq-2026",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Reports a 23 September 2026 post by Thariq of the Claude Code team saying they were thinking of removing plan mode, with nothing decided."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/prompt - Interactive Technical Explainer.md",
+    "covers": "A prompt that already asks for explanations using about 80% of ASD-STE100, plus an interactive HTML explainer."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/Focus topics - coding agents and agent skills by claude.md",
+    "covers": "Advises reading the official Claude Code best-practices page, which covers plan mode and a short CLAUDE.md."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Dcwk8hBGDvv",
+    "relation": "same",
+    "why": "Same link: Claude Code docs: Best practices."
+   },
+   {
+    "shortcode": "Dgbh0ZTkXSo",
+    "relation": "same",
+    "why": "Same link: Claude Code docs: How Claude remembers your project (CLAUDE.md)."
+   },
+   {
+    "shortcode": "DZIH-XpOQPC",
+    "relation": "similar",
+    "why": "Covers Google AI Edge Eloquent, a free dictation app that does the same job as Wispr Flow or Aqua Voice."
+   },
+   {
+    "shortcode": "DcmuyLFJtCp",
+    "relation": "similar",
+    "why": "Uses CLAUDE.md as a short router to per-folder context files, much like the table-of-contents tip."
+   },
+   {
+    "shortcode": "DejwNU7sKwd",
+    "relation": "similar",
+    "why": "Lists Claude Code tips that include handling overnight decisions and handoff documents."
+   },
+   {
+    "shortcode": "DhJj2kShpoT",
+    "relation": "similar",
+    "why": "Gives Claude Code and Codex prompting tips, including a microphone for prompting and asking for simpler explanations."
+   }
+  ],
+  "steps": [
+   "Open the user-level file at ~/.claude/CLAUDE.md (it is in your home folder; on a Mac, Cmd+Shift+. shows hidden folders in Finder).",
+   "Add a style rule, for example: \"Talk to me in ASD-STE100 Simplified Technical English.\"",
+   "Optional skill: git clone https://github.com/danyuchn/asd-ste100-skill ~/.claude/skills/asd-ste100",
+   "Keep each CLAUDE.md under 200 lines (official target). For a table of contents, list document paths with a short description of each.",
+   "Do not use @path imports for that index if you want to save context, because imported files load at startup. Write paths in backticks instead.",
+   "Move rules that apply to only part of the code into .claude/rules/ files with a paths: field.",
+   "Plan mode still works (Shift+Tab, or claude --permission-mode plan) if you prefer it to a planning document."
+  ],
+  "not_found": "The creator's own CLAUDE.md rule, table-of-contents file and plan template are not published as far as I saw; one web search for the creator found nothing. I did not test the dictation speed figures independently.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.37150320000000003,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-25_2243_DeZwNTwCCsj/DeZwNTwCCsj_description.md"
+ },
+ "DfzWntNMxV-": {
+  "verdict": "promo",
+  "verdict_reason": "The reel is an ad for BASWE.Ai Engineer, Bashiri Smith's paid Skool community ($89/month). Practising one agent skill per project is sensible advice, but I found no public copy of the builds or roadmap.",
+  "resources": [
+   {
+    "name": "BASWE.Ai Engineer (Skool community)",
+    "url": "https://www.skool.com/baswe-ai/about",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The page matches the name and founder on screen and lists a paid AI engineering roadmap, portfolio projects, mock interviews and resume reviews at $89/month (rising to $97 on 2027-01-01); it shows no free agent list or code."
+   },
+   {
+    "name": "Building Effective Agents (Anthropic)",
+    "url": "https://www.anthropic.com/engineering/building-effective-agents",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Free alternative, not the post's resource: it covers tools, routing, orchestrator-workers, a generate-and-review loop and human checkpoints, and the vault already has a note on it."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/article - anthropic Building Effective LLM Agents.md",
+    "covers": "Notes on Anthropic's agent patterns, with LangGraph named as an implementation framework."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/Agentic Design Patterns.md",
+    "covers": "Antonio Gulli's agentic patterns book, a YouTube walkthrough of 20 patterns and a GitHub repo (as summarised in the saved post DOOPXukjDrm)."
+   },
+   {
+    "path": "2. Areas/AI/Multi-agent Systems.md",
+    "covers": "Only a link to LangGraph's multi-agent concepts page."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DOOPXukjDrm",
+    "relation": "similar",
+    "why": "It points to a free draft of an agentic design patterns book, a no-cost way to study agent patterns such as routing."
+   },
+   {
+    "shortcode": "DSu1cUilCiH",
+    "relation": "similar",
+    "why": "ByteByteGo's paid AI engineer course also teaches agents through hands-on projects, including routing, planning, memory and multi-agent patterns."
+   }
+  ],
+  "steps": [],
+  "not_found": "No public repo, code or free roadmap for the six agents or the researcher, writer and reviewer build. The roadmap is part of the paid membership. I did not search the GitHub repository API, and I did not check the founder's salary or member-earnings claims. The video frames were not viewed directly; I relied on the note's on-screen text.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1691593,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-25_1907_DfzWntNMxV-/DfzWntNMxV-_description.md"
+ },
+ "DfZ800uA_We": {
+  "verdict": "promo",
+  "verdict_reason": "This is a pitch for OpenAI's Dots, a real ChatGPT feature that can connect apps, use its own cloud computer and prepare pull requests. The \"a whole day down to a few minutes\" result is the creator's own unverified demo, and \"most intelligent and aligned model\" is marketing.",
+  "resources": [
+   {
+    "name": "OpenAI Dots (ChatGPT feature page)",
+    "url": "https://chatgpt.com/features/dots/",
+    "kind": "product",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: proactive assistants in ChatGPT with their own cloud computers, connected apps and work returned for review, matching the post; the page names no model."
+   },
+   {
+    "name": "Dots docs: Connect computers and apps",
+    "url": "https://learn.chatgpt.com/docs/dots/computers-and-apps",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: confirms the dot's own cloud computer and browser, and gives GitHub (preparing pull requests) and Gmail as plugin examples; Linear is not named."
+   },
+   {
+    "name": "Dots docs: Getting started",
+    "url": "https://learn.chatgpt.com/docs/dots/getting-started",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: official setup steps for creating a dot, connecting plugins and setting schedules."
+   },
+   {
+    "name": "OpenAI Help Center: Dots getting started (plans and limits)",
+    "url": "https://help.openai.com/en/articles/20001530-getting-started",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: lists Plus, Pro, Business, Enterprise, Edu and Healthcare access, with regional and usage limits."
+   },
+   {
+    "name": "DataCamp: OpenAI Dots explained",
+    "url": "https://www.datacamp.com/blog/openai-dots",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Third-party article that says dots run on GPT-6 Astra, as the post does."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/ytv - 11 AI Breakthroughs You Didn't Know Existed.md",
+    "covers": "A short entry on OpenAI Dots (a sponsored segment about persistent cloud agents) with the chatgpt.com/features/dots link; no setup steps."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DhLPsfATaC_",
+    "relation": "same",
+    "why": "A four-agent setup that includes \"Dot\" as a helper agent; its research note took this to be OpenAI Dots but did not confirm it."
+   },
+   {
+    "shortcode": "DgRlIXGtD0k",
+    "relation": "similar",
+    "why": "Covers open-source proactive agents such as CopilotKit's OpenDuet, which ask for approval before acting."
+   }
+  ],
+  "steps": [
+   "Check access: the Help Center lists Plus (rolling out gradually), Pro, Business and eligible Enterprise/Edu/Healthcare, with regional and usage limits. No comment on the reel is needed.",
+   "Open Dots in ChatGPT (desktop app or desktop browser is safest, mobile web isn't supported), then name your dot.",
+   "Connect the plugins you want, such as GitHub and Gmail, and check which account and permissions each one gets. For Linear, check that a plugin is available, as the docs page opened doesn't name it.",
+   "Set Custom Rules to allow, require approval for, or block specific actions.",
+   "Describe the handoff and give it the repo and sources. Suggested prompt, adapted from the reel: \"Compare the README with the current code, list mismatches and open PRs, and wait for my approval before preparing a draft PR.\"",
+   "If it needs a site login, use the private sign-in form or \"Take over\" its cloud browser. Connecting your own computer is optional.",
+   "Watch the Activity view, review each diff and draft PR before merging, and adjust or pause recurring work in the Scheduled view."
+  ],
+  "not_found": "The creator's time saving can't be checked, and their newsletter repo and prompts weren't looked for. Sources disagree on plan access: the DataCamp article describes a narrower launch (Pro and Business Premium) than the current Help Center page.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.168346,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-25_1054_DfZ800uA_We/DfZ800uA_We_description.md"
+ },
+ "DecuHnFTdMK": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is an anime recommendation reel about Dungeon & Fighter: Slap-Up Party (Arad Senki), so it is entertainment with no tool, guide or product to find. The title, studios and episode count are the post's own and were not checked.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.017593400000000002,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-25_1054_DecuHnFTdMK/DecuHnFTdMK_description.md"
  }
 }
