@@ -26,3 +26,8 @@ Go hit the link on bio for full cruise
 🎤: @eefomaa 
 
 #krakstv #krakscentral
+
+## Research
+
+* Verdict: Nothing to find. This is a comedy street-interview skit by @krakstv, with a caption teasing the full video through the link in bio. It names no tool, guide, product or factual claim to check.
+* Checked: 2026-12-27 by claude-sonnet-5-6

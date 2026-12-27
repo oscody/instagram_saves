@@ -59,3 +59,16 @@ How to:
 4. Keep in fridge for up to 5 days! Eat it for lunches all week long. 
 
 #vegan #pasta #saladrecipe #salad #pastasalad #saladsofinstagram #saladideas #mealprep #plantbaseddiet #plantbasedfood #plantbased #plantbasedmeals #healthymeal #healthymeals #healthfood #cleaneating #healthyeating #healthylifestyle #healthycooking #veganrecipes #veganrecipeshare #veganeats
+
+## Research
+
+* Verdict: Valid. The caption gives the full recipe, with ingredients, amounts and method, so nothing else is needed to make it; "life-changing" is just hype. The 5-day fridge life is at the upper end of the usual 3 to 5 days for pasta salad.
+* Checked: 2026-12-27 by claude-sonnet-5-6
+
+### Resources
+
+* [Vegan rotini pasta salad with yogurt-Dijon dressing (full recipe in the caption, @healthygirlkitchen) (instagram.com)](https://instagram.com/reel/CeweP3BJcW8/): other, in the post, not opened, high confidence. The saved caption lists all the ingredients, amounts and steps for 8 servings; the reel itself was not reopened.
+
+### Not found
+
+No copy of this recipe on the creator's website was found: two web searches showed none, and the healthygirlkitchen.com search page returned HTTP 403. The vault and the other saved descriptions had no pasta salad match by name.

@@ -54,3 +54,16 @@ METHOD
 3. Time to plate, make a bed of rice and place the cauliflower on top, sprinkle with sesame seeds and garnish with spring onion. 
 
 #vegan #vegandinner #veganrecipeshare #australianvegan #melbournevegan #vegansofmelbourne #aussievegan #veganrecipe #easyvegan #bangbangcauliflower #veganfoodie #veganbaddie #veganlife #vegansofig #plantbased #plantbasedrecipe #plantbaseddinner #dietculturedropout #wfpb #veganeats #bangbangsauce
+
+## Research
+
+* Verdict: Valid. The full recipe, with ingredients and method, is in the caption and looks workable, though I haven't tested it. It is marked as an ad for Eat Earthly's Melbourne meal kit, but you don't need the kit to cook it.
+* Checked: 2026-12-27 by claude-sonnet-5-6
+
+### Resources
+
+* [Bang Bang Cauliflower recipe (caption, credited to @eatearthly) (instagram.com)](https://instagram.com/reel/CegAX_oJ-_c/): guide, in the post, not opened, high confidence. The caption gives the serves-2 ingredients and the three-step method; I read it from the saved note and found no separate public copy from Eat Earthly.
+
+### Not found
+
+No Eat Earthly page for this recipe turned up, and eatearthly.com.au did not resolve when I tried it, so I couldn't confirm that the meal kit is still sold. The caption gives no amounts for the oil or rice.

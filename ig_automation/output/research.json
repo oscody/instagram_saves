@@ -57387,5 +57387,119 @@
   "cost_usd": 0.010565399999999999,
   "checked_at": "2026-12-27",
   "note": "2026-11-17_2153_CfHytNzMX96/CfHytNzMX96_description.md"
+ },
+ "CfCH6hCFt3v": {
+  "verdict": "promo",
+  "verdict_reason": "This is an ad for a ticketed Tequila Fest at Coney Art Walls in Brooklyn on Saturday, July 23. The year is not stated, but it matches 2022, so that event has most likely passed.",
+  "resources": [
+   {
+    "name": "Tequila Fest official site",
+    "url": "https://tequilafest.com",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The domain named in the caption opens a Tequila Fest site that mentions a Brooklyn event and lists New York City as returning in July 2027, with early access sign-up."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The original July 23 event page, ticket prices and a 2027 New York date or venue were not found on the site's page. No wider web search was done.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0317442,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-17_2153_CfCH6hCFt3v/CfCH6hCFt3v - The 1 Only Tequila Fest Returns_description.md"
+ },
+ "CeweP3BJcW8": {
+  "verdict": "valid",
+  "verdict_reason": "The caption gives the full recipe, with ingredients, amounts and method, so nothing else is needed to make it; \"life-changing\" is just hype. The 5-day fridge life is at the upper end of the usual 3 to 5 days for pasta salad.",
+  "resources": [
+   {
+    "name": "Vegan rotini pasta salad with yogurt-Dijon dressing (full recipe in the caption, @healthygirlkitchen)",
+    "url": "https://instagram.com/reel/CeweP3BJcW8/",
+    "kind": "other",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The saved caption lists all the ingredients, amounts and steps for 8 servings; the reel itself was not reopened."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No copy of this recipe on the creator's website was found: two web searches showed none, and the healthygirlkitchen.com search page returned HTTP 403. The vault and the other saved descriptions had no pasta salad match by name.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0684298,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-17_2153_CeweP3BJcW8/CeweP3BJcW8 - this pasta salad is lifechangingyoure going to_description.md"
+ },
+ "Ceoo-ePKYKX": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a comedy street-interview skit by @krakstv, with a caption teasing the full video through the link in bio. It names no tool, guide, product or factual claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.014925400000000002,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-17_2153_Ceoo-ePKYKX/Ceoo-ePKYKX - I can 100 guarantee you that this will be the best_description.md"
+ },
+ "CegAX_oJ-_c": {
+  "verdict": "valid",
+  "verdict_reason": "The full recipe, with ingredients and method, is in the caption and looks workable, though I haven't tested it. It is marked as an ad for Eat Earthly's Melbourne meal kit, but you don't need the kit to cook it.",
+  "resources": [
+   {
+    "name": "Bang Bang Cauliflower recipe (caption, credited to @eatearthly)",
+    "url": "https://instagram.com/reel/CegAX_oJ-_c/",
+    "kind": "guide",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The caption gives the serves-2 ingredients and the three-step method; I read it from the saved note and found no separate public copy from Eat Earthly."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No Eat Earthly page for this recipe turned up, and eatearthly.com.au did not resolve when I tried it, so I couldn't confirm that the meal kit is still sold. The caption gives no amounts for the oil or rice.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0807034,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-17_2153_CegAX_oJ-_c/CegAX_oJ-_c - Would you try bang bang cauliflower Recipe below_description.md"
+ },
+ "CeMNbqBuT4i": {
+  "verdict": "promo",
+  "verdict_reason": "This is a clothing store's ad for a Chicago Bulls mesh button-up, shorts and bucket hat. The store's site is live and carries the Pro Standard brand, but I couldn't confirm that this set is still sold.",
+  "resources": [
+   {
+    "name": "Era Clothing Store",
+    "url": "https://eraclothingstore.com",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The caption gives this domain; the site is Era Clothing Store, a Nashville streetwear and sportswear shop that lists Pro Standard, the brand hashtagged in the post."
+   },
+   {
+    "name": "Era Clothing Pro Standard collection",
+    "url": "https://eraclothingstore.com/collections/pro-standard",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "Linked from the store's navigation as the Pro Standard brand page, but it returned HTTP 429, so the Bulls set was not seen there."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The exact Bulls set's product page, price and stock: the Pro Standard collection page was rate-limited (HTTP 429).",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0290503,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-17_2153_CeMNbqBuT4i/CeMNbqBuT4i - Chicago ulls_description.md"
  }
 }
