@@ -57537,5 +57537,422 @@
   "cost_usd": 0.0261505,
   "checked_at": "2026-12-27",
   "note": "2026-11-17_2153_Ce9sHVggv6n/Ce9sHVggv6n - Shrimp Scampi Recipe_description.md"
+ },
+ "Dgbh0ZTkXSo": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The prompt is readable on the slides and its rules are sensible, and write-ups of the March 2026 leak do report an employee-only USER_TYPE \"ant\" flag. I found nothing showing this text is Anthropic's internal prompt: slide 2 itself says it follows the \"best practices\" of Anthropic engineers and Boris Cherny, so it reads as the author's own rule set.",
+  "resources": [
+   {
+    "name": "alex_prompter CLAUDE.md prompt (slides 2–6 of the carousel)",
+    "url": "https://instagram.com/p/Dgbh0ZTkXSo/",
+    "kind": "prompt",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "I viewed slides 2, 3 and 6, which show the prompt text with its install, rules, guardrails and dream sections; I found no public text copy."
+   },
+   {
+    "name": "The Claude Code Source Leak (alex000kim)",
+    "url": "https://alex000kim.com/posts/2026-03-31-claude-code-source-leak/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Confirms USER_TYPE 'ant' gating in the leaked code, though for a different mechanism, and does not show the carousel's rules."
+   },
+   {
+    "name": "The Leaked 'Employee-Grade' CLAUDE.md: How to Use It Today (DEV)",
+    "url": "https://dev.to/gentic_news/the-leaked-employee-grade-claudemd-how-to-use-it-today-5f92",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "An earlier public rule set making the same 'ant' claim, with overlapping verification and context rules; its wording differs and it says the claim is unconfirmed."
+   },
+   {
+    "name": "iamfakeguru/agent-md",
+    "url": "https://github.com/iamfakeguru/agent-md",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "A close alternative that adds hooks to enforce type-check, lint and tests; it is by the person the DEV article credits with the leak analysis, and its page does not mention the leak or this post."
+   },
+   {
+    "name": "Claude Code docs: How Claude remembers your project",
+    "url": "https://code.claude.com/docs/en/memory",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Official page: keep each CLAUDE.md under 200 lines, and only the first 200 lines or 25KB of MEMORY.md load at session start."
+   },
+   {
+    "name": "Piebald-AI/claude-code-system-prompts",
+    "url": "https://github.com/Piebald-AI/claude-code-system-prompts",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Its README lists Claude Code's own 'dream' memory consolidation prompts, which the carousel's dream section resembles in purpose; I read only the first part of the README."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/Botstack/openclaw - research.md",
+    "covers": "Only two X links from newsletters, one from alex_prompter; nothing on this prompt."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/Claude Learning.md",
+    "covers": "Links to a Claude auto-dream memory article (geeky-gadgets), which I did not open."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
+    "covers": "Has an unchecked item on the March 2026 Claude Code source leak claims."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DV8qasfDWXx",
+    "relation": "similar",
+    "why": "Another paste-in CLAUDE.md rules file sold on an Anthropic insider's name (Boris Cherny), which your note calls a third-party reconstruction."
+   },
+   {
+    "shortcode": "DVHiGM5DJRn",
+    "relation": "similar",
+    "why": "A CLAUDE.md workflow template with plan-first and verify-before-done rules, also attributed secondhand to Cherny."
+   },
+   {
+    "shortcode": "Dd15NcHvlNl",
+    "relation": "similar",
+    "why": "Uses the official prompt-audit command to clean up CLAUDE.md, the same job as the 'run dream' cleanup."
+   },
+   {
+    "shortcode": "DefIicBgCiv",
+    "relation": "similar",
+    "why": "Trims outdated CLAUDE.md rules with /doctor, a built-in alternative to the dream skill."
+   }
+  ],
+  "steps": [
+   "Back up ~/.claude/CLAUDE.md first, since the prompt appends its rules to that file.",
+   "Save slides 2–6 and drop them into Claude Code; slide 1 is the cover and slide 7 is the newsletter ad.",
+   "Read the 4-line plan before replying yes. It should append to CLAUDE.md (or AGENTS.md) without erasing anything and create ~/.claude/skills/dream/SKILL.md.",
+   "Compare the added text with the slides, as it is transcribed from images.",
+   "Cut rules that repeat or clash with your existing ones, and keep the file under 200 lines, as the official docs advise.",
+   "Type 'run dream' to get a Keep / Fix / Delete table of saved memory, and check it before approving any changes."
+  ],
+  "not_found": "No public text copy of the carousel prompt, and no source showing its wording is in the leaked Anthropic code. I did not inspect leaked source myself. I did not test the prompt, or the claim that it works in Cursor, Codex and Antigravity. Commenting \"AI\" is pitched as a weekly newsletter signup, and I did not check what it sends.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.47906119999999996,
+  "checked_at": "2026-12-27",
+  "note": "2026-12-02_0705_Dgbh0ZTkXSo/Dgbh0ZTkXSo - alexprompter Comment AI to get weekly AI_description.md"
+ },
+ "DgYZgTFhIuN": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The Higgsfield connector for Claude and the Claude for Open Source offer (6 months of Claude Ultra) are both real. The offer is only for people who qualify, video generations cost Higgsfield credits, and the post is a Higgsfield creator promo.",
+  "resources": [
+   {
+    "name": "Generate AI videos from Claude with Higgsfield MCP (official guide)",
+    "url": "https://higgsfield.ai/blog/Generate-AI-Videos-From-Claude-with-Higgsfield-MCP",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It gives the same custom connector setup, supplies the URL the post leaves out, and describes the 3-day trial and credit costs."
+   },
+   {
+    "name": "Higgsfield MCP (connector URL https://mcp.higgsfield.ai/mcp)",
+    "url": "https://higgsfield.ai/mcp",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Official page showing how to add Higgsfield to Claude as a custom connector."
+   },
+   {
+    "name": "Claude for Open Source application",
+    "url": "https://claude.com/contact-sales/claude-for-oss",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Official page offering 6 months of free Claude Ultra to qualifying open source maintainers and contributors."
+   },
+   {
+    "name": "Claude pricing",
+    "url": "https://claude.com/pricing",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Lists Ultra at $200 a month with 10x Pro weekly usage, matching the post's figures."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/VR Work/z-xr/higgsfield x chatgpt.md",
+    "covers": "Only two links, for the Higgsfield ChatGPT plugin and its blog post; nothing on the Claude connector or the open source offer."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DgvKeWmxESR",
+    "relation": "same",
+    "why": "Its research adds the same Higgsfield connector (mcp.higgsfield.ai/mcp) to Claude for video generation."
+   },
+   {
+    "shortcode": "DhTjBuizhH_",
+    "relation": "same",
+    "why": "Same link: Higgsfield MCP (connector URL https://mcp.higgsfield.ai/mcp)."
+   },
+   {
+    "shortcode": "DdVFEaEOPus",
+    "relation": "similar",
+    "why": "Generates Higgsfield video inside a ChatGPT chat through a plugin."
+   },
+   {
+    "shortcode": "Dg_QoGNxMKo",
+    "relation": "similar",
+    "why": "Uses the Higgsfield plugin inside ChatGPT to generate assets for a horror game."
+   }
+  ],
+  "steps": [
+   "In Claude (web or desktop), go to Customize or Settings → Connectors → Add custom connector. Name it Higgsfield and paste https://mcp.higgsfield.ai/mcp.",
+   "Click Connect and sign in to Higgsfield; no API key is needed. The free Claude plan allows one custom connector.",
+   "In a new chat, enable Higgsfield from the + menu and test it by asking for your credit balance.",
+   "In one message, describe the subject, action, camera movement, aspect ratio and length. You can name a model such as Seedance 2.5.",
+   "Ask Claude to state the credit cost and wait for your approval, as there is no built-in spending cap. A 10-second Seedance 2.5 clip is 70 credits at 720p and 160 at 1080p.",
+   "If you take the 3-day trial (eligible new users, card required), say \"cancel auto-renewal\" in Claude before it renews, if you don't want to pay.",
+   "For free Claude Ultra, apply at claude.com/contact-sales/claude-for-oss. You qualify with any one of: 500+ dependent repos, 100+ dependent packages or 200k+ monthly downloads; core committer on a major project; 100+ merged PRs to others' repos in 12 months; 20+ external contributors to your repo in 12 months; or OpenSSF criticality of 0.4+.",
+   "If you meet none of these, the page says you can still apply and explain how your project supports the ecosystem."
+  ],
+  "not_found": "The Cyber Monday 75% off deal could not be confirmed, and its stated date (November 30) has passed. The creator's DM links weren't seen, but public official pages cover both. The open source application page shows \"Apply now\" with no closing date.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.22337410000000005,
+  "checked_at": "2026-12-27",
+  "note": "2026-12-01_0918_DgYZgTFhIuN/DgYZgTFhIuN_description.md"
+ },
+ "DgXn8WiSMi1": {
+  "verdict": "valid",
+  "verdict_reason": "Google's own pages confirm the Feb 1, 2027 MCP/CLI rule, the 30-tool Gmail server, the quotas and the $0.10 to $0.50 pricing. The reel leaves out the exception for admin-certified internal tools, and the 30-day limit covers derived data such as embeddings, memory indexes and profiles, not all your Google data.",
+  "resources": [
+   {
+    "name": "Google Workspace AI Tools Addendum",
+    "url": "https://workspace.google.com/terms/ai-tools/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official terms (last modified Dec 21, 2026) require a Google MCP for AI-driven tools, set the 30-day and no-training limits, allow immediate cut-off and exempt admin-certified tools."
+   },
+   {
+    "name": "Workspace Updates announcement: MCP servers, CLI and usage tiers",
+    "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Google's Nov 24, 2026 post says AI agents must use Workspace MCP servers or the CLI, with enforcement from Feb 1 and billing from Apr 1, 2027."
+   },
+   {
+    "name": "Set up the Gmail MCP server",
+    "url": "https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It gives the server URL shown in the reel, lists 30 tools and describes the 'AI-powered agent' OAuth setting."
+   },
+   {
+    "name": "Usage tiers and quotas",
+    "url": "https://developers.google.com/workspace/guides/quota-usage-tiers",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Confirms 5,000 requests a day per project per product, and that direct REST calls by external agents are held to Standard limits."
+   },
+   {
+    "name": "Workspace API and MCP pricing",
+    "url": "https://developers.google.com/workspace/guides/quota-pricing",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Lists $0.10, $0.20, $0.25 and $0.50 per 1,000 requests, with Scaled MCP billed from the first request from Apr 1, 2027."
+   },
+   {
+    "name": "Google Workspace CLI (gwscli)",
+    "url": "https://developers.google.com/workspace/guides/workspace-cli",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "This is the official command-line route the reel mentions; it is separate from the community `gws` tool on GitHub."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/2026-09-10 CLADE - mcp servers and scope.md",
+    "covers": "Notes that Gmail, Calendar and Drive are account-level claude.ai connectors in your setup. It says nothing about this rule."
+   },
+   {
+    "path": "2. Areas/Botstack/matthew_berman - openclaw setup.md",
+    "covers": "An agent setup that lists the Gmail API or IMAP plus Google Calendar as data sources on a daily cron. If built on the Gmail API, this rule would apply to it."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DfSKSKUNroJ",
+    "relation": "similar",
+    "why": "It uses the Composio connector to link an agent to Gmail, a third-party route to the same job; I did not check how the new terms apply to Composio."
+   }
+  ],
+  "steps": [
+   "Check whether your agent calls the Gmail, Drive or Calendar REST APIs directly; move it before Feb 1, 2027. Tools certified by a Workspace admin under the internal-use exception are exempt.",
+   "In a Google Cloud project, run `gcloud services enable gmail.googleapis.com gmailmcp.googleapis.com --project=PROJECT_ID`. For a single account, the console's Personal mode setup does this and creates the OAuth client.",
+   "Create an OAuth client with 'Use this client for an AI-powered agent' selected; without it, requests can fail with 'invalid token'.",
+   "Add only the scopes you need: gmail.readonly, gmail.compose, gmail.modify, and gmail.settings.basic for filters.",
+   "Connect the agent to https://gmailmcp.googleapis.com/mcp/v1 (Streamable HTTP, OAuth 2.0).",
+   "For terminal agents, use gwscli instead: `npm install -g @googleworkspace/gwscli`, then `gwscli auth setup` and `gwscli auth login --bundle=readonly`.",
+   "Watch quota: on the paid Scaled tier, MCP has no free allowance, and each `search_threads` or `list_drafts` call counts as 10 billing units.",
+   "Delete stored embeddings, memory indexes and profiles within 30 days, delete data when access is revoked, and don't train on it. Screen incoming email for prompt injection."
+  ],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2502731,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-30_1436_DgXn8WiSMi1/DgXn8WiSMi1_description.md"
+ },
+ "DgOoA0pvVE4": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The course is real and Stanford CS 153 lectures are on YouTube, with Jensen Huang, Sam Altman and Satya Nadella among them. Karpathy is on the official speaker list, but I found no recording of him, and he is not among the 13 lectures listed in a 25 September 2026 snapshot of the playlist.",
+  "resources": [
+   {
+    "name": "Stanford CS 153: Frontier Systems course site",
+    "url": "https://cs153.stanford.edu",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: Spring 2026 speaker list includes Karpathy, Jensen Huang, Sam Altman and the other names on the post's slide."
+   },
+   {
+    "name": "Stanford CS153 Frontier Systems YouTube playlist",
+    "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rN447WKQ5oz_YdYbS74M5IA",
+    "kind": "video",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The link came from a study-notes repo; opening it showed only the title 'Stanford CS153 Frontier Systems - YouTube', so the video list was not read from YouTube itself."
+   },
+   {
+    "name": "az9713/cs153-frontier-systems-notes (unofficial study notes)",
+    "url": "https://github.com/az9713/cs153-frontier-systems-notes",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Opened it: an independent companion listing 13 recorded lectures and speakers, with the playlist link; it is not official Stanford material."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DcwqmmmR9MK",
+    "relation": "same",
+    "why": "Same link: Stanford CS153 Frontier Systems YouTube playlist."
+   },
+   {
+    "shortcode": "De8sn7XjKzB",
+    "relation": "same",
+    "why": "Same link: Stanford CS153 Frontier Systems YouTube playlist."
+   },
+   {
+    "shortcode": "Dgd6fSqA-Ek",
+    "relation": "similar",
+    "why": "Free Stanford AI lecture on YouTube by Karpathy (CS25, Introduction to Transformers)."
+   },
+   {
+    "shortcode": "DhIwTrXO55K",
+    "relation": "similar",
+    "why": "Another free Stanford AI course on YouTube (CS329Z, Engineering AI Agents)."
+   }
+  ],
+  "steps": [
+   "Open the playlist: https://www.youtube.com/playlist?list=PLoROMvodv4rN447WKQ5oz_YdYbS74M5IA. No comment, DM or bio link is needed.",
+   "Check cs153.stanford.edu for the speaker list and course details.",
+   "Recorded talks listed as of 25 Sep 2026 include Jensen Huang (compute and co-design), Sam Altman (scale and AGI), Satya Nadella (frontier ecosystem) and Amin Vahdat (value per gigawatt).",
+   "Others in that list: Garry Tan and Diana Hu, Ben Horowitz, Andreas Blattmann, Mati Staniszewski, Amit Jain, Joe Sullivan, Scott Nolan, Nikhyl Singhal and Anjney Midha.",
+   "Optional: use the unofficial notes repo (github.com/az9713/cs153-frontier-systems-notes) for worked examples and exercises."
+  ],
+  "not_found": "No Karpathy CS 153 recording was found. The YouTube playlist's video list could not be read directly, so later additions were not checked. The creator's bio highlight link was not opened.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.15625450000000002,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-26_2347_DgOoA0pvVE4/DgOoA0pvVE4_description.md"
+ },
+ "DgJhBPvhO_g": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Putting the right role and skill keywords on your profile so recruiter searches find you is sound, and LinkedIn documents Boolean search. The 33-company result is self-reported, and I found no evidence that heavy repetition of keywords helps.",
+  "resources": [
+   {
+    "name": "LinkedIn Help: Use Boolean search on LinkedIn",
+    "url": "https://www.linkedin.com/help/linkedin/answer/75814",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Official page documenting AND, OR, NOT, quotes and parentheses, the syntax in the post's example search string; it is not the creator's own material."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/Career Development/Career coach/Clementina Adetoro/6 Job Search Strategy & Linkedin Review - Notes by Gemini - 2026_04_02.md",
+    "covers": "Records that you updated your LinkedIn headline and About section (photo still to add), with advice to treat your profile as a portfolio; no keyword method."
+   },
+   {
+    "path": "2. Areas/Career Development/Career Job/Townhouse Partners/Technology Leader/5 Things to Impress Hiring Managers - Technology Leader.md",
+    "covers": "Advises using the phrases recruiters and ATS search for in your LinkedIn headline and summary, where accurate."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DJwJ5ApIm_o",
+    "relation": "similar",
+    "why": "ChatGPT prompts for a keyword-rich, recruiter-friendly LinkedIn headline and profile."
+   },
+   {
+    "shortcode": "DTN5I6dEt7f",
+    "relation": "similar",
+    "why": "ChatGPT prompts that include optimising profile keywords for recruiter searches."
+   },
+   {
+    "shortcode": "DV8Ci9mCs93",
+    "relation": "similar",
+    "why": "Six AI prompts, written out on the slides, for a LinkedIn profile that shows up in recruiter searches, including a missing-keyword audit."
+   },
+   {
+    "shortcode": "DV8p4Pqgodm",
+    "relation": "similar",
+    "why": "Claude prompts that rewrite the headline, About, skills keywords and experience to draw recruiter messages."
+   },
+   {
+    "shortcode": "DgfxjTZsH2X",
+    "relation": "similar",
+    "why": "Pulls common recruiter keywords from job descriptions and adds them to the headline, About, experience and skills."
+   }
+  ],
+  "steps": [
+   "Collect job descriptions for your target role and note the titles, skills and domain terms that repeat (from the related saved post DgfxjTZsH2X).",
+   "Put the terms that are true for you in your headline, About section, experience entries and skills.",
+   "To test, search LinkedIn with a string like (\"Senior Product Manager\" OR \"Platform PM\") AND (API OR SDK) AND (\"B2B SaaS\" OR Cloud), swapping in your own field's terms.",
+   "Type AND, OR and NOT in capitals and use quotes for exact phrases; wildcards (*) and the + and - operators are not supported."
+  ],
+  "not_found": "The creator's earlier how-to videos and keyword document were not found, and none of your saved posts by this handle turned up in the search. The outreach from 33 companies, including Google, cannot be checked. I found no official LinkedIn guidance on keyword repetition.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2881341,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-26_0914_DgJhBPvhO_g/DgJhBPvhO_g_description.md"
  }
 }

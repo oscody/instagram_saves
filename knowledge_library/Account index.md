@@ -1,11 +1,11 @@
 # Account index
 
-Built 2026-12-27 by `ig_automation/accounts.py` from 1931 posts across 1314 accounts.
+Built 2026-12-27 by `ig_automation/accounts.py` from 1941 posts across 1320 accounts.
 
 * **Useful** is the share of researched posts with a Valid or Partly valid verdict, out of the posts that had something to find. **Fun** posts (verdict Nothing to find: music, comedy, personal) are not counted against it.
 * **Comment to get it** counts posts that only send the resource after a comment or DM, and that research could not find anywhere else (from `ig_automation/output/dead_ends.json`).
 * **Last 90 days** counts saves since 2026-09-28.
-* 246 accounts have 2 or more saves and are listed below. 1068 accounts have a single save (see `accounts.json`).
+* 246 accounts have 2 or more saves and are listed below. 1074 accounts have a single save (see `accounts.json`).
 
 ## Best sources
 
@@ -151,6 +151,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [lostandlucky](https://instagram.com/lostandlucky/) | 8 | 4 | 100% | 2 | 0 | 0 | 2 | 2026-12-10 | Claude Usage, Settings and Claims, Coding Agent Configuration and Workflows |
 | [benkimball.ai](https://instagram.com/benkimball.ai/) | 7 | 6 | 86% | 2 | 0 | 1 | 0 | 2026-12-15 | Agent Frameworks and AI Tool References, AI Video Generation and Production |
 | [donalleniii](https://instagram.com/donalleniii/) | 7 | 4 | 71% | 2 | 0 | 2 | 0 | 2026-12-22 | Video Reconstruction, Motion Capture and Animation, Writing and Storytelling |
+| [wutronicai](https://instagram.com/wutronicai/) | 7 | 4 | 83% | 2 | 0 | 0 | 0 | 2026-12-20 | Game Development and Games Showcase, Video Reconstruction, Motion Capture and Animation |
 | [jonathanwordsofwisdom](https://instagram.com/jonathanwordsofwisdom/) | 7 | 3 | 67% | 1 | 1 | 1 | 1 | 2026-12-02 | Resume, Cover Letter and Job Matching, Job Search Strategy and Outreach |
 | [simplydigital.gr](https://instagram.com/simplydigital.gr/) | 7 | 1 | 57% | 2 | 0 | 3 | 0 | 2026-12-18 | AI Image Generation and Creative Showcases, Business Ideas, Startups and Management |
 | [techtalkuk](https://instagram.com/techtalkuk/) | 7 | 1 | 100% | 0 | 0 | 0 | 0 | 2026-12-04 | Resume, Cover Letter and Job Matching |
@@ -164,6 +165,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [itsscoachk](https://instagram.com/itsscoachk/) | 6 | 0 | 67% | 0 | 1 | 1 | 0 | 2026-07-02 | Grants, Funding and Business Credit |
 | [nybucketlist](https://instagram.com/nybucketlist/) | 6 | 0 | 50% | 0 | 1 | 0 | 0 | 2026-09-14 | NYC and Regional Outings |
 | [purplehighways](https://instagram.com/purplehighways/) | 6 | 0 | 80% | 1 | 1 | 0 | 1 | 2025-05-14 |  |
+| [alex_prompter](https://instagram.com/alex_prompter/) | 5 | 5 | 100% | 1 | 0 | 0 | 0 | 2026-12-24 |  |
 | [asharasjad](https://instagram.com/asharasjad/) | 5 | 5 | 100% | 2 | 0 | 0 | 0 | 2026-12-24 |  |
 | [index.opensource](https://instagram.com/index.opensource/) | 5 | 5 | 100% | 5 | 0 | 0 | 0 | 2026-10-13 | Video Reconstruction, Motion Capture and Animation, 3D Modeling and World Generation |
 | [thedigitalkinggg](https://instagram.com/thedigitalkinggg/) | 5 | 3 | 100% | 0 | 0 | 0 | 0 | 2026-12-19 | Coding Agent Configuration and Workflows, AI Study, Analysis and Reflection Prompts |
@@ -171,12 +173,11 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [gptprompts.ai](https://instagram.com/gptprompts.ai/) | 5 | 2 | 80% | 0 | 1 | 0 | 0 | 2026-12-19 | AI Study, Analysis and Reflection Prompts, Prompting and AI Output Evaluation |
 | [heystevetan](https://instagram.com/heystevetan/) | 5 | 2 | 100% | 2 | 0 | 0 | 0 | 2026-12-17 | Agent Frameworks and AI Tool References, AI Services and Business Automation |
 | [sheeloveskp](https://instagram.com/sheeloveskp/) | 5 | 2 |  | 0 | 0 | 0 | 5 | 2026-11-17 | Music, DJ and Dance |
-| [wutronicai](https://instagram.com/wutronicai/) | 5 | 2 | 80% | 2 | 0 | 0 | 0 | 2026-12-20 | Game Development and Games Showcase, Video Reconstruction, Motion Capture and Animation |
 | [evolving.ai](https://instagram.com/evolving.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-12-14 | Game Development and Games Showcase, AI Models, Research and Industry News |
 | [justyn.ai](https://instagram.com/justyn.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-10-07 | AI Services and Business Automation, Coding Agent Configuration and Workflows |
-| [alex_prompter](https://instagram.com/alex_prompter/) | 4 | 4 | 100% | 1 | 0 | 0 | 0 | 2026-12-24 |  |
 | [askgpts](https://instagram.com/askgpts/) | 4 | 4 | 100% | 2 | 0 | 0 | 0 | 2026-12-15 |  |
 | [nocodealex](https://instagram.com/nocodealex/) | 4 | 4 | 75% | 1 | 0 | 1 | 0 | 2026-10-23 | Coding Agent Configuration and Workflows, Resume, Cover Letter and Job Matching |
+| [sheni_icg](https://instagram.com/sheni_icg/) | 4 | 4 | 100% | 0 | 0 | 0 | 0 | 2026-12-18 |  |
 | [frencht0asty](https://instagram.com/frencht0asty/) | 4 | 3 | 75% | 1 | 1 | 0 | 0 | 2026-11-17 | NYC and Regional Outings |
 | [gittrend.io](https://instagram.com/gittrend.io/) | 4 | 3 | 100% | 4 | 0 | 0 | 0 | 2026-10-27 | Agent Skills, Memory and Knowledge Libraries, AI Video Generation and Production |
 | [jackroberts___](https://instagram.com/jackroberts___/) | 4 | 3 | 100% | 3 | 0 | 0 | 0 | 2026-12-10 | Agent Skills, Memory and Knowledge Libraries, Coding Agent Configuration and Workflows |
@@ -196,7 +197,6 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [jaketheaioptimist](https://instagram.com/jaketheaioptimist/) | 3 | 3 | 100% | 0 | 0 | 0 | 0 | 2026-12-17 |  |
 | [pathsofstoicism](https://instagram.com/pathsofstoicism/) | 3 | 3 | 100% | 0 | 0 | 0 | 2 | 2026-12-02 |  |
 | [pearlymichi](https://instagram.com/pearlymichi/) | 3 | 3 | 100% | 1 | 0 | 0 | 1 | 2026-10-28 | Recipes and Food Reviews |
-| [sheni_icg](https://instagram.com/sheni_icg/) | 3 | 3 | 100% | 0 | 0 | 0 | 0 | 2026-12-18 |  |
 | [stridejosh.ai](https://instagram.com/stridejosh.ai/) | 3 | 3 | 33% | 1 | 2 | 0 | 0 | 2026-12-22 | Game Development and Games Showcase |
 | [tash.putyouon](https://instagram.com/tash.putyouon/) | 3 | 3 | 100% | 2 | 0 | 0 | 0 | 2026-11-17 |  |
 | [theaiautomationsociety](https://instagram.com/theaiautomationsociety/) | 3 | 3 | 100% | 2 | 0 | 0 | 1 | 2026-12-23 |  |

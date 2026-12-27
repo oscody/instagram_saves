@@ -1639,6 +1639,68 @@
    ]
   },
   {
+   "account": "wutronicai",
+   "saves": 7,
+   "recent": 4,
+   "first_saved": "2026-07-09",
+   "last_saved": "2026-12-20",
+   "valid": 2,
+   "useful": 5,
+   "noise": 0,
+   "useful_share": 0.83,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 1,
+   "verdicts": {
+    "Unresolved": 1,
+    "Partly valid": 3,
+    "Not researched": 1,
+    "Valid": 2
+   },
+   "topics": [
+    "Game Development and Games Showcase",
+    "Video Reconstruction, Motion Capture and Animation",
+    "AI Models, Research and Industry News"
+   ],
+   "posts": [
+    {
+     "shortcode": "DhKGl6-v15O",
+     "saved": "2026-12-20",
+     "note": "2026-12-20_0810_DhKGl6-v15O/DhKGl6-v15O_description.md"
+    },
+    {
+     "shortcode": "DgOoA0pvVE4",
+     "saved": "2026-11-26",
+     "note": "2026-11-26_2347_DgOoA0pvVE4/DgOoA0pvVE4_description.md"
+    },
+    {
+     "shortcode": "DgK4YNiu1Yz",
+     "saved": "2026-11-26",
+     "note": "2026-11-26_0907_DgK4YNiu1Yz/DgK4YNiu1Yz_description.md"
+    },
+    {
+     "shortcode": "DeTXC43OIpB",
+     "saved": "2026-10-11",
+     "note": "2026-10-11_1750_DeTXC43OIpB/DeTXC43OIpB_description.md"
+    },
+    {
+     "shortcode": "DbORY7-OLjT",
+     "saved": "2026-09-06",
+     "note": "2026-09-06_2315_DbORY7-OLjT/DbORY7-OLjT - so the actual creating of the video game has_description.md"
+    },
+    {
+     "shortcode": "DaswYSQuDL6",
+     "saved": "2026-09-06",
+     "note": "2026-09-06_2237_DaswYSQuDL6/DaswYSQuDL6 - an opensource game engine built from the ground up_description.md"
+    },
+    {
+     "shortcode": "DadNwl5uCIY",
+     "saved": "2026-07-09",
+     "note": "2026-07-09_1204_DadNwl5uCIY/DadNwl5uCIY - Hugging bay is live_description.md"
+    }
+   ]
+  },
+  {
    "account": "jonathanwordsofwisdom",
    "saves": 7,
    "recent": 3,
@@ -2374,6 +2436,52 @@
    ]
   },
   {
+   "account": "alex_prompter",
+   "saves": 5,
+   "recent": 5,
+   "first_saved": "2026-12-02",
+   "last_saved": "2026-12-24",
+   "valid": 1,
+   "useful": 5,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 4,
+    "Valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DhTiav0o1mC",
+     "saved": "2026-12-24",
+     "note": "2026-12-24_1300_DhTiav0o1mC/DhTiav0o1mC - alexprompter Comment AI to get weekly AI_description.md"
+    },
+    {
+     "shortcode": "DgrBC7zEaLp",
+     "saved": "2026-12-21",
+     "note": "2026-12-21_1510_DgrBC7zEaLp/DgrBC7zEaLp - alexprompter Comment AI to get your weekly AI_description.md"
+    },
+    {
+     "shortcode": "DhGeuQOHkl-",
+     "saved": "2026-12-18",
+     "note": "2026-12-18_2035_DhGeuQOHkl-/DhGeuQOHkl- - alexprompter Comment AI to get weekly AI_description.md"
+    },
+    {
+     "shortcode": "DgfDttVkZ3-",
+     "saved": "2026-12-03",
+     "note": "2026-12-03_1302_DgfDttVkZ3-/DgfDttVkZ3- - alexprompter Comment AI to get weekly AI_description.md"
+    },
+    {
+     "shortcode": "Dgbh0ZTkXSo",
+     "saved": "2026-12-02",
+     "note": "2026-12-02_0705_Dgbh0ZTkXSo/Dgbh0ZTkXSo - alexprompter Comment AI to get weekly AI_description.md"
+    }
+   ]
+  },
+  {
    "account": "asharasjad",
    "saves": 5,
    "recent": 5,
@@ -2715,57 +2823,6 @@
    ]
   },
   {
-   "account": "wutronicai",
-   "saves": 5,
-   "recent": 2,
-   "first_saved": "2026-07-09",
-   "last_saved": "2026-12-20",
-   "valid": 2,
-   "useful": 4,
-   "noise": 0,
-   "useful_share": 0.8,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 1,
-   "verdicts": {
-    "Unresolved": 1,
-    "Valid": 2,
-    "Partly valid": 2
-   },
-   "topics": [
-    "Game Development and Games Showcase",
-    "Video Reconstruction, Motion Capture and Animation",
-    "AI Models, Research and Industry News"
-   ],
-   "posts": [
-    {
-     "shortcode": "DhKGl6-v15O",
-     "saved": "2026-12-20",
-     "note": "2026-12-20_0810_DhKGl6-v15O/DhKGl6-v15O_description.md"
-    },
-    {
-     "shortcode": "DeTXC43OIpB",
-     "saved": "2026-10-11",
-     "note": "2026-10-11_1750_DeTXC43OIpB/DeTXC43OIpB_description.md"
-    },
-    {
-     "shortcode": "DbORY7-OLjT",
-     "saved": "2026-09-06",
-     "note": "2026-09-06_2315_DbORY7-OLjT/DbORY7-OLjT - so the actual creating of the video game has_description.md"
-    },
-    {
-     "shortcode": "DaswYSQuDL6",
-     "saved": "2026-09-06",
-     "note": "2026-09-06_2237_DaswYSQuDL6/DaswYSQuDL6 - an opensource game engine built from the ground up_description.md"
-    },
-    {
-     "shortcode": "DadNwl5uCIY",
-     "saved": "2026-07-09",
-     "note": "2026-07-09_1204_DadNwl5uCIY/DadNwl5uCIY - Hugging bay is live_description.md"
-    }
-   ]
-  },
-  {
    "account": "evolving.ai",
    "saves": 5,
    "recent": 1,
@@ -2869,47 +2926,6 @@
    ]
   },
   {
-   "account": "alex_prompter",
-   "saves": 4,
-   "recent": 4,
-   "first_saved": "2026-12-03",
-   "last_saved": "2026-12-24",
-   "valid": 1,
-   "useful": 4,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 3,
-    "Valid": 1
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "DhTiav0o1mC",
-     "saved": "2026-12-24",
-     "note": "2026-12-24_1300_DhTiav0o1mC/DhTiav0o1mC - alexprompter Comment AI to get weekly AI_description.md"
-    },
-    {
-     "shortcode": "DgrBC7zEaLp",
-     "saved": "2026-12-21",
-     "note": "2026-12-21_1510_DgrBC7zEaLp/DgrBC7zEaLp - alexprompter Comment AI to get your weekly AI_description.md"
-    },
-    {
-     "shortcode": "DhGeuQOHkl-",
-     "saved": "2026-12-18",
-     "note": "2026-12-18_2035_DhGeuQOHkl-/DhGeuQOHkl- - alexprompter Comment AI to get weekly AI_description.md"
-    },
-    {
-     "shortcode": "DgfDttVkZ3-",
-     "saved": "2026-12-03",
-     "note": "2026-12-03_1302_DgfDttVkZ3-/DgfDttVkZ3- - alexprompter Comment AI to get weekly AI_description.md"
-    }
-   ]
-  },
-  {
    "account": "askgpts",
    "saves": 4,
    "recent": 4,
@@ -2993,6 +3009,47 @@
      "shortcode": "Dd15NcHvlNl",
      "saved": "2026-10-05",
      "note": "2026-10-05_1409_Dd15NcHvlNl/Dd15NcHvlNl - Comment AUDIT and Ill DM you the command and the_description.md"
+    }
+   ]
+  },
+  {
+   "account": "sheni_icg",
+   "saves": 4,
+   "recent": 4,
+   "first_saved": "2026-11-02",
+   "last_saved": "2026-12-18",
+   "valid": 0,
+   "useful": 3,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 3,
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DhECBiUM6zg",
+     "saved": "2026-12-18",
+     "note": "2026-12-18_1109_DhECBiUM6zg/DhECBiUM6zg_description.md"
+    },
+    {
+     "shortcode": "DeZwNTwCCsj",
+     "saved": "2026-11-25",
+     "note": "2026-11-25_2243_DeZwNTwCCsj/DeZwNTwCCsj_description.md"
+    },
+    {
+     "shortcode": "DfkyVD2MWT4",
+     "saved": "2026-11-11",
+     "note": "2026-11-11_1356_DfkyVD2MWT4/DfkyVD2MWT4_description.md"
+    },
+    {
+     "shortcode": "DejwNU7sKwd",
+     "saved": "2026-11-02",
+     "note": "2026-11-02_0700_DejwNU7sKwd/DejwNU7sKwd_description.md"
     }
    ]
   },
@@ -3767,41 +3824,6 @@
      "shortcode": "Dc69Fi3OuiW",
      "saved": "2026-10-03",
      "note": "2026-10-03_0017_Dc69Fi3OuiW/Dc69Fi3OuiW - zest sushi in manhattan_description.md"
-    }
-   ]
-  },
-  {
-   "account": "sheni_icg",
-   "saves": 3,
-   "recent": 3,
-   "first_saved": "2026-11-02",
-   "last_saved": "2026-12-18",
-   "valid": 0,
-   "useful": 3,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 3
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "DhECBiUM6zg",
-     "saved": "2026-12-18",
-     "note": "2026-12-18_1109_DhECBiUM6zg/DhECBiUM6zg_description.md"
-    },
-    {
-     "shortcode": "DfkyVD2MWT4",
-     "saved": "2026-11-11",
-     "note": "2026-11-11_1356_DfkyVD2MWT4/DfkyVD2MWT4_description.md"
-    },
-    {
-     "shortcode": "DejwNU7sKwd",
-     "saved": "2026-11-02",
-     "note": "2026-11-02_0700_DejwNU7sKwd/DejwNU7sKwd_description.md"
     }
    ]
   },
@@ -12740,6 +12762,31 @@
    ]
   },
   {
+   "account": "eclipseotaku__",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-11-25",
+   "last_saved": "2026-11-25",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DecuHnFTdMK",
+     "saved": "2026-11-25",
+     "note": "2026-11-25_1054_DecuHnFTdMK/DecuHnFTdMK_description.md"
+    }
+   ]
+  },
+  {
    "account": "eluna.ai",
    "saves": 1,
    "recent": 1,
@@ -14789,6 +14836,31 @@
    ]
   },
   {
+   "account": "khalidxah",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-11-30",
+   "last_saved": "2026-11-30",
+   "valid": 1,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DgXn8WiSMi1",
+     "saved": "2026-11-30",
+     "note": "2026-11-30_1436_DgXn8WiSMi1/DgXn8WiSMi1_description.md"
+    }
+   ]
+  },
+  {
    "account": "kicks.force.shop",
    "saves": 1,
    "recent": 1,
@@ -14889,6 +14961,31 @@
      "shortcode": "DduQBWyxq2m",
      "saved": "2026-10-15",
      "note": "2026-10-15_0427_DduQBWyxq2m/DduQBWyxq2m_description.md"
+    }
+   ]
+  },
+  {
+   "account": "kproductmanager",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-11-26",
+   "last_saved": "2026-11-26",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DgJhBPvhO_g",
+     "saved": "2026-11-26",
+     "note": "2026-11-26_0914_DgJhBPvhO_g/DgJhBPvhO_g_description.md"
     }
    ]
   },
@@ -17962,6 +18059,31 @@
    ]
   },
   {
+   "account": "skool_com",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-11-25",
+   "last_saved": "2026-11-25",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DfzWntNMxV-",
+     "saved": "2026-11-25",
+     "note": "2026-11-25_1907_DfzWntNMxV-/DfzWntNMxV-_description.md"
+    }
+   ]
+  },
+  {
    "account": "slickcityseldenny",
    "saves": 1,
    "recent": 1,
@@ -18420,6 +18542,31 @@
    ]
   },
   {
+   "account": "sujar.tech",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-01",
+   "last_saved": "2026-12-01",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DgYZgTFhIuN",
+     "saved": "2026-12-01",
+     "note": "2026-12-01_0918_DgYZgTFhIuN/DgYZgTFhIuN_description.md"
+    }
+   ]
+  },
+  {
    "account": "sunny4earth",
    "saves": 1,
    "recent": 1,
@@ -18770,6 +18917,31 @@
      "shortcode": "CtN9EFAtVvu",
      "saved": "2026-11-17",
      "note": "2026-11-17_2153_CtN9EFAtVvu/CtN9EFAtVvu - This was so much fun_description.md"
+    }
+   ]
+  },
+  {
+   "account": "the.wisepup",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-11-25",
+   "last_saved": "2026-11-25",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DfZ800uA_We",
+     "saved": "2026-11-25",
+     "note": "2026-11-25_1054_DfZ800uA_We/DfZ800uA_We_description.md"
     }
    ]
   },
