@@ -1,11 +1,11 @@
 # Account index
 
-Built 2026-12-27 by `ig_automation/accounts.py` from 1919 posts across 1303 accounts.
+Built 2026-12-27 by `ig_automation/accounts.py` from 1931 posts across 1314 accounts.
 
 * **Useful** is the share of researched posts with a Valid or Partly valid verdict, out of the posts that had something to find. **Fun** posts (verdict Nothing to find: music, comedy, personal) are not counted against it.
 * **Comment to get it** counts posts that only send the resource after a comment or DM, and that research could not find anywhere else (from `ig_automation/output/dead_ends.json`).
 * **Last 90 days** counts saves since 2026-09-28.
-* 245 accounts have 2 or more saves and are listed below. 1058 accounts have a single save (see `accounts.json`).
+* 246 accounts have 2 or more saves and are listed below. 1068 accounts have a single save (see `accounts.json`).
 
 ## Best sources
 
@@ -249,6 +249,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [artificialintelligencewing](https://instagram.com/artificialintelligencewing/) | 2 | 2 | 100% | 2 | 0 | 0 | 0 | 2026-12-18 |  |
 | [booksopedia_](https://instagram.com/booksopedia_/) | 2 | 2 | 0% | 0 | 1 | 1 | 0 | 2026-12-10 | Motivation and Mindset Commentary |
 | [businessdrivendreams](https://instagram.com/businessdrivendreams/) | 2 | 2 | 100% | 0 | 0 | 0 | 1 | 2026-12-24 |  |
+| [chaowilliams](https://instagram.com/chaowilliams/) | 2 | 2 | 0% | 0 | 0 | 1 | 1 | 2026-11-17 |  |
 | [circuit_digest](https://instagram.com/circuit_digest/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-10-29 | DIY Hardware and Sensing Prototypes |
 | [emilianofilm](https://instagram.com/emilianofilm/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-12-13 |  |
 | [fitsbyryan](https://instagram.com/fitsbyryan/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-10-22 | Fashion, Grooming and Style |

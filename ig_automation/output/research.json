@@ -57210,5 +57210,182 @@
   "cost_usd": 0.1882186,
   "checked_at": "2026-12-27",
   "note": "2026-12-02_1116_Dgak3j3BksY/Dgak3j3BksY_description.md"
+ },
+ "DgaCovszHpC": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a motivational relationship clip in which Michelle Bingley gives her personal view on partner roles. It points to no resource, tool or guide, and its message is opinion rather than a claim to test.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.031712000000000004,
+  "checked_at": "2026-12-27",
+  "note": "2026-12-02_1108_DgaCovszHpC/DgaCovszHpC_description.md"
+ },
+ "Dga1YKak0eW": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The 21 questions are all in the post, and research supports asking questions, especially follow-ups, to be better liked. The stronger claims, that these lines set you apart from every other man and that most men lose her interest within minutes, come with no evidence, and this exact list was not tested.",
+  "resources": [
+   {
+    "name": "It Doesn't Hurt to Ask: Question-Asking Increases Liking (Huang et al., 2017)",
+    "url": "https://www.hks.harvard.edu/centers/cpl/publications/it-doesnt-hurt-ask-question-asking-increases-liking",
+    "kind": "paper",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The abstract summary says people who ask more questions, especially follow-ups, are better liked, and speed daters who did so got more second dates; the post does not cite it."
+   },
+   {
+    "name": "36 Questions for Increasing Closeness (Greater Good in Action)",
+    "url": "https://ggia.berkeley.edu/practice/36_questions_for_increasing_closeness",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "A research-based alternative to the post's list: increasingly personal questions, answered in turns, which increased closeness more than superficial ones in a 1997 study."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/dating/search - dating tips - instagram saves.md",
+    "covers": "A digest of saved dating posts from 2026-10-15, with question lists, conversation frameworks and screening questions. It does not include this post."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DgDganrBt7X",
+    "relation": "same",
+    "why": "Same link: 36 Questions for Increasing Closeness (Greater Good in Action)."
+   },
+   {
+    "shortcode": "DgaUFj5kvjY",
+    "relation": "same",
+    "why": "Same link: It Doesn't Hurt to Ask: Question-Asking Increases Liking (Huang et al., 2017)."
+   },
+   {
+    "shortcode": "DXKChfPC_u3",
+    "relation": "similar",
+    "why": "10 questions to build her trust, including the same one about what people misunderstand about you."
+   },
+   {
+    "shortcode": "DZ7pZrJgXpn",
+    "relation": "similar",
+    "why": "50 deep questions to ask on a date."
+   },
+   {
+    "shortcode": "DZTQHzfsnZx",
+    "relation": "similar",
+    "why": "17 deeper date questions to ask her, including one about being misunderstood."
+   },
+   {
+    "shortcode": "DbLyI_SzpRG",
+    "relation": "similar",
+    "why": "A staged order for conversation questions, ending with what makes someone feel most alive."
+   },
+   {
+    "shortcode": "DbcHWoBgg6P",
+    "relation": "similar",
+    "why": "A list of 50 talking-stage questions that also asks what people misunderstand about you."
+   },
+   {
+    "shortcode": "De9Ic8rABG9",
+    "relation": "similar",
+    "why": "8 questions to take a date beyond small talk."
+   }
+  ],
+  "steps": [
+   "Pick one question from the post's list instead of running through all 21.",
+   "Ask follow-up questions about her answer; this is the part the speed-dating research links to second dates.",
+   "Take turns and answer it yourself too, and start lighter before getting more personal, as the 36 Questions practice does."
+  ],
+  "not_found": "No separate guide or source from @improvehustling was looked for, since the full list is in the post. The paper was checked through a Harvard Kennedy School summary page, not the full text; other researchers have disputed its speed-dating analysis and the authors replied.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.14894239999999997,
+  "checked_at": "2026-12-27",
+  "note": "2026-12-02_0705_Dga1YKak0eW/Dga1YKak0eW - improvehustling Stop asking her Whats your_description.md"
+ },
+ "CgAJs4eDPAo": {
+  "verdict": "promo",
+  "verdict_reason": "This is an ad for a one-day event: cold brew ice cream floats with Clutch Moto at Ice Cream Alley in Jersey City on Saturday, July 16, 11am to 6pm. July 16 fell on a Saturday in 2022, matching the #smorg2022 tag, so the event is over.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No web search was done, since the event has passed. I did not check whether Ice Cream Alley or Clutch Moto still operate. The vault and your other saved posts have no other mention of either.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0243171,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-17_2153_CgAJs4eDPAo/CgAJs4eDPAo - Make any of s famous cold brews into an ice cream_description.md"
+ },
+ "CfPOnOOAW8j": {
+  "verdict": "unresolved",
+  "verdict_reason": "The stay is shared only by messaging the creator, and I found no public copy or listing link. The reel does show a lake view and a calm pond, but I couldn't match them to a specific Airbnb.",
+  "resources": [
+   {
+    "name": "@chaowilliams Instagram profile (message for the listing)",
+    "url": "https://www.instagram.com/chaowilliams/",
+    "kind": "page",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The vault note lists this profile, and the caption says to message the creator for details."
+   },
+   {
+    "name": "The Cabin at Pleasant Valley Farm, Callicoon NY (possible match or alternative)",
+    "url": "https://www.airbnb.com/rooms/22979112",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "The listing has a pond, canoe, fire pit, spring-fed water and no electricity, but it has running water May to October, which conflicts with the caption's 'no running water'."
+   },
+   {
+    "name": "Sunset Chalet, Smithville Flats NY (alternative)",
+    "url": "https://www.airbnb.com/rooms/46472946",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "It has a swimming pond, canoe, fire pits and lake access; a search summary said it has no running water, but the page I opened did not confirm that or mention spring water."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/nians notebook/Find events, places, Drive In events ,Fun.md",
+    "covers": "Only lists the creator's profile link among places and events; nothing about this Airbnb."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DFaiNRHR6Hw",
+    "relation": "similar",
+    "why": "A list of upstate New York cabins and stays for getaways, though it isn't about off-grid pond stays."
+   }
+  ],
+  "steps": [
+   "Message @chaowilliams on Instagram and ask for the Airbnb listing link.",
+   "Before booking, confirm the water and toilet setup (the caption says no running water, only spring water).",
+   "Confirm the season, and that the canoe and fire pit are still available."
+  ],
+  "not_found": "The actual listing name, location, price and availability. The listing is only given by direct message. The two Airbnb listings above are candidates or alternatives, not confirmed matches.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1823279,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-17_2153_CfPOnOOAW8j/CfPOnOOAW8j - If you want info on this amazing Airbnb with_description.md"
+ },
+ "CfHytNzMX96": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a comedy meme: a \"Nobody / Me trying not to fall in love again\" tweet over clips of people falling. It makes no claim and points to no resource.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.010565399999999999,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-17_2153_CfHytNzMX96/CfHytNzMX96_description.md"
  }
 }
