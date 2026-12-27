@@ -1,11 +1,11 @@
 # Account index
 
-Built 2026-12-26 by `ig_automation/accounts.py` from 1903 posts across 1297 accounts.
+Built 2026-12-26 by `ig_automation/accounts.py` from 1909 posts across 1300 accounts.
 
 * **Useful** is the share of researched posts with a Valid or Partly valid verdict, out of the posts that had something to find. **Fun** posts (verdict Nothing to find: music, comedy, personal) are not counted against it.
 * **Comment to get it** counts posts that only send the resource after a comment or DM, and that research could not find anywhere else (from `ig_automation/output/dead_ends.json`).
 * **Last 90 days** counts saves since 2026-09-27.
-* 244 accounts have 2 or more saves and are listed below. 1053 accounts have a single save (see `accounts.json`).
+* 245 accounts have 2 or more saves and are listed below. 1055 accounts have a single save (see `accounts.json`).
 
 ## Best sources
 
@@ -53,6 +53,7 @@ Half or more of their saves were promo or did not hold up. Candidates to stop sa
 | [diane.maximum.wage](https://instagram.com/diane.maximum.wage/) | 3 | 0 | 0% | 0 | 2 | 1 | 0 | 2026-01-22 | Job Search Strategy and Outreach, Resume, Cover Letter and Job Matching |
 | [emilianofilm](https://instagram.com/emilianofilm/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-12-13 |  |
 | [kemoy_martin](https://instagram.com/kemoy_martin/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-11-17 |  |
+| [domo_vang](https://instagram.com/domo_vang/) | 2 | 1 | 0% | 0 | 2 | 0 | 0 | 2026-12-03 | Dating and Relationship Advice |
 | [audible](https://instagram.com/audible/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2026-05-04 | Book and Reading Recommendations |
 | [expressionztravels](https://instagram.com/expressionztravels/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2024-10-23 |  |
 | [forbesadvisor](https://instagram.com/forbesadvisor/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2026-01-22 | Paid Offers and Promotions Review |
@@ -172,6 +173,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [wutronicai](https://instagram.com/wutronicai/) | 5 | 2 | 80% | 2 | 0 | 0 | 0 | 2026-12-20 | Game Development and Games Showcase, Video Reconstruction, Motion Capture and Animation |
 | [evolving.ai](https://instagram.com/evolving.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-12-14 | Game Development and Games Showcase, AI Models, Research and Industry News |
 | [justyn.ai](https://instagram.com/justyn.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-10-07 | AI Services and Business Automation, Coding Agent Configuration and Workflows |
+| [alex_prompter](https://instagram.com/alex_prompter/) | 4 | 4 | 100% | 0 | 0 | 0 | 0 | 2026-12-24 |  |
 | [askgpts](https://instagram.com/askgpts/) | 4 | 4 | 100% | 2 | 0 | 0 | 0 | 2026-12-15 |  |
 | [nocodealex](https://instagram.com/nocodealex/) | 4 | 4 | 75% | 1 | 0 | 1 | 0 | 2026-10-23 | Coding Agent Configuration and Workflows, Resume, Cover Letter and Job Matching |
 | [frencht0asty](https://instagram.com/frencht0asty/) | 4 | 3 | 75% | 1 | 1 | 0 | 0 | 2026-11-17 | NYC and Regional Outings |
@@ -185,11 +187,11 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [mylifeordebt](https://instagram.com/mylifeordebt/) | 4 | 0 | 75% | 0 | 0 | 1 | 0 | 2026-07-02 | Grants, Funding and Business Credit |
 | [trending__teen](https://instagram.com/trending__teen/) | 4 | 0 |  | 0 | 0 | 0 | 4 | 2026-07-24 | Dating and Relationship Advice, Conversation Skills and Icebreakers |
 | [agentic.james](https://instagram.com/agentic.james/) | 3 | 3 | 100% | 3 | 0 | 0 | 0 | 2026-12-10 |  |
-| [alex_prompter](https://instagram.com/alex_prompter/) | 3 | 3 | 100% | 0 | 0 | 0 | 0 | 2026-12-24 |  |
 | [ayoships](https://instagram.com/ayoships/) | 3 | 3 | 67% | 1 | 0 | 0 | 0 | 2026-11-03 | Web and App Development Practices |
 | [dubshowcase](https://instagram.com/dubshowcase/) | 3 | 3 |  | 0 | 0 | 0 | 3 | 2026-10-07 | Caribbean and Jamaican Culture and History |
 | [emorybookeryaps](https://instagram.com/emorybookeryaps/) | 3 | 3 | 33% | 0 | 1 | 1 | 0 | 2026-11-15 |  |
 | [fitlifestylefashion_](https://instagram.com/fitlifestylefashion_/) | 3 | 3 |  | 0 | 0 | 0 | 3 | 2026-11-17 | Fashion, Grooming and Style |
+| [jaketheaioptimist](https://instagram.com/jaketheaioptimist/) | 3 | 3 | 100% | 0 | 0 | 0 | 0 | 2026-12-17 |  |
 | [pearlymichi](https://instagram.com/pearlymichi/) | 3 | 3 | 100% | 1 | 0 | 0 | 1 | 2026-10-28 | Recipes and Food Reviews |
 | [sheni_icg](https://instagram.com/sheni_icg/) | 3 | 3 | 100% | 0 | 0 | 0 | 0 | 2026-12-18 |  |
 | [stridejosh.ai](https://instagram.com/stridejosh.ai/) | 3 | 3 | 33% | 1 | 2 | 0 | 0 | 2026-12-22 | Game Development and Games Showcase |
@@ -254,7 +256,6 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [iamdjphox](https://instagram.com/iamdjphox/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-11-17 |  |
 | [iamnancyjay](https://instagram.com/iamnancyjay/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-11-17 |  |
 | [j.t.rivard](https://instagram.com/j.t.rivard/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-11-04 |  |
-| [jaketheaioptimist](https://instagram.com/jaketheaioptimist/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-12-17 |  |
 | [jamesokoye_](https://instagram.com/jamesokoye_/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-12-10 |  |
 | [jannehkonneh](https://instagram.com/jannehkonneh/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-11-17 |  |
 | [justinmendez.ai](https://instagram.com/justinmendez.ai/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-12-22 |  |
@@ -285,6 +286,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [chase.h.ai](https://instagram.com/chase.h.ai/) | 2 | 1 | 100% | 2 | 0 | 0 | 0 | 2026-10-23 | Resume, Cover Letter and Job Matching |
 | [chopdaily](https://instagram.com/chopdaily/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-11-17 | Music, DJ and Dance |
 | [danielacebak](https://instagram.com/danielacebak/) | 2 | 1 | 50% | 0 | 0 | 1 | 0 | 2026-12-18 | Focus, Habits and Self-Regulation |
+| [domo_vang](https://instagram.com/domo_vang/) | 2 | 1 | 0% | 0 | 2 | 0 | 0 | 2026-12-03 | Dating and Relationship Advice |
 | [earnyourleisure](https://instagram.com/earnyourleisure/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-10-29 | Prompting and AI Output Evaluation |
 | [edwin.bigbrain](https://instagram.com/edwin.bigbrain/) | 2 | 1 | 100% | 0 | 0 | 0 | 0 | 2026-10-04 | Learning, Memory and Thinking Skills, Book and Reading Recommendations |
 | [getintoai](https://instagram.com/getintoai/) | 2 | 1 | 50% | 0 | 1 | 0 | 0 | 2026-12-13 | Web and App Development Practices |

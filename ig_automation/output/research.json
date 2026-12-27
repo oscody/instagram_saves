@@ -56213,5 +56213,338 @@
   "cost_usd": 0.030736,
   "checked_at": "2026-12-26",
   "note": "2026-11-17_2153_Cc75fm5gquF/Cc75fm5gquF_description.md"
+ },
+ "Dgf8lqEvsYn": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Harness² is a real, free, Apache 2.0 repo from Google researchers, but \"10 times smarter\" has no support and the official repo doesn't support Claude Code. Its documented runs cover three benchmarks with OpenCode or Codex, and real runs need paid model access, so \"completely free\" holds only for the code and the demo.",
+  "resources": [
+   {
+    "name": "google-research/harness2",
+    "url": "https://github.com/google-research/harness2",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: it refines prompts, memory, tools and skills per task and keeps lessons, has a no-credential local demo, and showed 33.6k stars (the reel said over 26,000)."
+   },
+   {
+    "name": "3ae3ae/harness2-cli (community fork with Claude Code support)",
+    "url": "https://github.com/3ae3ae/harness2-cli",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Opened it: an independent fork that runs the method on your own tasks with Claude Code or Codex (24 stars); it is not the creator's skill."
+   },
+   {
+    "name": "Harness²: Recursive Agent Harnessing for an Open World (arXiv 2610.14224)",
+    "url": "https://arxiv.org/pdf/2610.14224",
+    "kind": "paper",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Appeared in search results, and an earlier saved-post research note records reading it; not opened this time."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/Recursive Harness Memory 10x Better.md",
+    "covers": "A different Google and Penn State paper (arXiv 2611.18856) on self-improving harnesses with a memory of why each edit was made, with build steps. It does not cover Harness²."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DhQlB5uoT57",
+    "relation": "same",
+    "why": "Same link: google-research/harness2."
+   },
+   {
+    "shortcode": "DWTw4T4EtjV",
+    "relation": "similar",
+    "why": "Uses Karpathy's keep-or-revert loop to improve prompts by testing each change."
+   },
+   {
+    "shortcode": "DYRPGf0ujs4",
+    "relation": "similar",
+    "why": "Covers PAI and OpenSpace, which have self-improving loop designs for agent setups."
+   },
+   {
+    "shortcode": "DgufPrqItsj",
+    "relation": "similar",
+    "why": "Autoresearch loop that edits, scores and keeps only improvements, with Claude Code and Gemini skill alternatives."
+   }
+  ],
+  "steps": [
+   "Try the official demo (Linux, Python 3.12, uv; no model credentials): clone https://github.com/google-research/harness2, then `uv venv --python 3.12 .venv`, `source .venv/bin/activate`, `uv pip install -e '.[render]'`, `harness2-demo --output runs/demo --k 2`.",
+   "For Claude Code on your own project, use the community fork: `uv tool install git+https://github.com/3ae3ae/harness2-cli`. It needs Python 3.12 or 3.13, git and a logged-in `claude` CLI. Review the code first, since it is not from Google.",
+   "Inside your project, run `harness2 init`, `harness2 task new <name>`, then `harness2 doctor`.",
+   "Preview tasks and model call count with `harness2 run --dry-run`. Runs use API money or subscription quota.",
+   "Run with a cap: `harness2 run --max-calls 200` (or `--budget-usd`), and watch with `harness2 status --watch`.",
+   "Check the changes with `harness2 diff`, optionally compare with `harness2 eval`, then `harness2 apply`.",
+   "Official benchmark runs use OpenCode by default (`--substrate cx` for Codex) and a Vertex AI setup. Restrict network access first: executor access is unrestricted and Codex runs with its sandbox disabled."
+  ],
+  "not_found": "The creator's setup guide and Claude Code skill are sent only after commenting \"AI\", and I found no public copy. I did not install or run either repo.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.20446179999999997,
+  "checked_at": "2026-12-26",
+  "note": "2026-12-04_0649_Dgf8lqEvsYn/Dgf8lqEvsYn_description.md"
+ },
+ "Dgc8KCyzjub": {
+  "verdict": "promo",
+  "verdict_reason": "This is a partner ad (#everygenpartner) for a paid tool; the connector is real, but nothing I saw supports the $30K a month claim. The \"$120,000 off one book\" figure is gross sales, not earnings: at 12,000 copies the royalty would be about $38K at most for an 8.5x11 black-ink book, before tool and ad costs.",
+  "resources": [
+   {
+    "name": "Everygen MCP connector (formerly Viewmax)",
+    "url": "https://everygen.ai/mcp",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The page gives the Claude custom connector setup and image generation tools, and says it is the former Viewmax connector shown in the reel; there is no free plan."
+   },
+   {
+    "name": "Everygen MCP endpoint (URL shown in the reel)",
+    "url": "https://www.viewmax.io/api/mcp",
+    "kind": "tool",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Shown in the connector form on screen; it returned HTTP 401 (sign-in required), and a third-party guide says it still works."
+   },
+   {
+    "name": "KDP paperback royalty rules",
+    "url": "https://kdp.amazon.com/en_US/help/topic/G201834330",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Royalty is 60% of list price at $9.99 on Amazon.com, minus printing cost (50% below that, 40% with Expanded Distribution)."
+   },
+   {
+    "name": "KDP paperback printing costs",
+    "url": "https://kdp.amazon.com/en_US/help/topic/G201834340",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "A large-trim black-ink book costs $2.84 for 24–110 pages, or $1.00 plus $0.017 per page above that."
+   },
+   {
+    "name": "KDP AI-generated content rules",
+    "url": "https://kdp.amazon.com/help/topic/G200672390",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "AI-generated interior and cover art, as in this workflow, must be disclosed to KDP."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Dbwpm-eyDyl",
+    "relation": "same",
+    "why": "A #viewmaxpartner ad for the same tool under its old name, used for AI videos with an income claim."
+   },
+   {
+    "shortcode": "DcfI6MTPTSm",
+    "relation": "same",
+    "why": "Also a paid partner promo for Everygen/Viewmax used with Claude, but for YouTube Shorts."
+   }
+  ],
+  "steps": [
+   "In Claude, go to Settings > Connectors > Add custom connector, name it Everygen, paste https://everygen.ai/api/mcp and sign in. The connector needs a paid plan (listed from $9 a month billed yearly, or $24 monthly).",
+   "Start a new chat and say \"Use Everygen\" so Claude uses its image tools (generate_image or generate_image_batch). Each image spends plan credits.",
+   "Use a best-seller only to research the niche. Make original art and titles, without copying its characters or style closely (my advice).",
+   "Assemble the pages into a PDF (the reel uses Canva) and publish it on KDP as a paperback.",
+   "Declare the AI-generated interior and cover art when KDP asks.",
+   "Work out royalty before pricing: 60% × $9.99 − $2.84 printing = about $3.15 a copy (large trim, up to 110 pages)."
+  ],
+  "not_found": "The reel's \"short, simple prompt\" isn't in the transcript or saved frames. The comment-\"Claude\" guide is only sent on request, and my search found no public copy. The reference coloring book and its 12,000 sales couldn't be identified or checked. Nothing I saw verifies the $30K a month income.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.22060929999999998,
+  "checked_at": "2026-12-26",
+  "note": "2026-12-04_0647_Dgc8KCyzjub/Dgc8KCyzjub_description.md"
+ },
+ "DggDJCbhP4x": {
+  "verdict": "promo",
+  "verdict_reason": "The reel mainly advertises Domo Vang's paid \"diagnostic date\" during a New York visit of December 2 to 11, which has now passed. The only tip is to approach women at Soho coffee shops, and the claim of 30 single women at Frame can't be checked.",
+  "resources": [
+   {
+    "name": "Domo Vang Dating (coaching and booking site)",
+    "url": "https://domovangdating.com",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The site is Domo Vang's and lists the two-hour in-person Diagnostic Date named in the reel; it showed no prices for it and no New York dates."
+   },
+   {
+    "name": "Frame Cafe Soho, 41 Kenmare St (likely the cafe in the reel)",
+    "url": "https://www.corner.inc/place/pUaPJKKF1Bsb",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search results list a Frame Cafe Soho at this address (technically Nolita) with a cafe-to-wine-bar tag, but the page would not open (HTTP 429)."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/dating/search - dating tips - instagram saves.md",
+    "covers": "Has an 'In person approach' list that includes another @domo_vang reel (the bar one), but not this reel, the site or the Soho coffee shop tip."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DZvmSHMxoy0",
+    "relation": "similar",
+    "why": "Same creator showing how to approach a stranger in person, at a bar instead of a coffee shop."
+   },
+   {
+    "shortcode": "DeLWz7IOrV3",
+    "relation": "similar",
+    "why": "Gives conversation openers for meeting people in person, including at coffee shops."
+   }
+  ],
+  "steps": [],
+  "not_found": "No price for the Diagnostic Date was shown on the homepage. The cafe listing could not be opened, so its address and wine bar status are unconfirmed.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.09801169999999998,
+  "checked_at": "2026-12-26",
+  "note": "2026-12-03_2220_DggDJCbhP4x/DggDJCbhP4x_description.md"
+ },
+ "Dgf2j_PgX0E": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The repo is real and does connect Meta Ray-Ban glasses (through an iPhone app) to Claude Code. The sci-fi uses such as real-world memory, repair help and personal stylist are not features listed in its README, and setup needs a Mac, Xcode, an iPhone and a Meta developer registration.",
+  "resources": [
+   {
+    "name": "mrdulasolutions/visionclaude (VisionClaude)",
+    "url": "https://github.com/mrdulasolutions/visionclaude",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Same repo name as on screen; its README describes an MCP channel linking an iPhone or Meta Ray-Ban glasses to Claude Code (MIT, 456 stars when checked against 76 in the reel; latest commit seen May 25, 2026)."
+   },
+   {
+    "name": "VisionClaw (Intent-Lab)",
+    "url": "https://github.com/Intent-Lab/VisionClaw",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "An alternative not named in the post: a Ray-Ban assistant for iOS and Android using Gemini Live and OpenClaw instead of Claude Code (2.7k stars)."
+   },
+   {
+    "name": "Meta Wearables Device Access Toolkit FAQ",
+    "url": "https://developers.meta.com/wearables/faq/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Meta's SDK that the bridge uses for the glasses; the FAQ says version 1.0 began rolling out September 30, 2026 and lists the supported glasses."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Df0mCKGBmIq",
+    "relation": "similar",
+    "why": "It also links smart glasses to Claude Code, but by having Claude build a CLI tool with CLI-Anything instead of using an MCP channel."
+   }
+  ],
+  "steps": [
+   "Get a Mac (macOS 13+) with Xcode 15+, an iPhone (iOS 17+) on a USB cable, Node 18+, Bun and Claude Code (`npm install -g @anthropic-ai/claude-code`).",
+   "Run `git clone https://github.com/mrdulasolutions/visionclaude.git`, then `cd visionclaude/ClaudeVision` and `./setup.sh`.",
+   "Add to your project's `.mcp.json` under `mcpServers`: `\"visionclaude\": {\"command\": \"bun\", \"args\": [\"run\", \"/path/to/visionclaude/ClaudeVision/channel/server.ts\"]}`.",
+   "Start Claude Code with `claude --dangerously-load-development-channels \"server:visionclaude\"`. Avoid the README's hands-free `bypassPermissions` option, which skips all approval prompts.",
+   "Open the dashboard at localhost:18790, copy the token and your Mac's IP, then enter host, port 18790 and token in the iOS app's Settings and tap Connect. You can test with the iPhone camera before adding glasses.",
+   "For glasses: pair them in the Meta AI app, turn on Developer Mode and restart them.",
+   "At developers.meta.com, create a Wearables app with your Apple Team ID and bundle ID `com.claudevision.app`, create a version and assign it to a release channel.",
+   "In the app, tap Settings > Connect Glasses via Meta AI, approve, and switch the camera source to Meta Ray-Ban."
+  ],
+  "not_found": "I did not run the code or check that it still builds against Meta's toolkit 1.0, released after the latest commit I saw. The reel's fifth use case is cut off in the on-screen text.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.12837700000000002,
+  "checked_at": "2026-12-26",
+  "note": "2026-12-03_2217_Dgf2j_PgX0E/Dgf2j_PgX0E_description.md"
+ },
+ "Dgfhe1gEVNx": {
+  "verdict": "valid",
+  "verdict_reason": "All 10 prompts are written in full on slides 2–11, so commenting \"10\" isn't needed. The advice to be specific matches Anthropic's prompting guide, though I found no test showing how much these exact prompts improve results.",
+  "resources": [
+   {
+    "name": "longliveai carousel: 10 Claude prompts (full text on the slides)",
+    "url": "https://instagram.com/p/Dgfhe1gEVNx/",
+    "kind": "prompt",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "I read the saved slide images for prompts 1–10 and they match the names in the post; the Instagram page itself was not fetched."
+   },
+   {
+    "name": "Anthropic: Prompting best practices",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It advises clear, specific instructions, added context and a role, which supports the post's main point; it does not contain these 10 prompts."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/Botstack/Openclaw hub skills v1 12-30-26.md",
+    "covers": "Has a short \"Pre-Mortem Analyst\" skill description and a mention of a \"devil's advocate this\" trigger phrase, but not these 10 prompts."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DfnNdhBj5yA",
+    "relation": "same",
+    "why": "Same link: Anthropic: Prompting best practices."
+   },
+   {
+    "shortcode": "DThNJczkuoz",
+    "relation": "similar",
+    "why": "Eight thinking-partner prompts that replace vague \"summarise\" requests, including surfacing hidden assumptions."
+   },
+   {
+    "shortcode": "DaxyaqXyqCR",
+    "relation": "similar",
+    "why": "A council skill that returns agreements, clashes, blind spots and a recommendation, like the Expert Panel."
+   },
+   {
+    "shortcode": "DeNDgrXEkw3",
+    "relation": "similar",
+    "why": "Claude learning prompts, including a Hidden Gap Detector that does a similar job to the Gap Finder."
+   },
+   {
+    "shortcode": "DeQCdSgEtc9",
+    "relation": "similar",
+    "why": "Has the same Hidden Gap Detector style of learning prompts, comparable to the Gap Finder and Simplifier."
+   },
+   {
+    "shortcode": "DfWPVu7gcmA",
+    "relation": "similar",
+    "why": "Ten fill-in-the-blank Claude prompts, including devil's advocate, expert panel and 80/20 versions."
+   }
+  ],
+  "steps": [
+   "Devil's Advocate: \"Here's my plan: [PASTE PLAN]. Act as a smart competitor who wants me to fail. Identify my 3 weakest assumptions, explain how each could break, and point out the warning signs I should watch for. Then tell me how to strengthen my plan before I move forward.\"",
+   "Expert Panel: \"Answer my question as 3 experts with different perspectives: [EXPERT 1], [EXPERT 2], and [EXPERT 3]. Have them debate the best approach, challenge each other's reasoning, and explain where they disagree. Then identify where they agree and give me your final recommendation.\"",
+   "Reverse Engineer: \"My goal is [GOAL]. Start with the outcome I want and work backward to identify everything that needs to happen to achieve it. Break the process into clear milestones, explain what must happen at each stage, and identify the single most important action I can take today.\"",
+   "Gap Finder: \"Here's what I currently know about [TOPIC]: [NOTES]. Instead of explaining what I already understand, identify the biggest gaps in my knowledge. Point out any misconceptions, missing information, or flawed assumptions. Then ask me the one question that would help me learn the most.\"",
+   "Pre-Mortem: \"Imagine it's 6 months from now and my project [PROJECT] has completely failed. Write a realistic post-mortem explaining what went wrong. Identify the 5 most likely causes of failure, rank them by probability, and give me one practical step I can take this week to prevent each one.\"",
+   "Interviewer: \"Before helping me with [TASK], act as a world-class consultant. Ask me 10 strategic questions to understand my goals, situation, constraints, and priorities. Ask them one at a time and wait for my answers. Once you have enough context, give me a personalized recommendation based on everything I've shared.\"",
+   "Simplifier: \"Explain [CONCEPT] at 3 different levels: first to a 12-year-old, then to an intelligent beginner, and finally to an expert. Use simple examples at each level and explain what becomes more important as the explanation gets more advanced. End with a memorable analogy.\" Decision Matrix: \"I'm choosing between [OPTION A], [OPTION B], and [OPTION C]. My priorities are [LIST PRIORITIES]. Build a decision matrix that scores each option from 1 to 10 against my priorities. Explain the scores, identify the trade-offs, and tell me what would need to change for each option to become the best choice.\"",
+   "Editor: \"Rewrite this for [TARGET AUDIENCE]: [PASTE TEXT]. Cut unnecessary words by 30% while preserving my original voice and meaning. Improve clarity, flow, and impact without making it sound generic. Then list the most important changes you made and explain why each one improves the writing.\" 80/20 Rule: \"I want to become good at [SKILL] in 30 days. Identify the 20% of knowledge and practice that will produce most of the results. Build a realistic daily learning plan, show me how to measure progress, and explain the biggest mistakes beginners make so I can avoid them.\""
+  ],
+  "not_found": "One web search found no other public copy of this exact list. I did not check what the comment-to-receive DM sends.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.25957240000000004,
+  "checked_at": "2026-12-26",
+  "note": "2026-12-03_1403_Dgfhe1gEVNx/Dgfhe1gEVNx - longliveai Stop telling Claude to analyze this_description.md"
  }
 }

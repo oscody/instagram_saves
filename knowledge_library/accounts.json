@@ -2843,6 +2843,47 @@
    ]
   },
   {
+   "account": "alex_prompter",
+   "saves": 4,
+   "recent": 4,
+   "first_saved": "2026-12-03",
+   "last_saved": "2026-12-24",
+   "valid": 0,
+   "useful": 3,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 3,
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DhTiav0o1mC",
+     "saved": "2026-12-24",
+     "note": "2026-12-24_1300_DhTiav0o1mC/DhTiav0o1mC - alexprompter Comment AI to get weekly AI_description.md"
+    },
+    {
+     "shortcode": "DgrBC7zEaLp",
+     "saved": "2026-12-21",
+     "note": "2026-12-21_1510_DgrBC7zEaLp/DgrBC7zEaLp - alexprompter Comment AI to get your weekly AI_description.md"
+    },
+    {
+     "shortcode": "DhGeuQOHkl-",
+     "saved": "2026-12-18",
+     "note": "2026-12-18_2035_DhGeuQOHkl-/DhGeuQOHkl- - alexprompter Comment AI to get weekly AI_description.md"
+    },
+    {
+     "shortcode": "DgfDttVkZ3-",
+     "saved": "2026-12-03",
+     "note": "2026-12-03_1302_DgfDttVkZ3-/DgfDttVkZ3- - alexprompter Comment AI to get weekly AI_description.md"
+    }
+   ]
+  },
+  {
    "account": "askgpts",
    "saves": 4,
    "recent": 4,
@@ -3400,41 +3441,6 @@
    ]
   },
   {
-   "account": "alex_prompter",
-   "saves": 3,
-   "recent": 3,
-   "first_saved": "2026-12-18",
-   "last_saved": "2026-12-24",
-   "valid": 0,
-   "useful": 3,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 3
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "DhTiav0o1mC",
-     "saved": "2026-12-24",
-     "note": "2026-12-24_1300_DhTiav0o1mC/DhTiav0o1mC - alexprompter Comment AI to get weekly AI_description.md"
-    },
-    {
-     "shortcode": "DgrBC7zEaLp",
-     "saved": "2026-12-21",
-     "note": "2026-12-21_1510_DgrBC7zEaLp/DgrBC7zEaLp - alexprompter Comment AI to get your weekly AI_description.md"
-    },
-    {
-     "shortcode": "DhGeuQOHkl-",
-     "saved": "2026-12-18",
-     "note": "2026-12-18_2035_DhGeuQOHkl-/DhGeuQOHkl- - alexprompter Comment AI to get weekly AI_description.md"
-    }
-   ]
-  },
-  {
    "account": "ayoships",
    "saves": 3,
    "recent": 3,
@@ -3581,6 +3587,41 @@
      "shortcode": "DdzGedjRIXy",
      "saved": "2026-10-08",
      "note": "2026-10-08_2302_DdzGedjRIXy/DdzGedjRIXy_description.md"
+    }
+   ]
+  },
+  {
+   "account": "jaketheaioptimist",
+   "saves": 3,
+   "recent": 3,
+   "first_saved": "2026-12-03",
+   "last_saved": "2026-12-17",
+   "valid": 0,
+   "useful": 3,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 3
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DhEwyqUA7NP",
+     "saved": "2026-12-17",
+     "note": "2026-12-17_2325_DhEwyqUA7NP/DhEwyqUA7NP_description.md"
+    },
+    {
+     "shortcode": "DgqaUTeoebC",
+     "saved": "2026-12-08",
+     "note": "2026-12-08_1039_DgqaUTeoebC/DgqaUTeoebC_description.md"
+    },
+    {
+     "shortcode": "Dgf2j_PgX0E",
+     "saved": "2026-12-03",
+     "note": "2026-12-03_2217_Dgf2j_PgX0E/Dgf2j_PgX0E_description.md"
     }
    ]
   },
@@ -5904,36 +5945,6 @@
    ]
   },
   {
-   "account": "jaketheaioptimist",
-   "saves": 2,
-   "recent": 2,
-   "first_saved": "2026-12-08",
-   "last_saved": "2026-12-17",
-   "valid": 0,
-   "useful": 2,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 2
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "DhEwyqUA7NP",
-     "saved": "2026-12-17",
-     "note": "2026-12-17_2325_DhEwyqUA7NP/DhEwyqUA7NP_description.md"
-    },
-    {
-     "shortcode": "DgqaUTeoebC",
-     "saved": "2026-12-08",
-     "note": "2026-12-08_1039_DgqaUTeoebC/DgqaUTeoebC_description.md"
-    }
-   ]
-  },
-  {
    "account": "jamesokoye_",
    "saves": 2,
    "recent": 2,
@@ -6867,6 +6878,38 @@
      "shortcode": "DY3PHvthsJ8",
      "saved": "2026-05-31",
      "note": "2026-05-31_0940_DY3PHvthsJ8/DY3PHvthsJ8 - Comment narrow for my free guide_description.md"
+    }
+   ]
+  },
+  {
+   "account": "domo_vang",
+   "saves": 2,
+   "recent": 1,
+   "first_saved": "2026-06-26",
+   "last_saved": "2026-12-03",
+   "valid": 0,
+   "useful": 0,
+   "noise": 2,
+   "useful_share": 0.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Promo": 2
+   },
+   "topics": [
+    "Dating and Relationship Advice"
+   ],
+   "posts": [
+    {
+     "shortcode": "DggDJCbhP4x",
+     "saved": "2026-12-03",
+     "note": "2026-12-03_2220_DggDJCbhP4x/DggDJCbhP4x_description.md"
+    },
+    {
+     "shortcode": "DZvmSHMxoy0",
+     "saved": "2026-06-26",
+     "note": "2026-06-26_1053_DZvmSHMxoy0/DZvmSHMxoy0 - Yes its this easy this is how you break the_description.md"
     }
    ]
   },
@@ -10775,6 +10818,31 @@
    ]
   },
   {
+   "account": "ariacodez",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-04",
+   "last_saved": "2026-12-04",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "Dgf8lqEvsYn",
+     "saved": "2026-12-04",
+     "note": "2026-12-04_0649_Dgf8lqEvsYn/Dgf8lqEvsYn_description.md"
+    }
+   ]
+  },
+  {
    "account": "artificial.corner",
    "saves": 1,
    "recent": 1,
@@ -13867,6 +13935,31 @@
    ]
   },
   {
+   "account": "jacob.scruggmp4",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-04",
+   "last_saved": "2026-12-04",
+   "valid": 0,
+   "useful": 0,
+   "noise": 1,
+   "useful_share": 0.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Promo": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "Dgc8KCyzjub",
+     "saved": "2026-12-04",
+     "note": "2026-12-04_0647_Dgc8KCyzjub/Dgc8KCyzjub_description.md"
+    }
+   ]
+  },
+  {
    "account": "jadedarmawangsa",
    "saves": 1,
    "recent": 1,
@@ -14914,6 +15007,31 @@
      "shortcode": "DeSEkPfjvDA",
      "saved": "2026-10-09",
      "note": "2026-10-09_1735_DeSEkPfjvDA/DeSEkPfjvDA_description.md"
+    }
+   ]
+  },
+  {
+   "account": "longliveai",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-03",
+   "last_saved": "2026-12-03",
+   "valid": 1,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "Dgfhe1gEVNx",
+     "saved": "2026-12-03",
+     "note": "2026-12-03_1403_Dgfhe1gEVNx/Dgfhe1gEVNx - longliveai Stop telling Claude to analyze this_description.md"
     }
    ]
   },
@@ -24195,33 +24313,6 @@
      "shortcode": "DWeZrlYjigw",
      "saved": "2026-08-23",
      "note": "2026-08-23_1509_DWeZrlYjigw/DWeZrlYjigw - Damien Echols on The Midnight Gospel hosted by_description.md"
-    }
-   ]
-  },
-  {
-   "account": "domo_vang",
-   "saves": 1,
-   "recent": 0,
-   "first_saved": "2026-06-26",
-   "last_saved": "2026-06-26",
-   "valid": 0,
-   "useful": 0,
-   "noise": 1,
-   "useful_share": 0.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Promo": 1
-   },
-   "topics": [
-    "Dating and Relationship Advice"
-   ],
-   "posts": [
-    {
-     "shortcode": "DZvmSHMxoy0",
-     "saved": "2026-06-26",
-     "note": "2026-06-26_1053_DZvmSHMxoy0/DZvmSHMxoy0 - Yes its this easy this is how you break the_description.md"
     }
    ]
   },
