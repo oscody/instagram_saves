@@ -4615,5 +4615,37 @@
   "kind": "playbook",
   "title": "Spec-driven development with GitHub Spec Kit",
   "times": 2
+ },
+ {
+  "at": "2026-12-27T05:00:23-05:00",
+  "event": "no reply",
+  "id": "P21",
+  "kind": "playbook",
+  "title": "Structured vibe-coding workflow (foundation, vertical slices, review)",
+  "sent_at": "2026-12-23T21:01:00-05:00"
+ },
+ {
+  "at": "2026-12-27T05:00:28-05:00",
+  "event": "sent",
+  "id": "P21",
+  "kind": "playbook",
+  "title": "Structured vibe-coding workflow (foundation, vertical slices, review)",
+  "times": 2
+ },
+ {
+  "at": "2026-12-27T08:00:23-05:00",
+  "event": "no reply",
+  "id": "D23",
+  "kind": "digest",
+  "title": "ClawVet",
+  "sent_at": "2026-12-23T19:00:58-05:00"
+ },
+ {
+  "at": "2026-12-27T08:00:28-05:00",
+  "event": "sent",
+  "id": "D23",
+  "kind": "digest",
+  "title": "ClawVet",
+  "times": 2
  }
 ]

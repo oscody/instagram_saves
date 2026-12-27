@@ -56623,5 +56623,366 @@
   "cost_usd": 0.16468860000000002,
   "checked_at": "2026-12-26",
   "note": "2026-12-03_1302_DgfDttVkZ3-/DgfDttVkZ3- - alexprompter Comment AI to get weekly AI_description.md"
+ },
+ "Dgd6fSqA-Ek": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The free Karpathy CS25 lecture is real, but it is about how Transformers work. The transcript shows no coverage of AI agents, agent loops or agent graphs, so the post's five-stage framework does not come from this lecture.",
+  "resources": [
+   {
+    "name": "Stanford CS25: V2 | Introduction to Transformers w/ Andrej Karpathy",
+    "url": "https://www.youtube.com/watch?v=XfpMkf4rD6E",
+    "kind": "video",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The URL shown on screen is listed on Stanford's CS25 recordings page and the transcript page has the same title; the YouTube page itself did not load its details."
+   },
+   {
+    "name": "Full transcript with chapters of the lecture",
+    "url": "https://lawwu.github.io/transcripts/XfpMkf4rD6E.html",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened: it has the matching title and chapters, covers attention, in-context learning and prompting, and has no agent loops or graphs."
+   },
+   {
+    "name": "Stanford CS25 recordings page",
+    "url": "https://web.stanford.edu/class/cs25/recordings",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official course page lists the Karpathy lecture with this video ID."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/follow - karpathy.md",
+    "covers": "Karpathy's X profile, llm-council, and links to the autoresearch and LLM Wiki notes. It does not include this lecture."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DRyb55XDe_a",
+    "relation": "same",
+    "why": "Same link: Stanford CS25: V2 | Introduction to Transformers w/ Andrej Karpathy."
+   },
+   {
+    "shortcode": "DSawWiYEwNN",
+    "relation": "same",
+    "why": "Same link: Stanford CS25: V2 | Introduction to Transformers w/ Andrej Karpathy."
+   },
+   {
+    "shortcode": "DVe-JoniaEz",
+    "relation": "same",
+    "why": "Same link: Stanford CS25: V2 | Introduction to Transformers w/ Andrej Karpathy."
+   },
+   {
+    "shortcode": "DYuoAY-MVZZ",
+    "relation": "same",
+    "why": "Same link: Stanford CS25: V2 | Introduction to Transformers w/ Andrej Karpathy."
+   },
+   {
+    "shortcode": "DZ36x_YA2op",
+    "relation": "same",
+    "why": "Same link: Stanford CS25: V2 | Introduction to Transformers w/ Andrej Karpathy."
+   },
+   {
+    "shortcode": "DZalExDujId",
+    "relation": "same",
+    "why": "Same link: Stanford CS25: V2 | Introduction to Transformers w/ Andrej Karpathy."
+   },
+   {
+    "shortcode": "DZpLH93RBgo",
+    "relation": "same",
+    "why": "Same link: Stanford CS25: V2 | Introduction to Transformers w/ Andrej Karpathy."
+   },
+   {
+    "shortcode": "DbRpu01gzLI",
+    "relation": "same",
+    "why": "Same link: Stanford CS25: V2 | Introduction to Transformers w/ Andrej Karpathy."
+   }
+  ],
+  "steps": [
+   "Open https://www.youtube.com/watch?v=XfpMkf4rD6E directly; no comment or DM is needed. It is from the CS25 V2 series (2023).",
+   "Karpathy's part starts at about 10:15, after the course introduction, and ends at about 60:30.",
+   "Watch it for the foundations: attention as communication between tokens followed by computation, then in-context learning and prompting.",
+   "For agents, loops and graphs, use a newer source such as Stanford CS329Z (https://cs329z.stanford.edu, from saved post DhIwTrXO55K)."
+  ],
+  "not_found": "The source of the five-stage framework (Models, Prompts, Agents, Loops, Graphs). I checked the lecture through a third-party transcript, not by watching the video, and did not see what the creator sends by DM.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.16990940000000002,
+  "checked_at": "2026-12-27",
+  "note": "2026-12-03_1301_Dgd6fSqA-Ek/Dgd6fSqA-Ek_description.md"
+ },
+ "DgbpL3VBZyC": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The free, MIT-licensed pack of eleven skills exists and matches the reel, including review mining and testing. \"Stop paying for software\" is overstated: it rebuilds features and flows only, promises no perfect clone, and you still pay for Claude and whatever your app runs on.",
+  "resources": [
+   {
+    "name": "Jakeschincariol/replica-skill",
+    "url": "https://github.com/Jakeschincariol/replica-skill",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened the repo: it has eleven free Claude skills matching the name and caption count, covering recon, build, test and bad-review mining (by Jake Schincariol, not the reel's creator; about 13k stars per the GitHub API)."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "1. Projects/RohnSecondBrain/Task On my Plate.md",
+    "covers": "An open to-do to try website cloning with JCodesMore/ai-website-cloner-template, a related tool; Replica Skill itself is not in the vault."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "De-BmHeKTMd",
+    "relation": "similar",
+    "why": "It uses the REA engine with a coding agent to reverse-engineer a paid PDF app."
+   },
+   {
+    "shortcode": "DfQFQX3sPjY",
+    "relation": "similar",
+    "why": "Craft Anything is an open-source tool that inspects an existing app or site and has a coding agent rebuild it."
+   }
+  ],
+  "steps": [
+   "In Claude Code, run `/plugin marketplace add Jakeschincariol/replica-skill`, then `/plugin install replica-skill@replica-skill`. Commands are then namespaced, e.g. `/replica-skill:replica-recon`.",
+   "For plain command names instead: `git clone https://github.com/Jakeschincariol/replica-skill.git`, then `cp -r replica-skill/replica-* ~/.claude/skills/`. The helper tools need Python 3.8+.",
+   "Optional first check: run `/replica-entrepreneur` on the target app to see its recurring complaints and whether it is worth cloning.",
+   "Start with `/replica-recon` and the target app's URL. It maps screens, flows and data from public pages and your own account.",
+   "Then run `/replica-architect`, `/replica-design`, `/replica-build` and `/replica-backend`. Each reads the earlier output in the `replica/` folder.",
+   "Run `/replica-test` to log bugs by severity and `/replica-diff` to score parity with the original.",
+   "Run `/replica-entrepreneur` to plan improvements, then `/replica-brand` to rename and remove references to the original.",
+   "Finish with `/replica-launch` and `/replica-deploy`. Don't copy the original's code, assets, trademarks or content, and check its terms before launching."
+  ],
+  "not_found": "The creator's DM link (sent after commenting \"free\") was not seen, so the match to replica-skill rests on the name, skill count and features. I did not install or test the skills.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1551088,
+  "checked_at": "2026-12-27",
+  "note": "2026-12-03_1125_DgbpL3VBZyC/DgbpL3VBZyC_description.md"
+ },
+ "DgdgCpYkxGR": {
+  "verdict": "partly_valid",
+  "verdict_reason": "All five prompts are printed in full on slides 2-6, so no comment or DM is needed. The promise to stop self-sabotage is overstated: these are self-reflection prompts (their own rules say not therapy), and \"Claude can now\" is not a new feature.",
+  "resources": [
+   {
+    "name": "Self-sabotage system: five Claude prompts (01-pattern to 05-first-move), on slides 2-6",
+    "url": "https://instagram.com/p/DgdgCpYkxGR/",
+    "kind": "prompt",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "I read the saved slide images, which show the complete text of all five prompts (role, task, steps, rules, context, output format)."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/ig repo to review.md",
+    "covers": "Only a link to the thinkgpt_ai Instagram profile; none of these prompts."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/Prompt - find out what your avoiding.md",
+    "covers": "Four prompts in the same format for procrastination (Barbara Oakley framing): what you're avoiding, first 20 minutes, fixed start cue, recovery from slips. Not the self-sabotage set."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DWfZjq8FABo",
+    "relation": "similar",
+    "why": "Has a bonus Claude prompt that asks questions until it finds what is holding you back, then gives a two-week plan."
+   },
+   {
+    "shortcode": "DZwxsmBCTxj",
+    "relation": "similar",
+    "why": "Includes a Claude prompt that finds root causes and behaviour patterns behind procrastination or fear and designs a habit loop."
+   },
+   {
+    "shortcode": "DcVbSdemPCg",
+    "relation": "similar",
+    "why": "Same creator's four Claude prompts for finding what you're avoiding and building a small first action."
+   },
+   {
+    "shortcode": "Dd60icdE1uR",
+    "relation": "similar",
+    "why": "Includes the same kind of mental-block prompt for procrastination, burnout or fear."
+   }
+  ],
+  "steps": [
+   "Copy the prompts from slides 2-6 (slide 1 is the cover). Run them in order in one Claude chat, filling each [DESCRIBE] field, and paste the previous answer into [PASTE PREVIOUS OUTPUT] for prompts 2-5.",
+   "1, Pattern: give your most important goal, the last two times you stalled, quit or undermined it, and what you told yourself. Output: the repeating move, where it shows up, the trigger and the cost.",
+   "2, Real reason: say what would change if you succeeded and what you fear if you tried fully and failed. Claude tests fear of failing, pride and comfort, and names the payoff.",
+   "3, Excuses: give the reasons you tell others and yourself late at night. Claude separates real obstacles from cover stories and names the excuse you trust most.",
+   "4, Cost: list what you have delayed or missed and who is affected. Claude writes the cost to your goals, other people and self-image, plus the sentence you avoid.",
+   "5, First move: give the moment the pattern starts and your real time and energy this week. Output: an action under 10 minutes, its trigger, a 2-minute fallback and a line for when you overthink.",
+   "Keep the built-in rules: Claude asks for more if your answers are thin, uses only what you tell it, offers reasons for you to confirm, and does not diagnose or shame."
+  ],
+  "not_found": "The DM version was not checked; it may not differ from the slides. I saw no public copy elsewhere in one web search. The Nietzsche remark is confirmed by search results (Twilight of the Idols); the firing-squad and labor-camp history was not looked up, though it matches what I already know.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2228764,
+  "checked_at": "2026-12-27",
+  "note": "2026-12-02_2023_DgdgCpYkxGR/DgdgCpYkxGR - thinkgptai Comment SABOTAGE and Ill DM you all 5_description.md"
+ },
+ "DgQEKOQkyGb": {
+  "verdict": "promo",
+  "verdict_reason": "The job list is a hook for Graystone's free trading masterclass. The 2030 titles are unsourced speculation, some (such as prompt engineer) already exist, and the earnings screenshots are unverified, which the caption's own disclaimer calls exceptional.",
+  "resources": [
+   {
+    "name": "Graystone Trading reviews (Trustpilot)",
+    "url": "https://www.trustpilot.com/review/graystonepremium.com",
+    "kind": "page",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Independent check on the seller: 704 reviews, mostly 5-star. The visible complaints cite an oversimplified sales pitch, upselling and a pre-recorded session shown as live. It does not confirm this post's claims."
+   },
+   {
+    "name": "Graystone case study video page",
+    "url": "https://graystonepremiumteam.com/case-study-video-8135",
+    "kind": "page",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "Saved in your vault note next to the creator's profile; it returned HTTP 403, so I could not confirm it is the masterclass."
+   },
+   {
+    "name": "Chalkbeat: made-up statistic about the future of work",
+    "url": "https://www.chalkbeat.org/2017/11/21/21103817/to-back-up-claim-that-schools-must-change-devos-cites-made-up-statistic-about-the-future-of-work/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Background on similar 'jobs that don't exist yet' percentages lacking solid research; seen in search results only, and it is not about this list."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/nians notebook/options trading.md",
+    "covers": "Graystone profile and case study links, about $6,000 a year in program notes, and Reddit and Trustpilot links. No job list or 5-step system."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/Plan - Instagram system status by claude.md",
+    "covers": "Notes that graystonetrading saves are mostly promo (5 of 5 at the time)."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DeFevq3lA22",
+    "relation": "same",
+    "why": "Side-hustle prompts that end in the same masterclass offer."
+   },
+   {
+    "shortcode": "DeHsTcHEzG4",
+    "relation": "same",
+    "why": "Finance prompts that funnel to the same masterclass."
+   },
+   {
+    "shortcode": "DeMaX4Wk2Yy",
+    "relation": "same",
+    "why": "Same link: Graystone case study video page."
+   },
+   {
+    "shortcode": "DeSA-JPk_IV",
+    "relation": "same",
+    "why": "A CIA-file hook leading to the same trading masterclass."
+   },
+   {
+    "shortcode": "DeZu7d_gWdA",
+    "relation": "same",
+    "why": "An AI-skills hook for the same masterclass, sent by DM."
+   },
+   {
+    "shortcode": "DgVPdSpE4tK",
+    "relation": "same",
+    "why": "Same link: Graystone Trading reviews (Trustpilot)."
+   },
+   {
+    "shortcode": "DgvY9ceE-qF",
+    "relation": "same",
+    "why": "Same link: Graystone Trading reviews (Trustpilot)."
+   },
+   {
+    "shortcode": "DhBLaEpkzrR",
+    "relation": "same",
+    "why": "A list of AI YouTube channels that also funnels to the masterclass."
+   }
+  ],
+  "steps": [],
+  "not_found": "The 5-step system's steps are not in the post, and I did not open the bio link to the masterclass. I found no source for the list of 28 job titles, having searched only for the general 2030 jobs claim.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.13189260000000003,
+  "checked_at": "2026-12-27",
+  "note": "2026-12-02_1231_DgQEKOQkyGb/DgQEKOQkyGb - graystonetrading Click the link in my bio for my_description.md"
+ },
+ "DgaYLlssNpl": {
+  "verdict": "valid",
+  "verdict_reason": "Laan Labs' project page and blog match the reel, including the VL53L9CX board, the Galaxy S23 FE, 15 fps and on-device meshing. It is a prototype, so neither the board nor the app can be bought or downloaded, and the sensor price of about $50–65 is not the price of a finished board.",
+  "resources": [
+   {
+    "name": "USB-C LiDAR for Your Phone (Laan Labs project page)",
+    "url": "https://labs.laan.com/projects/usb-c-lidar",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Same sensor, S23 FE demo, 522k-vertex mesh and RemiFM credit; it has an email sign-up and says nothing is for sale."
+   },
+   {
+    "name": "How we built it: a LiDAR sensor on USB-C (Laan Labs blog)",
+    "url": "https://labs.laan.com/blogs/usb-c-lidar-sensor-iphone-android-3d-scanning",
+    "kind": "guide",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Linked from the project page; it describes the board, phone tracking, frame rate and limits, but gives no build procedure."
+   },
+   {
+    "name": "RemiFM/USB-LiDAR-VL53L9",
+    "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The open-source board the caption credits: VL53L9CX, IMU and STM32 over USB, with firmware and a browser point-cloud app, and MIT-licensed project code. It does not contain Laan Labs' Android app."
+   },
+   {
+    "name": "Laan Labs USB-C LiDAR sign-up form",
+    "url": "https://tally.so/r/Nqokel",
+    "kind": "page",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Listed on the project page as the fallback sign-up form; not opened."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Dgo-D7iBv6A",
+    "relation": "same",
+    "why": "Same link: RemiFM/USB-LiDAR-VL53L9."
+   },
+   {
+    "shortcode": "DdimT_nOGp5",
+    "relation": "similar",
+    "why": "A DIY LiDAR scanner (NW-L1 V2) that produces 3D point clouds as a build-it-yourself alternative."
+   }
+  ],
+  "steps": [
+   "Laan's board and Android app aren't available; sign up on the project page if you want news of a batch.",
+   "To build the open board instead: git clone --recursive https://github.com/RemiFM/USB-LiDAR-VL53L9",
+   "Have the PCB made from the files in pcb/production/ (BOM, Gerbers, pick-and-place). Laan used JLCPCB for assembly.",
+   "Build and flash the firmware with an ST-Link, following firmware/README.md.",
+   "Plug the board in over USB-C and check that the LED blinks.",
+   "Run the browser viewer: cd application && npm install && npm run dev, then open http://localhost:5173 in Chrome or Edge and click Connect.",
+   "For room meshing on a phone you would have to write your own app: track the phone with ARCore or ARKit, place each depth frame in the room and fuse the frames into a mesh."
+  ],
+  "not_found": "No public download or source code for Laan Labs' Android or iPhone app, and no board price or release date. The DigiKey page returned 403; search snapshots showed the bare sensor at about $61 for one and $50 at 100, out of stock until about January 2027.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.20144220000000002,
+  "checked_at": "2026-12-27",
+  "note": "2026-12-02_1229_DgaYLlssNpl/DgaYLlssNpl_description.md"
  }
 }
