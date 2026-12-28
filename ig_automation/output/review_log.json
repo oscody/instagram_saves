@@ -4679,5 +4679,21 @@
   "kind": "deadend",
   "title": "Six Traits of Effective AI Prompts",
   "times": 2
+ },
+ {
+  "at": "2026-12-27T19:00:23-05:00",
+  "event": "no reply",
+  "id": "D24",
+  "kind": "digest",
+  "title": "skill-distill",
+  "sent_at": "2026-12-24T08:00:59-05:00"
+ },
+ {
+  "at": "2026-12-27T19:00:28-05:00",
+  "event": "sent",
+  "id": "D24",
+  "kind": "digest",
+  "title": "skill-distill",
+  "times": 2
  }
 ]
