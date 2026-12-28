@@ -4759,5 +4759,21 @@
   "kind": "focus",
   "title": "Read the ICM method",
   "times": 2
+ },
+ {
+  "at": "2026-12-28T14:00:23-05:00",
+  "event": "no reply",
+  "id": "X13",
+  "kind": "deadend",
+  "title": "Reddit user's Claude-powered Tinder automation claim",
+  "sent_at": "2026-12-24T14:01:00-05:00"
+ },
+ {
+  "at": "2026-12-28T14:00:29-05:00",
+  "event": "sent",
+  "id": "X13",
+  "kind": "deadend",
+  "title": "Reddit user's Claude-powered Tinder automation claim",
+  "times": 2
  }
 ]
