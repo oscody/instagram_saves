@@ -4743,5 +4743,21 @@
   "kind": "digest",
   "title": "agent-mcts",
   "times": 3
+ },
+ {
+  "at": "2026-12-28T10:00:23-05:00",
+  "event": "no reply",
+  "id": "F12",
+  "kind": "focus",
+  "title": "Read the ICM method",
+  "sent_at": "2026-12-24T10:01:02-05:00"
+ },
+ {
+  "at": "2026-12-28T10:00:29-05:00",
+  "event": "sent",
+  "id": "F12",
+  "kind": "focus",
+  "title": "Read the ICM method",
+  "times": 2
  }
 ]
