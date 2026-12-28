@@ -39,3 +39,26 @@ Follow @jollofnchill for more about Africa!
 📲Turn on post notifications to get the latest updates on African food, dance, music and events
 
 #legworktutorial #africandancetutorial #dancetutorial #dancetutorialslive #dancetutorialvideo #AfroBeat #AfroDance #AfricanDanceHistory #AfricanDance #afrobeatsdance #afronation #africamusic #worldafrodance #afrobeatstotheworld #afrovibes #afrobeatsdance #afrodancetraces #dancelife #afrodancehall #afrodancers #afrobeatshistory #jollofnchill
+
+## Research
+
+* Verdict: Valid. The reel is itself the lesson: learn the rhythm, split the step into three parts, count the hop 1-2-3, then speed up. That is reasonable practice advice, though the on-screen text doesn't describe the foot movements, so you have to watch the video.
+* Checked: 2026-12-28 by claude-sonnet-5-6
+
+### Resources
+
+* [Leg-work step tutorial reel (posted by jollofnchill, video credit @itsracks_) (instagram.com)](https://instagram.com/reel/CactKzapSKV/): video, in the post, not opened, medium confidence. The saved note's on-screen text shows the reel teaches the step; I did not open or watch the video.
+
+### Already in the vault
+
+* Vault: `4. Archives/Evernote/Dotnet/Dancing  dance.md`: Old dance links, with a 'leg work' section holding the Instagram #legworktutorial tag page and one Instagram post link; the matched lines don't mention this reel or @itsracks_.
+
+### Already in IG saves
+
+* Similar: Web: [Amapiano legwork tutorial: kick drop and cross step (instagram.com)](https://instagram.com/p/C2P36ORi5ic/) (`C2P36ORi5ic`). A short Amapiano legwork tutorial that breaks the move into simple steps.
+* Similar: Web: [Afro leg work basics: base movements and tippy toes (instagram.com)](https://instagram.com/p/Cmby5IbJ7xq/) (`Cmby5IbJ7xq`). An Afro leg work basics drill that also uses a 1-2-3 count.
+* Similar: Web: [Amapiano Legwork Tutorial in 5 Steps (instagram.com)](https://instagram.com/p/CxyjsbxIkhB/) (`CxyjsbxIkhB`). An Amapiano legwork tutorial billed as five easy steps.
+
+### Not found
+
+One web search found no public tutorial or profile page for @itsracks_, so the original video and any longer version were not located.

@@ -1,10 +1,10 @@
 # Account index
 
-Built 2026-12-27 by `ig_automation/accounts.py` from 1947 posts across 1326 accounts.
+Built 2026-12-28 by `ig_automation/accounts.py` from 1947 posts across 1326 accounts.
 
 * **Useful** is the share of researched posts with a Valid or Partly valid verdict, out of the posts that had something to find. **Fun** posts (verdict Nothing to find: music, comedy, personal) are not counted against it.
 * **Comment to get it** counts posts that only send the resource after a comment or DM, and that research could not find anywhere else (from `ig_automation/output/dead_ends.json`).
-* **Last 90 days** counts saves since 2026-09-28.
+* **Last 90 days** counts saves since 2026-09-29.
 * 246 accounts have 2 or more saves and are listed below. 1080 accounts have a single save (see `accounts.json`).
 
 ## Best sources

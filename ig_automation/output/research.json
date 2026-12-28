@@ -58692,5 +58692,49 @@
   "cost_usd": 0.25774670000000005,
   "checked_at": "2026-12-27",
   "note": "2026-11-24_1607_Dejy8sfEcJV/Dejy8sfEcJV_description.md"
+ },
+ "CactKzapSKV": {
+  "verdict": "valid",
+  "verdict_reason": "The reel is itself the lesson: learn the rhythm, split the step into three parts, count the hop 1-2-3, then speed up. That is reasonable practice advice, though the on-screen text doesn't describe the foot movements, so you have to watch the video.",
+  "resources": [
+   {
+    "name": "Leg-work step tutorial reel (posted by jollofnchill, video credit @itsracks_)",
+    "url": "https://instagram.com/reel/CactKzapSKV/",
+    "kind": "video",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The saved note's on-screen text shows the reel teaches the step; I did not open or watch the video."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/Dotnet/Dancing  dance.md",
+    "covers": "Old dance links, with a 'leg work' section holding the Instagram #legworktutorial tag page and one Instagram post link; the matched lines don't mention this reel or @itsracks_."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "C2P36ORi5ic",
+    "relation": "similar",
+    "why": "A short Amapiano legwork tutorial that breaks the move into simple steps."
+   },
+   {
+    "shortcode": "Cmby5IbJ7xq",
+    "relation": "similar",
+    "why": "An Afro leg work basics drill that also uses a 1-2-3 count."
+   },
+   {
+    "shortcode": "CxyjsbxIkhB",
+    "relation": "similar",
+    "why": "An Amapiano legwork tutorial billed as five easy steps."
+   }
+  ],
+  "steps": [],
+  "not_found": "One web search found no public tutorial or profile page for @itsracks_, so the original video and any longer version were not located.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.09084819999999999,
+  "checked_at": "2026-12-28",
+  "note": "2024-06-29_0847_CactKzapSKV/CactKzapSKV - She makes it look so simple_description.md"
  }
 }

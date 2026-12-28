@@ -4711,5 +4711,37 @@
   "kind": "playbook",
   "title": "Running implementation-notes log for agent decisions",
   "times": 2
+ },
+ {
+  "at": "2026-12-28T05:00:23-05:00",
+  "event": "no reply",
+  "id": "P16",
+  "kind": "playbook",
+  "title": "Engineering-discipline skill pack (addyosmani/agent-skills)",
+  "sent_at": "2026-12-24T21:00:58-05:00"
+ },
+ {
+  "at": "2026-12-28T05:00:29-05:00",
+  "event": "sent",
+  "id": "P16",
+  "kind": "playbook",
+  "title": "Engineering-discipline skill pack (addyosmani/agent-skills)",
+  "times": 3
+ },
+ {
+  "at": "2026-12-28T08:00:23-05:00",
+  "event": "no reply",
+  "id": "D18",
+  "kind": "digest",
+  "title": "agent-mcts",
+  "sent_at": "2026-12-24T19:00:58-05:00"
+ },
+ {
+  "at": "2026-12-28T08:00:28-05:00",
+  "event": "sent",
+  "id": "D18",
+  "kind": "digest",
+  "title": "agent-mcts",
+  "times": 3
  }
 ]
