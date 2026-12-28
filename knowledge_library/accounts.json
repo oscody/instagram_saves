@@ -12204,6 +12204,31 @@
    ]
   },
   {
+   "account": "curlymoneyofficial",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-11-25",
+   "last_saved": "2026-11-25",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "Df3mhFQy4Ki",
+     "saved": "2026-11-25",
+     "note": "2026-11-25_0857_Df3mhFQy4Ki/Df3mhFQy4Ki_description.md"
+    }
+   ]
+  },
+  {
    "account": "custom_adventurist",
    "saves": 1,
    "recent": 1,
@@ -12354,6 +12379,31 @@
      "shortcode": "Dg5eTeKxw_W",
      "saved": "2026-12-13",
      "note": "2026-12-13_2136_Dg5eTeKxw_W/Dg5eTeKxw_W_description.md"
+    }
+   ]
+  },
+  {
+   "account": "decode.dani",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-11-25",
+   "last_saved": "2026-11-25",
+   "valid": 1,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DgIUEM8Nq74",
+     "saved": "2026-11-25",
+     "note": "2026-11-25_0749_DgIUEM8Nq74/DgIUEM8Nq74_description.md"
     }
    ]
   },
@@ -15346,6 +15396,31 @@
    ]
   },
   {
+   "account": "lilaroseofficial",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-11-24",
+   "last_saved": "2026-11-24",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "Dejy8sfEcJV",
+     "saved": "2026-11-24",
+     "note": "2026-11-24_1607_Dejy8sfEcJV/Dejy8sfEcJV_description.md"
+    }
+   ]
+  },
+  {
    "account": "livelovesoca",
    "saves": 1,
    "recent": 1,
@@ -15650,6 +15725,31 @@
    ]
   },
   {
+   "account": "marcel_.williams",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-27",
+   "last_saved": "2026-12-27",
+   "valid": 1,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "Dhbb42ozbRG",
+     "saved": "2026-12-27",
+     "note": "2026-12-27_1709_Dhbb42ozbRG/Dhbb42ozbRG_description.md"
+    }
+   ]
+  },
+  {
    "account": "marcus_lagrone",
    "saves": 1,
    "recent": 1,
@@ -15671,6 +15771,31 @@
      "shortcode": "DezJ36CRJuh",
      "saved": "2026-11-03",
      "note": "2026-11-03_0838_DezJ36CRJuh/DezJ36CRJuh_description.md"
+    }
+   ]
+  },
+  {
+   "account": "maria.carlota574",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-11-25",
+   "last_saved": "2026-11-25",
+   "valid": 0,
+   "useful": 0,
+   "noise": 1,
+   "useful_share": 0.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Promo": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "Df9-_-6Bjq5",
+     "saved": "2026-11-25",
+     "note": "2026-11-25_0930_Df9-_-6Bjq5/Df9-_-6Bjq5_description.md"
     }
    ]
   },
@@ -28205,6 +28330,31 @@
      "shortcode": "DaJiHPSRjvD",
      "saved": "2026-07-02",
      "note": "2026-07-02_1227_DaJiHPSRjvD/DaJiHPSRjvD - Too many entrepreneurs are going into debt trying_description.md"
+    }
+   ]
+  },
+  {
+   "account": "jollofnchill",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-06-29",
+   "last_saved": "2024-06-29",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "CactKzapSKV",
+     "saved": "2024-06-29",
+     "note": "2024-06-29_0847_CactKzapSKV/CactKzapSKV - She makes it look so simple_description.md"
     }
    ]
   },

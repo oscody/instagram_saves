@@ -58307,5 +58307,390 @@
   "cost_usd": 0.017593400000000002,
   "checked_at": "2026-12-27",
   "note": "2026-11-25_1054_DecuHnFTdMK/DecuHnFTdMK_description.md"
+ },
+ "Dhbb42ozbRG": {
+  "verdict": "valid",
+  "verdict_reason": "slashfx is a real MIT-licensed repo that draws sword slash flipbooks in code, with a browser tool and Unity and Godot scripts. The \"goes right in\" part still needs a short import setup, and the caption also plugs NotesMosAIc, which appears to be the creator's side's app (\"the gladiator game is ours\").",
+  "resources": [
+   {
+    "name": "KanghyuckMoon/slashfx",
+    "url": "https://github.com/KanghyuckMoon/slashfx",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The README matches the post: slash flipbooks from a few numbers, fire, water, lightning and more, Unity and Godot scripts, MIT license."
+   },
+   {
+    "name": "slashfx slash-lab (browser tool)",
+    "url": "https://moonswork.stream/slash-lab",
+    "kind": "tool",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The page opens as the slashfx slash generator by moonswork and is linked from the repo README; I did not test the controls or the download."
+   },
+   {
+    "name": "NotesMosAIc",
+    "url": "https://notesmosaic.com/welcome",
+    "kind": "product",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The caption's optional app for making a game with a Home Screen widget; the page offers a free tier with paid plans from $4.99 a month and is not needed to use slashfx."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Db5t4WOjF4Q",
+    "relation": "similar",
+    "why": "An open-source browser playground for elemental game effects, built with Three.js and rendered in real time instead of as flipbooks."
+   },
+   {
+    "shortcode": "DhSUrboT79Q",
+    "relation": "similar",
+    "why": "Makes anime-style Unity effects without paid packs, using an AI skill for an energy beam that is only sent by DM."
+   }
+  ],
+  "steps": [
+   "Open moonswork.stream/slash-lab; nothing to install, and it draws on your own machine.",
+   "Pick an element (fire, water, lightning, crystal, light, poison or shadow) and a path (sweep, spin, rising, falling or overhead).",
+   "Move the sliders; the 'solidity' trait is the one the README ties to glass, ice and shards. Then save the flipbook zip (flipbook.png and flipbook.json).",
+   "Unity: copy the two files from engines/unity and your flipbook into Assets. On the PNG set Non-Power of 2 to None, Max Size to at least the sheet size, Compression to High Quality, and leave 'Alpha Is Transparency' off.",
+   "Unity: add SlashFlipbook to an empty object, set sheet and info, and call Play().",
+   "Godot 4: copy the two files from engines/godot and your flipbook, turn off Import > Process > Fix Alpha Border and reimport, then add a SlashFlipbook node, set sheet and info, and call play().",
+   "Other engines: use premultiplied alpha blending, or export with --alpha straight from the command line.",
+   "Optional command line (Rust 1.87 or newer): clone the repo, run `cargo install --path .`, then `slashfx flipbook --element fire --path spin --out my_slash`."
+  ],
+  "not_found": "I did not run the browser tool or the engine imports. I did not check the @Bx23pikmin or @dextune X posts. No vault note covers this.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.12862679999999999,
+  "checked_at": "2026-12-27",
+  "note": "2026-12-27_1709_Dhbb42ozbRG/Dhbb42ozbRG_description.md"
+ },
+ "Df9-_-6Bjq5": {
+  "verdict": "promo",
+  "verdict_reason": "The reel is mainly a comment-for-link ad for MadeThis, a paid AI business builder. PwC's free research is real, but nothing shows that reading it through ChatGPT yields \"billion-dollar\" ideas; the figures on screen match a consumer survey about health and wellness purchases.",
+  "resources": [
+   {
+    "name": "MadeThis",
+    "url": "https://madethis.com",
+    "kind": "product",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The site turns a sentence or business plan into a brand, website and customer plan, as the reel describes; paid plans start at $49 a month, with a free start."
+   },
+   {
+    "name": "PwC Voice of the Consumer survey (2026)",
+    "url": "https://www.pwc.com/gx/en/issues/c-suite-insights/voice-of-the-consumer-survey.html",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search results tie this survey to the on-screen 67% (ease of use) and 66% (clear information), but PwC returned 403 so the page was not opened."
+   },
+   {
+    "name": "Citeline article on PwC's 2026 health and wellness findings",
+    "url": "https://insights.citeline.com/hbw-insight/health/business/strategy/no-regrets-move-pwc-makes-the-case-for-building-consumer-health-innovation-around-wellness-goals-NVT3NVBXRFDELO2ISIRPMCLVVE/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It reports ease of use 67% and clear information 66%, plus value for money 73% and cost 68%, from 21,808 consumers in 27 countries."
+   },
+   {
+    "name": "MadeThis - AI Co-Founder (iOS app)",
+    "url": "https://apps.apple.com/us/app/-/id6762240683",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The listing describes building a website, payments and marketing from a chat; a subscription is required after free tasks ($49.99 monthly)."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Da5MlgRtrA_",
+    "relation": "similar",
+    "why": "Another saved copy of the same kind of Claude prompt list for testing and planning a business idea."
+   },
+   {
+    "shortcode": "DaIhx6_tNkk",
+    "relation": "similar",
+    "why": "Claude prompts that check an idea's demand and competition, then write a business plan and sales page."
+   },
+   {
+    "shortcode": "DfUkfbjNjpx",
+    "relation": "similar",
+    "why": "A free Claude skill pack (Seed Skill) that does competitor research, market sizing and a business plan from a startup idea."
+   }
+  ],
+  "steps": [
+   "Get a consulting report for free from the firm's site, for example PwC's Voice of the Consumer survey. It is consumer research, so pick a report that fits the market you care about.",
+   "Give the report to ChatGPT or another assistant and ask: \"Find a business opportunity worth exploring in this research, with a business model and outline.\" This is a paraphrase of the reel, not its exact prompt.",
+   "Check the idea's demand, competition and profit potential yourself before building. A survey percentage does not show that people will pay for your product.",
+   "Optional: paste the outline into madethis.com to generate a brand, website and first-customer plan. It is free to start; paid plans are listed from $49 a month."
+  ],
+  "not_found": "PwC pages returned 403, so the report itself and its free download were not checked. The creator's DM link and any paid or affiliate tie to MadeThis were not confirmed. \"Gemini\" in the transcript is probably a mishearing of a consulting firm's name and was not identified.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.19139170000000003,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-25_0930_Df9-_-6Bjq5/Df9-_-6Bjq5_description.md"
+ },
+ "Df3mhFQy4Ki": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Both programmes are real, but the reel simplifies them. Birthright is a six-week paid internship with only four places for 2027, limited to ages 18–25, and its applications are now closed; the NHT loan is not automatic after two years of paying in.",
+  "resources": [
+   {
+    "name": "GraceKennedy Jamaican Birthright Programme",
+    "url": "https://gracekennedy.com/gracekennedy-jamaican-birthright-programme/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official page lists round-trip airfare from select airports, housing, ground transport and a weekly stipend, and says 2027 applications are closed."
+   },
+   {
+    "name": "GraceKennedy Birthright '27 announcement",
+    "url": "https://gracekennedy.com/media-center-press/gracekennedy-seeks-exceptional-quartet-of-jamaican-diaspora-students-for-birthright-27-programme/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It gives the six-week length, the November 30, 2026 deadline, ages 18–25, US, Canadian or UK university enrolment, and four places."
+   },
+   {
+    "name": "NHT Voluntary Contribution",
+    "url": "https://www.nht.gov.jm/voluntary-contribution",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official page confirms the 3% rate for overseas residents, the documents needed, access to low-interest loans and a refund in the 8th year."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
+    "covers": "Only an unchecked item titled 'NHT voluntary contributor scheme for Jamaicans abroad'; nothing on Birthright was found."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DcJfwdVMwwn",
+    "relation": "same",
+    "why": "Same link: NHT Voluntary Contribution."
+   }
+  ],
+  "steps": [
+   "NHT: check you qualify as an overseas resident who isn't legally required to contribute, with a foreign permanent resident card, passport or work permit as proof.",
+   "NHT: gather proof of income (latest pay slip, employment letter or tax return).",
+   "NHT: submit the Voluntary Contributor's Application Form from the NHT page. The page says you should be contacted within 3 working days.",
+   "NHT: pay 3% of gross earnings monthly (self-employed: 3% of income after business expenses).",
+   "NHT: plan on at least 104 weeks of contributions, 52 of them in the year before applying, for a loan. This comes from search summaries, so confirm it with NHT on (876) 929-6500.",
+   "NHT: contributions are refunded with interest in the 8th year after they are made.",
+   "Birthright: you need to be second or third generation Jamaican, aged 18–25, and at a US, Canadian or UK university.",
+   "Birthright: 2027 applications closed November 30, 2026. For a later cycle, watch gracekennedy.com (applications opened September 1 this round) or email gkfoundation@gkco.com."
+  ],
+  "not_found": "The NHT loan waiting rule (104 weeks, 52 recent) was not on the official page I opened, and the NHT FAQ pages I tried returned 404. I did not check current loan limits or interest rates.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1769824,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-25_0857_Df3mhFQy4Ki/Df3mhFQy4Ki_description.md"
+ },
+ "DgIUEM8Nq74": {
+  "verdict": "valid",
+  "verdict_reason": "All 25 commands are in the official Claude Code command reference and do roughly what the post says. Some lines are simplified: /autofix-pr needs setup and does not guarantee green checks, and /ultrareview is now an alias of /code-review ultra, which is paid after 3 free runs.",
+  "resources": [
+   {
+    "name": "Claude Code commands reference (official)",
+    "url": "https://code.claude.com/docs/en/commands",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it; all 25 commands in the post are listed with matching descriptions."
+   },
+   {
+    "name": "Checkpointing docs (/rewind)",
+    "url": "https://code.claude.com/docs/en/checkpointing",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it; it covers /rewind, one of the post's top three, including what it cannot undo."
+   },
+   {
+    "name": "Interactive mode docs (/btw side questions)",
+    "url": "https://code.claude.com/docs/en/interactive-mode",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it; it says /btw runs without interrupting the main turn and has no tool access."
+   },
+   {
+    "name": "Cloud sessions docs: auto-fix pull requests (/autofix-pr, /teleport)",
+    "url": "https://code.claude.com/docs/en/claude-code-on-the-web#auto-fix-pull-requests",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it; it describes /autofix-pr watching a PR for CI failures and review comments, and requires the Claude GitHub App."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/Curriculum - coding agents and agent skills by claude.md",
+    "covers": "Module M6 teaches checkpoints and /rewind, with a practice task; the plan also covers memory, permissions, hooks and skills."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/educative - Claude Code Workflows and Tools.md",
+    "covers": "Course notes on /init, /compact and /clear, and when to use each."
+   },
+   {
+    "path": "ZAIHub/claude - Telegram and Remote Control access on the Pi 2026-11-17.md",
+    "covers": "Remote Control access to the Pi (matched by search; I did not read it)."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DefIicBgCiv",
+    "relation": "same",
+    "why": "Same link: Claude Code commands reference (official)."
+   },
+   {
+    "shortcode": "DfS0h0Nqyi4",
+    "relation": "same",
+    "why": "Same link: Claude Code commands reference (official)."
+   },
+   {
+    "shortcode": "DbwmInXHFgH",
+    "relation": "similar",
+    "why": "A Claude Code setup and workflow tips list with other built-in commands such as /terminal-setup, /theme and /install-github-app."
+   },
+   {
+    "shortcode": "Dcwk8hBGDvv",
+    "relation": "similar",
+    "why": "Claude Code tips that use several of the same commands: /init, /context, plan mode and /batch."
+   }
+  ],
+  "steps": [
+   "Type / in Claude Code to see the commands available to you; some depend on plan, platform or version. /heapdump is hidden, so type it in full.",
+   "/rewind (or Esc twice on an empty prompt): pick a prompt, then restore code, conversation or both.",
+   "/rewind limits: files changed only by Bash commands and most subagent edits are not restored, so keep using git.",
+   "/btw <question>: answers only from what is already in the conversation, with no tools. Use a subagent to find out something new.",
+   "/autofix-pr: first install the Claude GitHub App and gh, and have cloud access. Run it on the PR's branch, optionally with limits such as `/autofix-pr only fix lint and type errors`.",
+   "Before using auto-fix, check for comment-triggered automation: Claude can reply on PRs as you, which may start deploys or privileged jobs.",
+   "For deep review, use /code-review ultra. Pro, Max and Ultra plans get 3 free runs, then it needs usage credits.",
+   "Do not share the .heapsnapshot file from /heapdump: it holds your full conversation and credentials."
+  ],
+  "not_found": "I did not run the commands; the check is against current official docs only. I did not search for the creator's promised part two.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.3689206,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-25_0749_DgIUEM8Nq74/DgIUEM8Nq74_description.md"
+ },
+ "Dejy8sfEcJV": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The episode is real, free and public, with a \"3 Date Method\" chapter, so there's no need to comment LOVE. It is one coach's advice: I found no study testing the method or showing that it prevents situationships.",
+  "resources": [
+   {
+    "name": "E301: Relationship Expert: How To Find a Great Partner (And Avoid Divorce), The Lila Rose Show with Adam Lane Smith (Apple Podcasts)",
+    "url": "https://podcasts.apple.com/ie/podcast/e301-relationship-expert-how-to-find-a-great/id1460036160?i=1000755735342",
+    "kind": "video",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The episode number matches the caption's E301, and it is dated 17 March 2026 with a '3 Date Method' chapter at 44:01."
+   },
+   {
+    "name": "E301 full episode on YouTube",
+    "url": "https://www.youtube.com/watch?v=Q9qV1P_z-OY",
+    "kind": "video",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The link came from a search result about Adam Lane Smith's announcement post, and the opened page's title matches E301."
+   },
+   {
+    "name": "Adam Lane Smith: The 3-Date Rule to Finding (And Keeping) a Secure Partner",
+    "url": "https://adamlanesmith.com/the-3-date-rule-to-finding-and-keeping-a-secure-partner",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The search summary describes the same primal, personal and attachment chemistry dates, but opening the page returned only its title."
+   },
+   {
+    "name": "TherapyTips: The New '3-Date Rule' That Helps You Spot Genuine Connection Early",
+    "url": "https://therapytips.org/advice/the-new-3-date-rule-that-helps-you-spot-genuine-connection-early",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "It credits Smith with a three-date rule, but its date-by-date criteria differ from the clip, and its cited studies don't test the method."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/dating/search - dating tips - instagram saves.md",
+    "covers": "Collects your saved dating tips, including first-date screening questions and a seven-date compatibility test. It doesn't include this post, the three-date method or the episode."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DRyb55XDe_a",
+    "relation": "same",
+    "why": "Same link: E301 full episode on YouTube."
+   },
+   {
+    "shortcode": "DSawWiYEwNN",
+    "relation": "same",
+    "why": "Same link: E301 full episode on YouTube."
+   },
+   {
+    "shortcode": "DVe-JoniaEz",
+    "relation": "same",
+    "why": "Same link: E301 full episode on YouTube."
+   },
+   {
+    "shortcode": "DYuoAY-MVZZ",
+    "relation": "same",
+    "why": "Same link: E301 full episode on YouTube."
+   },
+   {
+    "shortcode": "DZ36x_YA2op",
+    "relation": "same",
+    "why": "Same link: E301 full episode on YouTube."
+   },
+   {
+    "shortcode": "DZalExDujId",
+    "relation": "same",
+    "why": "Same link: E301 full episode on YouTube."
+   },
+   {
+    "shortcode": "DZpLH93RBgo",
+    "relation": "same",
+    "why": "Same link: E301 full episode on YouTube."
+   },
+   {
+    "shortcode": "DbRpu01gzLI",
+    "relation": "same",
+    "why": "Same link: E301 full episode on YouTube."
+   }
+  ],
+  "steps": [
+   "Open the free E301 episode on YouTube or Apple Podcasts instead of commenting LOVE.",
+   "Jump to the '3 Date Method' chapter at about 44:01 (Apple Podcasts timing)."
+  ],
+  "not_found": "I didn't watch the episode or read a transcript, so the method's wording rests on the clip and third-party summaries. The text of Smith's own article didn't load.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.25774670000000005,
+  "checked_at": "2026-12-27",
+  "note": "2026-11-24_1607_Dejy8sfEcJV/Dejy8sfEcJV_description.md"
  }
 }

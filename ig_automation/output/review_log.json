@@ -4695,5 +4695,21 @@
   "kind": "digest",
   "title": "skill-distill",
   "times": 2
+ },
+ {
+  "at": "2026-12-27T21:00:23-05:00",
+  "event": "no reply",
+  "id": "P22",
+  "kind": "playbook",
+  "title": "Running implementation-notes log for agent decisions",
+  "sent_at": "2026-12-24T05:00:59-05:00"
+ },
+ {
+  "at": "2026-12-27T21:00:31-05:00",
+  "event": "sent",
+  "id": "P22",
+  "kind": "playbook",
+  "title": "Running implementation-notes log for agent decisions",
+  "times": 2
  }
 ]
