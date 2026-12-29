@@ -4775,5 +4775,21 @@
   "kind": "deadend",
   "title": "Reddit user's Claude-powered Tinder automation claim",
   "times": 2
+ },
+ {
+  "at": "2026-12-28T19:00:23-05:00",
+  "event": "no reply",
+  "id": "D19",
+  "kind": "digest",
+  "title": "claudes-workbench",
+  "sent_at": "2026-12-25T08:00:58-05:00"
+ },
+ {
+  "at": "2026-12-28T19:00:31-05:00",
+  "event": "sent",
+  "id": "D19",
+  "kind": "digest",
+  "title": "claudes-workbench",
+  "times": 3
  }
 ]
