@@ -23,3 +23,8 @@ I just love these types of videos💜
 W/ @h.vandeleur @rebeccahmackley 
 
 #reels #viral #dance #explore #footwork #legwork #education #learnonreels
+
+## Research
+
+* Verdict: Nothing to find. This is an entertainment reel of three people dancing outdoors. It names no resource and makes no claim, and although it is saved under a dance tutorial collection, the note shows no tutorial steps.
+* Checked: 2026-12-29 by claude-sonnet-5-6

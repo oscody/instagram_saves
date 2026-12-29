@@ -26,3 +26,8 @@ Indian Veggie Curry time.  The key is the integration of spices that feels like 
 -
 -
 #nycdining #nycrestaurants #nycrestaurant #newyorkdining #nycfood #nycfoodie #newyorkfoodie #nycfoodinsta #nycfoodies #nycfoodphotos ##nycfoodphoto #nycfoodphotography #nycfoodscene #nycdinner #nycdining #nyceats #nyceat #nyceatstagram #nyceating #nyceatssss #nyceater #eaternyc #nyceats🍽 #nyceatery #nycfoodcoma #nycfoodporn #nycfoodguy
+
+## Research
+
+* Verdict: Nothing to find. This is a food photo of an Indian vegetable curry with a general caption about spice balance. It gives no recipe, restaurant name or other resource to look up.
+* Checked: 2026-12-29 by claude-sonnet-5-6

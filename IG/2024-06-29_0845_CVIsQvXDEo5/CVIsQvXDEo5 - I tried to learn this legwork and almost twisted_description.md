@@ -19,3 +19,8 @@ Written by claude-haiku-5-5.
 ## Caption
 
 I tried to learn this legwork and almost twisted my ankle 🤣🤣 @laid_gar #NoFaceNoCaseChallenge
+
+## Research
+
+* Verdict: Nothing to find. This is a comedy skit about trying to teach a stranger the "butterfly legwork" dance move. It points to no tool, guide or product, and makes no claim to check.
+* Checked: 2026-12-29 by claude-sonnet-5-6

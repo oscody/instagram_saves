@@ -1,11 +1,11 @@
 # Account index
 
-Built 2026-12-29 by `ig_automation/accounts.py` from 1967 posts across 1346 accounts.
+Built 2026-12-29 by `ig_automation/accounts.py` from 1977 posts across 1351 accounts.
 
 * **Useful** is the share of researched posts with a Valid or Partly valid verdict, out of the posts that had something to find. **Fun** posts (verdict Nothing to find: music, comedy, personal) are not counted against it.
 * **Comment to get it** counts posts that only send the resource after a comment or DM, and that research could not find anywhere else (from `ig_automation/output/dead_ends.json`).
 * **Last 90 days** counts saves since 2026-09-30.
-* 246 accounts have 2 or more saves and are listed below. 1100 accounts have a single save (see `accounts.json`).
+* 250 accounts have 2 or more saves and are listed below. 1101 accounts have a single save (see `accounts.json`).
 
 ## Best sources
 
@@ -76,6 +76,7 @@ Half or more of their saves were promo or did not hold up. Candidates to stop sa
 | [saintedshiloh](https://instagram.com/saintedshiloh/) | 2 | 0 | 50% | 0 | 1 | 0 | 0 | 2026-07-19 | History, Myth and Hidden-History Claims Review |
 | [scottburnhard](https://instagram.com/scottburnhard/) | 2 | 0 | 0% | 0 | 1 | 0 | 1 | 2026-08-04 | Recipes and Food Reviews |
 | [sleepymodie](https://instagram.com/sleepymodie/) | 2 | 0 | 50% | 0 | 1 | 0 | 0 | 2026-06-16 | Film, TV and Streaming, Anime, Manga, Comics and Webnovels |
+| [thatgirlgrow](https://instagram.com/thatgirlgrow/) | 2 | 0 | 0% | 0 | 1 | 0 | 0 | 2024-07-21 |  |
 
 ## Mostly comment to get it
 
@@ -239,6 +240,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [sina.growthtech](https://instagram.com/sina.growthtech/) | 3 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-09-06 | Game Development and Games Showcase, AI Models, Research and Industry News |
 | [softgirlnocode](https://instagram.com/softgirlnocode/) | 3 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-09-22 | Game Development and Games Showcase, Coding Agent Configuration and Workflows |
 | [syed.deniz](https://instagram.com/syed.deniz/) | 3 | 0 | 100% | 0 | 0 | 0 | 2 | 2024-09-30 |  |
+| [tasteconnecticut](https://instagram.com/tasteconnecticut/) | 3 | 0 | 100% | 0 | 0 | 0 | 0 | 2024-08-03 |  |
 | [yoiqino](https://instagram.com/yoiqino/) | 3 | 0 | 100% | 1 | 0 | 0 | 0 | 2026-09-11 | Video Reconstruction, Motion Capture and Animation, DIY Hardware and Sensing Prototypes |
 | [afrocentricfilmscollaborative](https://instagram.com/afrocentricfilmscollaborative/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-10-28 | Film, TV and Streaming |
 | [aiproductlabs](https://instagram.com/aiproductlabs/) | 2 | 2 | 50% | 1 | 0 | 0 | 0 | 2026-10-12 | Video Reconstruction, Motion Capture and Animation, Robotics Learning and Research |
@@ -314,6 +316,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [whoisoms](https://instagram.com/whoisoms/) | 2 | 1 | 100% | 0 | 0 | 0 | 0 | 2026-10-08 | Fashion, Grooming and Style |
 | [301odawgclips](https://instagram.com/301odawgclips/) | 2 | 0 |  | 0 | 0 | 0 | 2 | 2026-08-23 | Comedy and Viral Clip Entertainment, Anime, Manga, Comics and Webnovels |
 | [_solvearn](https://instagram.com/_solvearn/) | 2 | 0 | 0% | 0 | 0 | 2 | 0 | 2026-03-28 | Business Ideas, Startups and Management |
+| [_whoiselijahl](https://instagram.com/_whoiselijahl/) | 2 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-07-23 | Travel and Adventure Experiences |
 | [afro.tech](https://instagram.com/afro.tech/) | 2 | 0 | 100% | 1 | 0 | 0 | 0 | 2026-08-14 | AI Career Training, Certifications and Roadmaps, Anime, Manga, Comics and Webnovels |
 | [aiwithrone](https://instagram.com/aiwithrone/) | 2 | 0 | 50% | 0 | 0 | 1 | 0 | 2026-02-22 | AI Career Training, Certifications and Roadmaps, AI Services and Business Automation |
 | [aiyanafig](https://instagram.com/aiyanafig/) | 2 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-07-08 | NYC and Regional Outings |
@@ -334,6 +337,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [elijahaifl](https://instagram.com/elijahaifl/) | 2 | 0 | 50% | 0 | 0 | 1 | 0 | 2026-06-29 | AI Study, Analysis and Reflection Prompts, AI Video Generation and Production |
 | [eplleseed](https://instagram.com/eplleseed/) | 2 | 0 | 50% | 0 | 0 | 0 | 0 | 2026-08-13 | Book and Reading Recommendations, African History, Culture and Folklore |
 | [explorenycfree](https://instagram.com/explorenycfree/) | 2 | 0 | 100% | 1 | 0 | 0 | 0 | 2025-08-05 | NYC and Regional Outings |
+| [explorewithdasom](https://instagram.com/explorewithdasom/) | 2 | 0 | 100% | 0 | 0 | 0 | 0 | 2024-09-23 |  |
 | [expressionztravels](https://instagram.com/expressionztravels/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2024-10-23 |  |
 | [felixleezd](https://instagram.com/felixleezd/) | 2 | 0 | 100% | 2 | 0 | 0 | 0 | 2026-09-03 | AI Study, Analysis and Reflection Prompts |
 | [forbesadvisor](https://instagram.com/forbesadvisor/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2026-01-22 | Paid Offers and Promotions Review |
@@ -372,6 +376,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [stics.ai](https://instagram.com/stics.ai/) | 2 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-05-29 | Web and App Development Practices, Job Interview and Offer Negotiation |
 | [swerikcodes](https://instagram.com/swerikcodes/) | 2 | 0 | 100% | 2 | 0 | 0 | 0 | 2025-12-28 | AI and Machine Learning Study Resources, Job, Training and Opportunity Listings |
 | [taori_dev](https://instagram.com/taori_dev/) | 2 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-09-08 | Game Development and Games Showcase |
+| [thatgirlgrow](https://instagram.com/thatgirlgrow/) | 2 | 0 | 0% | 0 | 1 | 0 | 0 | 2024-07-21 |  |
 | [the_abundant_word](https://instagram.com/the_abundant_word/) | 2 | 0 | 100% | 1 | 0 | 0 | 1 | 2026-05-25 | Book and Reading Recommendations |
 | [thekoerneroffice](https://instagram.com/thekoerneroffice/) | 2 | 0 | 100% | 1 | 0 | 0 | 0 | 2025-05-31 |  |
 | [theschoolofhardknockz](https://instagram.com/theschoolofhardknockz/) | 2 | 0 | 100% | 0 | 0 | 0 | 1 | 2026-07-16 | Business Ideas, Startups and Management, Motivation and Mindset Commentary |

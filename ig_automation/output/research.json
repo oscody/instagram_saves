@@ -58950,5 +58950,136 @@
   "cost_usd": 0.010227400000000001,
   "checked_at": "2026-12-29",
   "note": "2026-11-17_2153_Ca-X1qclqyd/Ca-X1qclqyd - Fi me buisness Lowe me_description.md"
+ },
+ "CYhNWZyl-JE": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a food photo of an Indian vegetable curry with a general caption about spice balance. It gives no recipe, restaurant name or other resource to look up.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.029796,
+  "checked_at": "2026-12-29",
+  "note": "2026-11-17_2153_CYhNWZyl-JE/CYhNWZyl-JE - Indian Veggie Curry time The key is the_description.md"
+ },
+ "CVIsQvXDEo5": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a comedy skit about trying to teach a stranger the \"butterfly legwork\" dance move. It points to no tool, guide or product, and makes no claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0119574,
+  "checked_at": "2026-12-29",
+  "note": "2024-06-29_0845_CVIsQvXDEo5/CVIsQvXDEo5 - I tried to learn this legwork and almost twisted_description.md"
+ },
+ "CPYp2y8NyVK": {
+  "verdict": "promo",
+  "verdict_reason": "This is a Carmount restock ad for its own phone mount. The brand and site exist, but the \"10,000+ drivers\" backing and the old restock could not be confirmed, and the current homepage does not mention an air vent mount.",
+  "resources": [
+   {
+    "name": "Carmount official store",
+    "url": "https://www.carmount.com",
+    "kind": "product",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Link given in the post; it sells Carmount's Clutch-X and F1 mounts, but no air vent model like the one in the reel was mentioned."
+   },
+   {
+    "name": "Carmount reviews on Trustpilot",
+    "url": "https://www.trustpilot.com/review/carmount.com",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Reviews of carmount.com: 3.9/5 from 1,539 reviews when opened, with praise for hold and support and complaints about shipping, delivery and return costs."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The specific air vent mount in the reel, its current stock and price, and any source for the \"10,000+ drivers\" claim. The homepage claims \"1M+ customers\", which is also the brand's own unverified figure.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.058740400000000005,
+  "checked_at": "2026-12-29",
+  "note": "2024-06-29_0842_CPYp2y8NyVK/CPYp2y8NyVK_description.md"
+ },
+ "CTsvK6yDhRX": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Side mounts that hold a phone beside a laptop screen are real, cheap products, but the reel names none and I did not find the exact unit. \"Double screen\" is overstated: the mount only holds the phone, which keeps running its own screen.",
+  "resources": [
+   {
+    "name": "elago MagSafe side mount holder (close alternative, article about it)",
+    "url": "https://9to5toys.com/2024/08/29/elago-magsafe-holder-ipad-iphone-mount/",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "A silver metal swing-out arm stuck to the back of a MacBook with 3M adhesive, like the reel's mount, but not confirmed to be the same unit; $24 in August 2024."
+   },
+   {
+    "name": "Magnetic Smartphone Laptop Side Mount (unbranded, Macworld Shop)",
+    "url": "https://shop.macworld.com/sales/magnetic-smartphone-laptop-side-mount",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "Silver aluminum magnetic side mount with 3M stickers, listed at $14.99; the page text does not show the arm shape, so it can't be matched to the reel."
+   },
+   {
+    "name": "Naztech MagBuddy Elite laptop mount (clamp version)",
+    "url": "https://www.stacksocial.com/sales/naztech-magnetic-phone-tablet-mount-for-laptops",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Does the same job with a thumb-screw clamp instead of adhesive, but it is black and not the reel's silver slotted arm; listed at $17.99."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/nians notebook/November 2023 to do Shopping Needs to get done.md",
+    "covers": "A saved Google search for \"mobile laptop mount\" in a shopping to-do list; no product chosen."
+   },
+   {
+    "path": "4. Archives/Evernote/career Learning/Learning tools.md",
+    "covers": "A bare spacedesk.net link, an app for using another device as an extra display (Windows host, so not for the MacBook in the reel)."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DJ7sPPuMvCa",
+    "relation": "similar",
+    "why": "A folding portable monitor on a stand, another way to add a second screen beside a laptop (no product named)."
+   }
+  ],
+  "steps": [
+   "Search for \"magnetic laptop side mount phone holder\"; the reel's version is a silver slotted arm on a flat plate on the back of the lid.",
+   "Check your phone: MagSafe iPhones attach directly, while other phones usually need a magnetic case or a stick-on metal ring or plate.",
+   "Stick the base to the back of the laptop lid with the included 3M adhesive, then swing the arm out and put the phone on the magnet."
+  ],
+  "not_found": "The exact product and seller shown in the reel. The \"TULMOX\" watermark is the creator's handle, and a search for it with the product turned up no brand or store. The elago product page returned a rate-limit error, so I used an article about it. Prices and stock may have changed.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.19189160000000002,
+  "checked_at": "2026-12-29",
+  "note": "2024-06-29_0841_CTsvK6yDhRX/CTsvK6yDhRX_description.md"
+ },
+ "CSR1WfzgkPo": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is an entertainment reel of three people dancing outdoors. It names no resource and makes no claim, and although it is saved under a dance tutorial collection, the note shows no tutorial steps.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0113014,
+  "checked_at": "2026-12-29",
+  "note": "2024-06-29_0840_CSR1WfzgkPo/CSR1WfzgkPo - I just love these types of videos_description.md"
  }
 }

@@ -5431,6 +5431,42 @@
    ]
   },
   {
+   "account": "tasteconnecticut",
+   "saves": 3,
+   "recent": 0,
+   "first_saved": "2024-06-19",
+   "last_saved": "2024-08-03",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1,
+    "Not researched": 2
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C7c9VKEsFLR",
+     "saved": "2024-08-03",
+     "note": "2024-08-03_0241_C7c9VKEsFLR/C7c9VKEsFLR - Tag your tubing partners_description.md"
+    },
+    {
+     "shortcode": "C7-cTEfMQt6",
+     "saved": "2024-06-19",
+     "note": "2024-06-19_1028_C7-cTEfMQt6/C7-cTEfMQt6 - Brownstone Park is a must visit spot this summer_description.md"
+    },
+    {
+     "shortcode": "C8S9o-btvmU",
+     "saved": "2024-06-19",
+     "note": "2024-06-19_0932_C8S9o-btvmU/C8S9o-btvmU - Highflyer Zipline at Foxwoods is a must try this_description.md"
+    }
+   ]
+  },
+  {
    "account": "yoiqino",
    "saves": 3,
    "recent": 0,
@@ -7806,6 +7842,39 @@
    ]
   },
   {
+   "account": "_whoiselijahl",
+   "saves": 2,
+   "recent": 0,
+   "first_saved": "2024-06-22",
+   "last_saved": "2026-07-23",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1,
+    "Not researched": 1
+   },
+   "topics": [
+    "Travel and Adventure Experiences"
+   ],
+   "posts": [
+    {
+     "shortcode": "DaloyJJJccw",
+     "saved": "2026-07-23",
+     "note": "2026-07-23_1023_DaloyJJJccw/DaloyJJJccw - Waterpark After Dark Events This Summer_description.md"
+    },
+    {
+     "shortcode": "C7upxJopge4",
+     "saved": "2024-06-22",
+     "note": "2024-06-22_1917_C7upxJopge4/C7upxJopge4 - A waterpark after dark For adults only Here in PA_description.md"
+    }
+   ]
+  },
+  {
    "account": "afro.tech",
    "saves": 2,
    "recent": 0,
@@ -8459,6 +8528,37 @@
      "shortcode": "DM0MfDaM5yC",
      "saved": "2025-08-02",
      "note": "2025-08-02_1759_DM0MfDaM5yC/DM0MfDaM5yC - Salsa by the Water returns to Domino Park_description.md"
+    }
+   ]
+  },
+  {
+   "account": "explorewithdasom",
+   "saves": 2,
+   "recent": 0,
+   "first_saved": "2024-06-15",
+   "last_saved": "2024-09-23",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1,
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C90kyj9PcBe",
+     "saved": "2024-09-23",
+     "note": "2024-09-23_0258_C90kyj9PcBe/C90kyj9PcBe - follow to hack nyc life TIMES_description.md"
+    },
+    {
+     "shortcode": "C7zvAtUP8eR",
+     "saved": "2024-06-15",
+     "note": "2024-06-15_1259_C7zvAtUP8eR/C7zvAtUP8eR - follow for nyc UNIQUE todos_description.md"
     }
    ]
   },
@@ -9691,6 +9791,37 @@
      "shortcode": "Dc9JM6POZSJ",
      "saved": "2026-09-06",
      "note": "2026-09-06_2359_Dc9JM6POZSJ/Dc9JM6POZSJ - Your Attack Speed Is Lagging Everyone_description.md"
+    }
+   ]
+  },
+  {
+   "account": "thatgirlgrow",
+   "saves": 2,
+   "recent": 0,
+   "first_saved": "2024-06-21",
+   "last_saved": "2024-07-21",
+   "valid": 0,
+   "useful": 0,
+   "noise": 1,
+   "useful_share": 0.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Promo": 1,
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C8RyoMop9Hk",
+     "saved": "2024-07-21",
+     "note": "2024-07-21_1350_C8RyoMop9Hk/C8RyoMop9Hk - Read here_description.md"
+    },
+    {
+     "shortcode": "C7y95n4uIym",
+     "saved": "2024-06-21",
+     "note": "2024-06-21_1027_C7y95n4uIym/C7y95n4uIym - Read here_description.md"
     }
    ]
   },
@@ -13398,11 +13529,11 @@
    "useful": 0,
    "noise": 0,
    "useful_share": null,
-   "fun": 0,
+   "fun": 1,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Nothing to find": 1
    },
    "topics": [],
    "posts": [
@@ -21417,33 +21548,6 @@
    ]
   },
   {
-   "account": "_whoiselijahl",
-   "saves": 1,
-   "recent": 0,
-   "first_saved": "2026-07-23",
-   "last_saved": "2026-07-23",
-   "valid": 0,
-   "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 1
-   },
-   "topics": [
-    "Travel and Adventure Experiences"
-   ],
-   "posts": [
-    {
-     "shortcode": "DaloyJJJccw",
-     "saved": "2026-07-23",
-     "note": "2026-07-23_1023_DaloyJJJccw/DaloyJJJccw - Waterpark After Dark Events This Summer_description.md"
-    }
-   ]
-  },
-  {
    "account": "aantoinelee",
    "saves": 1,
    "recent": 0,
@@ -23644,13 +23748,13 @@
    "last_saved": "2024-06-29",
    "valid": 0,
    "useful": 0,
-   "noise": 0,
-   "useful_share": null,
+   "noise": 1,
+   "useful_share": 0.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Promo": 1
    },
    "topics": [],
    "posts": [
@@ -24213,6 +24317,31 @@
      "shortcode": "DbLyI_SzpRG",
      "saved": "2026-07-28",
      "note": "2026-07-28_1350_DbLyI_SzpRG/DbLyI_SzpRG - Ive learned that a conversation is actually a_description.md"
+    }
+   ]
+  },
+  {
+   "account": "clubcertified.co",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-06-13",
+   "last_saved": "2024-06-13",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C566PGSr1uZ",
+     "saved": "2024-06-13",
+     "note": "2024-06-13_0908_C566PGSr1uZ/C566PGSr1uZ - Is The Math Mathing_description.md"
     }
    ]
   },
@@ -26113,31 +26242,6 @@
    ]
   },
   {
-   "account": "explorewithdasom",
-   "saves": 1,
-   "recent": 0,
-   "first_saved": "2024-09-23",
-   "last_saved": "2024-09-23",
-   "valid": 0,
-   "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 1
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "C90kyj9PcBe",
-     "saved": "2024-09-23",
-     "note": "2024-09-23_0258_C90kyj9PcBe/C90kyj9PcBe - follow to hack nyc life TIMES_description.md"
-    }
-   ]
-  },
-  {
    "account": "fall_forphotos",
    "saves": 1,
    "recent": 0,
@@ -26689,6 +26793,31 @@
      "shortcode": "DZVYUZPIJdy",
      "saved": "2026-06-23",
      "note": "2026-06-23_0739_DZVYUZPIJdy/DZVYUZPIJdy - La technique de rentr\u00e9e de tshirt que personne ne_description.md"
+    }
+   ]
+  },
+  {
+   "account": "grubwithjus",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-06-19",
+   "last_saved": "2024-06-19",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C8LAivFSLrI",
+     "saved": "2024-06-19",
+     "note": "2024-06-19_0408_C8LAivFSLrI/C8LAivFSLrI - How To Grill 101 I received hundreds of DMs asking_description.md"
     }
    ]
   },
@@ -29368,6 +29497,31 @@
    ]
   },
   {
+   "account": "kim.hiked.it",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-06-13",
+   "last_saved": "2024-06-13",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C7G6JOPLekn",
+     "saved": "2024-06-13",
+     "note": "2024-06-13_1047_C7G6JOPLekn/C7G6JOPLekn - Imagine my excitement when I arrived at one of the_description.md"
+    }
+   ]
+  },
+  {
    "account": "kimjolasun",
    "saves": 1,
    "recent": 0,
@@ -29948,6 +30102,31 @@
      "shortcode": "C5UZh8EPuhU",
      "saved": "2024-10-03",
      "note": "2024-10-03_0541_C5UZh8EPuhU/C5UZh8EPuhU - Things To Do In April For Under 50_description.md"
+    }
+   ]
+  },
+  {
+   "account": "life_withkaymarie",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-06-19",
+   "last_saved": "2024-06-19",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C8VS9CcPP9N",
+     "saved": "2024-06-19",
+     "note": "2024-06-19_0931_C8VS9CcPP9N/C8VS9CcPP9N - Places to eat in FL Doodle Noodle BarTampa FL This_description.md"
     }
    ]
   },
@@ -31796,6 +31975,31 @@
    ]
   },
   {
+   "account": "nelooyekwe",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-06-21",
+   "last_saved": "2024-06-21",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C8EjS2VxrvT",
+     "saved": "2024-06-21",
+     "note": "2024-06-21_1014_C8EjS2VxrvT/C8EjS2VxrvT - Happy Tuesday Guys_description.md"
+    }
+   ]
+  },
+  {
    "account": "newyorkcity4all",
    "saves": 1,
    "recent": 0,
@@ -32674,11 +32878,11 @@
    "useful": 0,
    "noise": 0,
    "useful_share": null,
-   "fun": 0,
+   "fun": 1,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Nothing to find": 1
    },
    "topics": [],
    "posts": [
@@ -33857,11 +34061,11 @@
    "useful": 0,
    "noise": 0,
    "useful_share": null,
-   "fun": 0,
+   "fun": 1,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Nothing to find": 1
    },
    "topics": [],
    "posts": [
@@ -35746,31 +35950,6 @@
    ]
   },
   {
-   "account": "tasteconnecticut",
-   "saves": 1,
-   "recent": 0,
-   "first_saved": "2024-08-03",
-   "last_saved": "2024-08-03",
-   "valid": 0,
-   "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 1
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "C7c9VKEsFLR",
-     "saved": "2024-08-03",
-     "note": "2024-08-03_0241_C7c9VKEsFLR/C7c9VKEsFLR - Tag your tubing partners_description.md"
-    }
-   ]
-  },
-  {
    "account": "teacher",
    "saves": 1,
    "recent": 0,
@@ -36010,31 +36189,6 @@
    ]
   },
   {
-   "account": "thatgirlgrow",
-   "saves": 1,
-   "recent": 0,
-   "first_saved": "2024-07-21",
-   "last_saved": "2024-07-21",
-   "valid": 0,
-   "useful": 0,
-   "noise": 1,
-   "useful_share": 0.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Promo": 1
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "C8RyoMop9Hk",
-     "saved": "2024-07-21",
-     "note": "2024-07-21_1350_C8RyoMop9Hk/C8RyoMop9Hk - Read here_description.md"
-    }
-   ]
-  },
-  {
    "account": "the.jump.off",
    "saves": 1,
    "recent": 0,
@@ -36149,14 +36303,14 @@
    "first_saved": "2024-06-29",
    "last_saved": "2024-06-29",
    "valid": 0,
-   "useful": 0,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Partly valid": 1
    },
    "topics": [],
    "posts": [
