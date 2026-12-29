@@ -4807,5 +4807,37 @@
   "kind": "playbook",
   "title": "Claude Code starter stack: official skills, subagent library, Superpowers, file-based planning",
   "times": 3
+ },
+ {
+  "at": "2026-12-29T05:00:23-05:00",
+  "event": "no reply",
+  "id": "P18",
+  "kind": "playbook",
+  "title": "Everything Claude Code (ECC) harness bundle",
+  "sent_at": "2026-12-25T21:00:28-05:00"
+ },
+ {
+  "at": "2026-12-29T05:00:29-05:00",
+  "event": "sent",
+  "id": "P18",
+  "kind": "playbook",
+  "title": "Everything Claude Code (ECC) harness bundle",
+  "times": 3
+ },
+ {
+  "at": "2026-12-29T08:00:23-05:00",
+  "event": "no reply",
+  "id": "D20",
+  "kind": "digest",
+  "title": "Claude Code verification approach",
+  "sent_at": "2026-12-25T19:00:28-05:00"
+ },
+ {
+  "at": "2026-12-29T08:00:28-05:00",
+  "event": "sent",
+  "id": "D20",
+  "kind": "digest",
+  "title": "Claude Code verification approach",
+  "times": 3
  }
 ]

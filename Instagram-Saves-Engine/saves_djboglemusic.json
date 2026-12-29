@@ -1,7 +1,7 @@
 {
   "account": "djboglemusic",
   "source": "saves",
-  "synced_at": "2026-12-27T08:11:45-05:00",
+  "synced_at": "2026-12-29T08:20:44-05:00",
   "all_posts_count": null,
   "collections_complete": true,
   "last_full_read": "2026-12-23T10:17:06-05:00",
@@ -2379,41 +2379,6 @@
       "described": false,
       "error": false,
       "files": []
-    },
-    {
-      "sent_at": "Dec 26, 2026, 08:09 AM",
-      "url": "https://instagram.com/reel/C4SZYburO5n/",
-      "shortcode": "C4SZYburO5n",
-      "type": "Reel",
-      "author": "feelingstalkss",
-      "caption": "Tag someone ❤️\n\n#iloveyou #thankyou #love #friends #family #couple #quote",
-      "source": "saves",
-      "media_id": "3319827505529810535",
-      "product_type": "clips",
-      "published_at": "2024-03-09T03:52:51-05:00",
-      "first_seen": "2026-12-26",
-      "found_in": "saved_list",
-      "collection_ids": [
-        "18025214878698559"
-      ],
-      "collections": [
-        "Convo tips"
-      ],
-      "still_saved": true,
-      "in_chat": false,
-      "downloaded": true,
-      "transcribed": true,
-      "described": true,
-      "error": false,
-      "files": [
-        "C4SZYburO5n - Tag someone.mp4",
-        "C4SZYburO5n - Tag someone.mp3"
-      ],
-      "transcribed_by": "groq whisper-large-v3-turbo",
-      "ai_title": "Banner on a bridge: \"already excited\"",
-      "summary": "Black-and-white night footage shows a person on a pedestrian bridge holding up a banner that reads \"I'm already excited thinking about the next time I'll see you.\" The caption asks viewers to tag someone, with hashtags like #iloveyou and #friends.",
-      "described_by": "claude-haiku-5-5",
-      "described_at": "2026-12-26"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -9602,11 +9567,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Ce6N28QDE4r - in Harlem is legendary for its rugelach a Jewish.mp4",
+        "Ce6N28QDE4r - in Harlem is legendary for its rugelach a Jewish.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Lee Lee's Harlem rugelach bakery profile",
+      "summary": "A profile of Lee Lee's bakery in Harlem, run by Alvin \"Lee\" Smalls, who came from South Carolina and makes rugelach, carrot cake, and walnut cookies. The post recommends the rugelach flavors and other pastries and encourages a visit to mark his 80th birthday.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-29"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -9629,11 +9602,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CeL1nyogvde - I Guess You Can Say Yesterday Was Madnesss.mp4",
+        "CeL1nyogvde - I Guess You Can Say Yesterday Was Madnesss.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Atlanta Jouvert soca party recap reel",
+      "summary": "A short reel of street-party footage from a Atlanta soca jouvert, with people covered in paint and dancing on the grass. The caption tags the carnival and soca accounts and credits the music track \"Like It Like This\" by Patrice Roberts and Kes the Band.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-29"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -9656,11 +9637,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CeOxo0_MeMl - At this moment she was glad she got that backline.mp4",
+        "CeOxo0_MeMl - At this moment she was glad she got that backline.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Carnival fence-jumping comedy reel",
+      "summary": "A comedic reel from @islandmix, captioned about getting a backline spot instead of scaling the fence to reach the frontline. On-screen text reads \"When Carnival is LIFE.... We jumped the fence\" over clips of people climbing a chain-link fence.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-29"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -9791,11 +9780,17 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
+      "downloaded": true,
       "transcribed": false,
-      "described": false,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CYhNWZyl-JE - Indian Veggie Curry time The key is the.jpg"
+      ],
+      "ai_title": "Indian veggie curry in a brass bowl",
+      "summary": "A photo of an Indian vegetable curry served in a brass bowl with carrots, cauliflower, peas and fresh cilantro. The caption praises the balance of spices and the \"kick\" of the dish, with no recipe or method.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-29"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -9901,11 +9896,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CdWTK0HlKgV - anyone know the last one.mp4",
+        "CdWTK0HlKgV - anyone know the last one.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Dancehall dancer in Times Square, asking for move name",
+      "summary": "A man in a patterned sweater and maroon pants dances in front of an LED screen in Times Square, shown in three frames. The caption tags dancehall and dance-related hashtags and asks viewers to name the last move.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-29"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -9982,11 +9985,19 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CbLZ-wNrOQx - Not even dog chews can phase The Cobblers Our.mp4",
+        "CbLZ-wNrOQx - Not even dog chews can phase The Cobblers Our.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Cobblers restore dog-chewed shoes and items",
+      "summary": "A showcase of The Cobblers' repair work on items damaged by dog chewing. The clips show a hand working a rough, filled surface with a tool, a sewing machine stitching a blue-marked white leather piece, and a blurred close-up of a white shoe.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-29"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -10005,11 +10016,19 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
-      "transcribed": false,
-      "described": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Ca-X1qclqyd - Fi me buisness Lowe me.mp4",
+        "Ca-X1qclqyd - Fi me buisness Lowe me.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Dancing man's \"New Challenge\" joke reel",
+      "summary": "A man in a red shirt and red beanie dances in a living room while on-screen text jokes about his account balance going negative after he spends on his girlfriend's gold necklace. It is a comedy reel with a TikTok watermark, not a tutorial.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-29"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -10028,11 +10047,17 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
+      "downloaded": true,
       "transcribed": false,
-      "described": false,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CbBnNJZO4hT - NEW POLITICS JEANS DROPALLEN DENIM Tap to order.jpg"
+      ],
+      "ai_title": "Politics Jeans x Allen Denim new drop",
+      "summary": "A flat-lay streetwear photo of a matching outfit: white and black polo shirts with Greek-key trim and rose embroidery, black distressed jeans with red roses and white script lettering, and green, black and white high-top sneakers. The caption promotes the new Politics Jeans drop, says to tap to order, mentions worldwide shipping and lists Cincinnati, OH.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-29"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -10055,11 +10080,17 @@
       ],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
+      "downloaded": true,
       "transcribed": false,
-      "described": false,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "Ca1ODvFO1W_.jpg"
+      ],
+      "ai_title": "New arrival: \"Call My Lawyer\" tee and cap",
+      "summary": "A product post announcing a white \"Call My Lawyer\" T-shirt and matching cap with blue lettering, credited to November Reine, now available online. The shirt back has a handcuff illustration with the text \"If its illegal to rock n roll, then throw my ass in jail.\"",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-29"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -10078,11 +10109,17 @@
       "collections": [],
       "still_saved": true,
       "in_chat": false,
-      "downloaded": false,
+      "downloaded": true,
       "transcribed": false,
-      "described": false,
+      "described": true,
       "error": false,
-      "files": []
+      "files": [
+        "CaFmQdIJnmG - Billionaire Boys Club.jpg"
+      ],
+      "ai_title": "Billionaire Boys Club jogging suit listing",
+      "summary": "A product photo of a black Billionaire Boys Club hoodie, matching joggers, a snapback cap and New Balance 574 sneakers laid out on wood, with a caption listing the set (S-3X), shoe sizes 8-13 and an order request.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-29"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",
@@ -10449,6 +10486,41 @@
       "described": false,
       "error": false,
       "files": []
+    },
+    {
+      "sent_at": "Dec 26, 2026, 08:09 AM",
+      "url": "https://instagram.com/reel/C4SZYburO5n/",
+      "shortcode": "C4SZYburO5n",
+      "type": "Reel",
+      "author": "feelingstalkss",
+      "caption": "Tag someone ❤️\n\n#iloveyou #thankyou #love #friends #family #couple #quote",
+      "source": "saves",
+      "media_id": "3319827505529810535",
+      "product_type": "clips",
+      "published_at": "2024-03-09T03:52:51-05:00",
+      "first_seen": "2026-12-26",
+      "found_in": "saved_list",
+      "collection_ids": [
+        "18025214878698559"
+      ],
+      "collections": [
+        "Convo tips"
+      ],
+      "still_saved": true,
+      "in_chat": false,
+      "downloaded": true,
+      "transcribed": true,
+      "described": true,
+      "error": false,
+      "files": [
+        "C4SZYburO5n - Tag someone.mp4",
+        "C4SZYburO5n - Tag someone.mp3"
+      ],
+      "transcribed_by": "groq whisper-large-v3-turbo",
+      "ai_title": "Banner on a bridge: \"already excited\"",
+      "summary": "Black-and-white night footage shows a person on a pedestrian bridge holding up a banner that reads \"I'm already excited thinking about the next time I'll see you.\" The caption asks viewers to tag someone, with hashtags like #iloveyou and #friends.",
+      "described_by": "claude-haiku-5-5",
+      "described_at": "2026-12-26"
     },
     {
       "sent_at": "Nov 17, 2026, 09:53 PM",

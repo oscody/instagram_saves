@@ -58736,5 +58736,104 @@
   "cost_usd": 0.09084819999999999,
   "checked_at": "2026-12-28",
   "note": "2024-06-29_0847_CactKzapSKV/CactKzapSKV - She makes it look so simple_description.md"
+ },
+ "DhZCBF5BXSh": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a comedy skit where a man makes an adult request to Santa and is told to leave. It names no resource and makes no claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.029598,
+  "checked_at": "2026-12-29",
+  "note": "2026-12-28_2143_DhZCBF5BXSh/DhZCBF5BXSh_description.md"
+ },
+ "CeOxo0_MeMl": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a Carnival comedy reel about jumping a fence, with a joke caption about being glad to have a backline spot. It names no resource, tool or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0103334,
+  "checked_at": "2026-12-29",
+  "note": "2026-11-17_2153_CeOxo0_MeMl/CeOxo0_MeMl - At this moment she was glad she got that backline_description.md"
+ },
+ "CeL1nyogvde": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a recap reel of an Atlanta soca jouvert street party, with no resource, how-to or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0113114,
+  "checked_at": "2026-12-29",
+  "note": "2026-11-17_2153_CeL1nyogvde/CeL1nyogvde - I Guess You Can Say Yesterday Was Madnesss_description.md"
+ },
+ "Ce6N28QDE4r": {
+  "verdict": "valid",
+  "verdict_reason": "Lee Lee's Baked Goods is a real Harlem rugelach bakery, run since 1988 by Alvin \"Lee\" Smalls, with the apricot, raspberry and chocolate flavors the post names. The post dates from around his 80th birthday, and I couldn't confirm it is still open as of late 2026, though I found no closure report.",
+  "resources": [
+   {
+    "name": "Lee Lee's Baked Goods website",
+    "url": "https://www.leeleesbakedgoods.com/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Names Alvin \"Lee\" Smalls, a 1988 opening, rugelach and carrot cake; it calls itself a tribute website, is dated 2022, and gives phone (917) 493-6633."
+   },
+   {
+    "name": "AFAR: At Lee Lee's Baked Goods in Harlem, Rugelach Reigns",
+    "url": "https://www.afar.com/magazine/at-lee-lees-baked-goods-in-harlem-rugelach-reigns",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "February 2024 profile with the same owner and three rugelach flavors, at 118th Street and Frederick Douglass Boulevard, with hours."
+   },
+   {
+    "name": "Yelp: Lee Lee's Baked Goods, 283 W 118th St",
+    "url": "https://www.yelp.com/biz/lee-lees-baked-goods-new-york",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search result showed the address and a September 2026 listing update; I didn't open it."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Call (917) 493-6633 first to confirm the shop is open and check current hours.",
+   "Go to 283 W 118th St in Harlem, near Frederick Douglass Boulevard. Hours as of February 2024: 11am to 7pm daily, Sunday noon to 5pm.",
+   "Get all three rugelach flavors: apricot, chocolate and raspberry.",
+   "Also try the walnut cookie, pineapple cake and carrot cake.",
+   "Reheat the rugelach in the oven; they also work as gifts."
+  ],
+  "not_found": "No source confirms current operation or hours as of December 2026, or whether Mr. Lee still bakes there. The website shows order buttons, but I didn't check that ordering or shipping still works.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.067696,
+  "checked_at": "2026-12-29",
+  "note": "2026-11-17_2153_Ce6N28QDE4r/Ce6N28QDE4r - in Harlem is legendary for its rugelach a Jewish_description.md"
+ },
+ "CdWTK0HlKgV": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a dancehall performance clip in Times Square that asks viewers to name the last move. It offers no resource, how-to or claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The last move's name was not researched or identified. The caption's #leggodibird and #stirfry tags may refer to move names, but nothing confirms which one is last.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.013009399999999999,
+  "checked_at": "2026-12-29",
+  "note": "2026-11-17_2153_CdWTK0HlKgV/CdWTK0HlKgV - anyone know the last one_description.md"
  }
 }
