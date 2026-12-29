@@ -58835,5 +58835,120 @@
   "cost_usd": 0.013009399999999999,
   "checked_at": "2026-12-29",
   "note": "2026-11-17_2153_CdWTK0HlKgV/CdWTK0HlKgV - anyone know the last one_description.md"
+ },
+ "CbLZ-wNrOQx": {
+  "verdict": "promo",
+  "verdict_reason": "This is The Cobblers advertising its own repair service. The business is real and its site links to @thecobblersofficial, but I found nothing that independently shows its results on dog-chewed items, and the homepage doesn't mention chew repair.",
+  "resources": [
+   {
+    "name": "The Cobblers (luxury shoe, bag and leather restoration)",
+    "url": "https://thecobblers.com",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The site footer links to @thecobblersofficial, the account that posted the reel, and it offers shoe, sneaker and bag restoration."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/Dotnet/To do March.md",
+    "covers": "A bare link to https://thecobblers.com/pages/get-your-instant-quote, which now returns 404; start from the homepage instead."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [
+   "Go to thecobblers.com and request a quote by sending photos of the damaged item. Ask specifically about chew damage.",
+   "Accept the quote with a deposit. The How It Works section says 50%, while the FAQ only says a small deposit.",
+   "Ship the item with the prepaid label or UPS QR code, or drop it off at a UPS store.",
+   "Allow about 30–60 days from when they receive it, longer if special materials or hardware are needed.",
+   "Track progress in their app. The site says a declined quote means the item is returned free with insured shipping."
+  ],
+  "not_found": "No price or example for dog-chew repair on the homepage; it needs a custom quote. The old quote page saved in the vault is gone (404).",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0948335,
+  "checked_at": "2026-12-29",
+  "note": "2026-11-17_2153_CbLZ-wNrOQx/CbLZ-wNrOQx - Not even dog chews can phase The Cobblers Our_description.md"
+ },
+ "CbBnNJZO4hT": {
+  "verdict": "promo",
+  "verdict_reason": "This is a store ad for a Politics Jeans clothing drop, with no guide or tool behind it. A web search shows Vengeance78 writing about Politics jeans on its own site, but I could not confirm this particular outfit or drop.",
+  "resources": [
+   {
+    "name": "Vengeance78 store blog: Best Ripped Jeans / Best Jean Brands",
+    "url": "https://vengeance78.com/blogs/blogs/best-jean-brands",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The domain matches the poster's handle, and the search summary says the store's blog recommends Politics jeans; I did not open the page."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The specific items, prices and stock were not found, and the store's product search returned HTTP 429. Nothing in the search results mentioned Allen Denim. The post is shown as shared in November 2026, but its age and current availability are unconfirmed.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.041429900000000006,
+  "checked_at": "2026-12-29",
+  "note": "2026-11-17_2153_CbBnNJZO4hT/CbBnNJZO4hT - NEW POLITICS JEANS DROPALLEN DENIM Tap to order_description.md"
+ },
+ "CaFmQdIJnmG": {
+  "verdict": "promo",
+  "verdict_reason": "This is a seller's listing for a Billionaire Boys Club hoodie and jogger set with a snapback and New Balance 574s, ordered by DM. It gives no price or shop link, and nothing shows whether the items are authentic.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "I did not search the web, since the post only offers ordering by DM. Price, seller identity and authenticity were not checked. A search of the vault and your other saved posts found no related entries.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0181197,
+  "checked_at": "2026-12-29",
+  "note": "2026-11-17_2153_CaFmQdIJnmG/CaFmQdIJnmG - Billionaire Boys Club_description.md"
+ },
+ "Ca1ODvFO1W_": {
+  "verdict": "promo",
+  "verdict_reason": "This is a shop's new-arrival ad for a November Reine \"Call My Lawyer\" tee and cap. The exact tee and cap did not show up in the shop's site search, so current availability is unconfirmed and they may no longer be sold.",
+  "resources": [
+   {
+    "name": "THE SHOP 147 online store",
+    "url": "https://www.theshop147.com",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "It is the store address in the caption; it opens, but its searches showed no November Reine Call My Lawyer tee or cap."
+   },
+   {
+    "name": "November Reine Call My Lawyer Flannel (white and neon green), a related item and not the tee in the post",
+    "url": "https://theshop147.com/products/november-reine-call-my-lawyer-flannel-white-and-neon-green",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "Search results show the same brand and slogan at the same shop, but the page returned HTTP 429 and could not be opened."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No listing, price or stock status was found for the white tee with the handcuff back print or the matching cap. The shop's search for \"call my lawyer\" showed Retro Label items, which are a different brand.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1115362,
+  "checked_at": "2026-12-29",
+  "note": "2026-11-17_2153_Ca1ODvFO1W_/Ca1ODvFO1W__description.md"
+ },
+ "Ca-X1qclqyd": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a comedy reel: a man dances while on-screen text jokes about his account going negative after buying his girlfriend a $5k gold necklace. It names no resource and makes no claim to check.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.010227400000000001,
+  "checked_at": "2026-12-29",
+  "note": "2026-11-17_2153_Ca-X1qclqyd/Ca-X1qclqyd - Fi me buisness Lowe me_description.md"
  }
 }

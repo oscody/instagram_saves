@@ -25,3 +25,12 @@ Shoe 8-13
 Hat SnapBack 
 
 DM TO ORDER‼️
+
+## Research
+
+* Verdict: Promo. This is a seller's listing for a Billionaire Boys Club hoodie and jogger set with a snapback and New Balance 574s, ordered by DM. It gives no price or shop link, and nothing shows whether the items are authentic.
+* Checked: 2026-12-29 by claude-sonnet-5-6
+
+### Not found
+
+I did not search the web, since the post only offers ordering by DM. Price, seller identity and authenticity were not checked. A search of the vault and your other saved posts found no related entries.

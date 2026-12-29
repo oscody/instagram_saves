@@ -19,3 +19,8 @@ Written by claude-haiku-5-5.
 ## Caption
 
 Fi me buisness 😂 Lowe me
+
+## Research
+
+* Verdict: Nothing to find. This is a comedy reel: a man dances while on-screen text jokes about his account going negative after buying his girlfriend a $5k gold necklace. It names no resource and makes no claim to check.
+* Checked: 2026-12-29 by claude-sonnet-5-6

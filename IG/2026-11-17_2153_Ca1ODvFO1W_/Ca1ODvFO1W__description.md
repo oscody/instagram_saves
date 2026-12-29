@@ -26,3 +26,17 @@ Written by claude-haiku-5-5.
 
 Available online now❗️
 Www.theshop147.coM
+
+## Research
+
+* Verdict: Promo. This is a shop's new-arrival ad for a November Reine "Call My Lawyer" tee and cap. The exact tee and cap did not show up in the shop's site search, so current availability is unconfirmed and they may no longer be sold.
+* Checked: 2026-12-29 by claude-sonnet-5-6
+
+### Resources
+
+* [THE SHOP 147 online store (theshop147.com)](https://www.theshop147.com): page, in the post, verified, medium confidence. It is the store address in the caption; it opens, but its searches showed no November Reine Call My Lawyer tee or cap.
+* [November Reine Call My Lawyer Flannel (white and neon green), a related item and not the tee in the post (theshop147.com)](https://theshop147.com/products/november-reine-call-my-lawyer-flannel-white-and-neon-green): product, found by search, not opened, low confidence. Search results show the same brand and slogan at the same shop, but the page returned HTTP 429 and could not be opened.
+
+### Not found
+
+No listing, price or stock status was found for the white tee with the handcuff back print or the matching cap. The shop's search for "call my lawyer" showed Retro Label items, which are a different brand.
