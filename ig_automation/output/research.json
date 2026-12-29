@@ -59081,5 +59081,201 @@
   "cost_usd": 0.0113014,
   "checked_at": "2026-12-29",
   "note": "2024-06-29_0840_CSR1WfzgkPo/CSR1WfzgkPo - I just love these types of videos_description.md"
+ },
+ "C7oxw0JxUaK": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The drill is fully shown in the reel and needs only a water bottle and a partner. I found no source testing the \"extremely effective\" claim, and the caption also advertises the AKA Thailand training resort.",
+  "resources": [
+   {
+    "name": "AKA Thailand (the creator's gym site)",
+    "url": "https://akathailand.com",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The domain matches the post's contact email, info@akathailand.com, and the site makes a similar #1 Muay Thai school claim; it does not mention the bottle drill."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No separate guide or write-up of this drill turned up in one web search or on the gym's homepage. The vault and your other saved posts showed no matching drill. The \"#1 Muay Thai School\" claim is the gym's own marketing and was not independently checked; the homepage says four years running, attributed to the Thai government.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.07584889999999998,
+  "checked_at": "2026-12-29",
+  "note": "2024-06-27_1544_C7oxw0JxUaK/C7oxw0JxUaK - The water bottle switch is an extremely effective_description.md"
+ },
+ "C8NCT8dMlF_": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The listing is real and matches the price, cash flow and 1993 founding, but it is now marked SOLD. The \"$420K cash flow\" is seller's discretionary earnings (owner pay included, before loan payments), and the broker page does not mention the 30% seller financing or the $90K down payment.",
+  "resources": [
+   {
+    "name": "High Performing CPA Firm for Sale, North Phoenix, $903,278 (Berkshire Business Sales & Acquisitions), marked SOLD",
+    "url": "https://berkshirebsa.com/high-performing-cpa-firm-for-sale-north-phoenix-arizona-903278/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: $903,278 asking, $420,000 SDE, $821,000 revenue, established 1993, $25,000 FF&E and North Phoenix all match the post."
+   },
+   {
+    "name": "A.R.S. § 32-731, Arizona accounting firm registration and ownership rules",
+    "url": "https://www.azleg.gov/ars/32/00731.htm",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "A catch the post leaves out: a registered business organization needs CPAs to hold a simple majority of ownership and voting rights, so a non-CPA searcher could not simply buy it outright and keep it a CPA firm."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DYsS2e_iNY2",
+    "relation": "similar",
+    "why": "A guide to buying boring businesses with other people's money, including checking the asking price against SDE."
+   },
+   {
+    "shortcode": "DZ-z-ctCCUD",
+    "relation": "similar",
+    "why": "Points to SMB Market, a feed of small businesses for sale with SDE and debt-coverage filters, which does the same deal-finding job."
+   },
+   {
+    "shortcode": "DbLtkjlCFMD",
+    "relation": "similar",
+    "why": "A how-to on buying businesses with SBA 7(a) loans and seller financing that uses an accounting firm as an example."
+   }
+  ],
+  "steps": [
+   "Don't chase this deal: the broker page marks it SOLD.",
+   "Treat the $420K as SDE. Subtract a salary for whoever runs the firm and the yearly loan payments to see what an owner would keep.",
+   "Before looking at a similar CPA firm in Arizona, check the ownership rule: CPAs must hold a simple majority of financial interests and voting rights (sole proprietors must be Arizona CPAs).",
+   "Ask the broker to confirm seller financing terms and down payment in writing, since the public listing states neither.",
+   "Check the lease and staff. This listing showed $2,800 a month rent with a lease ending August 2026, and three full-time employees plus the principal."
+  ],
+  "not_found": "The source of the 30% seller financing and $90K minimum down payment (the latter looks like the usual 10% SBA injection), and the sale date and final price. The other saved-post matches rest on their notes; I did not re-open their links.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1183955,
+  "checked_at": "2026-12-29",
+  "note": "2024-06-27_0808_C8NCT8dMlF_/C8NCT8dMlF_ - Boring Business CPA firm in Phoenix AZ 420K Annual_description.md"
+ },
+ "C8CeFcuO-yD": {
+  "verdict": "valid",
+  "verdict_reason": "This is a food review of a real Miami restaurant: TropiRollz's site identifies it as Caribbean fusion sushi, and a search result lists it at the same address with a March 2026 health inspection. The current menu, hours and curbside process could not be confirmed, and the \"original\" Caribbean fusion sushi claim was not checked.",
+  "resources": [
+   {
+    "name": "TropiRollz (13920 SW 139th Ct, Miami, FL)",
+    "url": "https://tropirollz.com",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The site's page title reads \"CaribbeanFusionSushi | TropiRollz\", matching the post; only the title loaded."
+   },
+   {
+    "name": "ForkGrade inspection profile for TropiRollz Miami",
+    "url": "https://forkgrade.com/florida/tropirollz-miami/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The search summary showed the same address and a March 30, 2026 inspection scored 90, but the page itself failed to load."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "Current menu, hours, prices and ordering process: the official site returned only its title, and the inspection page returned an HTTP 525 error. Check with the restaurant before going, since the post is from 2024.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0597011,
+  "checked_at": "2026-12-29",
+  "note": "2024-06-23_2148_C8CeFcuO-yD/C8CeFcuO-yD - Ever had Caribbean Fusion Sushi Check out_description.md"
+ },
+ "C7jkJqDtZM5": {
+  "verdict": "valid",
+  "verdict_reason": "RiseNY is a real attraction at 160 West 45th Street, opened in 2022, and I found no closure notice. The \"train ride\" and \"rooftop\" are staged sets and an indoor 4D flying theater, not a real train or rooftop.",
+  "resources": [
+   {
+    "name": "RiseNY official site",
+    "url": "https://www.riseny.com/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Lists the City Hall subway station film, seven galleries and 4D flyover ride at 160 West 45th Street; riseny.co redirects here."
+   },
+   {
+    "name": "RiseNY (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/RiseNY",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Confirms the 2022 opening, Times Square location and flying theater with wind and mist effects."
+   },
+   {
+    "name": "RiseNY review (The Girls Trip To, September 2026)",
+    "url": "https://thegirlstripto.com/riseny-review/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Describes the station film, galleries and 4D ride and gives 2026 prices, but does not mention the elevator or New Year's Eve scene."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Buy tickets through https://www.riseny.com/ or at the box office, 160 West 45th Street (between 6th and 7th Avenues). Some buy links on the site pointed to a maintenance page when checked.",
+   "A September 2026 review listed $45.50 adult, $42 child (ages 3–12) and $63 VIP; confirm the current price.",
+   "RiseNY is also listed with the New York Pass.",
+   "Allow 60–90 minutes.",
+   "Riders must be at least 40 inches tall.",
+   "Check the day's opening hours before going; the official page I opened did not list them."
+  ],
+  "not_found": "The official site does not mention the elevator or 1958 New Year's Eve scene, so I could not confirm it still runs as shown. Search summaries of older reviews describe it, with the year given as 1957 or 1958. Current hours were not confirmed.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1091847,
+  "checked_at": "2026-12-29",
+  "note": "2024-06-23_2040_C7jkJqDtZM5/C7jkJqDtZM5_description.md"
+ },
+ "C8UDWbYovfo": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "All ten questions are written out in the caption, so there is no outside resource to find. They are reasonable open-ended questions, but \"she can't resist\" is hype with nothing to back it, and most are general get-to-know-you questions rather than flirty ones.",
+  "resources": [],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/dating/search - Hinge chats and IG saves review.md",
+    "covers": "Already lists this reel, grouped with @buildwithemmaa's first-date questions, as a reserve list to use on the date rather than by text."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "C8CIZURNEYl",
+    "relation": "similar",
+    "why": "A list of flirty questions meant to replace generic openers."
+   },
+   {
+    "shortcode": "C8csH28Mlak",
+    "relation": "similar",
+    "why": "Seven first-date questions, including the same spontaneous-thing and master-any-skill questions."
+   },
+   {
+    "shortcode": "DD2ZPOmsl-N",
+    "relation": "similar",
+    "why": "Ten get-to-know-you questions, including mastering a skill and an admired trait, with advice to listen and ask follow-ups."
+   },
+   {
+    "shortcode": "Dga1YKak0eW",
+    "relation": "similar",
+    "why": "A list of 21 conversation questions, including the master-one-skill question."
+   }
+  ],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0657615,
+  "checked_at": "2026-12-29",
+  "note": "2024-06-23_0745_C8UDWbYovfo/C8UDWbYovfo - TEXT HER THIS_description.md"
  }
 }

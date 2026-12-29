@@ -50,3 +50,17 @@ Steps on how to order:
 📱 Text I’m here and put hazard lights on
 
 #caribbeanfusion #caribbeanfood #miamifood
+
+## Research
+
+* Verdict: Valid. This is a food review of a real Miami restaurant: TropiRollz's site identifies it as Caribbean fusion sushi, and a search result lists it at the same address with a March 2026 health inspection. The current menu, hours and curbside process could not be confirmed, and the "original" Caribbean fusion sushi claim was not checked.
+* Checked: 2026-12-29 by claude-sonnet-5-6
+
+### Resources
+
+* [TropiRollz (13920 SW 139th Ct, Miami, FL) (tropirollz.com)](https://tropirollz.com): page, in the post, verified, high confidence. The site's page title reads "CaribbeanFusionSushi | TropiRollz", matching the post; only the title loaded.
+* [ForkGrade inspection profile for TropiRollz Miami (forkgrade.com)](https://forkgrade.com/florida/tropirollz-miami/): page, found by search, not opened, medium confidence. The search summary showed the same address and a March 30, 2026 inspection scored 90, but the page itself failed to load.
+
+### Not found
+
+Current menu, hours, prices and ordering process: the official site returned only its title, and the inspection page returned an HTTP 525 error. Check with the restaurant before going, since the post is from 2024.

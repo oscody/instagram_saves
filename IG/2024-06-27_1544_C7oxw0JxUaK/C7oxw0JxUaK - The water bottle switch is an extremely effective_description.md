@@ -34,3 +34,16 @@ We can get you to Thailand NOW with a special 6-12-month visa!!! Email info@akat
 .
 .
 🎥: @AKAThailand
+
+## Research
+
+* Verdict: Partly valid. The drill is fully shown in the reel and needs only a water bottle and a partner. I found no source testing the "extremely effective" claim, and the caption also advertises the AKA Thailand training resort.
+* Checked: 2026-12-29 by claude-sonnet-5-6
+
+### Resources
+
+* [AKA Thailand (the creator's gym site) (akathailand.com)](https://akathailand.com): page, in the post, verified, high confidence. The domain matches the post's contact email, info@akathailand.com, and the site makes a similar #1 Muay Thai school claim; it does not mention the bottle drill.
+
+### Not found
+
+No separate guide or write-up of this drill turned up in one web search or on the gym's homepage. The vault and your other saved posts showed no matching drill. The "#1 Muay Thai School" claim is the gym's own marketing and was not independently checked; the homepage says four years running, attributed to the Thai government.

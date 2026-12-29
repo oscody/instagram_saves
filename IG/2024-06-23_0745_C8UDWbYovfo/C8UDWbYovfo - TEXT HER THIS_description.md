@@ -83,3 +83,19 @@ Invites her to share something unique and personal.
 #datingadvice #datingtips #usa
 
 (flirt over text, texting, how to text her)
+
+## Research
+
+* Verdict: Nothing to find. All ten questions are written out in the caption, so there is no outside resource to find. They are reasonable open-ended questions, but "she can't resist" is hype with nothing to back it, and most are general get-to-know-you questions rather than flirty ones.
+* Checked: 2026-12-29 by claude-sonnet-5-6
+
+### Already in the vault
+
+* Vault: `ZAIHub/dating/search - Hinge chats and IG saves review.md`: Already lists this reel, grouped with @buildwithemmaa's first-date questions, as a reserve list to use on the date rather than by text.
+
+### Already in IG saves
+
+* Similar: Web: [Flirty questions to stand out from others (instagram.com)](https://instagram.com/p/C8CIZURNEYl/) (`C8CIZURNEYl`). A list of flirty questions meant to replace generic openers.
+* Similar: Web: [7 Casual but Clever First-Date Questions (instagram.com)](https://instagram.com/p/C8csH28Mlak/) (`C8csH28Mlak`). Seven first-date questions, including the same spontaneous-thing and master-any-skill questions.
+* Similar: Web: [Ten questions to truly know someone (instagram.com)](https://instagram.com/p/DD2ZPOmsl-N/) (`DD2ZPOmsl-N`). Ten get-to-know-you questions, including mastering a skill and an admired trait, with advice to listen and ask follow-ups.
+* Similar: Web: [21 Power Questions to Ask in Conversation (instagram.com)](https://instagram.com/p/Dga1YKak0eW/) (`Dga1YKak0eW`). A list of 21 conversation questions, including the master-one-skill question.
