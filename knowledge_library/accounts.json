@@ -5436,8 +5436,8 @@
    "recent": 0,
    "first_saved": "2024-06-19",
    "last_saved": "2024-08-03",
-   "valid": 0,
-   "useful": 1,
+   "valid": 2,
+   "useful": 3,
    "noise": 0,
    "useful_share": 1.0,
    "fun": 0,
@@ -5445,7 +5445,7 @@
    "not_found": 0,
    "verdicts": {
     "Partly valid": 1,
-    "Not researched": 2
+    "Valid": 2
    },
    "topics": [],
    "posts": [
@@ -7849,14 +7849,14 @@
    "last_saved": "2026-07-23",
    "valid": 0,
    "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
+   "noise": 1,
+   "useful_share": 0.5,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
     "Partly valid": 1,
-    "Not researched": 1
+    "Promo": 1
    },
    "topics": [
     "Travel and Adventure Experiences"
@@ -9800,16 +9800,16 @@
    "recent": 0,
    "first_saved": "2024-06-21",
    "last_saved": "2024-07-21",
-   "valid": 0,
-   "useful": 0,
+   "valid": 1,
+   "useful": 1,
    "noise": 1,
-   "useful_share": 0.0,
+   "useful_share": 0.5,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
     "Promo": 1,
-    "Not researched": 1
+    "Valid": 1
    },
    "topics": [],
    "posts": [
@@ -31981,14 +31981,14 @@
    "first_saved": "2024-06-21",
    "last_saved": "2024-06-21",
    "valid": 0,
-   "useful": 0,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Partly valid": 1
    },
    "topics": [],
    "posts": [

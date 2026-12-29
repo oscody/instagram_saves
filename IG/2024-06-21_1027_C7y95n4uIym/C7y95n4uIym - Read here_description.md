@@ -89,3 +89,18 @@ DM or Comment “🤍” for a free High Value Woman Checklist
 [20 ways to start conversation with strangers, women inspiration, community for women, self improvement, confident tips, glow up, Motivational reel for women, Manifesting this life]
 
 #ambitiousbabe #womanpower #unapologetic #shemeansbusiness #instagramforbusiness #businessbuilding #strongwoman #benicetoyourself #femaleceo #empowerher #momsinbusiness #girlceo #lifemotivation #goafterit #businessquote #lifethoughts #bigbossbabe #successfulwomen #beyourownmotivation #instathought #strongwomen
+
+## Research
+
+* Verdict: Valid. The post delivers what its title says: all 20 opening lines are written out in the caption, so there is nothing external to fetch. They are ordinary small-talk questions with no evidence offered on how well they work, and the "free High Value Woman Checklist" offer is a separate comment/DM lead magnet.
+* Checked: 2026-12-29 by claude-sonnet-5-6
+
+### Already in IG saves
+
+* Similar: Web: [12 Things a Man Must Say to You (instagram.com)](https://instagram.com/p/C8RyoMop9Hk/) (`C8RyoMop9Hk`). Same creator (@thatgirlgrow) with the same comment-🤍 High Value Woman Checklist offer, though its list is 12 phrases rather than conversation openers.
+* Similar: Web: [Seven unconventional icebreakers to replace small talk (instagram.com)](https://instagram.com/p/DeoPKu3I7sF/) (`DeoPKu3I7sF`). Gives seven less generic conversation starters and suggests trying one on a stranger.
+* Similar: Web: [10 easy ways to keep a conversation going (instagram.com)](https://instagram.com/p/DfhJ9S1O1oV/) (`DfhJ9S1O1oV`). Lists 10 conversation starters with a note on why each works, including a travel recommendation question.
+
+### Not found
+
+The High Value Woman Checklist is offered only by comment or DM, and one web search found no public copy. The vault has no note on this post or its creator.

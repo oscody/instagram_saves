@@ -59277,5 +59277,273 @@
   "cost_usd": 0.0657615,
   "checked_at": "2026-12-29",
   "note": "2024-06-23_0745_C8UDWbYovfo/C8UDWbYovfo - TEXT HER THIS_description.md"
+ },
+ "C7upxJopge4": {
+  "verdict": "promo",
+  "verdict_reason": "This is an ad for a real 21+ night at Montage Mountain's waterpark in Scranton, and the official page shows it ran again in 2026. The June 14 date is most likely 2024, so it has passed, and no 2027 dates are posted yet.",
+  "resources": [
+   {
+    "name": "Adult Nights, Montage Mountain Resorts (official page)",
+    "url": "https://www.montagemountainresorts.com/adult-nights/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The park's own page describes the 21+ waterpark night the reel promotes, with 2026 dates and prices and a note to wait for 2027 dates."
+   },
+   {
+    "name": "Picture This: Adult Night at Montage Mountain Waterpark (DiscoverNEPA)",
+    "url": "https://discovernepa.com/things-to-do/amusement-and-waterparks/picture-this-adult-night-at-montage-mountain-waterpark/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Local write-up of the same 21+ after-hours event with pools, slides, lazy river and entertainment; it does not confirm June 14, and its $20 price is older than the official page's."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DaloyJJJccw",
+    "relation": "same",
+    "why": "The same creator's list of after-dark waterpark events includes the Montage Mountain park in PA."
+   },
+   {
+    "shortcode": "Da24F2lRpHb",
+    "relation": "similar",
+    "why": "Promotes Mountain Creek Waterpark's After Dark summer nights in New Jersey, a 21+ evening waterpark event."
+   },
+   {
+    "shortcode": "DbDvLxmRcMo",
+    "relation": "similar",
+    "why": "Advertises a group bus trip from Brooklyn to an after-dark waterpark night at Funplex."
+   }
+  ],
+  "steps": [
+   "Check the official Adult Nights page in spring 2027 for new dates; it currently says \"Stay tuned for 2027 dates!\"",
+   "Bring a physical government-issued photo ID. You must be 21+, and a photo of an ID is not accepted.",
+   "Budget from the 2026 prices: general admission $25 in advance or $30 at the door, VIP $100.",
+   "Expect 2026-style hours: 6–10 PM for general admission, with VIP entry from 5 PM.",
+   "If you plan to go more than once, compare season passes, which include Adult Nights (the waterpark page lists a $79 2027 pass).",
+   "The park is at 1000 Montage Mountain Rd, Scranton, PA 18507."
+  ],
+  "not_found": "No source confirmed the year of the June 14 date; 2024 is inferred from when the reel was saved and from June 14, 2024 being a Friday. No 2027 dates or prices are published yet.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1341728,
+  "checked_at": "2026-12-29",
+  "note": "2024-06-22_1917_C7upxJopge4/C7upxJopge4 - A waterpark after dark For adults only Here in PA_description.md"
+ },
+ "C7y95n4uIym": {
+  "verdict": "valid",
+  "verdict_reason": "The post delivers what its title says: all 20 opening lines are written out in the caption, so there is nothing external to fetch. They are ordinary small-talk questions with no evidence offered on how well they work, and the \"free High Value Woman Checklist\" offer is a separate comment/DM lead magnet.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "C8RyoMop9Hk",
+    "relation": "similar",
+    "why": "Same creator (@thatgirlgrow) with the same comment-🤍 High Value Woman Checklist offer, though its list is 12 phrases rather than conversation openers."
+   },
+   {
+    "shortcode": "DeoPKu3I7sF",
+    "relation": "similar",
+    "why": "Gives seven less generic conversation starters and suggests trying one on a stranger."
+   },
+   {
+    "shortcode": "DfhJ9S1O1oV",
+    "relation": "similar",
+    "why": "Lists 10 conversation starters with a note on why each works, including a travel recommendation question."
+   }
+  ],
+  "steps": [],
+  "not_found": "The High Value Woman Checklist is offered only by comment or DM, and one web search found no public copy. The vault has no note on this post or its creator.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0843014,
+  "checked_at": "2026-12-29",
+  "note": "2024-06-21_1027_C7y95n4uIym/C7y95n4uIym - Read here_description.md"
+ },
+ "C8EjS2VxrvT": {
+  "verdict": "partly_valid",
+  "verdict_reason": "All three links lead to real, credible AI learning pages, and Udacity's is still labelled free. \"Completely free\" is overstated: the Coursera course now says materials, assignments and the certificate require payment, and Google's page mixes free and paid items.",
+  "resources": [
+   {
+    "name": "Supervised Machine Learning: Regression and Classification (DeepLearning.AI and Stanford Online, Andrew Ng; part of the Machine Learning Specialization)",
+    "url": "https://www.coursera.org/learn/machine-learning",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The post's short link imp.i384100.net/jWKkmvn (an affiliate link) redirects to this Coursera page; it shows 'Enroll for free' but says materials and the certificate need payment."
+   },
+   {
+    "name": "Google AI education",
+    "url": "https://ai.google/education/",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "This is the post's Link 2; it lists several no-charge courses, such as Introduction to Generative AI, alongside paid options."
+   },
+   {
+    "name": "Udacity: Intro to Artificial Intelligence (Peter Norvig and Sebastian Thrun)",
+    "url": "https://www.udacity.com/course/intro-to-artificial-intelligence--cs271",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "This is the post's Link 3; the course name matches the on-screen text and the page labels it 'Free Course', though the enrollment section did not load."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DTdccKOEYbG",
+    "relation": "same",
+    "why": "Its AI learning roadmap starts with Andrew Ng's Machine Learning course on Coursera."
+   },
+   {
+    "shortcode": "DSIUd1cEeVG",
+    "relation": "similar",
+    "why": "It recommends Microsoft's free 12-week AI for Beginners course on GitHub."
+   },
+   {
+    "shortcode": "DaVLhRVSI5c",
+    "relation": "similar",
+    "why": "It lists free certifications for students, including Google AI Essentials."
+   },
+   {
+    "shortcode": "DbJ5RCxK-gY",
+    "relation": "similar",
+    "why": "Its beginner plan includes Google's free Introduction to Generative AI course."
+   }
+  ],
+  "steps": [
+   "Udacity: open the Intro to Artificial Intelligence page and enroll in the free course.",
+   "Google: at ai.google/education, pick items marked 'No charge', starting with Introduction to Generative AI.",
+   "Coursera: check the enrollment screen for a free trial or a no-certificate option before paying; the page does not confirm either for this course.",
+   "Coursera: if you want the graded work or certificate and cannot pay, look for the financial aid application on the course page."
+  ],
+  "not_found": "I could not confirm from Coursera's own page that the course can still be audited free; third-party reviews say it can. I did not test enrollment on Udacity or Coursera. No vault note covers these three courses.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1344344,
+  "checked_at": "2026-12-29",
+  "note": "2024-06-21_1014_C8EjS2VxrvT/C8EjS2VxrvT - Happy Tuesday Guys_description.md"
+ },
+ "C7-cTEfMQt6": {
+  "verdict": "valid",
+  "verdict_reason": "Brownstone Adventure Sports Park is real, at the address given, and its official site lists the activities the reel names. It is closed for the season; the next open day listed is May 29, 2027, and wakeboarding needs the top pass tier.",
+  "resources": [
+   {
+    "name": "Brownstone Adventure Sports Park (official site)",
+    "url": "https://brownstonepark.com/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Lists 161 Brownstone Avenue, Portland CT, with zip lines, cliff jumping, wakeboarding, rock climbing and inflatable water obstacles including a slide."
+   },
+   {
+    "name": "Brownstone season passes",
+    "url": "https://brownstonepark.com/season-passes/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Official prices and inclusions: $195 swimming, $245 Adventure Sports, $295 Wakeboard Adventure Sports."
+   },
+   {
+    "name": "Brownstone park rules and FAQ",
+    "url": "https://brownstonepark.com/park-rules-faq/",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Official page for the same park with waiver, age, life jacket, food and parking rules."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "C-n0pttBwJc",
+    "relation": "similar",
+    "why": "Water Safari in Old Forge, NY is another summer water park day trip."
+   },
+   {
+    "shortcode": "C9m16mjxA9w",
+    "relation": "similar",
+    "why": "Wildplay Jones Beach is another outdoor adventure park day, with ziplines and obstacle courses (the post is a closed pass giveaway)."
+   }
+  ],
+  "steps": [
+   "Check Hours & Directions on brownstonepark.com before going; the next open day listed is Saturday, May 29, 2027.",
+   "Buy date-specific passes online in advance, since popular dates can sell out.",
+   "Pick the pass tier: cliff jumping, climbing, zip lines, slide and inflatables need Adventure Sports or higher; wakeboarding needs the Wakeboard pass.",
+   "Sign the online waiver for everyone entering; a parent or guardian signs for anyone under 18.",
+   "Under-13s need an adult with them. Ages 8+ are recommended, and zip lines require at least 50 lb.",
+   "Wear a life jacket or 3mm+ wetsuit in the water and on docks; free life jackets are provided.",
+   "Coolers with food and soft drinks are allowed; no glass, alcohol or grills.",
+   "Drive to 161 Brownstone Ave, Portland, CT 06480; general parking is free and VIP parking is $10."
+  ],
+  "not_found": "2027 day-pass prices and whether the listed season pass prices apply to 2027 were not confirmed.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.12894650000000002,
+  "checked_at": "2026-12-29",
+  "note": "2024-06-19_1028_C7-cTEfMQt6/C7-cTEfMQt6 - Brownstone Park is a must visit spot this summer_description.md"
+ },
+ "C8S9o-btvmU": {
+  "verdict": "valid",
+  "verdict_reason": "The HighFlyer zipline is real, and both Foxwoods and the operator's site support the 33-story tower launch and speeds of about 60 mph. \"Biggest zip line in Connecticut\" is the venue's own claim. It is closed for the season, with a May 2027 return.",
+  "resources": [
+   {
+    "name": "HighFlyer Zipline (Foxwoods official page)",
+    "url": "https://foxwoods.com/activity/highflyer-zipline",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened: launches from the Fox Tower rooftop 350 ft up, nearly 60 mph, ends a mile away at the Pequot Museum, closed until May 2027."
+   },
+   {
+    "name": "Foxwoods HighFlyer booking site",
+    "url": "https://foxwoodshighflyer.com",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened after the official page named it: 33-story tower, about 60 mph, tickets from $67 off-peak, riders 65 to 300 lbs."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "C7-cTEfMQt6",
+    "relation": "similar",
+    "why": "Brownstone Adventure Sports Park in Portland, CT is another Connecticut summer spot with zip lines."
+   },
+   {
+    "shortcode": "C79iPN2vkSl",
+    "relation": "similar",
+    "why": "Camelback Mountain Adventures promo showing a mountain zip line."
+   },
+   {
+    "shortcode": "C9m16mjxA9w",
+    "relation": "similar",
+    "why": "WildPlay Jones Beach on Long Island is an outdoor adventure park with a zipline (the post is a closed giveaway)."
+   }
+  ],
+  "steps": [
+   "Wait for the season to reopen: Foxwoods says May 2027.",
+   "Buy tickets at foxwoodshighflyer.com (from $67 off-peak when checked) or call 860-312-3597.",
+   "Check the rider weight limit: 65 to 300 lbs.",
+   "Go to The Fox Tower at Foxwoods (the site lists The Fox Tower Garage, 240 Fox Tower Drive, Mashantucket, CT 06338).",
+   "Arrive 20 minutes early for the weigh-in and safety class.",
+   "After the ride, take the shuttle back from the Pequot Museum end.",
+   "For weather cancellations, the operator says tickets stay valid until used and can be rescheduled."
+  ],
+  "not_found": "2027 opening date (only \"May 2027\"), 2027 prices and operating hours.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0958132,
+  "checked_at": "2026-12-29",
+  "note": "2024-06-19_0932_C8S9o-btvmU/C8S9o-btvmU - Highflyer Zipline at Foxwoods is a must try this_description.md"
  }
 }
