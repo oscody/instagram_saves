@@ -59545,5 +59545,226 @@
   "cost_usd": 0.0958132,
   "checked_at": "2026-12-29",
   "note": "2024-06-19_0932_C8S9o-btvmU/C8S9o-btvmU - Highflyer Zipline at Foxwoods is a must try this_description.md"
+ },
+ "DgifXuLAAfP": {
+  "verdict": "promo",
+  "verdict_reason": "This is a self-promotional intro reel for Kendrick Daveon Davis's \"How To Be A PLAYER\" mixtape and earlier releases. It is music content with no guide, tool or checkable claim.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No web, vault or saved-post search was done beyond the supplied vault match (none), since this is a music promo. The post gives no link to the mixtape.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.032666,
+  "checked_at": "2026-12-29",
+  "note": "2026-12-29_1731_DgifXuLAAfP/DgifXuLAAfP_description.md"
+ },
+ "Dgl9wr5A1Xa": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a food roundup of six NYC pancake dishes, with no tool, guide or other resource behind it. The caption already gives each dish and restaurant; I did not check them online.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "Restaurant details (whether they are open and still serve these dishes) were not checked. A vault search for the main restaurant names found nothing.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0193509,
+  "checked_at": "2026-12-29",
+  "note": "2026-12-29_1729_Dgl9wr5A1Xa/Dgl9wr5A1Xa_description.md"
+ },
+ "DhY9Rkcum8c": {
+  "verdict": "valid",
+  "verdict_reason": "pstack in cursor/plugins has a real /recall skill that rebuilds recent context from past chats, and Claude Code saves transcripts in ~/.claude/projects. By default they are deleted after 30 days, and CLAUDE.md and auto memory do carry some context into new chats, so \"starts from zero\" is a simplification.",
+  "resources": [
+   {
+    "name": "pstack /recall skill (cursor/plugins)",
+    "url": "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/recall/SKILL.md",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The post points to cursor/plugins; the skill file mines the last 7 days of chat history, checks git and GitHub, and writes a status brief."
+   },
+   {
+    "name": "pstack plugin README and install",
+    "url": "https://github.com/cursor/plugins/tree/main/pstack",
+    "kind": "repo",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: it is by poteto (Lauren Tan), lists /recall, /correct, /reflect and /automate-me, and gives install steps."
+   },
+   {
+    "name": "pstack /correct skill",
+    "url": "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/correct/SKILL.md",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Does the job of the weekly prompt by turning repeated mistakes into architecture, lint, test or doc fixes, though it looks at commits, reverts and reviews rather than chat transcripts."
+   },
+   {
+    "name": "LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX",
+    "url": "https://www.youtube.com/watch?v=MN9dGgmLyso",
+    "kind": "video",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The caption links it as the full talk; the page title matches, but I could not read the description or transcript to find the clip."
+   },
+   {
+    "name": "Claude Code docs: the .claude directory",
+    "url": "https://code.claude.com/docs/en/claude-directory",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Confirms transcripts are stored under ~/.claude/projects and cleaned up after 30 days by default."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/study - Lauren Tan, SpaceXSI.md",
+    "covers": "Lauren Tan's talk, including turning every correction into a lint rule, type or test. It does not cover recall or transcript mining."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/claude local files debug.md",
+    "covers": "Where Claude Code sessions are stored (~/.claude/projects/) and how to open that folder on a Mac."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DRyb55XDe_a",
+    "relation": "same",
+    "why": "Same link: LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX."
+   },
+   {
+    "shortcode": "DSawWiYEwNN",
+    "relation": "same",
+    "why": "Same link: LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX."
+   },
+   {
+    "shortcode": "DVe-JoniaEz",
+    "relation": "same",
+    "why": "Same link: LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX."
+   },
+   {
+    "shortcode": "DYuoAY-MVZZ",
+    "relation": "same",
+    "why": "Same link: LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX."
+   },
+   {
+    "shortcode": "DZ36x_YA2op",
+    "relation": "same",
+    "why": "Same link: LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX."
+   },
+   {
+    "shortcode": "DZalExDujId",
+    "relation": "same",
+    "why": "Same link: LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX."
+   },
+   {
+    "shortcode": "DZpLH93RBgo",
+    "relation": "same",
+    "why": "Same link: LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX."
+   },
+   {
+    "shortcode": "DbRpu01gzLI",
+    "relation": "same",
+    "why": "Same link: LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX."
+   }
+  ],
+  "steps": [
+   "In Claude Code, run `/plugin marketplace add cursor/plugins`, then `/plugin install pstack@cursor-plugins`. In Cursor, run `/add-plugin pstack`.",
+   "Run `/pstack:setup-pstack` once to choose models.",
+   "When starting or resuming work, run `/pstack:recall` with the topic. It covers the last 7 days of the current workspace by default.",
+   "Read the brief (summary, threads, recurring problems, next move) before continuing.",
+   "For repeated mistakes, run `/pstack:correct`. It fixes them in the repo through design, types or lints, tests, and only then written rules.",
+   "To keep transcripts longer than 30 days, raise `cleanupPeriodDays` in ~/.claude/settings.json.",
+   "Transcripts are stored in plaintext and can contain secrets that tools printed, so keep that in mind before keeping them longer."
+  ],
+  "not_found": "I did not find the clip's exact passage in the full YouTube video, because only the page title loaded. I read the skill files as summaries, not word for word, and did not run them.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2372083,
+  "checked_at": "2026-12-29",
+  "note": "2026-12-29_1633_DhY9Rkcum8c/DhY9Rkcum8c_description.md"
+ },
+ "C8VS9CcPP9N": {
+  "verdict": "valid",
+  "verdict_reason": "The restaurant's own site lists the Fowler Ave location at the post's address, with drive-thru pickup. The food praise is the creator's opinion, and the Long Way Stir Fry Noodles could not be confirmed on the menu.",
+  "resources": [
+   {
+    "name": "Doodle Noodle Bar official site",
+    "url": "https://doodlenoodlebar.com",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Lists the Fowler/USF location at 1202 E Fowler Ave, Tampa, FL 33612 with drive-thru pickup; the link came from a listing page found by search."
+   },
+   {
+    "name": "Let's Get Offline listing: Doodle Noodle Bar Fowler",
+    "url": "https://www.letsgetoffline.com/tampabay/restaurants/doodle-noodle-bar-fowler-tb-north-tampa",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Same name and address, with matching hours and fruit lemonades and milk teas."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Go to Doodle Noodle Bar Fowler/USF, 1202 E Fowler Ave, Tampa, FL 33612; it offers drive-thru, dine-in, takeout and delivery.",
+   "Hours per the official site: Mon-Sat 11 AM-10 PM, Sun 11 AM-9 PM. Phone: (813) 632-9002.",
+   "The creator's picks: Long Way Stir Fry Noodles with shrimp and chicken, fried pork dumplings, passion fruit lemonade and mango milk tea.",
+   "The other location is in Westchase, 9620 W Linebaugh Ave, Tampa, FL 33626."
+  ],
+  "not_found": "The Long Way Stir Fry Noodles could not be confirmed on the current menu; the full menu page was not opened and the Toast ordering page returned 403.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.059935100000000005,
+  "checked_at": "2026-12-29",
+  "note": "2024-06-19_0931_C8VS9CcPP9N/C8VS9CcPP9N - Places to eat in FL Doodle Noodle BarTampa FL This_description.md"
+ },
+ "C8LAivFSLrI": {
+  "verdict": "valid",
+  "verdict_reason": "The chimney starter method matches Weber's and America's Test Kitchen's guides. Allow more time than the video's 10–15 minutes if needed, since America's Test Kitchen says 20–40; I did not check the video's \"toxins\" warning about lighter fluid beyond Weber's note that it leaves chemicals on the grates and affects flavour.",
+  "resources": [
+   {
+    "name": "America's Test Kitchen: How to use a charcoal chimney starter",
+    "url": "https://www.americastestkitchen.com/how-tos/13298-how-to-use-a-charcoal-chimney-starter",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Same newspaper-and-chimney method, with the bottom vent open and coals ready when the top is covered in white ash; it is an independent guide, not the creator's."
+   },
+   {
+    "name": "Weber: How to use a charcoal barbecue",
+    "url": "https://www.weber.com/GB/en/blog/charcoal-barbecuing/how-to-use-a-charcoal-barbecue/weber-256466.html",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Covers chimney lighting on a kettle with lighter cubes, no lighter fluid, and how to shut the grill down, which the video skips."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Take out the cooking grate and open the bottom vent.",
+   "Put about two loosely crumpled sheets of newspaper (or lighter cubes) under the charcoal and fill the chimney with as much charcoal as you need.",
+   "Light it with the chimney standing on the lower charcoal grate, not on concrete.",
+   "Wait until the top coals have a fine layer of white ash. This can take 10 to 40 minutes.",
+   "Wearing grill gloves, pour the coals onto the charcoal grate, watching for sparks.",
+   "Put the cooking grate back, let it preheat, then brush it clean.",
+   "Cook with the lid on and use the vents to control the heat.",
+   "When done, close both the bottom and lid vents to put out the coals, and let the ash cool fully before disposing of it."
+  ],
+  "not_found": "No matching vault note or other saved post on grilling was found by keyword search. I did not look up the creator's own profile, since the whole method is in the video.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0760235,
+  "checked_at": "2026-12-29",
+  "note": "2024-06-19_0408_C8LAivFSLrI/C8LAivFSLrI - How To Grill 101 I received hundreds of DMs asking_description.md"
  }
 }

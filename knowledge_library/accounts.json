@@ -13016,6 +13016,31 @@
    ]
   },
   {
+   "account": "elkotlova",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-29",
+   "last_saved": "2026-12-29",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 1,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Nothing to find": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "Dgl9wr5A1Xa",
+     "saved": "2026-12-29",
+     "note": "2026-12-29_1729_Dgl9wr5A1Xa/Dgl9wr5A1Xa_description.md"
+    }
+   ]
+  },
+  {
    "account": "eluna.ai",
    "saves": 1,
    "recent": 1,
@@ -14478,6 +14503,31 @@
    ]
   },
   {
+   "account": "itisjiwan",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-29",
+   "last_saved": "2026-12-29",
+   "valid": 1,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DhY9Rkcum8c",
+     "saved": "2026-12-29",
+     "note": "2026-12-29_1633_DhY9Rkcum8c/DhY9Rkcum8c_description.md"
+    }
+   ]
+  },
+  {
    "account": "itsmariahbrunner",
    "saves": 1,
    "recent": 1,
@@ -15061,6 +15111,31 @@
      "shortcode": "CI_TbrAA0vN",
      "saved": "2026-11-17",
      "note": "2026-11-17_2153_CI_TbrAA0vN/CI_TbrAA0vN - ISSA VIBES STAY LOCKED_description.md"
+    }
+   ]
+  },
+  {
+   "account": "kendrickdaveondavis",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-29",
+   "last_saved": "2026-12-29",
+   "valid": 0,
+   "useful": 0,
+   "noise": 1,
+   "useful_share": 0.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Promo": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DgifXuLAAfP",
+     "saved": "2026-12-29",
+     "note": "2026-12-29_1731_DgifXuLAAfP/DgifXuLAAfP_description.md"
     }
    ]
   },
@@ -26802,15 +26877,15 @@
    "recent": 0,
    "first_saved": "2024-06-19",
    "last_saved": "2024-06-19",
-   "valid": 0,
-   "useful": 0,
+   "valid": 1,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Valid": 1
    },
    "topics": [],
    "posts": [
@@ -30111,15 +30186,15 @@
    "recent": 0,
    "first_saved": "2024-06-19",
    "last_saved": "2024-06-19",
-   "valid": 0,
-   "useful": 0,
+   "valid": 1,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Valid": 1
    },
    "topics": [],
    "posts": [
