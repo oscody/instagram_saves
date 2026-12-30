@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29",
+ "built": "2026-12-30",
  "accounts": [
   {
    "account": "(unknown)",
@@ -375,7 +375,7 @@
   {
    "account": "githubsignals",
    "saves": 24,
-   "recent": 11,
+   "recent": 9,
    "first_saved": "2026-08-20",
    "last_saved": "2026-11-19",
    "valid": 17,
@@ -522,7 +522,7 @@
   {
    "account": "simplifyinai",
    "saves": 20,
-   "recent": 14,
+   "recent": 13,
    "first_saved": "2026-08-05",
    "last_saved": "2026-12-13",
    "valid": 11,
@@ -2166,61 +2166,6 @@
    ]
   },
   {
-   "account": "nyc_forfree",
-   "saves": 6,
-   "recent": 1,
-   "first_saved": "2024-09-20",
-   "last_saved": "2026-09-30",
-   "valid": 2,
-   "useful": 4,
-   "noise": 1,
-   "useful_share": 0.8,
-   "fun": 1,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 2,
-    "Nothing to find": 1,
-    "Promo": 1,
-    "Valid": 2
-   },
-   "topics": [
-    "NYC and Regional Outings"
-   ],
-   "posts": [
-    {
-     "shortcode": "Dd6374phFJg",
-     "saved": "2026-09-30",
-     "note": "2026-09-30_1614_Dd6374phFJg/Dd6374phFJg - October for Free Top Free Events in NYC_description.md"
-    },
-    {
-     "shortcode": "DKa1ebatoVn",
-     "saved": "2025-06-03",
-     "note": "2025-06-03_1805_DKa1ebatoVn/DKa1ebatoVn - Free NYC Museum Days in June_description.md"
-    },
-    {
-     "shortcode": "DEkT-JvuT28",
-     "saved": "2025-01-09",
-     "note": "2025-01-09_0714_DEkT-JvuT28/DEkT-JvuT28 - 375 Chicken n Fries BedStuy Grand Opening Free_description.md"
-    },
-    {
-     "shortcode": "DAqcimIvCHs",
-     "saved": "2024-10-03",
-     "note": "2024-10-03_1601_DAqcimIvCHs/DAqcimIvCHs - Harbor NYC Saturday Nights Free Open Bar w RSVP_description.md"
-    },
-    {
-     "shortcode": "DAn4RXuu3yk",
-     "saved": "2024-10-03",
-     "note": "2024-10-03_0533_DAn4RXuu3yk/DAn4RXuu3yk - The Seaport Pumpkin Arch_description.md"
-    },
-    {
-     "shortcode": "DAJYs27vRjT",
-     "saved": "2024-09-20",
-     "note": "2024-09-20_1428_DAJYs27vRjT/DAJYs27vRjT - When was the last time you thought about water_description.md"
-    }
-   ]
-  },
-  {
    "account": "harlemcareers",
    "saves": 6,
    "recent": 0,
@@ -2378,6 +2323,61 @@
      "shortcode": "DIypeSROFcU",
      "saved": "2025-04-24",
      "note": "2025-04-24_0215_DIypeSROFcU/DIypeSROFcU - See our list of EVERY street festival in NYC this_description.md"
+    }
+   ]
+  },
+  {
+   "account": "nyc_forfree",
+   "saves": 6,
+   "recent": 0,
+   "first_saved": "2024-09-20",
+   "last_saved": "2026-09-30",
+   "valid": 2,
+   "useful": 4,
+   "noise": 1,
+   "useful_share": 0.8,
+   "fun": 1,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 2,
+    "Nothing to find": 1,
+    "Promo": 1,
+    "Valid": 2
+   },
+   "topics": [
+    "NYC and Regional Outings"
+   ],
+   "posts": [
+    {
+     "shortcode": "Dd6374phFJg",
+     "saved": "2026-09-30",
+     "note": "2026-09-30_1614_Dd6374phFJg/Dd6374phFJg - October for Free Top Free Events in NYC_description.md"
+    },
+    {
+     "shortcode": "DKa1ebatoVn",
+     "saved": "2025-06-03",
+     "note": "2025-06-03_1805_DKa1ebatoVn/DKa1ebatoVn - Free NYC Museum Days in June_description.md"
+    },
+    {
+     "shortcode": "DEkT-JvuT28",
+     "saved": "2025-01-09",
+     "note": "2025-01-09_0714_DEkT-JvuT28/DEkT-JvuT28 - 375 Chicken n Fries BedStuy Grand Opening Free_description.md"
+    },
+    {
+     "shortcode": "DAqcimIvCHs",
+     "saved": "2024-10-03",
+     "note": "2024-10-03_1601_DAqcimIvCHs/DAqcimIvCHs - Harbor NYC Saturday Nights Free Open Bar w RSVP_description.md"
+    },
+    {
+     "shortcode": "DAn4RXuu3yk",
+     "saved": "2024-10-03",
+     "note": "2024-10-03_0533_DAn4RXuu3yk/DAn4RXuu3yk - The Seaport Pumpkin Arch_description.md"
+    },
+    {
+     "shortcode": "DAJYs27vRjT",
+     "saved": "2024-09-20",
+     "note": "2024-09-20_1428_DAJYs27vRjT/DAJYs27vRjT - When was the last time you thought about water_description.md"
     }
    ]
   },
@@ -6065,6 +6065,37 @@
    ]
   },
   {
+   "account": "jakebeau_",
+   "saves": 2,
+   "recent": 2,
+   "first_saved": "2026-12-22",
+   "last_saved": "2026-12-29",
+   "valid": 0,
+   "useful": 0,
+   "noise": 1,
+   "useful_share": 0.0,
+   "fun": 1,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Promo": 1,
+    "Nothing to find": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DhidVjhpfmJ",
+     "saved": "2026-12-29",
+     "note": "2026-12-29_1624_DhidVjhpfmJ/DhidVjhpfmJ_description.md"
+    },
+    {
+     "shortcode": "DhPRRQXxWYE",
+     "saved": "2026-12-22",
+     "note": "2026-12-22_2327_DhPRRQXxWYE/DhPRRQXxWYE_description.md"
+    }
+   ]
+  },
+  {
    "account": "jamesokoye_",
    "saves": 2,
    "recent": 2,
@@ -7354,39 +7385,6 @@
      "shortcode": "DX9bkK0g-1G",
      "saved": "2026-05-11",
      "note": "2026-05-11_0828_DX9bkK0g-1G/DX9bkK0g-1G - Never ask Claude AI to update your resume_description.md"
-    }
-   ]
-  },
-  {
-   "account": "monarchnews0",
-   "saves": 2,
-   "recent": 1,
-   "first_saved": "2026-08-15",
-   "last_saved": "2026-09-30",
-   "valid": 1,
-   "useful": 2,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Valid": 1,
-    "Partly valid": 1
-   },
-   "topics": [
-    "Anime, Manga, Comics and Webnovels"
-   ],
-   "posts": [
-    {
-     "shortcode": "DdtdxtQqlDj",
-     "saved": "2026-09-30",
-     "note": "2026-09-30_2020_DdtdxtQqlDj/DdtdxtQqlDj - Anime info_description.md"
-    },
-    {
-     "shortcode": "DcDvgblqKkC",
-     "saved": "2026-08-15",
-     "note": "2026-08-15_0853_DcDvgblqKkC/DcDvgblqKkC - Anime Info_description.md"
     }
    ]
   },
@@ -9207,6 +9205,39 @@
    ]
   },
   {
+   "account": "monarchnews0",
+   "saves": 2,
+   "recent": 0,
+   "first_saved": "2026-08-15",
+   "last_saved": "2026-09-30",
+   "valid": 1,
+   "useful": 2,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Valid": 1,
+    "Partly valid": 1
+   },
+   "topics": [
+    "Anime, Manga, Comics and Webnovels"
+   ],
+   "posts": [
+    {
+     "shortcode": "DdtdxtQqlDj",
+     "saved": "2026-09-30",
+     "note": "2026-09-30_2020_DdtdxtQqlDj/DdtdxtQqlDj - Anime info_description.md"
+    },
+    {
+     "shortcode": "DcDvgblqKkC",
+     "saved": "2026-08-15",
+     "note": "2026-08-15_0853_DcDvgblqKkC/DcDvgblqKkC - Anime Info_description.md"
+    }
+   ]
+  },
+  {
    "account": "motiv.mindsets",
    "saves": 2,
    "recent": 0,
@@ -10906,6 +10937,31 @@
    ]
   },
   {
+   "account": "anikwe.ai",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-29",
+   "last_saved": "2026-12-29",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "Dhd5Yyvhkfl",
+     "saved": "2026-12-29",
+     "note": "2026-12-29_1620_Dhd5Yyvhkfl/Dhd5Yyvhkfl_description.md"
+    }
+   ]
+  },
+  {
    "account": "animeaxis",
    "saves": 1,
    "recent": 1,
@@ -11895,6 +11951,31 @@
    ]
   },
   {
+   "account": "chapter28.kr",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-29",
+   "last_saved": "2026-12-29",
+   "valid": 0,
+   "useful": 0,
+   "noise": 1,
+   "useful_share": 0.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Promo": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "Dhil1NWOHi8",
+     "saved": "2026-12-29",
+     "note": "2026-12-29_1616_Dhil1NWOHi8/Dhil1NWOHi8_description.md"
+    }
+   ]
+  },
+  {
    "account": "charles.zhengg",
    "saves": 1,
    "recent": 1,
@@ -11945,33 +12026,6 @@
      "shortcode": "DdOiDt_AgKd",
      "saved": "2026-10-10",
      "note": "2026-10-10_0808_DdOiDt_AgKd/DdOiDt_AgKd - charliemorganbiz So a few years ago I was 18 cold_description.md"
-    }
-   ]
-  },
-  {
-   "account": "chatgptricks",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-09-30",
-   "last_saved": "2026-09-30",
-   "valid": 0,
-   "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 1
-   },
-   "topics": [
-    "Game Development and Games Showcase"
-   ],
-   "posts": [
-    {
-     "shortcode": "Dd0j_P5FQKt",
-     "saved": "2026-09-30",
-     "note": "2026-09-30_2015_Dd0j_P5FQKt/Dd0j_P5FQKt - AI can build video games now_description.md"
     }
    ]
   },
@@ -14627,31 +14681,6 @@
    ]
   },
   {
-   "account": "jakebeau_",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-12-22",
-   "last_saved": "2026-12-22",
-   "valid": 0,
-   "useful": 0,
-   "noise": 0,
-   "useful_share": null,
-   "fun": 1,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Nothing to find": 1
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "DhPRRQXxWYE",
-     "saved": "2026-12-22",
-     "note": "2026-12-22_2327_DhPRRQXxWYE/DhPRRQXxWYE_description.md"
-    }
-   ]
-  },
-  {
    "account": "jasonbellcoaching",
    "saves": 1,
    "recent": 1,
@@ -15649,33 +15678,6 @@
    ]
   },
   {
-   "account": "lane.twins",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-09-30",
-   "last_saved": "2026-09-30",
-   "valid": 0,
-   "useful": 0,
-   "noise": 1,
-   "useful_share": 0.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Promo": 1
-   },
-   "topics": [
-    "Workouts and Fitness Routines"
-   ],
-   "posts": [
-    {
-     "shortcode": "Ddf7KzXtZKJ",
-     "saved": "2026-09-30",
-     "note": "2026-09-30_1028_Ddf7KzXtZKJ/Ddf7KzXtZKJ - Heres the truth nobody tells you abs are built in_description.md"
-    }
-   ]
-  },
-  {
    "account": "learnaifaster",
    "saves": 1,
    "recent": 1,
@@ -16382,6 +16384,31 @@
    ]
   },
   {
+   "account": "memoryfloater",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-29",
+   "last_saved": "2026-12-29",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DfuCR7iIEq0",
+     "saved": "2026-12-29",
+     "note": "2026-12-29_1630_DfuCR7iIEq0/DfuCR7iIEq0_description.md"
+    }
+   ]
+  },
+  {
    "account": "mickiioverload",
    "saves": 1,
    "recent": 1,
@@ -16428,6 +16455,31 @@
      "shortcode": "Dcz5HyCNZLS",
      "saved": "2026-11-15",
      "note": "2026-11-15_0651_Dcz5HyCNZLS/Dcz5HyCNZLS_description.md"
+    }
+   ]
+  },
+  {
+   "account": "minna.nyc",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-30",
+   "last_saved": "2026-12-30",
+   "valid": 1,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "Dhjay4uIhZL",
+     "saved": "2026-12-30",
+     "note": "2026-12-30_0751_Dhjay4uIhZL/Dhjay4uIhZL_description.md"
     }
    ]
   },
@@ -18048,33 +18100,6 @@
      "shortcode": "Deb3ZCdgFjW",
      "saved": "2026-10-13",
      "note": "2026-10-13_0937_Deb3ZCdgFjW/Deb3ZCdgFjW_description.md"
-    }
-   ]
-  },
-  {
-   "account": "renderrides",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-09-30",
-   "last_saved": "2026-09-30",
-   "valid": 1,
-   "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Valid": 1
-   },
-   "topics": [
-    "Video Reconstruction, Motion Capture and Animation"
-   ],
-   "posts": [
-    {
-     "shortcode": "Dd4ydoPyh9e",
-     "saved": "2026-09-30",
-     "note": "2026-09-30_1616_Dd4ydoPyh9e/Dd4ydoPyh9e - Comment TOOLKIT for the free download link_description.md"
     }
    ]
   },
@@ -24104,6 +24129,33 @@
    ]
   },
   {
+   "account": "chatgptricks",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2026-09-30",
+   "last_saved": "2026-09-30",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [
+    "Game Development and Games Showcase"
+   ],
+   "posts": [
+    {
+     "shortcode": "Dd0j_P5FQKt",
+     "saved": "2026-09-30",
+     "note": "2026-09-30_2015_Dd0j_P5FQKt/Dd0j_P5FQKt - AI can build video games now_description.md"
+    }
+   ]
+  },
+  {
    "account": "chiefsbs",
    "saves": 1,
    "recent": 0,
@@ -29997,6 +30049,33 @@
    ]
   },
   {
+   "account": "lane.twins",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2026-09-30",
+   "last_saved": "2026-09-30",
+   "valid": 0,
+   "useful": 0,
+   "noise": 1,
+   "useful_share": 0.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Promo": 1
+   },
+   "topics": [
+    "Workouts and Fitness Routines"
+   ],
+   "posts": [
+    {
+     "shortcode": "Ddf7KzXtZKJ",
+     "saved": "2026-09-30",
+     "note": "2026-09-30_1028_Ddf7KzXtZKJ/Ddf7KzXtZKJ - Heres the truth nobody tells you abs are built in_description.md"
+    }
+   ]
+  },
+  {
    "account": "laughbox26",
    "saves": 1,
    "recent": 0,
@@ -33833,6 +33912,33 @@
      "shortcode": "DbCJT2hjSS5",
      "saved": "2026-07-23",
      "note": "2026-07-23_1027_DbCJT2hjSS5/DbCJT2hjSS5 - Okay so what exactly is Barbaults Basket_description.md"
+    }
+   ]
+  },
+  {
+   "account": "renderrides",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2026-09-30",
+   "last_saved": "2026-09-30",
+   "valid": 1,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Valid": 1
+   },
+   "topics": [
+    "Video Reconstruction, Motion Capture and Animation"
+   ],
+   "posts": [
+    {
+     "shortcode": "Dd4ydoPyh9e",
+     "saved": "2026-09-30",
+     "note": "2026-09-30_1616_Dd4ydoPyh9e/Dd4ydoPyh9e - Comment TOOLKIT for the free download link_description.md"
     }
    ]
   },

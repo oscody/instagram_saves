@@ -4903,5 +4903,37 @@
   "kind": "playbook",
   "title": "Anti-laziness task gates (unlazy skill)",
   "times": 3
+ },
+ {
+  "at": "2026-12-30T05:00:23-05:00",
+  "event": "no reply",
+  "id": "P20",
+  "kind": "playbook",
+  "title": "Spec-driven development with GitHub Spec Kit",
+  "sent_at": "2026-12-26T21:00:28-05:00"
+ },
+ {
+  "at": "2026-12-30T05:00:28-05:00",
+  "event": "sent",
+  "id": "P20",
+  "kind": "playbook",
+  "title": "Spec-driven development with GitHub Spec Kit",
+  "times": 3
+ },
+ {
+  "at": "2026-12-30T08:00:23-05:00",
+  "event": "no reply",
+  "id": "D22",
+  "kind": "digest",
+  "title": "VB Harness",
+  "sent_at": "2026-12-26T19:00:28-05:00"
+ },
+ {
+  "at": "2026-12-30T08:00:28-05:00",
+  "event": "sent",
+  "id": "D22",
+  "kind": "digest",
+  "title": "VB Harness",
+  "times": 3
  }
 ]

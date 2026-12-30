@@ -59861,5 +59861,294 @@
   "cost_usd": 0.012553400000000001,
   "checked_at": "2026-12-29",
   "note": "2024-06-13_0908_C566PGSr1uZ/C566PGSr1uZ - Is The Math Mathing_description.md"
+ },
+ "Dhjay4uIhZL": {
+  "verdict": "valid",
+  "verdict_reason": "The club's broadcast channel is linked from the creator's Linktree, and Witch on the Holy Night opens in US and Canadian theaters on Friday, January 29, 2027, matching the meetup date. The meetup's venue and showtime were not found publicly.",
+  "resources": [
+   {
+    "name": "Minna NYC Anime Movie Club (Instagram broadcast channel)",
+    "url": "https://www.instagram.com/channel/Abbm1H8UGems7IJZ",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Listed under that name on the creator's Linktree; the channel itself was not opened."
+   },
+   {
+    "name": "Minna NYC Linktree",
+    "url": "https://linktr.ee/minnanyc",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Links to the @minna.nyc Instagram and the Anime Movie Club channel named in the post."
+   },
+   {
+    "name": "Witch on the Holy Night worldwide release dates (Anime Corner)",
+    "url": "https://animecorner.me/witch-on-the-holy-night-anime-movie-hits-theaters-worldwide-in-january-2027-in-north-america-on-january-29/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Gives January 29, 2027 as the US and Canada opening, the date of the club's meetup."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Join the Minna NYC Anime Movie Club broadcast channel on Instagram (linked from linktr.ee/minnanyc) for seating, time and location.",
+   "Save Friday, January 29, 2027 for the group meetup for Witch on the Holy Night.",
+   "If you're going, say so in the club's Discord.",
+   "For the creator's other outings (she mentions Perfect Blue and Madoka Magica), DM @minna.nyc.",
+   "You can come alone, skip months and leave right after the film."
+  ],
+  "not_found": "The meetup's theater and showtime, and a Discord invite link: the Linktree page showed no Discord link when opened.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.11326040000000001,
+  "checked_at": "2026-12-30",
+  "note": "2026-12-30_0751_Dhjay4uIhZL/Dhjay4uIhZL_description.md"
+ },
+ "DfuCR7iIEq0": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The technique is sound and Unity has a built-in version of the timed fade. \"Almost double the performance\" and \"zero visual loss\" are the creator's own unbenchmarked claims: the gain depends on how many trees sit in fade bands and how much frame time they cost.",
+  "resources": [
+   {
+    "name": "Unity Manual: LOD transitions with LOD Group (Animate Cross-fading)",
+    "url": "https://docs.unity.com/en-us/engine/current/manual/analysis/graphics-performance-profiling/lod/lod-group/lod-transitions-lod-group",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It documents a timed cross-fade that starts when an LOD threshold is crossed, the same idea as the reel, though it is not the creator's code and the reel does not name an engine."
+   },
+   {
+    "name": "Unity Scripting API: LODGroup.crossFadeAnimationDuration",
+    "url": "https://docs.unity.com/en-us/engine/current/script-reference/unityengine/lodgroup/crossfadeanimationduration",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It sets the length of the timed fade in seconds, with a default of 0.5."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Unity URP: enable LOD Cross Fade in the URP Asset.",
+   "On each tree's LOD Group, set Fade Mode to Cross Fade (SpeedTree assets use Speed Tree).",
+   "Enable Animate Cross-fading, so the fade starts when the screen-size threshold is crossed and then runs on time.",
+   "Set the length in script with the static LODGroup.crossFadeAnimationDuration (seconds, default 0.5, must be above 0).",
+   "Custom shaders must respond to the LOD_FADE_CROSSFADE keyword and read the fade value from unity_LODFade; use it as the dither threshold.",
+   "Trade-off Unity notes: timed transitions can reduce how many LODs are fading at once, but are more noticeable when the camera and object are still."
+  ],
+  "not_found": "No code, project or public profile from memoryfloater turned up in web search, and the reel does not name its game or engine. The \"almost double the performance\" figure could not be checked.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.13333290000000003,
+  "checked_at": "2026-12-30",
+  "note": "2026-12-29_1630_DfuCR7iIEq0/DfuCR7iIEq0_description.md"
+ },
+ "DhidVjhpfmJ": {
+  "verdict": "promo",
+  "verdict_reason": "This is a paid OpenAI partner reel (#ChatGPT_Partner), and its build guide is only sent after commenting \"link\". GPT-6.3 Astra is real, but I couldn't check the printed cases, wiring animation or solar setup, and no parts are named.",
+  "resources": [
+   {
+    "name": "Introducing GPT-6.3 Astra (OpenAI)",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Official page for the model the reel promotes; it says it is rolling out to paid ChatGPT plans and is better at making videos and animations, but says nothing about this build or 3D printing."
+   },
+   {
+    "name": "Core Electronics: Solar Powered Raspberry Pi 4 Model B (substitute, not the creator's guide)",
+    "url": "https://core-electronics.com.au/guides/solar-powered-pi/",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "A public guide covering only the solar power part, using a PiJuice HAT and solar panel; the reel doesn't show that these are the parts it used."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Interest digest/claude - interest digest 2026-12-14.md",
+    "covers": "One line saying GPT-6.3 Astra is now the default Codex model; nothing on this build."
+   },
+   {
+    "path": "ZAIHub/prompt - Interactive Technical Explainer.md",
+    "covers": "Your own prompt for animated, step-by-step HTML explainers, which could be adapted to make a wiring walkthrough like the reel's."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DfZ4SpnsPe6",
+    "relation": "similar",
+    "why": "A Raspberry Pi, touchscreen and battery build made with AI help (Claude Code), with a public GitHub guide."
+   }
+  ],
+  "steps": [
+   "These steps are from the Core Electronics substitute guide, not the creator's. Parts: Raspberry Pi 4, PiJuice HAT, PiJuice solar panel (the guide uses 40 W), LiPo battery, microSD card with Raspberry Pi OS.",
+   "Press the PiJuice HAT onto the GPIO pins, remove the battery's plastic isolation strip and screw the board down.",
+   "Connect the solar panel's cable to the HAT's micro-USB port.",
+   "Boot the Pi, run `sudo apt-get install pijuice-gui` and restart.",
+   "In PiJuice Settings, under System Task, set a minimum charge of 10 so the Pi shuts down safely before the battery runs out.",
+   "Optionally enable wake-up on charge (the guide uses 90%), and pick the matching battery profile if you change batteries.",
+   "For the wiring walkthrough, the creator's method is to give ChatGPT photos of your parts and ask for a step-by-step animation. Check the wiring against the parts' datasheets before powering on."
+  ],
+  "not_found": "The creator's guide is only sent after commenting \"link\", and my searches found no public copy. The parts list (Pi model, screen, panel, charge controller), case files and prompts weren't found.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2918445,
+  "checked_at": "2026-12-30",
+  "note": "2026-12-29_1624_DhidVjhpfmJ/DhidVjhpfmJ_description.md"
+ },
+ "Dhd5Yyvhkfl": {
+  "verdict": "partly_valid",
+  "verdict_reason": "anikwe.ai's own prompt is sent only by DM and I found no public copy, but another creator (@avigrondin) publishes a free Claude face-rating prompt that does almost the same job. The score is one AI's opinion of one photo, not a measurement, and \"murdered looksmaxxing\" is hype.",
+  "resources": [
+   {
+    "name": "Rate Your Face With Claude: free PDF guide and full prompt by @avigrondin",
+    "url": "https://assets.cdn.filesafe.space/QwA3f9EMXNNqyq943rK8/media/6acc3a7ec478ac5535b3620a.pdf",
+    "kind": "prompt",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "I read it: it has the full prompt with symmetry, bone structure, eye area, skin and grooming scores, 3 strengths, 3 weaknesses and 5 non-surgical fixes. It is a close substitute, not anikwe.ai's prompt, and has no \"potential\" score."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
+    "covers": "Has an unchecked item, \"Selfie face-rating prompt (ChatGPT or Claude)\", under Paid Offers and Promotions Review. The matching lines show no prompt text."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/Sabrina Ramonov.md",
+    "covers": "Summarises a similar ChatGPT selfie face-rating prompt (reel DaLPxXbkVEE), to be treated as entertainment. It does not hold the prompt text."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DY7mEONuAYe",
+    "relation": "similar",
+    "why": "justyn.ai's ChatGPT selfie face report with scores and grooming advice, with the prompt sent by comment."
+   },
+   {
+    "shortcode": "DaLPxXbkVEE",
+    "relation": "similar",
+    "why": "Sabrina Ramonov's ChatGPT face rating with current and potential scores; its note says the prompt is public on her Substack."
+   },
+   {
+    "shortcode": "DeXsLq8O2Cy",
+    "relation": "similar",
+    "why": "@avigrondin's Claude selfie face-analysis reel; the free guide above is his prompt, although that post's note still says unresolved."
+   }
+  ],
+  "steps": [
+   "Open @avigrondin's PDF and copy the whole prompt on page 5.",
+   "Take a straight-on selfie at eye height in window light: neutral face, no filter, hat or glasses, with hairline and jaw visible.",
+   "Start a new Claude chat, attach the selfie, paste the prompt and send.",
+   "Higgsfield is optional. It draws the report as an image, needs an account and uses credits. Without it, Claude builds the card as an artifact.",
+   "To get the \"potential\" score this reel shows, add a line asking for a current score and a potential score after the non-surgical fixes (my suggestion, not in the guide).",
+   "Ask for fixes you can do at home or at the barber, and ignore small score differences, since the number shifts between runs.",
+   "To compare later, rerun after 30 days with the same spot, light and angle."
+  ],
+  "not_found": "anikwe.ai's exact prompt: it is sent by DM after following and commenting FACE, and my web searches showed no public copy or creator site. I did not run either prompt on a photo.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2623951,
+  "checked_at": "2026-12-30",
+  "note": "2026-12-29_1620_Dhd5Yyvhkfl/Dhd5Yyvhkfl_description.md"
+ },
+ "Dhil1NWOHi8": {
+  "verdict": "promo",
+  "verdict_reason": "This is a studio showcase for chapter28's own Dokkaebi Engine, and I found no public release, code or prompt for it. \"100% Claude\" and \"from a single prompt\" can't be checked, and the post's own list shows the work relies on existing tools such as COLMAP, Depth Anything 3, OptiX, Remotion and FFmpeg.",
+  "resources": [
+   {
+    "name": "chapter28 website",
+    "url": "https://chapter28.kr",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "I tried the domain matching the handle; it calls chapter28 an AI creative studio and says only 'coming soon' in Korean, with no engine, download or GitHub link."
+   },
+   {
+    "name": "blender-anything (substitute, not the post's engine)",
+    "url": "https://github.com/TiElixir/blender-anything",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "MIT Claude Code plugin that solves the camera from a phone video and rebuilds the scene in Blender; its page does not describe compositing CG over the original footage."
+   },
+   {
+    "name": "vork (substitute for the engine, not the post's engine)",
+    "url": "https://github.com/voyager-so/vork",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Open-source 3D and VFX engine for AI coding agents with path tracing; its page mentions no camera tracking or matchmove."
+   },
+   {
+    "name": "COLMAP",
+    "url": "https://github.com/colmap/colmap",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The caption names it for the camera solve; the link comes from another saved post's note."
+   },
+   {
+    "name": "Depth Anything 3",
+    "url": "https://github.com/ByteDance-Seed/Depth-Anything-3",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The caption names it for depth; the link comes from another saved post's note."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
+    "covers": "Unchecked items on COLMAP camera poses and phone-photo reconstruction with Depth Anything V2 (around lines 958-960); nothing on this post, chapter28 or Dokkaebi Engine."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DcU4J_NuQD4",
+    "relation": "same",
+    "why": "Same link: COLMAP."
+   },
+   {
+    "shortcode": "Deav1B_ANwB",
+    "relation": "same",
+    "why": "Same link: COLMAP."
+   },
+   {
+    "shortcode": "DgwtDVXu1SB",
+    "relation": "same",
+    "why": "Same link: Depth Anything 3."
+   },
+   {
+    "shortcode": "DhVjAPztgKA",
+    "relation": "same",
+    "why": "Same link: blender-anything (substitute, not the post's engine)."
+   }
+  ],
+  "steps": [
+   "The post's engine can't be installed. These steps are for the substitute blender-anything, which needs Blender 5, ffmpeg and Python 3.10+.",
+   "In Claude Code run: /plugin marketplace add TiElixir/blender-anything",
+   "Then run: /plugin install blender-anything@blender-anything",
+   "Film the scene and note one known size in it, such as a floor tile or door.",
+   "Prompt, with your own path and size: \"Rebuild this room in Blender from D:\\videos\\living-room.mp4. The floor tiles are 60 cm.\"",
+   "Compare its renders with the original frames. Adding CG objects over your own footage is an extra step that its page does not describe."
+  ],
+  "not_found": "No public Dokkaebi Engine, repo, prompt or write-up turned up in web searches, GitHub repo searches or on chapter28.kr. A GitHub account named \"chapter28\" exists, but I did not open it or link it to this studio. I did not check the Instagram profile or bio, and I did not view the video itself.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2015203,
+  "checked_at": "2026-12-30",
+  "note": "2026-12-29_1616_Dhil1NWOHi8/Dhil1NWOHi8_description.md"
  }
 }
