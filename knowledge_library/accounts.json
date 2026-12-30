@@ -9,8 +9,8 @@
    "last_saved": "2026-12-19",
    "valid": 10,
    "useful": 26,
-   "noise": 8,
-   "useful_share": 0.72,
+   "noise": 9,
+   "useful_share": 0.7,
    "fun": 2,
    "gated": 2,
    "not_found": 0,
@@ -19,9 +19,8 @@
     "Partly valid": 16,
     "Nothing to find": 2,
     "Unresolved": 2,
-    "Promo": 7,
-    "Not valid": 1,
-    "Not researched": 1
+    "Promo": 8,
+    "Not valid": 1
    },
    "topics": [
     "Career Direction and Tech Market Commentary",
@@ -3466,8 +3465,8 @@
    "recent": 0,
    "first_saved": "2024-05-20",
    "last_saved": "2025-08-05",
-   "valid": 1,
-   "useful": 2,
+   "valid": 2,
+   "useful": 3,
    "noise": 0,
    "useful_share": 1.0,
    "fun": 0,
@@ -3475,8 +3474,8 @@
    "not_found": 0,
    "verdicts": {
     "Partly valid": 1,
-    "Valid": 1,
-    "Not researched": 2
+    "Valid": 2,
+    "Not researched": 1
    },
    "topics": [
     "NYC and Regional Outings"
@@ -25547,15 +25546,15 @@
    "recent": 0,
    "first_saved": "2024-05-23",
    "last_saved": "2024-05-23",
-   "valid": 0,
-   "useful": 0,
+   "valid": 1,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Valid": 1
    },
    "topics": [],
    "posts": [
@@ -33384,13 +33383,13 @@
    "last_saved": "2024-05-25",
    "valid": 0,
    "useful": 0,
-   "noise": 0,
-   "useful_share": null,
+   "noise": 1,
+   "useful_share": 0.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Promo": 1
    },
    "topics": [],
    "posts": [
@@ -37826,14 +37825,14 @@
    "first_saved": "2024-05-27",
    "last_saved": "2024-05-27",
    "valid": 0,
-   "useful": 0,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Partly valid": 1
    },
    "topics": [],
    "posts": [

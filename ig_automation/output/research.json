@@ -60975,5 +60975,375 @@
   "cost_usd": 0.0106434,
   "checked_at": "2026-12-30",
   "note": "2024-06-02_0922_C7SF8PcPUa6/C7SF8PcPUa6 - GOD MADE YOU IN HIS IMAGE YOU ARE HERE FOR A_description.md"
+ },
+ "C7T_H2EMtlI": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The rides and the Memorial Day weekend balloon rally are real, but \"year-round\" is wrong: a 2025 news article gives the season as May to late October. I found nothing to back \"Monday through Saturday\" or \"one of the best in the USA\".",
+  "resources": [
+   {
+    "name": "Balloons Over Letchworth (official site)",
+    "url": "https://balloonsoverletchworth.com/",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It is the operator tagged in the post (@balloonsoverletchworth), flies over Letchworth including Middle Falls, and lists $445 per person shared or $2,450 private per couple, valid to Dec 31, 2026."
+   },
+   {
+    "name": "Letchworth Balloon Rally (Liberty Balloon Company)",
+    "url": "https://www.libertyballoon.com/letchworth-balloon-rally/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It describes the Memorial Day weekend event (May 22-24, 2026) with ride booking; Liberty has operated Balloons Over Letchworth since 2019."
+   },
+   {
+    "name": "NewYorkUpstate: balloon festival canceled for 2025",
+    "url": "https://www.newyorkupstate.com/news/2025/02/popular-balloon-festival-in-upstate-ny-canceled-for-2025-future-uncertain.html",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It says rides run May through late October and that the festival was skipped in 2025."
+   },
+   {
+    "name": "Dell Collective (I Love NY listing)",
+    "url": "https://www.iloveny.com/listing/dell-collective/137684/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It is the stay the caption recommends: a Perry, NY farm stay with animals, minutes from the park, phone (607) 221-9373."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Plan for May to late October, not year-round. Flights are morning or evening and depend on very calm wind.",
+   "Book ahead online through libertyballoon.com or balloonsoverletchworth.com, or call 585-493-3340.",
+   "Budget about $445 per person for a shared basket or $2,450 per couple for a private flight. These are 2026 rates and seasonal surcharges may apply.",
+   "Outside the rally, rides launch from the Upper-Middle Falls picnic area. During the rally they use Archery Field.",
+   "For the Memorial Day weekend rally, check the new year's dates first. In 2026 flights were planned Friday evening, Saturday morning and evening, and Sunday morning, with none from the park on Monday.",
+   "Watching the rally is free, but park vehicle entry ($10 per car, 9am to 5pm) may apply.",
+   "For the stay, contact Dell Collective in Perry, NY at (607) 221-9373 or travelwell@dellcollective.com."
+  ],
+  "not_found": "No 2027 prices or rally dates were found. I found no source for the Monday-to-Saturday schedule. No weight limit, age limit or cancellation policy turned up.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1737096,
+  "checked_at": "2026-12-30",
+  "note": "2024-05-27_1146_C7T_H2EMtlI/C7T_H2EMtlI - Save Share_description.md"
+ },
+ "C6mqODrCRQl": {
+  "verdict": "promo",
+  "verdict_reason": "The reel is a lead magnet: it gives three text lines and asks you to comment \"Flirt\" for five more. It offers no evidence that the lines work, and I found no public copy of the extra five.",
+  "resources": [],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/dating/search - dating tips - instagram saves.md",
+    "covers": "Round-up of saved dating posts, including texting openers and swaps for dead-end messages. A search of it found no mention of this post."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "C655qfwKTt0",
+    "relation": "similar",
+    "why": "A caption list of copyable flirty pick-up lines."
+   },
+   {
+    "shortcode": "C8CIZURNEYl",
+    "relation": "similar",
+    "why": "A list of flirty opener questions to use instead of generic ones."
+   },
+   {
+    "shortcode": "DcdrB5It8No",
+    "relation": "similar",
+    "why": "Four flirty text lines, each set against a common line."
+   },
+   {
+    "shortcode": "DdUtTgCSB2r",
+    "relation": "similar",
+    "why": "Five dating app openers, with a longer list gated behind a comment keyword."
+   }
+  ],
+  "steps": [],
+  "not_found": "The five extra lines are offered only to people who comment \"Flirt\". One web search found no public copy. I did not open the creator's profile or bio link.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.07686319999999999,
+  "checked_at": "2026-12-30",
+  "note": "2024-05-25_0539_C6mqODrCRQl/C6mqODrCRQl - Comment the word Flirt to get for FREE my 5 Best_description.md"
+ },
+ "C6V7wW2uU5D": {
+  "verdict": "valid",
+  "verdict_reason": "The May 2024 listings match outside sources: the Bryant Park dance nights and their themes, Manhattanhenge on May 28 and 29, and Fifth Avenue Blooms through May 31. All of these events have passed, so there is nothing left to attend from this post.",
+  "resources": [
+   {
+    "name": "Bryant Park Dance Party 2024 lineup (BroadwayWorld)",
+    "url": "https://www.broadwayworld.com/article/Bachata-Disco-More-to-be-Featured-in-Bryant-Park-Dance-Party-2024-20240403",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Lists May 1, 2, 8, 9, 15 and 16 with the same themes as the on-screen text (Salsa Soul Sizzle, Disco, Bachata, Swing Fling, Motown, Latin Festival), described as free."
+   },
+   {
+    "name": "Fifth Avenue Blooms 2024 (amNewYork)",
+    "url": "https://www.amny.com/entertainment/arts-entertainment/fifth-avenue-is-blooming-with-spectacular-flower-display",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Describes the 2024 flower installations on Fifth Avenue from 50th to 59th Streets, on view through May 31."
+   },
+   {
+    "name": "Manhattanhenge 2024 (NPR)",
+    "url": "https://www.npr.org/2024/05/29/nx-s1-4983880/new-yorkers-have-had-a-chance-to-take-in-a-spectacular-sunset",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search results give May 28 (half sun) and May 29 (full sun) 2024, matching the post, but the page did not load."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/things to do.md",
+    "covers": "A general NYC outings list with event sites (GetYourGuide, Bucketlisters, Fever, Eventbrite) and linked notes. It does not have these May 2024 events."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "C7ADbjHPVqc",
+    "relation": "similar",
+    "why": "Another account's roundup of NYC events for May 2024."
+   },
+   {
+    "shortcode": "C7AzetBttH2",
+    "relation": "similar",
+    "why": "The same creator's May 2024 'part 2' list of NYC events, including Bryant Park yoga and Pier 26 kayaking."
+   },
+   {
+    "shortcode": "DMypP68vNC4",
+    "relation": "similar",
+    "why": "The same creator's list of free NYC things to do in August."
+   },
+   {
+    "shortcode": "Dd6374phFJg",
+    "relation": "similar",
+    "why": "A list of free and low-cost NYC events for October."
+   }
+  ],
+  "steps": [],
+  "not_found": "The Manhattanhenge dates rest on search results only: the NPR page timed out and the AMNH page returned 403. The reel's audio is just song lyrics, and some on-screen text is too garbled to read.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.16468579999999997,
+  "checked_at": "2026-12-30",
+  "note": "2024-05-23_0701_C6V7wW2uU5D/C6V7wW2uU5D - FREE things to do in NYC in May_description.md"
+ },
+ "C6ycJDvSnxf": {
+  "verdict": "valid",
+  "verdict_reason": "The post is a plain list of ten well-known job and freelancing sites and makes no real claim beyond that. I opened four of them, and the other six are confirmed only through vault links, having blocked or timed out when fetched; note that FlexJobs charges job seekers and Toptal screens applicants.",
+  "resources": [
+   {
+    "name": "JustRemote",
+    "url": "https://justremote.co",
+    "kind": "tool",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: a remote job board, named on the post's remote-jobs card."
+   },
+   {
+    "name": "Wellfound",
+    "url": "https://wellfound.com",
+    "kind": "tool",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: a startup job marketplace that is free for job seekers."
+   },
+   {
+    "name": "Remote.co",
+    "url": "https://remote.co",
+    "kind": "tool",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Vault notes link it and the name matches the card, but the page timed out."
+   },
+   {
+    "name": "We Work Remotely",
+    "url": "https://weworkremotely.com/",
+    "kind": "tool",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Vault link matches the card's name; the site returned 403."
+   },
+   {
+    "name": "FlexJobs (paid membership)",
+    "url": "https://www.flexjobs.com",
+    "kind": "product",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Vault link matches the card; the pricing page timed out, and search sources disagree on the current fee."
+   },
+   {
+    "name": "Upwork",
+    "url": "https://www.upwork.com",
+    "kind": "tool",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Named on the freelancing card and used in vault notes; the site returned 403."
+   },
+   {
+    "name": "Freelancer.com",
+    "url": "https://www.freelancer.com/",
+    "kind": "tool",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: a freelance marketplace, matching the card."
+   },
+   {
+    "name": "Fiverr",
+    "url": "https://www.fiverr.com/",
+    "kind": "tool",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Vault link matches the card; the site returned 403."
+   },
+   {
+    "name": "Toptal",
+    "url": "https://www.toptal.com",
+    "kind": "tool",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: a selective freelance talent network, matching the card."
+   },
+   {
+    "name": "Guru",
+    "url": "https://www.guru.com/work/",
+    "kind": "tool",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Vault tracking note links it; the homepage returned 403."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/Career Development/tips tools/remote jobs.md",
+    "covers": "11 remote job boards, including Wellfound, Remote.co, FlexJobs, JustRemote and Toptal."
+   },
+   {
+    "path": "4. Archives/Evernote/Career Job/Resume career Job  Job  jobs  Volunteer  jobs Africa  jobs china  interesting companies  job search sites  job Find  Job Work.md",
+    "covers": "Links to We Work Remotely, JustRemote and FlexJobs, plus other remote boards."
+   },
+   {
+    "path": "4. Archives/Evernote/Career Job/Job Hunt -- quick links.md",
+    "covers": "JustRemote and Remote.co developer job search links."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/top freelancer websites.md",
+    "covers": "Toptal (marked rejected), Freelancer.com, Upwork's best-sites article and other freelance platforms."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/Freelancing - upwork Tracking.md",
+    "covers": "Upwork job search and proposal tracking links."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/Freelancing - guru Tracking.md",
+    "covers": "Guru work search links."
+   },
+   {
+    "path": "4. Archives/Evernote/Freelance/Freelance.md",
+    "covers": "Fiverr links."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DA3U6XQSKay",
+    "relation": "same",
+    "why": "Recommends Remote.co and JustRemote for remote jobs."
+   },
+   {
+    "shortcode": "DH_XyPRJaUe",
+    "relation": "same",
+    "why": "Names Remote.co, FlexJobs and We Work Remotely for remote jobs."
+   },
+   {
+    "shortcode": "DTTCvyKEh-N",
+    "relation": "same",
+    "why": "Carousel of remote job boards including Wellfound, We Work Remotely and FlexJobs."
+   },
+   {
+    "shortcode": "C3HP87UtJ3q",
+    "relation": "similar",
+    "why": "Lists job boards beyond LinkedIn, including Wellfound, hiring.cafe and stillhiring.today."
+   },
+   {
+    "shortcode": "DPmrQPtkfcp",
+    "relation": "similar",
+    "why": "Points to Wellfound and other sources for software job openings."
+   },
+   {
+    "shortcode": "DRlmtCpDqa4",
+    "relation": "similar",
+    "why": "Also shares places to find remote jobs."
+   },
+   {
+    "shortcode": "DSCdMZljWoB",
+    "relation": "similar",
+    "why": "Suggests Upwork and Dice as alternatives to LinkedIn and Indeed."
+   },
+   {
+    "shortcode": "DSabopxCqaN",
+    "relation": "similar",
+    "why": "Lists remote job boards, including We Work Remotely."
+   }
+  ],
+  "steps": [],
+  "not_found": "Remote.co, We Work Remotely, FlexJobs, Upwork, Fiverr and Guru could not be opened (403 or timeout). The current FlexJobs price is unconfirmed.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2022032,
+  "checked_at": "2026-12-30",
+  "note": "2024-05-23_0653_C6ycJDvSnxf/C6ycJDvSnxf - Empower your job search_description.md"
+ },
+ "C5HDArwglGm": {
+  "verdict": "promo",
+  "verdict_reason": "This is an ad for the BlackGentry dating app, which is real and on the App Store. Its pitch that you'll find someone matching your criteria is marketing and can't be checked.",
+  "resources": [
+   {
+    "name": "BlackGentry: Black Dating App (App Store)",
+    "url": "https://apps.apple.com/app/id1494548587",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The name matches the \"Black Gentry app\" spoken in the reel. The listing is a members-only dating app for Black singles by Zeeltech LLC, 18+, free with paid subscriptions, and applicants are reviewed before acceptance."
+   },
+   {
+    "name": "BlackGentry website",
+    "url": "https://blackgentryapp.com/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "It came up in search as the app's own site, but I did not open it."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The original ad and its creator were not identified, so it is unknown whether BlackGentry made or paid for this reel.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0676657,
+  "checked_at": "2026-12-30",
+  "note": "2024-05-20_1053_C5HDArwglGm/C5HDArwglGm_description.md"
  }
 }

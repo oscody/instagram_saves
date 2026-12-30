@@ -30,7 +30,7 @@ Accounts with 2 or more saves in the last 90 days.
 
 | Account | Saves | Last 90 days | Useful | Valid | Promo or not valid | Comment to get it | Fun | Last saved | Main topics |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| (unknown) | 39 | 29 | 72% | 10 | 8 | 2 | 2 | 2026-12-19 | Career Direction and Tech Market Commentary, Game Development and Games Showcase |
+| (unknown) | 39 | 29 | 70% | 10 | 9 | 2 | 2 | 2026-12-19 | Career Direction and Tech Market Commentary, Game Development and Games Showcase |
 | [godofprompt](https://instagram.com/godofprompt/) | 24 | 14 | 96% | 5 | 1 | 0 | 0 | 2026-12-25 | Prompting and AI Output Evaluation, AI Study, Analysis and Reflection Prompts |
 | [simplifyinai](https://instagram.com/simplifyinai/) | 20 | 13 | 100% | 11 | 0 | 0 | 0 | 2026-12-13 | Video Reconstruction, Motion Capture and Animation, 3D Modeling and World Generation |
 | [graystonetrading](https://instagram.com/graystonetrading/) | 10 | 10 | 10% | 0 | 9 | 0 | 0 | 2026-12-22 | Paid Offers and Promotions Review, Personal Finance and Investing |
@@ -141,7 +141,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 
 | Account | Saves | Last 90 days | Useful | Valid | Promo or not valid | Comment to get it | Fun | Last saved | Main topics |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| (unknown) | 39 | 29 | 72% | 10 | 8 | 2 | 2 | 2026-12-19 | Career Direction and Tech Market Commentary, Game Development and Games Showcase |
+| (unknown) | 39 | 29 | 70% | 10 | 9 | 2 | 2 | 2026-12-19 | Career Direction and Tech Market Commentary, Game Development and Games Showcase |
 | [godofprompt](https://instagram.com/godofprompt/) | 24 | 14 | 96% | 5 | 1 | 0 | 0 | 2026-12-25 | Prompting and AI Output Evaluation, AI Study, Analysis and Reflection Prompts |
 | [githubsignals](https://instagram.com/githubsignals/) | 24 | 9 | 96% | 17 | 0 | 0 | 0 | 2026-11-19 | 3D Modeling and World Generation, Video Reconstruction, Motion Capture and Animation |
 | [simplifyinai](https://instagram.com/simplifyinai/) | 20 | 13 | 100% | 11 | 0 | 0 | 0 | 2026-12-13 | Video Reconstruction, Motion Capture and Animation, 3D Modeling and World Generation |
@@ -193,7 +193,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [byaditimishra](https://instagram.com/byaditimishra/) | 4 | 1 | 100% | 1 | 0 | 0 | 0 | 2026-11-11 | LinkedIn Profile and Content, Resume, Cover Letter and Job Matching |
 | [itsnextwork](https://instagram.com/itsnextwork/) | 4 | 1 | 100% | 0 | 0 | 0 | 0 | 2026-11-09 | Web and App Development Practices, Application Security, Testing and Operations |
 | [thinkgpt_ai](https://instagram.com/thinkgpt_ai/) | 4 | 1 | 100% | 0 | 0 | 0 | 0 | 2026-12-02 | Focus, Habits and Self-Regulation, AI Study, Analysis and Reflection Prompts |
-| [explorenycfree](https://instagram.com/explorenycfree/) | 4 | 0 | 100% | 1 | 0 | 0 | 0 | 2025-08-05 | NYC and Regional Outings |
+| [explorenycfree](https://instagram.com/explorenycfree/) | 4 | 0 | 100% | 2 | 0 | 0 | 0 | 2025-08-05 | NYC and Regional Outings |
 | [mylifeordebt](https://instagram.com/mylifeordebt/) | 4 | 0 | 75% | 0 | 0 | 1 | 0 | 2026-07-02 | Grants, Funding and Business Credit |
 | [trending__teen](https://instagram.com/trending__teen/) | 4 | 0 |  | 0 | 0 | 0 | 4 | 2026-07-24 | Dating and Relationship Advice, Conversation Skills and Icebreakers |
 | [agentic.james](https://instagram.com/agentic.james/) | 3 | 3 | 100% | 3 | 0 | 0 | 0 | 2026-12-10 |  |
