@@ -4887,5 +4887,21 @@
   "kind": "digest",
   "title": "Claude Code best practices",
   "times": 3
+ },
+ {
+  "at": "2026-12-29T21:00:23-05:00",
+  "event": "no reply",
+  "id": "P19",
+  "kind": "playbook",
+  "title": "Anti-laziness task gates (unlazy skill)",
+  "sent_at": "2026-12-26T05:00:28-05:00"
+ },
+ {
+  "at": "2026-12-29T21:00:28-05:00",
+  "event": "sent",
+  "id": "P19",
+  "kind": "playbook",
+  "title": "Anti-laziness task gates (unlazy skill)",
+  "times": 3
  }
 ]
