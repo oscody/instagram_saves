@@ -21,8 +21,8 @@ Accounts with 3 or more saves, ranked by how often their posts held up.
 | [evolving.ai](https://instagram.com/evolving.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-12-14 | Game Development and Games Showcase, AI Models, Research and Industry News |
 | [justyn.ai](https://instagram.com/justyn.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-10-07 | AI Services and Business Automation, Coding Agent Configuration and Workflows |
 | [jackroberts___](https://instagram.com/jackroberts___/) | 4 | 3 | 100% | 3 | 0 | 0 | 0 | 2026-12-10 | Agent Skills, Memory and Knowledge Libraries, Coding Agent Configuration and Workflows |
+| [explorenycfree](https://instagram.com/explorenycfree/) | 4 | 0 | 100% | 3 | 0 | 0 | 0 | 2025-08-05 | NYC and Regional Outings |
 | [agentic.james](https://instagram.com/agentic.james/) | 3 | 3 | 100% | 3 | 0 | 0 | 0 | 2026-12-10 |  |
-| [lostandlucky](https://instagram.com/lostandlucky/) | 8 | 4 | 100% | 2 | 0 | 0 | 2 | 2026-12-10 | Claude Usage, Settings and Claims, Coding Agent Configuration and Workflows |
 
 ## Saving more lately
 
@@ -193,7 +193,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [byaditimishra](https://instagram.com/byaditimishra/) | 4 | 1 | 100% | 1 | 0 | 0 | 0 | 2026-11-11 | LinkedIn Profile and Content, Resume, Cover Letter and Job Matching |
 | [itsnextwork](https://instagram.com/itsnextwork/) | 4 | 1 | 100% | 0 | 0 | 0 | 0 | 2026-11-09 | Web and App Development Practices, Application Security, Testing and Operations |
 | [thinkgpt_ai](https://instagram.com/thinkgpt_ai/) | 4 | 1 | 100% | 0 | 0 | 0 | 0 | 2026-12-02 | Focus, Habits and Self-Regulation, AI Study, Analysis and Reflection Prompts |
-| [explorenycfree](https://instagram.com/explorenycfree/) | 4 | 0 | 100% | 2 | 0 | 0 | 0 | 2025-08-05 | NYC and Regional Outings |
+| [explorenycfree](https://instagram.com/explorenycfree/) | 4 | 0 | 100% | 3 | 0 | 0 | 0 | 2025-08-05 | NYC and Regional Outings |
 | [mylifeordebt](https://instagram.com/mylifeordebt/) | 4 | 0 | 75% | 0 | 0 | 1 | 0 | 2026-07-02 | Grants, Funding and Business Credit |
 | [trending__teen](https://instagram.com/trending__teen/) | 4 | 0 |  | 0 | 0 | 0 | 4 | 2026-07-24 | Dating and Relationship Advice, Conversation Skills and Icebreakers |
 | [agentic.james](https://instagram.com/agentic.james/) | 3 | 3 | 100% | 3 | 0 | 0 | 0 | 2026-12-10 |  |

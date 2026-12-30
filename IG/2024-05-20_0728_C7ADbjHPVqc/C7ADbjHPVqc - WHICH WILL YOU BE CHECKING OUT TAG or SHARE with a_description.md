@@ -52,3 +52,20 @@ WHICH WILL YOU BE CHECKING OUT? 🏙️🍴🍸💐❣️ TAG or SHARE with a fr
 .
 .
 #nycplugged #nycspring #nyctodo #nycthingstodo #nycpopup #yesny #allinnyc #itstimefornyc #dogfishhead #theotherartfair #nycxdesign #hellmanns #anthropologie #thewhiskyx #hypebeast #ribkingnyc #aapiheritagemonth #pickleball #danceafrica #kickstarter #moroccanoil #morgensterns #nybg #museumofthemovingimage #soundmindlive #smashburger
+
+## Research
+
+* Verdict: Nothing to find. This is a roundup of May 2024 NYC events, which have now passed, and the list is already in the caption. The only lasting item is the creator's events calendar. I did not check the individual events or their dates.
+* Checked: 2026-12-30 by claude-sonnet-5-6
+
+### Resources
+
+* [NYC Plugged events calendar (nycplugged.com)](https://nycplugged.com/calendar/): page, found by search, not opened, high confidence. The NYC Plugged homepage (nycplugged.com), which I opened, links to this calendar, matching the caption's "our calendar"; I did not open the calendar page itself.
+
+### Already in IG saves
+
+* Similar: Web: [Top NYC things to do, June 24–29 (instagram.com)](https://instagram.com/p/DLS4CDhO-F7/) (`DLS4CDhO-F7`). A June 2025 weekly NYC events roundup from the related account nycpluggedevents, pointing to the NYC Plugged calendar.
+
+### Not found
+
+I did not find the NYC Summer Market Guide mentioned in the caption on the homepage; its guides are at https://nycplugged.com/category/guides/, which I did not open. No May 2024 version of the calendar listing turned up in search.

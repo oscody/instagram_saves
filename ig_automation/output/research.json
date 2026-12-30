@@ -61345,5 +61345,132 @@
   "cost_usd": 0.0676657,
   "checked_at": "2026-12-30",
   "note": "2024-05-20_1053_C5HDArwglGm/C5HDArwglGm_description.md"
+ },
+ "C7AzetBttH2": {
+  "verdict": "valid",
+  "verdict_reason": "All three listings match outside sources for 2024: Bryant Park Yoga, weekend kayaking at Pier 26 and Bloomtanica. All have ended, so there is nothing left to attend from this post.",
+  "resources": [
+   {
+    "name": "Bryant Park Yoga is Back This Summer 2024 (New York Family)",
+    "url": "https://www.newyorkfamily.com/bryant-park-yoga-is-back-this-summer/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Gives May 29 to September 25, 2024, Tuesdays 10am and Wednesdays 6pm; Wednesdays move to 5:30pm in September, which the post omits."
+   },
+   {
+    "name": "Free Kayaking, The Downtown Boathouse (amNY events, 2024)",
+    "url": "https://events.amny.com/event/free-kayaking-3/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Lists Pier 26 weekend kayaking from May 18 to October 14, 2024, 10am to 4:30pm, plus weekday evening sessions the post omits."
+   },
+   {
+    "name": "Bloomtanica at Genesis House (Time Out)",
+    "url": "https://www.timeout.com/newyork/things-to-do/bloomtanica",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Says it runs through June 9 (2024), Tuesday to Sunday 11am to 9pm, free with no reservation, at 40A 10th Ave."
+   },
+   {
+    "name": "Bryant Park Yoga official page",
+    "url": "https://bryantpark.org/activities/yoga",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Official page for the same series; it currently shows the 2026 season (May 27 to September 16), with registration required."
+   },
+   {
+    "name": "Downtown Boathouse free kayaking",
+    "url": "https://dtbh-new.squarespace.com",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The operator's site for Pier 26 kayaking; it currently shows the 2026 season (May 23 to October 4)."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "C6V7wW2uU5D",
+    "relation": "similar",
+    "why": "Same creator's May 2024 list of free NYC events."
+   },
+   {
+    "shortcode": "DMypP68vNC4",
+    "relation": "similar",
+    "why": "Same creator's list of free NYC things to do in August."
+   },
+   {
+    "shortcode": "DcJg83WK67e",
+    "relation": "similar",
+    "why": "A dated list of NYC events for September 2026, including recurring ones."
+   },
+   {
+    "shortcode": "Dd6374phFJg",
+    "relation": "similar",
+    "why": "A list of free and low-cost NYC events for October."
+   }
+  ],
+  "steps": [
+   "For yoga in a new season, check bryantpark.org/activities/yoga for dates and register for each class; it is free.",
+   "Bring your own mat and arrive at least 15 minutes early with the confirmation QR code.",
+   "For Pier 26 kayaking, check the Downtown Boathouse site for the season's dates and closures. No reservation was needed in 2024.",
+   "Kayakers must know how to swim, and anyone under 18 needs a parent or guardian (2024 listing)."
+  ],
+  "not_found": "The 2027 yoga and kayaking schedules were not found. Bloomtanica was a one-off 2024 exhibit, and no return was checked.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.19440829999999998,
+  "checked_at": "2026-12-30",
+  "note": "2024-05-20_0729_C7AzetBttH2/C7AzetBttH2 - May has so much to do it needed a part 2_description.md"
+ },
+ "C7ADbjHPVqc": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a roundup of May 2024 NYC events, which have now passed, and the list is already in the caption. The only lasting item is the creator's events calendar. I did not check the individual events or their dates.",
+  "resources": [
+   {
+    "name": "NYC Plugged events calendar",
+    "url": "https://nycplugged.com/calendar/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The NYC Plugged homepage (nycplugged.com), which I opened, links to this calendar, matching the caption's \"our calendar\"; I did not open the calendar page itself."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DLS4CDhO-F7",
+    "relation": "similar",
+    "why": "A June 2025 weekly NYC events roundup from the related account nycpluggedevents, pointing to the NYC Plugged calendar."
+   }
+  ],
+  "steps": [],
+  "not_found": "I did not find the NYC Summer Market Guide mentioned in the caption on the homepage; its guides are at https://nycplugged.com/category/guides/, which I did not open. No May 2024 version of the calendar listing turned up in search.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0612638,
+  "checked_at": "2026-12-30",
+  "note": "2024-05-20_0728_C7ADbjHPVqc/C7ADbjHPVqc - WHICH WILL YOU BE CHECKING OUT TAG or SHARE with a_description.md"
+ },
+ "C7BPLF1g0P-": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a motivational clip in which Cam Newton (per the caption) repeats his mom's saying: new love looks for any reason to leave, old love for any reason to stay. It names no resource, product or checkable claim.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0120794,
+  "checked_at": "2026-12-30",
+  "note": "2024-05-20_0108_C7BPLF1g0P-/C7BPLF1g0P- - New Love vs Old Love Cam Newton_description.md"
  }
 }

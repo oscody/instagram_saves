@@ -34,3 +34,8 @@ Speaker: @cam
 MIND MOTIVEZ
 #motivation #motivational #inspirational #grind #hardwork #motivationmonday
 #motivationalquote #motivationalspeaker #motivationquotes #success #entrepreneur #successtips #successquotes #hardwork #dedication #morningmotivation #mindset #successmindset #hustle #grindhard #dreambig #selfdevelopment #successful #inspirationalquote #moneymindset #successmindset #dailyquotes #dailymotivation #hustlehard #motivationdaily
+
+## Research
+
+* Verdict: Nothing to find. This is a motivational clip in which Cam Newton (per the caption) repeats his mom's saying: new love looks for any reason to leave, old love for any reason to stay. It names no resource, product or checkable claim.
+* Checked: 2026-12-30 by claude-sonnet-5-6

@@ -3465,8 +3465,8 @@
    "recent": 0,
    "first_saved": "2024-05-20",
    "last_saved": "2025-08-05",
-   "valid": 2,
-   "useful": 3,
+   "valid": 3,
+   "useful": 4,
    "noise": 0,
    "useful_share": 1.0,
    "fun": 0,
@@ -3474,8 +3474,7 @@
    "not_found": 0,
    "verdicts": {
     "Partly valid": 1,
-    "Valid": 2,
-    "Not researched": 1
+    "Valid": 3
    },
    "topics": [
     "NYC and Regional Outings"
@@ -31757,11 +31756,11 @@
    "useful": 0,
    "noise": 0,
    "useful_share": null,
-   "fun": 0,
+   "fun": 1,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Nothing to find": 1
    },
    "topics": [],
    "posts": [
@@ -33098,11 +33097,11 @@
    "useful": 0,
    "noise": 0,
    "useful_share": null,
-   "fun": 0,
+   "fun": 1,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Nothing to find": 1
    },
    "topics": [],
    "posts": [
