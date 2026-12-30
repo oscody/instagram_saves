@@ -52,6 +52,7 @@ Half or more of their saves were promo or did not hold up. Candidates to stop sa
 | [japanesecarlos](https://instagram.com/japanesecarlos/) | 3 | 2 | 33% | 0 | 2 | 0 | 0 | 2026-11-17 |  |
 | [diane.maximum.wage](https://instagram.com/diane.maximum.wage/) | 3 | 0 | 0% | 0 | 2 | 1 | 0 | 2026-01-22 | Job Search Strategy and Outreach, Resume, Cover Letter and Job Matching |
 | [emilianofilm](https://instagram.com/emilianofilm/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-12-13 |  |
+| [era_clothing](https://instagram.com/era_clothing/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-11-17 |  |
 | [kemoy_martin](https://instagram.com/kemoy_martin/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-11-17 |  |
 | [domo_vang](https://instagram.com/domo_vang/) | 2 | 1 | 0% | 0 | 2 | 0 | 0 | 2026-12-03 | Dating and Relationship Advice |
 | [audible](https://instagram.com/audible/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2026-05-04 | Book and Reading Recommendations |
@@ -62,7 +63,6 @@ Half or more of their saves were promo or did not hold up. Candidates to stop sa
 | [levelupinnyc](https://instagram.com/levelupinnyc/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2025-04-24 |  |
 | [andrewcodesmith](https://instagram.com/andrewcodesmith/) | 2 | 2 | 50% | 0 | 1 | 0 | 0 | 2026-11-30 |  |
 | [booksopedia_](https://instagram.com/booksopedia_/) | 2 | 2 | 0% | 0 | 1 | 1 | 0 | 2026-12-10 | Motivation and Mindset Commentary |
-| [era_clothing](https://instagram.com/era_clothing/) | 2 | 2 | 0% | 0 | 1 | 0 | 0 | 2026-11-17 |  |
 | [jakebeau_](https://instagram.com/jakebeau_/) | 2 | 2 | 0% | 0 | 1 | 0 | 1 | 2026-12-29 |  |
 | [newyorkcity.explore](https://instagram.com/newyorkcity.explore/) | 2 | 2 | 0% | 0 | 1 | 0 | 1 | 2026-11-17 |  |
 | [shonenpumpparty](https://instagram.com/shonenpumpparty/) | 2 | 2 | 0% | 0 | 1 | 0 | 1 | 2026-11-17 |  |
@@ -128,6 +128,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [john_.sstyl3](https://instagram.com/john_.sstyl3/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |
 | [jordanpowery](https://instagram.com/jordanpowery/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-11-05 | Conversation Skills and Icebreakers |
 | [pavilionplusco](https://instagram.com/pavilionplusco/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-11-04 |  |
+| [roseylucci](https://instagram.com/roseylucci/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |
 | [theastrology_consultant](https://instagram.com/theastrology_consultant/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-10-06 | Spirituality, Philosophy and Personal Development Claims |
 | [thedailyflirt](https://instagram.com/thedailyflirt/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-11-17 | Dating and Relationship Advice |
 | [301odawgclips](https://instagram.com/301odawgclips/) | 2 | 0 |  | 0 | 0 | 0 | 2 | 2026-08-23 | Comedy and Viral Clip Entertainment, Anime, Manga, Comics and Webnovels |
@@ -258,7 +259,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [chaowilliams](https://instagram.com/chaowilliams/) | 2 | 2 | 0% | 0 | 0 | 1 | 1 | 2026-11-17 |  |
 | [circuit_digest](https://instagram.com/circuit_digest/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-10-29 | DIY Hardware and Sensing Prototypes |
 | [emilianofilm](https://instagram.com/emilianofilm/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-12-13 |  |
-| [era_clothing](https://instagram.com/era_clothing/) | 2 | 2 | 0% | 0 | 1 | 0 | 0 | 2026-11-17 |  |
+| [era_clothing](https://instagram.com/era_clothing/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-11-17 |  |
 | [fitsbyryan](https://instagram.com/fitsbyryan/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-10-22 | Fashion, Grooming and Style |
 | [fitstreamio](https://instagram.com/fitstreamio/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-11-17 |  |
 | [harrytalksdating](https://instagram.com/harrytalksdating/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-12-18 |  |
@@ -314,7 +315,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [realrobertgutierrez](https://instagram.com/realrobertgutierrez/) | 2 | 1 | 0% | 0 | 0 | 2 | 0 | 2026-10-11 | Paid Offers and Promotions Review |
 | [rewirewithjake](https://instagram.com/rewirewithjake/) | 2 | 1 | 0% | 0 | 1 | 1 | 0 | 2026-11-04 | Focus, Habits and Self-Regulation |
 | [rosamichael.digital](https://instagram.com/rosamichael.digital/) | 2 | 1 | 100% | 0 | 0 | 0 | 0 | 2026-10-01 | 3D Modeling and World Generation |
-| [roseylucci](https://instagram.com/roseylucci/) | 2 | 1 |  | 0 | 0 | 0 | 1 | 2026-11-17 |  |
+| [roseylucci](https://instagram.com/roseylucci/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |
 | [spiralcontent.ai](https://instagram.com/spiralcontent.ai/) | 2 | 1 | 100% | 0 | 0 | 0 | 0 | 2026-11-09 | AI Career Training, Certifications and Roadmaps |
 | [theadnaankhan](https://instagram.com/theadnaankhan/) | 2 | 1 | 100% | 0 | 0 | 0 | 0 | 2026-11-17 | Web and App Development Practices |
 | [theastrology_consultant](https://instagram.com/theastrology_consultant/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-10-06 | Spirituality, Philosophy and Personal Development Claims |

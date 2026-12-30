@@ -60368,5 +60368,156 @@
   "cost_usd": 0.0613148,
   "checked_at": "2026-12-30",
   "note": "2026-11-17_2153_CatBL-2NmBJ/CatBL-2NmBJ - New_description.md"
+ },
+ "CamsrKfrfyX": {
+  "verdict": "promo",
+  "verdict_reason": "This is an outfit post from the Copper Rivet brand showing its own clothes. The jeans and jacket appear in the official store's listings under the caption's names, but I couldn't identify the plaid shirt.",
+  "resources": [
+   {
+    "name": "Black Jeans w/ Plaid Rip & Repair (Copper Rivet)",
+    "url": "https://copper-rivet.com/products/black-jeans-w-plaid-rip-repair",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official store's search page lists this exact caption name at $59 (regular $100); the product page itself was rate-limited and stock is unconfirmed."
+   },
+   {
+    "name": "Black Moto Leather Jacket w/ Detachable Fur (Copper Rivet, listed in Tops)",
+    "url": "https://copper-rivet.com/collections/tops",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search snippets show the caption name on this collection page, marked sold out in one snapshot, with a $280 regular price and an odd $10 sale price; the page would not open."
+   },
+   {
+    "name": "Copper Rivet moto PU leather jacket with removable fur (eBay resale)",
+    "url": "https://www.ebay.com/itm/137164197785",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "The listing title says black, removable fur and graphic, in men's XL, but eBay blocked the page, so the match and availability are unchecked. The title says PU (faux leather)."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The black plaid drop-shoulder button shirt was not found on the official store; a store search for it showed only padded and khaki flannels with patches. The jacket and jeans product pages could not be opened (rate limit), so sizes, materials and current stock are unchecked. Resale listings suggest the jacket is faux (PU) leather, though the caption says \"leather\".",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1645434,
+  "checked_at": "2026-12-30",
+  "note": "2026-11-17_2153_CamsrKfrfyX/CamsrKfrfyX - To be an ICON you must stand out_description.md"
+ },
+ "Ca0NJ1FvPsK": {
+  "verdict": "promo",
+  "verdict_reason": "This is the brand's own product photo post for its black \"Tactical\" jeans, worn by @capolow304. A matching \"Tactical Denim (Black)\" listing turned up in search, but stock is uncertain.",
+  "resources": [
+   {
+    "name": "Embellish Tactical Denim (Black)",
+    "url": "https://embellish.com/products/tactical-denim-black",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The search summary of this official listing gives black denim, zipper detail, skinny fit, 34\" inseam and $145, which matches the name in the caption and the jeans in photo 1; the page itself returned HTTP 429."
+   },
+   {
+    "name": "Embellish Tactical Denim (Blue/Black)",
+    "url": "https://embellish.com/products/tactical-denim-blue-black",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "A second colourway of the same model appeared in search results; it was not opened and is not the colour in the post."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Open the Tactical Denim (Black) page on embellish.com (embellishnyc.com redirects to embellish.com).",
+   "Pick a size: the listing summary shows 28 to 44, a 34\" inseam, a skinny fit and true-to-size sizing.",
+   "Check that your size is in stock; the listing data marked at least some offers as out of stock. The listed price was $145."
+  ],
+  "not_found": "The product page could not be opened (HTTP 429), so current price and stock by size are unconfirmed; they come from search summaries. The hoodies in the photos, including the Purple Brand one in photo 3, were not looked up.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.14768620000000002,
+  "checked_at": "2026-12-30",
+  "note": "2026-11-17_2153_Ca0NJ1FvPsK/Ca0NJ1FvPsK - rocking our black Tactical Denim_description.md"
+ },
+ "Ca0EeA4vSAx": {
+  "verdict": "promo",
+  "verdict_reason": "This is a clothing store's ad for Valabasas stacked jeans. The store's site is live and lists Valabasas Denim as a brand, but I couldn't confirm that these five styles are still sold.",
+  "resources": [
+   {
+    "name": "Era Clothing Store (eraclothingstore.com)",
+    "url": "https://eraclothingstore.com",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The caption gives this domain; the site is Era Clothing Store, a Nashville streetwear shop that lists Valabasas Denim as a brand."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "CeMNbqBuT4i",
+    "relation": "similar",
+    "why": "Same store (era_clothing, eraclothingstore.com), advertising a different item: a Chicago Bulls jersey and shorts set."
+   }
+  ],
+  "steps": [],
+  "not_found": "Product pages, prices and stock for the five pictured jeans: the Valabasas collection page returned HTTP 429, and a web search found no listing from this store.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0575153,
+  "checked_at": "2026-12-30",
+  "note": "2026-11-17_2153_Ca0EeA4vSAx/Ca0EeA4vSAx - Valabasas Stacked Jeans On_description.md"
+ },
+ "CWqsT0uM8JX": {
+  "verdict": "promo",
+  "verdict_reason": "This is a brand ad for Gentle Oasis skincare and intimate products with a discount code. The slide pitching \"detox pearls\" for infections, PCOS, fibroids, endometriosis and fertility problems is unsupported and potentially harmful: Cleveland Clinic says such pearls are unproven and can cause infection, so don't use them.",
+  "resources": [
+   {
+    "name": "Gentle Oasis store",
+    "url": "https://www.gentleoasis.com",
+    "kind": "product",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The site linked in the caption sells the Brighten Up Kit, Kissable Pink Lip Mask and dark spot cream; the fetched homepage showed no detox pearls and no THANKYOU code."
+   },
+   {
+    "name": "Cleveland Clinic: detox pearls",
+    "url": "https://health.clevelandclinic.org/detox-pearls",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Independent check of the post's pearl claims: it says they are unproven, can irritate or damage the vaginal lining and can lead to infection."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "Whether the THANKYOU 30% code still works was not checked. The skin-lightening claims were not tested against product ingredient lists. No vault note or other saved post matched the brand, kojic soap or detox pearls.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.05848829999999999,
+  "checked_at": "2026-12-30",
+  "note": "2026-11-17_2153_CWqsT0uM8JX/CWqsT0uM8JX - Use Code THANKYOU for 30 off_description.md"
+ },
+ "CUxCzwxgWpm": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is an entertainment dance reel for #wardancechallenge, with a friend reacting. It makes no claim and offers no resource; the caption only credits the dancers and the song \"War\".",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0109754,
+  "checked_at": "2026-12-30",
+  "note": "2026-11-17_2153_CUxCzwxgWpm/CUxCzwxgWpm - Its the hype reaction for me_description.md"
  }
 }

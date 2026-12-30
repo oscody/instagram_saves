@@ -26,3 +26,8 @@ Dc: @roseylucci @itsjustnife
 🎵: @chopdaily @mmorganofficial @officialwusu War 
 
 #reelsdance #africandance #newdance #chopdaily #hype #afrodance
+
+## Research
+
+* Verdict: Nothing to find. This is an entertainment dance reel for #wardancechallenge, with a friend reacting. It makes no claim and offers no resource; the caption only credits the dancers and the song "War".
+* Checked: 2026-12-30 by claude-sonnet-5-6

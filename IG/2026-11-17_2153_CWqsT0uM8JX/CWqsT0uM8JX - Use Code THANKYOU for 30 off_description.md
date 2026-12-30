@@ -38,3 +38,17 @@ Treatments:
 Website: www.gentleoasis.com
 
 #selfcare #femininecare #femininehealth #intimatecare #yoni #yoniwash #yonisteam #yonidetoxpearls #yonipearls #yonidetox #yonisoap #yonigown #yonioil #yoniverse #vsteam #womb #wombwellness #kegels #detox #yeastinfection #bv #intimatearea #darkspotcorrector #viral #blackowned #explore
+
+## Research
+
+* Verdict: Promo. This is a brand ad for Gentle Oasis skincare and intimate products with a discount code. The slide pitching "detox pearls" for infections, PCOS, fibroids, endometriosis and fertility problems is unsupported and potentially harmful: Cleveland Clinic says such pearls are unproven and can cause infection, so don't use them.
+* Checked: 2026-12-30 by claude-sonnet-5-6
+
+### Resources
+
+* [Gentle Oasis store (gentleoasis.com)](https://www.gentleoasis.com): product, in the post, verified, high confidence. The site linked in the caption sells the Brighten Up Kit, Kissable Pink Lip Mask and dark spot cream; the fetched homepage showed no detox pearls and no THANKYOU code.
+* [Cleveland Clinic: detox pearls (health.clevelandclinic.org)](https://health.clevelandclinic.org/detox-pearls): page, found by search, verified, high confidence. Independent check of the post's pearl claims: it says they are unproven, can irritate or damage the vaginal lining and can lead to infection.
+
+### Not found
+
+Whether the THANKYOU 30% code still works was not checked. The skin-lightening claims were not tested against product ingredient lists. No vault note or other saved post matched the brand, kojic soap or detox pearls.

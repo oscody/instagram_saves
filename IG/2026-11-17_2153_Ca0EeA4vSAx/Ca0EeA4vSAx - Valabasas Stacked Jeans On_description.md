@@ -31,3 +31,20 @@ Shop In-store and online
 New Arrivals Daily 🔥🔥🔥
 
 #eraclothing #getfly #newarrivals #clothing #trending
+
+## Research
+
+* Verdict: Promo. This is a clothing store's ad for Valabasas stacked jeans. The store's site is live and lists Valabasas Denim as a brand, but I couldn't confirm that these five styles are still sold.
+* Checked: 2026-12-30 by claude-sonnet-5-6
+
+### Resources
+
+* [Era Clothing Store (eraclothingstore.com) (eraclothingstore.com)](https://eraclothingstore.com): page, in the post, verified, high confidence. The caption gives this domain; the site is Era Clothing Store, a Nashville streetwear shop that lists Valabasas Denim as a brand.
+
+### Already in IG saves
+
+* Similar: Web: [Chicago Bulls mesh jersey and shorts set (instagram.com)](https://instagram.com/p/CeMNbqBuT4i/) (`CeMNbqBuT4i`). Same store (era_clothing, eraclothingstore.com), advertising a different item: a Chicago Bulls jersey and shorts set.
+
+### Not found
+
+Product pages, prices and stock for the five pictured jeans: the Valabasas collection page returned HTTP 429, and a web search found no listing from this store.
