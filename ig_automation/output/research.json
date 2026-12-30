@@ -60150,5 +60150,223 @@
   "cost_usd": 0.2015203,
   "checked_at": "2026-12-30",
   "note": "2026-12-29_1616_Dhil1NWOHi8/Dhil1NWOHi8_description.md"
+ },
+ "DhiPO74tFw4": {
+  "verdict": "partly_valid",
+  "verdict_reason": "All five tools are real, free to get and public, but they are separate tools, not Claude plug-ins, and only Blender MCP connects to Claude. \"Open-source\" is overstated for Hunyuan3D, whose Tencent licence excludes the EU, UK and South Korea, and Poly Haven is a CC0 asset library rather than a tool.",
+  "resources": [
+   {
+    "name": "MCP for Blender (ahujasid, formerly blender-mcp)",
+    "url": "https://github.com/ahujasid/blender-mcp",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Found in saved-post notes and opened: it lets Claude control Blender and has built-in Poly Haven and Hunyuan3D support."
+   },
+   {
+    "name": "MapAnything (Meta)",
+    "url": "https://github.com/facebookresearch/map-anything",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened: it does metric 3D reconstruction from images; code is Apache 2.0, with separate CC-BY-NC and Apache model weights."
+   },
+   {
+    "name": "Hunyuan3D 2.1 (Tencent)",
+    "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Opened: image to textured 3D model, needing 10 GB VRAM for shape and 29 GB for shape plus texture; the post does not say which version it means."
+   },
+   {
+    "name": "UniRig (VAST-AI-Research)",
+    "url": "https://github.com/VAST-AI-Research/UniRig",
+    "kind": "repo",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened: MIT-licensed automatic skeleton and skinning, needing a CUDA GPU with at least 8 GB VRAM."
+   },
+   {
+    "name": "Poly Haven",
+    "url": "https://polyhaven.com/license",
+    "kind": "page",
+    "found_via": "vault",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened the licence page: HDRIs, textures and models are CC0, so commercial use is allowed with no credit needed."
+   },
+   {
+    "name": "Blender Lab MCP Server (alternative connector)",
+    "url": "https://www.blender.org/lab/mcp-server/",
+    "kind": "tool",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Your Blender tutorials note links it as a Blender MCP server; it is not named in the post and I did not open it."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/VR Work/blender/blender tutorials.md",
+    "covers": "Links the Blender Lab MCP server under 'AI integration'; none of the five tools by name."
+   },
+   {
+    "path": "2. Areas/VR Work/threejs-journey/threejs journey resources.md",
+    "covers": "Has the Poly Haven models link."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/IG saves - AI game development posts.md",
+    "covers": "Links the saved post on Claude building 3D worlds in Blender (DeqBxOIkfq0)."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Ddp8_uQGW5-",
+    "relation": "same",
+    "why": "Same link: MCP for Blender (ahujasid, formerly blender-mcp)."
+   },
+   {
+    "shortcode": "DeqBxOIkfq0",
+    "relation": "same",
+    "why": "Same link: MCP for Blender (ahujasid, formerly blender-mcp)."
+   },
+   {
+    "shortcode": "Dg-_O-mCUu8",
+    "relation": "same",
+    "why": "Same link: MapAnything (Meta)."
+   },
+   {
+    "shortcode": "Dg4uV5KkpE3",
+    "relation": "same",
+    "why": "Same link: UniRig (VAST-AI-Research)."
+   },
+   {
+    "shortcode": "Dg9Xu1vv-ni",
+    "relation": "same",
+    "why": "Same link: MapAnything (Meta)."
+   },
+   {
+    "shortcode": "DhH8MMeoh3G",
+    "relation": "same",
+    "why": "Same link: MCP for Blender (ahujasid, formerly blender-mcp)."
+   },
+   {
+    "shortcode": "DhTiav0o1mC",
+    "relation": "same",
+    "why": "Same link: MCP for Blender (ahujasid, formerly blender-mcp)."
+   },
+   {
+    "shortcode": "DYZN5nHS7PN",
+    "relation": "similar",
+    "why": "image-blaster is a Claude skillset that turns an image into a 3D world, using Hunyuan 3D for props."
+   }
+  ],
+  "steps": [
+   "Start with Blender MCP (needs Blender 3.0+, Python 3.10+ and uv): run `uvx mcp-for-blender setup`, or for Claude Code `claude mcp add blender uvx mcp-for-blender` then `uvx mcp-for-blender install-addon`.",
+   "In Blender, enable 'Interface: MCP for Blender' under Edit → Preferences → Add-ons, press N in the 3D viewport and click Start MCP Server.",
+   "Save your project first, because the add-on can run any Python inside Blender; `BLENDER_MCP_SAFE_MODE=1` screens risky scripts.",
+   "Tick Poly Haven in the Blender sidebar (no API key needed) so Claude can search and import assets.",
+   "Hunyuan3D can run through Blender MCP with Tencent Cloud API keys or its paid Premium option, which avoids needing a local GPU.",
+   "For local Hunyuan3D 2.1, plan on 10 GB VRAM for shape, 21 GB for texture and 29 GB for both, and read the licence's territory limits first.",
+   "UniRig needs a CUDA GPU with at least 8 GB VRAM and takes .obj, .fbx, .glb or .vrm files.",
+   "For commercial work with MapAnything, use the `facebook/map-anything-apache` weights; the default `facebook/map-anything` weights are non-commercial."
+  ],
+  "not_found": "The creator's DM link list was not seen; it isn't needed because all five are public. I did not test any of the tools.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2384193,
+  "checked_at": "2026-12-30",
+  "note": "2026-12-29_1032_DhiPO74tFw4/DhiPO74tFw4_description.md"
+ },
+ "Cayx-ayMz4p": {
+  "verdict": "promo",
+  "verdict_reason": "This is a shoppable ad for a \"City Lights Short Sleeve Woven Top\", apparently from Fashion Nova Men (inferred from the handle @novamen), with no how-to or claim to check. No current product page for the top turned up.",
+  "resources": [
+   {
+    "name": "Fashion Nova (store home page, not the product page)",
+    "url": "https://www.fashionnova.com/",
+    "kind": "page",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "The link is saved in the vault's clothes shopping note, and @novamen appears to be Fashion Nova's menswear account; the page was not opened."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "2. Areas/Personal Development/shopping/clothes shopping fashion.md",
+    "covers": "A list of clothing store links, including fashionnova.com; nothing on this top."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No product page, price or stock for the City Lights top. One web search found no listing, and a guessed product URL and a store search URL both returned 404. It may be discontinued, but that is unconfirmed.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.06149009999999999,
+  "checked_at": "2026-12-30",
+  "note": "2026-11-17_2153_Cayx-ayMz4p/Cayx-ayMz4p - Turn Ya Savage Up And Lose Ya Feelings_description.md"
+ },
+ "CaxHrLqOmd7": {
+  "verdict": "promo",
+  "verdict_reason": "This is a Sneaker Town store ad listing three items with prices. The store's site opens, but I could not confirm that these items or prices are still listed.",
+  "resources": [
+   {
+    "name": "Sneaker Town online store",
+    "url": "https://www.sneakertown.com",
+    "kind": "page",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The caption names this site; it opens as Sneaker Town, but the visible page did not show the three items."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "Product pages and current prices or stock for the Outrank Spending T-Shirt ($35), EPTM Snap Cargo Shorts ($60) and Puma Future Rider ($90) were not confirmed.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0219769,
+  "checked_at": "2026-12-30",
+  "note": "2026-11-17_2153_CaxHrLqOmd7/CaxHrLqOmd7 - New Arrivals Daily_description.md"
+ },
+ "CawYW-huEvv": {
+  "verdict": "promo",
+  "verdict_reason": "This is a store's restock ad for its own kids' denim jacket and jeans sets, with no guide, tool or other resource. The listed website, www.shoparea57.com, did not resolve on 2026-12-30, and a web search found no trace of the shop.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No working store site, product listing, price or current availability was found. The vault and other saved posts have nothing on this shop.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0393052,
+  "checked_at": "2026-12-30",
+  "note": "2026-11-17_2153_CawYW-huEvv/CawYW-huEvv - INVENTORY ALERT We have new kids Jean_description.md"
+ },
+ "CatBL-2NmBJ": {
+  "verdict": "promo",
+  "verdict_reason": "This is a clothing store's ad for a new Cookies SF tee styled with patched denim, sold in store and online. I could not confirm the item is listed or in stock.",
+  "resources": [
+   {
+    "name": "Todaysmanshop online store",
+    "url": "https://www.Todaysmanshop.com",
+    "kind": "product",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The caption gives this as the place to buy; opening it returned HTTP 402, so the product was not confirmed."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No product page, price or stock for the yellow Cookies tee or the denim turned up in one web search, and the store site would not load (HTTP 402). The only vault text match was an unrelated song title.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0613148,
+  "checked_at": "2026-12-30",
+  "note": "2026-11-17_2153_CatBL-2NmBJ/CatBL-2NmBJ - New_description.md"
  }
 }

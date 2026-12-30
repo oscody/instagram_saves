@@ -2737,6 +2737,30 @@
   ]
  },
  {
+  "shortcode": "C710cMcAOET",
+  "list": "other",
+  "stage": "download",
+  "type": "download_failed",
+  "status": "open",
+  "reason": "HTTP 400 on /media/3383841330957443347/info/",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/p/C710cMcAOET/",
+  "author": null,
+  "title": null,
+  "covered_by": [],
+  "next_retry": null,
+  "attempts": [],
+  "added_at": "2026-12-30T08:41:31-05:00",
+  "updated_at": "2026-12-30T08:41:31-05:00",
+  "history": [
+   {
+    "at": "2026-12-30T08:41:31-05:00",
+    "event": "added: download_failed"
+   }
+  ]
+ },
+ {
   "shortcode": "DeLV__fgBXu",
   "list": "other",
   "stage": "research",
