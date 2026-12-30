@@ -60724,5 +60724,256 @@
   "cost_usd": 0.20168020000000003,
   "checked_at": "2026-12-30",
   "note": "2024-06-09_0333_C6E9nj9u8yw/C6E9nj9u8yw - dinner or drinks add up quicker follow for nyc_description.md"
+ },
+ "C4_37teM37P": {
+  "verdict": "promo",
+  "verdict_reason": "The reel is a lead-in for the creator's breakup coaching: it asks you to DM \"heartbreak\" and points to a free masterclass in the bio. Its advice about rewriting your story is general opinion, and I found no public copy of the masterclass.",
+  "resources": [
+   {
+    "name": "Tyler Joe Stratton's link page (Happy Heart Academy)",
+    "url": "https://tylerjoestratton.carrd.co/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "It names him as a relationship and breakup coach and links to the @tylerjoestratton Instagram, but it lists a happiness guide, a free call and a book, not the masterclass."
+   },
+   {
+    "name": "Tyler Joe Stratton's podcast (Honey, I'm Home on the Apple page)",
+    "url": "https://podcasts.apple.com/us/podcast/honey-im-home/id1601745166",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The page names him as host and links to Happy Heart Academy, but does not mention the masterclass."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The free masterclass or training was not found. Search results cited happyheartacademy.com/movingon and happinessafterheartbreak.com/movingon for a free heartbreak training; the first returned 404 and the second domain did not resolve. The Happy Heart Academy home page also returned 404. What the \"heartbreak\" DM sends is not public as far as I found.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1258531,
+  "checked_at": "2026-12-30",
+  "note": "2024-06-04_0733_C4_37teM37P/C4_37teM37P - DM me heartbreak to learn more_description.md"
+ },
+ "C5d2pnUOfu3": {
+  "verdict": "valid",
+  "verdict_reason": "Shot of Art is at 28 W 36th St, floor 10, and offers Shooting & Spinning as described. The \"perfect for families\" line needs a caveat because this experience is 18+ only, and the video is a promo with the creator's discount code.",
+  "resources": [
+   {
+    "name": "Shot of Art: Shooting & Spinning (New York)",
+    "url": "https://www.shotofart.com/experiences/shooting-spinning-new-york",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official page lists 28 W 36th Street, 10th floor, and a BB gun shooting paint balloons onto a canvas that is then spun, matching the reel."
+   },
+   {
+    "name": "Shot of Art NYC booking page",
+    "url": "https://www.shotofart.com/city/new-york",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Official New York page, also named in the venue's own saved ad; not opened."
+   },
+   {
+    "name": "Bucket Listers: Shot of Art Shooting & Spinning tickets",
+    "url": "https://bucketlisters.com/experience/shot-of-art-in-new-york-city-shooting-spinning",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Third-party listing that showed general admission from $114.32 in search results; not opened."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DG1As8EsTPg",
+    "relation": "same",
+    "why": "Same link: Shot of Art NYC booking page."
+   }
+  ],
+  "steps": [
+   "Book online through shotofart.com for the New York studio, 28 W 36th St, 10th floor.",
+   "For Shooting & Spinning, everyone in the group must be 18 or older, with at least 2 people. For children, pick another experience.",
+   "Arrive 10 minutes early to check in and gear up. The session takes about 45 minutes.",
+   "Choose your canvas size and paint colors, shoot the paint balloons, then the canvas is spun.",
+   "Try the code UESTHINGS15 for 15% off. It dates from June 2024 and I could not confirm it still works.",
+   "Wear clothes you don't mind marking, since search listings say the paint does not wash out of fabric. The artwork can take up to 5 days to dry."
+  ],
+  "not_found": "The official page shows no price, and I could not confirm that the UESTHINGS15 code is still active. Third-party listings showed about $114–120 per booking, which may be out of date.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0882718,
+  "checked_at": "2026-12-30",
+  "note": "2024-06-03_2259_C5d2pnUOfu3/C5d2pnUOfu3 - Date night idea_description.md"
+ },
+ "C6dy-fXuMzh": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The attractions are real, but two figures are off: the adult round-trip ferry is now $5, not $4, and the official site gives the longest slide as 57 feet, not 75. Castle Williams and Fort Jay are part of a National Park Service monument rather than just abandoned buildings.",
+  "resources": [
+   {
+    "name": "Governors Island: ferry page",
+    "url": "https://www.govisland.com/plan-your-visit/ferry",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Official page with the $5 adult round-trip fare, the free-ride groups and times, and the Lower Manhattan departure point."
+   },
+   {
+    "name": "Trust for Governors Island: 2026 season announcement",
+    "url": "https://www.govisland.com/blog/trust-for-governors-island-announces-2026-season",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Official post naming the Hills, Hammock Grove, Taco Vista and Blazing Saddles bike rentals, as in the reel."
+   },
+   {
+    "name": "Slide Hill (official page)",
+    "url": "https://govisland.com/things-to-do/recreation/slide-hill",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Gives the longest slide as 57 feet, which contradicts the reel's 75 feet."
+   },
+   {
+    "name": "Governors Island National Monument (NPS)",
+    "url": "https://www.nps.gov/gois/index.htm",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Official park site for Fort Jay and Castle Williams; I saw only search summaries, which say both close for winter."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/nians notebook/Boris.md",
+    "covers": "A 2014 note that only says \"Boris, May 18, Governors island\"; it has no visit details."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "Cm8AvNzoZzp",
+    "relation": "similar",
+    "why": "Another thing to do on Governors Island: QC NY Spa, with a birthday offer."
+   },
+   {
+    "shortcode": "Dd6374phFJg",
+    "relation": "similar",
+    "why": "Its NYC events list includes Pumpkin Point, a free fall festival on Governors Island."
+   }
+  ],
+  "steps": [
+   "Take the ferry from the Battery Maritime Building, 10 South Street (1 to South Ferry, 4/5 to Bowling Green, R to Whitehall St).",
+   "Pay $5 adult round trip. It is free before 11am on Saturdays and Sundays, and always free for ages 12 and under, 65+, IDNYC holders, NYCHA residents and military.",
+   "Check govisland.com for the day's hours before going. The site showed 7am to 6pm when checked, and the late closing is summer only.",
+   "Seasonal Brooklyn ferries stopped on November 1, 2026 and are expected back in spring.",
+   "Rent bikes from Blazing Saddles. The official season post also lists free bike mornings on weekdays, 10am to noon.",
+   "Visit the Hills, Hammock Grove and Slide Hill. The Hills and Hammock Grove are in the South Island Park, which stays open until dusk in summer.",
+   "Eat at Taco Vista, listed as open daily in the 2026 season announcement.",
+   "To see Fort Jay or Castle Williams, check nps.gov/gois first and plan for spring or later, as they close for winter."
+  ],
+  "not_found": "Current winter hours for food vendors and bike rentals, and the 2027 fort schedule, were not confirmed. The count of 50 hammocks and the Hills' 10-acre size were not checked.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1630127,
+  "checked_at": "2026-12-30",
+  "note": "2024-06-03_2232_C6dy-fXuMzh/C6dy-fXuMzh - Top 5 Things to do in Governors Island NYC_description.md"
+ },
+ "C67OkOaJ5Uu": {
+  "verdict": "promo",
+  "verdict_reason": "This is a teaser from @nybucketlist that sends people to Bucket Listers, which also sells tickets, for the full 19-item list. I couldn't open that list, so the picks are unchecked, and it was for summer 2024, which has passed.",
+  "resources": [
+   {
+    "name": "Bucket Listers: NYC's ultimate summer bucket list",
+    "url": "https://bucketlisters.com/inspiration/338-nyc-s-ultimate-summer-bucket-list",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "It is the creator's NYC summer list page, but it returned 403; the search result dates it August 2023 and I couldn't confirm it holds the Summer 2024 picks."
+   },
+   {
+    "name": "Bucket Listers NYC explore page",
+    "url": "https://bucketlisters.com/explore/city/NYC",
+    "kind": "page",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The vault already saves this link to the same site the post points to; it returned 403 when opened."
+   },
+   {
+    "name": "Grand Banks (oyster bar on a boat, Pier 25)",
+    "url": "https://www.grandbanks.org/Restaurants",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "It is the venue for the post's drink pick; I saw it in search results but did not open it."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/things to do.md",
+    "covers": "Saves the bucketlisters.com NYC explore link, plus Fever, Eventbrite and GetYourGuide, tagged #travelplanning #NYC. It does not have the 2024 summer list."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DMx6F-iOd3z",
+    "relation": "same",
+    "why": "Same link: Bucket Listers: NYC's ultimate summer bucket list."
+   },
+   {
+    "shortcode": "DaQvbjamSzL",
+    "relation": "same",
+    "why": "Same link: Bucket Listers NYC explore page."
+   },
+   {
+    "shortcode": "DdRMMh2DnOn",
+    "relation": "same",
+    "why": "Same link: Bucket Listers NYC explore page."
+   },
+   {
+    "shortcode": "DHBaj79RTF2",
+    "relation": "similar",
+    "why": "A seasonal list of things to do in New York City, for spring."
+   },
+   {
+    "shortcode": "DaLq5z7p6Fc",
+    "relation": "similar",
+    "why": "Another version of the same creator's New Jersey summer activity list."
+   },
+   {
+    "shortcode": "DaLu4uIJu6s",
+    "relation": "similar",
+    "why": "A save-for-later summer activity list, for New Jersey instead of NYC."
+   }
+  ],
+  "steps": [],
+  "not_found": "The full 19-item Summer 2024 list was not found. Bucket Listers pages returned 403, and searches showed no public copy of that edition. I did not check the individual events, dates or prices, or the discount shown on screen.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.17333980000000002,
+  "checked_at": "2026-12-30",
+  "note": "2024-06-03_2232_C67OkOaJ5Uu/C67OkOaJ5Uu - Tag your crew SWIPE to see a few of our favorites_description.md"
+ },
+ "C7SF8PcPUa6": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a Christian encouragement reel with nature footage and a voiceover saying God made you and knew the earth needed you. It is a personal faith message and points to no resource.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0106434,
+  "checked_at": "2026-12-30",
+  "note": "2024-06-02_0922_C7SF8PcPUa6/C7SF8PcPUa6 - GOD MADE YOU IN HIS IMAGE YOU ARE HERE FOR A_description.md"
  }
 }

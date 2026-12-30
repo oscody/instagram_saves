@@ -3,9 +3,9 @@
  "accounts": [
   {
    "account": "(unknown)",
-   "saves": 38,
+   "saves": 39,
    "recent": 29,
-   "first_saved": "2024-10-04",
+   "first_saved": "2024-05-20",
    "last_saved": "2026-12-19",
    "valid": 10,
    "useful": 26,
@@ -20,7 +20,8 @@
     "Nothing to find": 2,
     "Unresolved": 2,
     "Promo": 7,
-    "Not valid": 1
+    "Not valid": 1,
+    "Not researched": 1
    },
    "topics": [
     "Career Direction and Tech Market Commentary",
@@ -217,6 +218,11 @@
      "shortcode": "C_LEAoXslUp",
      "saved": "2024-10-04",
      "note": "2024-10-04_0650_C_LEAoXslUp/C_LEAoXslUp_description.md"
+    },
+    {
+     "shortcode": "C5HDArwglGm",
+     "saved": "2024-05-20",
+     "note": "2024-05-20_1053_C5HDArwglGm/C5HDArwglGm_description.md"
     }
    ]
   },
@@ -1891,16 +1897,15 @@
    "last_saved": "2026-09-14",
    "valid": 0,
    "useful": 3,
-   "noise": 1,
-   "useful_share": 0.5,
+   "noise": 2,
+   "useful_share": 0.43,
    "fun": 0,
    "gated": 0,
    "not_found": 2,
    "verdicts": {
     "Partly valid": 3,
     "Unresolved": 2,
-    "Promo": 1,
-    "Not researched": 1
+    "Promo": 2
    },
    "topics": [
     "NYC and Regional Outings"
@@ -3452,6 +3457,50 @@
      "shortcode": "Dao9iXUmDp5",
      "saved": "2026-07-20",
      "note": "2026-07-20_0107_Dao9iXUmDp5/Dao9iXUmDp5 - BREAKING CLAUDE CAN NOW FIND WHATS MAKING YOU BUSY_description.md"
+    }
+   ]
+  },
+  {
+   "account": "explorenycfree",
+   "saves": 4,
+   "recent": 0,
+   "first_saved": "2024-05-20",
+   "last_saved": "2025-08-05",
+   "valid": 1,
+   "useful": 2,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1,
+    "Valid": 1,
+    "Not researched": 2
+   },
+   "topics": [
+    "NYC and Regional Outings"
+   ],
+   "posts": [
+    {
+     "shortcode": "DMypP68vNC4",
+     "saved": "2025-08-05",
+     "note": "2025-08-05_0810_DMypP68vNC4/DMypP68vNC4 - FREE Things to do in NYC in August_description.md"
+    },
+    {
+     "shortcode": "DM0MfDaM5yC",
+     "saved": "2025-08-02",
+     "note": "2025-08-02_1759_DM0MfDaM5yC/DM0MfDaM5yC - Salsa by the Water returns to Domino Park_description.md"
+    },
+    {
+     "shortcode": "C6V7wW2uU5D",
+     "saved": "2024-05-23",
+     "note": "2024-05-23_0701_C6V7wW2uU5D/C6V7wW2uU5D - FREE things to do in NYC in May_description.md"
+    },
+    {
+     "shortcode": "C7AzetBttH2",
+     "saved": "2024-05-20",
+     "note": "2024-05-20_0729_C7AzetBttH2/C7AzetBttH2 - May has so much to do it needed a part 2_description.md"
     }
    ]
   },
@@ -8603,39 +8652,6 @@
    ]
   },
   {
-   "account": "explorenycfree",
-   "saves": 2,
-   "recent": 0,
-   "first_saved": "2025-08-02",
-   "last_saved": "2025-08-05",
-   "valid": 1,
-   "useful": 2,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 1,
-    "Valid": 1
-   },
-   "topics": [
-    "NYC and Regional Outings"
-   ],
-   "posts": [
-    {
-     "shortcode": "DMypP68vNC4",
-     "saved": "2025-08-05",
-     "note": "2025-08-05_0810_DMypP68vNC4/DMypP68vNC4 - FREE Things to do in NYC in August_description.md"
-    },
-    {
-     "shortcode": "DM0MfDaM5yC",
-     "saved": "2025-08-02",
-     "note": "2025-08-02_1759_DM0MfDaM5yC/DM0MfDaM5yC - Salsa by the Water returns to Domino Park_description.md"
-    }
-   ]
-  },
-  {
    "account": "expressionztravels",
    "saves": 2,
    "recent": 0,
@@ -9029,7 +9045,7 @@
    "first_saved": "2024-06-03",
    "last_saved": "2024-06-23",
    "valid": 1,
-   "useful": 1,
+   "useful": 2,
    "noise": 0,
    "useful_share": 1.0,
    "fun": 0,
@@ -9037,7 +9053,7 @@
    "not_found": 0,
    "verdicts": {
     "Valid": 1,
-    "Not researched": 1
+    "Partly valid": 1
    },
    "topics": [],
    "posts": [
@@ -9445,8 +9461,8 @@
    "recent": 0,
    "first_saved": "2024-06-03",
    "last_saved": "2024-08-01",
-   "valid": 0,
-   "useful": 1,
+   "valid": 1,
+   "useful": 2,
    "noise": 0,
    "useful_share": 1.0,
    "fun": 0,
@@ -9454,7 +9470,7 @@
    "not_found": 0,
    "verdicts": {
     "Partly valid": 1,
-    "Not researched": 1
+    "Valid": 1
    },
    "topics": [],
    "posts": [
@@ -25526,6 +25542,31 @@
    ]
   },
   {
+   "account": "deepanshu_o7",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-05-23",
+   "last_saved": "2024-05-23",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C6ycJDvSnxf",
+     "saved": "2024-05-23",
+     "note": "2024-05-23_0653_C6ycJDvSnxf/C6ycJDvSnxf - Empower your job search_description.md"
+    }
+   ]
+  },
+  {
    "account": "deepatlasai",
    "saves": 1,
    "recent": 0,
@@ -31708,6 +31749,31 @@
    ]
   },
   {
+   "account": "mindmotivez",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-05-20",
+   "last_saved": "2024-05-20",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C7BPLF1g0P-",
+     "saved": "2024-05-20",
+     "note": "2024-05-20_0108_C7BPLF1g0P-/C7BPLF1g0P- - New Love vs Old Love Cam Newton_description.md"
+    }
+   ]
+  },
+  {
    "account": "mindset.therapy",
    "saves": 1,
    "recent": 0,
@@ -33024,6 +33090,31 @@
    ]
   },
   {
+   "account": "nycplugged",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-05-20",
+   "last_saved": "2024-05-20",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C7ADbjHPVqc",
+     "saved": "2024-05-20",
+     "note": "2024-05-20_0728_C7ADbjHPVqc/C7ADbjHPVqc - WHICH WILL YOU BE CHECKING OUT TAG or SHARE with a_description.md"
+    }
+   ]
+  },
+  {
    "account": "nycpluggedevents",
    "saves": 1,
    "recent": 0,
@@ -33282,6 +33373,31 @@
      "shortcode": "Dai57IPS9DW",
      "saved": "2026-07-09",
      "note": "2026-07-09_1034_Dai57IPS9DW/Dai57IPS9DW - Would you travel for mangoes_description.md"
+    }
+   ]
+  },
+  {
+   "account": "onlinedatingcoachari",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-05-25",
+   "last_saved": "2024-05-25",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C6mqODrCRQl",
+     "saved": "2024-05-25",
+     "note": "2024-05-25_0539_C6mqODrCRQl/C6mqODrCRQl - Comment the word Flirt to get for FREE my 5 Best_description.md"
     }
    ]
   },
@@ -36371,6 +36487,31 @@
    ]
   },
   {
+   "account": "tannerlauzon",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-06-02",
+   "last_saved": "2024-06-02",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 1,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Nothing to find": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C7SF8PcPUa6",
+     "saved": "2024-06-02",
+     "note": "2024-06-02_0922_C7SF8PcPUa6/C7SF8PcPUa6 - GOD MADE YOU IN HIS IMAGE YOU ARE HERE FOR A_description.md"
+    }
+   ]
+  },
+  {
    "account": "tappedinwellness",
    "saves": 1,
    "recent": 0,
@@ -37679,6 +37820,31 @@
    ]
   },
   {
+   "account": "travelwithsudipa",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-05-27",
+   "last_saved": "2024-05-27",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C7T_H2EMtlI",
+     "saved": "2024-05-27",
+     "note": "2024-05-27_1146_C7T_H2EMtlI/C7T_H2EMtlI - Save Share_description.md"
+    }
+   ]
+  },
+  {
    "account": "treybryantstyle",
    "saves": 1,
    "recent": 0,
@@ -37927,13 +38093,13 @@
    "last_saved": "2024-06-04",
    "valid": 0,
    "useful": 0,
-   "noise": 0,
-   "useful_share": null,
+   "noise": 1,
+   "useful_share": 0.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Promo": 1
    },
    "topics": [],
    "posts": [

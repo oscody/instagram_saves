@@ -34,3 +34,17 @@ DM me “heartbreak” to learn more.
 Consider this perspective: What narrative unfolds before your eyes? In my interpretation, it speaks to the transformative power of love, prompting individuals to evolve and persevere. Yet, it’s essential to acknowledge the myriad of narratives others offer, each valid in its own right. However, what resonates deeply is the realization that the story you craft shapes your reality. Your perception molds your experience. Should your tale lack joy, redirect your focus towards rewriting it, for therein lies your agency. 
 
 Should you find yourself entangled in the threads of past relationships or narratives, I offer a complimentary masterclass designed to facilitate your journey forward. Feel free to explore it through the link provided in my bio.
+
+## Research
+
+* Verdict: Promo. The reel is a lead-in for the creator's breakup coaching: it asks you to DM "heartbreak" and points to a free masterclass in the bio. Its advice about rewriting your story is general opinion, and I found no public copy of the masterclass.
+* Checked: 2026-12-30 by claude-sonnet-5-6
+
+### Resources
+
+* [Tyler Joe Stratton's link page (Happy Heart Academy) (tylerjoestratton.carrd.co)](https://tylerjoestratton.carrd.co/): page, found by search, verified, medium confidence. It names him as a relationship and breakup coach and links to the @tylerjoestratton Instagram, but it lists a happiness guide, a free call and a book, not the masterclass.
+* [Tyler Joe Stratton's podcast (Honey, I'm Home on the Apple page) (podcasts.apple.com)](https://podcasts.apple.com/us/podcast/honey-im-home/id1601745166): page, found by search, not opened, medium confidence. The page names him as host and links to Happy Heart Academy, but does not mention the masterclass.
+
+### Not found
+
+The free masterclass or training was not found. Search results cited happyheartacademy.com/movingon and happinessafterheartbreak.com/movingon for a free heartbreak training; the first returned 404 and the second domain did not resolve. The Happy Heart Academy home page also returned 404. What the "heartbreak" DM sends is not public as far as I found.

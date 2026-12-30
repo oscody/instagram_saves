@@ -2761,6 +2761,30 @@
   ]
  },
  {
+  "shortcode": "C6vSnKmMsSE",
+  "list": "other",
+  "stage": "download",
+  "type": "download_failed",
+  "status": "open",
+  "reason": "HTTP 400 on /media/3363989302944121988/info/",
+  "keyword": null,
+  "focus": false,
+  "url": "https://instagram.com/reel/C6vSnKmMsSE/",
+  "author": "menstextingusa",
+  "title": null,
+  "covered_by": [],
+  "next_retry": null,
+  "attempts": [],
+  "added_at": "2026-12-30T12:29:41-05:00",
+  "updated_at": "2026-12-30T12:29:41-05:00",
+  "history": [
+   {
+    "at": "2026-12-30T12:29:41-05:00",
+    "event": "added: download_failed"
+   }
+  ]
+ },
+ {
   "shortcode": "DeLV__fgBXu",
   "list": "other",
   "stage": "research",
