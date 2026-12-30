@@ -39,3 +39,30 @@ Please note: This was last June.  The gorge trail closes late fall and normally 
 Check out more of my hikes and adventure travels @kim.hiked.it . 
 
 #Hiking #newyork #watkinsglenstatepark #watkinsglen #fingerlakes #gorgetrail #nystateparks #waterfalls #jacobsladder #iloveny #adventure #nocrowds #earlybird #nature #morningperson #sunrise #visitny #newyorkstateofmind
+
+## Research
+
+* Verdict: Valid. The trail, its 19 waterfalls and the seasonal closure are confirmed by NY State Parks, though the official page calls it a 1-mile stretch rather than 1.5 miles. The empty trail at 6 a.m. is the creator's own experience and can't be checked; I did not verify the 800-step figure.
+* Checked: 2026-12-29 by claude-sonnet-5-6
+
+### Resources
+
+* [Watkins Glen State Park (NY State Parks official page) (parks.ny.gov)](https://parks.ny.gov/visit/state-parks/watkins-glen-state-park): page, found by search, verified, high confidence. The official page for the park in the post, listing the Gorge Trail with 19 waterfalls, its seasonal closure and the year-round rim trails.
+
+### Already in IG saves
+
+* Same: Web: [Must-visit upstate New York places 2025 (instagram.com)](https://instagram.com/p/DFvD6umutfV/) (`DFvD6umutfV`). An upstate New York list that includes Watkins Glen State Park and its 19-waterfall hike (it gives the length as 2 miles).
+
+### Key steps
+
+1. Check the official park page first. As of 2026-12-29 the Gorge Trail is closed (since October 25, 2026) and is due to reopen mid to late May 2027.
+2. Plan for a mid-May to mid-October visit, depending on weather. The rim trails are open all year, but give no access to the gorge or waterfalls from November to May.
+3. Go early: the creator had the Gorge Trail to herself at 6 a.m. on a June Saturday, and it still wasn't very crowded around 8 a.m. The park is open dawn to dusk.
+4. Expect many stone steps.
+5. Leave pets at home; they are not allowed on the Gorge Trail.
+6. Budget $10 per vehicle for entry.
+7. A shuttle between the three entrances costs $6 per person each way. For 2027 it is listed as weekends May 22 to June 26, daily June 26 to September 6, then weekends until mid-October.
+
+### Not found
+
+No exact 2027 opening date has been published.

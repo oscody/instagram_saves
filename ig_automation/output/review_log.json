@@ -4871,5 +4871,21 @@
   "kind": "deadend",
   "title": "$1,000 actuators? Just make them for $60",
   "times": 2
+ },
+ {
+  "at": "2026-12-29T19:00:23-05:00",
+  "event": "no reply",
+  "id": "D21",
+  "kind": "digest",
+  "title": "Claude Code best practices",
+  "sent_at": "2026-12-26T08:00:29-05:00"
+ },
+ {
+  "at": "2026-12-29T19:00:28-05:00",
+  "event": "sent",
+  "id": "D21",
+  "kind": "digest",
+  "title": "Claude Code best practices",
+  "times": 3
  }
 ]

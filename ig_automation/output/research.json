@@ -59766,5 +59766,100 @@
   "cost_usd": 0.0760235,
   "checked_at": "2026-12-29",
   "note": "2024-06-19_0408_C8LAivFSLrI/C8LAivFSLrI - How To Grill 101 I received hundreds of DMs asking_description.md"
+ },
+ "C7zvAtUP8eR": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The gym is real, at 221 N 14th St, with rooftop climbing, the Bivy cafe, a sauna and a strength area. The $35 day pass looks out of date: the official page fetched now lists $38 plus 4.5% tax, and rooftop activity is scaled back in winter.",
+  "resources": [
+   {
+    "name": "VITAL Climbing Gym Brooklyn (official location page)",
+    "url": "https://www.vitalclimbinggym.com/brooklyn",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Lists the same 221 N 14th Street address as the caption, with a $38 day pass, punch passes, rentals and hours."
+   },
+   {
+    "name": "VITAL Brooklyn gym details (rooftop, Bivy cafe, sauna)",
+    "url": "https://www.vitalclimbinggym.com/brooklyn-gym",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Describes year-round rooftop climbing (scaled back in winter), the Bivy rooftop cafe, a sauna and a strength area."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "CdgE-mVt0YE",
+    "relation": "similar",
+    "why": "Its NYC weekend list includes the grand opening of another Brooklyn climbing gym, The Cliffs Gowanus, as a one-time free climb."
+   }
+  ],
+  "steps": [
+   "Go to VITAL Brooklyn, 221 N 14th Street, Williamsburg.",
+   "Buy a day pass: $38 plus 4.5% NYC sales tax. A 5-visit punch pass is $170 and a 10-visit pass is $330.",
+   "Rent climbing shoes for $6 if you don't have your own.",
+   "Sign the participant agreement (waiver) linked from the location page, and check the first-visit page.",
+   "Listed hours: Mon-Thu 8am-11pm, Fri 8am-10pm, Sat-Sun 9am-10pm. 24/7 access is for members.",
+   "In winter, confirm that the rooftop is usable before going for the skyline date."
+  ],
+  "not_found": "No official rooftop-specific or winter hours, and I did not confirm the Bivy cafe's current opening hours or bar service. No vault note covers this gym.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.13339600000000001,
+  "checked_at": "2026-12-29",
+  "note": "2024-06-15_1259_C7zvAtUP8eR/C7zvAtUP8eR - follow for nyc UNIQUE todos_description.md"
+ },
+ "C7G6JOPLekn": {
+  "verdict": "valid",
+  "verdict_reason": "The trail, its 19 waterfalls and the seasonal closure are confirmed by NY State Parks, though the official page calls it a 1-mile stretch rather than 1.5 miles. The empty trail at 6 a.m. is the creator's own experience and can't be checked; I did not verify the 800-step figure.",
+  "resources": [
+   {
+    "name": "Watkins Glen State Park (NY State Parks official page)",
+    "url": "https://parks.ny.gov/visit/state-parks/watkins-glen-state-park",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official page for the park in the post, listing the Gorge Trail with 19 waterfalls, its seasonal closure and the year-round rim trails."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DFvD6umutfV",
+    "relation": "same",
+    "why": "An upstate New York list that includes Watkins Glen State Park and its 19-waterfall hike (it gives the length as 2 miles)."
+   }
+  ],
+  "steps": [
+   "Check the official park page first. As of 2026-12-29 the Gorge Trail is closed (since October 25, 2026) and is due to reopen mid to late May 2027.",
+   "Plan for a mid-May to mid-October visit, depending on weather. The rim trails are open all year, but give no access to the gorge or waterfalls from November to May.",
+   "Go early: the creator had the Gorge Trail to herself at 6 a.m. on a June Saturday, and it still wasn't very crowded around 8 a.m. The park is open dawn to dusk.",
+   "Expect many stone steps.",
+   "Leave pets at home; they are not allowed on the Gorge Trail.",
+   "Budget $10 per vehicle for entry.",
+   "A shuttle between the three entrances costs $6 per person each way. For 2027 it is listed as weekends May 22 to June 26, daily June 26 to September 6, then weekends until mid-October."
+  ],
+  "not_found": "No exact 2027 opening date has been published.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.06867480000000001,
+  "checked_at": "2026-12-29",
+  "note": "2024-06-13_1047_C7G6JOPLekn/C7G6JOPLekn - Imagine my excitement when I arrived at one of the_description.md"
+ },
+ "C566PGSr1uZ": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is an entertainment clip from the show \"We Need to Talk\" (Nyla Symone and Chris Patrick) joking that pairing opposites makes lyrics sound deep. It points to no tool, guide or product.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.012553400000000001,
+  "checked_at": "2026-12-29",
+  "note": "2024-06-13_0908_C566PGSr1uZ/C566PGSr1uZ - Is The Math Mathing_description.md"
  }
 }
