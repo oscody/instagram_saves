@@ -60519,5 +60519,210 @@
   "cost_usd": 0.0109754,
   "checked_at": "2026-12-30",
   "note": "2026-11-17_2153_CUxCzwxgWpm/CUxCzwxgWpm - Its the hype reaction for me_description.md"
+ },
+ "CUX1bmCN7p7": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a solo amapiano dance clip for the #bopha challenge, shared for entertainment. It makes no claim and points to no resource.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.030068,
+  "checked_at": "2026-12-30",
+  "note": "2026-11-17_2153_CUX1bmCN7p7/CUX1bmCN7p7 - The aim is not to sweat_description.md"
+ },
+ "C655qfwKTt0": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a list of stock pickup lines written out in full in the caption (20, though the title says 19), with no outside resource to find. The closing \"comment ISSUE\" line is a bid for relationship-help leads.",
+  "resources": [],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/dating/search - Hinge chats and IG saves review.md",
+    "covers": "Lists @flirtchad among the pickup line lists to skip, because cheesy lines conflict with the note's rules against generic openers and simping."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.029400100000000002,
+  "checked_at": "2026-12-30",
+  "note": "2024-06-12_0938_C655qfwKTt0/C655qfwKTt0 - DOWN HERE_description.md"
+ },
+ "C7u_neAOnmL": {
+  "verdict": "valid",
+  "verdict_reason": "Untermyer Gardens (the post spells it \"Untermeyer\" or \"Untemeier\" in places) is a real 43-acre Yonkers park above the Hudson, and the official site says it is free. The 35-minute trip is plausible, but I couldn't confirm it against a timetable.",
+  "resources": [
+   {
+    "name": "Untermyer Gardens Conservancy: Visit page",
+    "url": "https://www.untermyergardens.org/visit.html",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Official page for the named garden: free every day, 945 North Broadway, Yonkers, with seasonal hours and Metro-North access."
+   },
+   {
+    "name": "Untermyer Gardens FAQ",
+    "url": "https://untermyergardens.org/faq.html",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Confirms there is no entry fee and gives rules on dogs, picnics and restrooms."
+   },
+   {
+    "name": "Untermyer Park and Gardens (Wikipedia)",
+    "url": "https://www.wikipedia.org/wiki/Untermyer_Park",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search results describe it as a 43-acre city park overlooking the Hudson, matching the reel; I did not open the page."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "C9dhdkTPEuf",
+    "relation": "same",
+    "why": "A reel by roamingwithimran recommending Untermyer Gardens as a free trip 35 minutes from Grand Central; its note already has directions."
+   },
+   {
+    "shortcode": "DG8XSNSuKdp",
+    "relation": "same",
+    "why": "A list of cheap NYC activities that includes Untermyer Gardens as a free escape about 30 minutes away."
+   }
+  ],
+  "steps": [
+   "Go to 945 North Broadway, Yonkers, NY 10701. No reservation is needed for individuals; groups of 20 or more need a city permit.",
+   "By train, take Metro-North to Greystone station, about half a mile from the garden's western entrance. The walk is uphill.",
+   "The garden opens at 9:00 AM. Closing is 4:30 PM from Nov 2 to Mar 8, 6:00 PM from Mar 9 to Apr 30 and Sep 16 to Nov 1, and 7:00 PM from May 1 to Sep 15. Last entry is 30 minutes before closing.",
+   "It is closed on Thanksgiving, Christmas, New Year's Day, MLK Day and Presidents' Day, and may close in icy weather.",
+   "Parking holds about 75 cars. Street parking is on North Broadway.",
+   "Leave dogs at home (service dogs only). No food or drink is sold, and there are only a few picnic tables."
+  ],
+  "not_found": "The 35-minute travel time was not checked against a timetable; the MTA day-trip page returned a 403 error.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.10351370000000001,
+  "checked_at": "2026-12-30",
+  "note": "2024-06-09_0507_C7u_neAOnmL/C7u_neAOnmL - PERFECT DAY TRIP FROM NYC_description.md"
+ },
+ "C5WGUjsrJIz": {
+  "verdict": "valid",
+  "verdict_reason": "This is the standard \"double progression\" method, and the core rule holds: add weight when you reach the top of the rep range. The fixed 5 lb (2.2 kg) jump is a simplification that can be too big for small lifts. The video also says to start with a weight you can do no more than 12 times, although by its own rule hitting 12 means going heavier.",
+  "resources": [
+   {
+    "name": "Double progression guide (Legion Athletics)",
+    "url": "https://legionathletics.com/double-progression",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It describes the same method of working in a rep range and adding weight at the top, plus what to do if you drop below the range; it is not by the post's creator."
+   },
+   {
+    "name": "ACSM position stand: Progression Models in Resistance Training for Healthy Adults (2009)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/",
+    "kind": "paper",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "The abstract, read through Europe PMC, advises a 2-10% load increase once you can do 1-2 reps over the target, which supports the post's rule; search results indicate a 2026 position stand now updates it."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/Oneil Calisthenics Training Program.md",
+    "covers": "Only loosely related: a bodyweight plan whose progressive overload week adds a set at the same reps. It does not cover rep ranges or when to change weight."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [
+   "Pick a rep range for each exercise (the post uses 10-12) and a weight you can control within it.",
+   "Stop compound lifts about 2-3 reps short of failure and isolation lifts about 1-2 reps short (Legion's advice).",
+   "Track each exercise separately and add reps at the same weight until you reach the top of the range.",
+   "Add weight after hitting the top on enough sets: Legion suggests one top set for beginners and two or three for experienced lifters.",
+   "Increase by a small step, about 2-10% (ACSM) or usually 5-10 lb (Legion); use the smallest step on light lifts.",
+   "If the new weight puts you below the range, try a smaller jump or go back to the old weight and build more top-range sets first."
+  ],
+  "not_found": "The \"Part 2\" mentioned as being in the comments was not checked, and a search found nothing from the creator outside this post.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1168729,
+  "checked_at": "2026-12-30",
+  "note": "2024-06-09_0422_C5WGUjsrJIz/C5WGUjsrJIz - teach me how to build muscle like Im 6_description.md"
+ },
+ "C6E9nj9u8yw": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The venues are real, but the on-screen prices date from 2024 and current listings are a few dollars higher (about $42, $41–43 and $52). At $38–52 per person, a date for two costs roughly $76–104, so these are not clearly cheaper than dinner or drinks.",
+  "resources": [
+   {
+    "name": "Color Factory NYC (251 Spring St, SoHo)",
+    "url": "https://www.colorfactory.co/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "The official site lists the New York location at 251 Spring St with a ticket link but no price; resellers show about $42, against $38 in the reel."
+   },
+   {
+    "name": "The Museum of Broadway (145 W 45th St, Midtown)",
+    "url": "https://www.themuseumofbroadway.com/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official site matches the name and Midtown location; third-party 2026 listings show about $41–43, against $39 in the reel."
+   },
+   {
+    "name": "Lanterne Candle Lab (69 Mulberry St, Chinatown)",
+    "url": "https://lanternelab.com/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official site gives the Chinatown address and a custom candle experience; third-party listings show about $50–52."
+   },
+   {
+    "name": "Unarthodox (547 W 27th St, Suite 300, Chelsea)",
+    "url": "https://feverup.com/en/new-york/venue/unarthodox",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "The caption tags @unarthodoxnyc, and this Fever venue page lists its immersive painting and art sessions at $55–78."
+   },
+   {
+    "name": "Museum of Illusions New York (@moi_newyork, 77 8th Ave)",
+    "url": "https://www.museumofillusions.com/new-york/contact/",
+    "kind": "page",
+    "found_via": "vault",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "Another saved post identifies @moi_newyork as this museum and records this official page; I did not reopen it."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "CjIkj_qPuEA",
+    "relation": "same",
+    "why": "Same link: Museum of Illusions New York (@moi_newyork, 77 8th Ave)."
+   }
+  ],
+  "steps": [
+   "Color Factory: 251 Spring St, SoHo. Buy tickets through the official site's 'Get Tickets' button and check the date's price and hours.",
+   "Museum of Broadway: 145 W 45th St, listed as open daily 9:30am–6:30pm. Pick a date on the tickets page to see the price; the page offers 'buy 3 or more tickets and get 1 free'.",
+   "Lanterne Candle Lab: 69 Mulberry St. Book the Custom Candle Experience with the 'book now' button on lanternelab.com.",
+   "Unarthodox: 547 W 27th St, Chelsea. Book a dated session on Fever; January listings run $55–78.",
+   "Museum of Illusions: 77 8th Ave at W 14th St. Book a timed ticket online."
+  ],
+  "not_found": "No current official prices for Color Factory, Museum of Broadway, Lanterne Lab or Museum of Illusions; the figures come from third-party listings or are missing. One third-party guide was reported in search as calling Color Factory New York permanently closed, but the page showed no such notice when opened. The official site still lists it, and its booking page did not load ticket details, so confirm it is open before going.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.20168020000000003,
+  "checked_at": "2026-12-30",
+  "note": "2024-06-09_0333_C6E9nj9u8yw/C6E9nj9u8yw - dinner or drinks add up quicker follow for nyc_description.md"
  }
 }

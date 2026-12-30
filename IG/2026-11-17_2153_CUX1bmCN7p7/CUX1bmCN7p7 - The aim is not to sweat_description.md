@@ -22,3 +22,8 @@ Written by claude-haiku-5-5.
 The aim is not to sweat🤌🏾
 
 #bopha #bophachallenge #amapiano #amapianodance #amapianoisalifestyle #amapianoisalifestyle #djmaphorisa #southafrica #dance #dancechallenge
+
+## Research
+
+* Verdict: Nothing to find. This is a solo amapiano dance clip for the #bopha challenge, shared for entertainment. It makes no claim and points to no resource.
+* Checked: 2026-12-30 by claude-sonnet-5-6

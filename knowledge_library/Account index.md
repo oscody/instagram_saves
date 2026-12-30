@@ -132,6 +132,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [theastrology_consultant](https://instagram.com/theastrology_consultant/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-10-06 | Spirituality, Philosophy and Personal Development Claims |
 | [thedailyflirt](https://instagram.com/thedailyflirt/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-11-17 | Dating and Relationship Advice |
 | [301odawgclips](https://instagram.com/301odawgclips/) | 2 | 0 |  | 0 | 0 | 0 | 2 | 2026-08-23 | Comedy and Viral Clip Entertainment, Anime, Manga, Comics and Webnovels |
+| [flirtchad](https://instagram.com/flirtchad/) | 2 | 0 |  | 0 | 0 | 0 | 2 | 2024-07-21 |  |
 | [iamdjkid](https://instagram.com/iamdjkid/) | 2 | 0 |  | 0 | 0 | 0 | 2 | 2026-07-31 | Music, DJ and Dance |
 | [lordzdj](https://instagram.com/lordzdj/) | 2 | 0 |  | 0 | 0 | 0 | 2 | 2024-06-29 |  |
 | [runwayrizos](https://instagram.com/runwayrizos/) | 2 | 0 |  | 0 | 0 | 0 | 2 | 2026-08-26 | NYC and Regional Outings |
@@ -346,7 +347,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [explorenycfree](https://instagram.com/explorenycfree/) | 2 | 0 | 100% | 1 | 0 | 0 | 0 | 2025-08-05 | NYC and Regional Outings |
 | [expressionztravels](https://instagram.com/expressionztravels/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2024-10-23 |  |
 | [felixleezd](https://instagram.com/felixleezd/) | 2 | 0 | 100% | 2 | 0 | 0 | 0 | 2026-09-03 | AI Study, Analysis and Reflection Prompts |
-| [flirtchad](https://instagram.com/flirtchad/) | 2 | 0 |  | 0 | 0 | 0 | 1 | 2024-07-21 |  |
+| [flirtchad](https://instagram.com/flirtchad/) | 2 | 0 |  | 0 | 0 | 0 | 2 | 2024-07-21 |  |
 | [forbesadvisor](https://instagram.com/forbesadvisor/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2026-01-22 | Paid Offers and Promotions Review |
 | [grimetimeready](https://instagram.com/grimetimeready/) | 2 | 0 | 0% | 0 | 1 | 0 | 1 | 2026-09-18 | Job Interview and Offer Negotiation, Career Networking, Mentorship and Workplace Conduct |
 | [handlytech](https://instagram.com/handlytech/) | 2 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-07-24 | AI Image Generation and Creative Showcases |
