@@ -4967,5 +4967,21 @@
   "kind": "digest",
   "title": "ClawVet",
   "times": 3
+ },
+ {
+  "at": "2026-12-30T21:00:33-05:00",
+  "event": "no reply",
+  "id": "P21",
+  "kind": "playbook",
+  "title": "Structured vibe-coding workflow (foundation, vertical slices, review)",
+  "sent_at": "2026-12-27T05:00:28-05:00"
+ },
+ {
+  "at": "2026-12-30T21:00:38-05:00",
+  "event": "sent",
+  "id": "P21",
+  "kind": "playbook",
+  "title": "Structured vibe-coding workflow (foundation, vertical slices, review)",
+  "times": 3
  }
 ]

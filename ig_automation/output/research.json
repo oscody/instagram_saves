@@ -61472,5 +61472,165 @@
   "cost_usd": 0.0120794,
   "checked_at": "2026-12-30",
   "note": "2024-05-20_0108_C7BPLF1g0P-/C7BPLF1g0P- - New Love vs Old Love Cam Newton_description.md"
+ },
+ "Dhl1xP4BZ7T": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is an opinion debate about dating coaching and names no tool, guide, course or product. Learning by imitation and feedback is a reasonable idea, but the clip gives no evidence that dating tactics, which the speaker says include lies and dishonesty, lead men to real confidence.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "One web search did not turn up the original debate or full episode. The caption only tags @realgorgeousdre and @realgamegodgoldie, and their profiles were not checked. A vault search for the creator, speaker names and related terms found no notes.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0680377,
+  "checked_at": "2026-12-30",
+  "note": "2026-12-30_2153_Dhl1xP4BZ7T/Dhl1xP4BZ7T_description.md"
+ },
+ "DhljfKuIhpf": {
+  "verdict": "valid",
+  "verdict_reason": "Jane Street's public, MIT-licensed agent_skills repo has a socratic-tutor SKILL.md with the diagnostic questions, 0 to 5 skill map and unprompted review the post describes. It is free on GitHub, so no comment or follow is needed.",
+  "resources": [
+   {
+    "name": "janestreet/agent_skills (socratic-tutor)",
+    "url": "https://github.com/janestreet/agent_skills",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened the repo: it is under Jane Street's GitHub organization, is MIT licensed and lists the socratic-tutor skill."
+   },
+   {
+    "name": "socratic-tutor SKILL.md",
+    "url": "https://raw.githubusercontent.com/janestreet/agent_skills/master/socratic-tutor/SKILL.md",
+    "kind": "prompt",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened the file: it has a short diagnostic, one question at a time, a 0 to 5 skill map and re-testing of earlier material."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/repo - mattpocock - skills.md",
+    "covers": "Does not have the Jane Street skill. It records an installed `teach` skill (`/teach the topic`) that teaches over several sessions and saves lessons, notes and progress, which does a similar job."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DWwLNehlmoy",
+    "relation": "similar",
+    "why": "Includes a Socratic tutor prompt that asks what you already know, guides with questions and re-tests you."
+   },
+   {
+    "shortcode": "Db6SuH6jDiq",
+    "relation": "similar",
+    "why": "Copy-ready Claude prompts that make it a step-by-step personal tutor."
+   },
+   {
+    "shortcode": "DeNDgrXEkw3",
+    "relation": "similar",
+    "why": "Named prompts for using Claude as a private tutor."
+   },
+   {
+    "shortcode": "DeQCdSgEtc9",
+    "relation": "similar",
+    "why": "Six prompts that turn Claude into a tutor using Socratic questioning."
+   },
+   {
+    "shortcode": "DgX8Vc-B_pj",
+    "relation": "similar",
+    "why": "LearnHarness is an open-source AI tutor that tests you, teaches one concept at a time and remembers progress."
+   }
+  ],
+  "steps": [
+   "Coding agents (Claude Code): clone https://github.com/janestreet/agent_skills, then `mkdir -p ~/.claude/skills && cp -R agent_skills/socratic-tutor ~/.claude/skills/`.",
+   "Chatbots: paste the body of socratic-tutor/SKILL.md into the chat or a custom or system prompt, then say what you want to learn.",
+   "Start with \"teach me X\", \"quiz me\" or \"drill me\". A one-off \"what is X\" question gets a normal answer.",
+   "Answer the 3 to 5 diagnostic questions, which set your starting level on 4 to 10 subskills.",
+   "Answer one question at a time. It explains only after two or three failed attempts.",
+   "Use the commands \"show progress\", \"harder\", \"easier\" or \"just tell me\" as needed.",
+   "Use \"save state\" at the end of a session and \"resume from:\" to continue later.",
+   "The default target is 4/5 on every subskill. Ask for 5/5 if you want full mastery."
+  ],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.11865240000000002,
+  "checked_at": "2026-12-30",
+  "note": "2026-12-30_2029_DhljfKuIhpf/DhljfKuIhpf_description.md"
+ },
+ "DhKNkLpKj-v": {
+  "verdict": "partly_valid",
+  "verdict_reason": "xQc did live-stream vibe coding with agent swarms in December 2026, and parallel subagents are a real technique. Nothing I found shows that telling agents to hallucinate, or giving them \"delusional ambition\", raises success rates, and more agents cost much more and can duplicate or conflict.",
+  "resources": [
+   {
+    "name": "Decrypt: xQc's rage coding session and AI prompt engineering",
+    "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Quotes xQc's swarm and sub-agent instructions and his threats to fire agents, but not the 'hallucinate' or '20 agents' lines in the reel."
+   },
+   {
+    "name": "DataCamp: 7 lessons from xQc's vibe coding sessions",
+    "url": "https://www.datacamp.com/blog/lessons-from-xqc-vibe-coding-sessions",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Covers the same streams and swarm prompting, and adds limits: more agents is not always better, so isolate their changes and verify the results."
+   },
+   {
+    "name": "Anthropic: How we built our multi-agent research system",
+    "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "First-party check on the swarm claim: about 15x the tokens of chat, coding parallelizes less than research, and subagents need clear task boundaries (it is not about xQc)."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
+    "covers": "Has related entries on a subagent workflow CLAUDE.md template, Codex subagents and Kimi Agent Swarm. I saw only the matching lines, and none of them mention xQc."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DV8qasfDWXx",
+    "relation": "similar",
+    "why": "Also advises offloading research and parallel analysis to subagents, one task each."
+   },
+   {
+    "shortcode": "DVHiGM5DJRn",
+    "relation": "similar",
+    "why": "A CLAUDE.md subagent strategy for parallel work, with one focused task per subagent."
+   },
+   {
+    "shortcode": "DhBY6qOEgrm",
+    "relation": "similar",
+    "why": "A recap of xQc's vibe coding of a Roblox game with many agents, the same streams this reel comments on."
+   },
+   {
+    "shortcode": "DhJj2kShpoT",
+    "relation": "similar",
+    "why": "Gives the same tip of asking for a mega swarm of parallel subagents."
+   }
+  ],
+  "steps": [
+   "Ask for the swarm in plain words. xQc's version: \"when I say swarm I mean open up a bunch of sub agents and start macrotasking.\"",
+   "Parallelize only work that splits cleanly. Coding often has dependencies that make extra agents wasteful.",
+   "Give each subagent an objective, output format, tools or sources, and clear task boundaries.",
+   "Isolate agents' code changes with Git worktrees, and have one agent integrate and verify them.",
+   "Test what the agents report, since they can be confidently wrong.",
+   "For creative features, ask for new mechanics or events explicitly, and prototype each one before adding more.",
+   "Watch token spend and machine load. xQc's computer struggled at 53 agents."
+  ],
+  "not_found": "I found no source for the reel's exact quotes (\"hallucinate as much as you can\", \"put 20 agents at work\") and did not watch the streams. I found no evidence that hype or confidence prompts improve success. I did not check the creator's profile.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1684595,
+  "checked_at": "2026-12-30",
+  "note": "2026-12-30_1558_DhKNkLpKj-v/DhKNkLpKj-v_description.md"
  }
 }

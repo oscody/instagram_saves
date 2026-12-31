@@ -6588,6 +6588,37 @@
    ]
   },
   {
+   "account": "thejakeabdo",
+   "saves": 2,
+   "recent": 2,
+   "first_saved": "2026-11-22",
+   "last_saved": "2026-12-30",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 1,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Nothing to find": 1,
+    "Partly valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "Dhl1xP4BZ7T",
+     "saved": "2026-12-30",
+     "note": "2026-12-30_2153_Dhl1xP4BZ7T/Dhl1xP4BZ7T_description.md"
+    },
+    {
+     "shortcode": "Df58Z-PD3K3",
+     "saved": "2026-11-22",
+     "note": "2026-11-22_1312_Df58Z-PD3K3/Df58Z-PD3K3_description.md"
+    }
+   ]
+  },
+  {
    "account": "themarketinginterns",
    "saves": 2,
    "recent": 2,
@@ -11069,6 +11100,31 @@
    ]
   },
   {
+   "account": "allenvert",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-30",
+   "last_saved": "2026-12-30",
+   "valid": 1,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DhljfKuIhpf",
+     "saved": "2026-12-30",
+     "note": "2026-12-30_2029_DhljfKuIhpf/DhljfKuIhpf_description.md"
+    }
+   ]
+  },
+  {
    "account": "alphamotivation0",
    "saves": 1,
    "recent": 1,
@@ -13272,6 +13328,31 @@
      "shortcode": "Dgwg_8SqO4w",
      "saved": "2026-12-11",
      "note": "2026-12-11_1810_Dgwg_8SqO4w/Dgwg_8SqO4w_description.md"
+    }
+   ]
+  },
+  {
+   "account": "easonjiangabc",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-30",
+   "last_saved": "2026-12-30",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DhKNkLpKj-v",
+     "saved": "2026-12-30",
+     "note": "2026-12-30_1558_DhKNkLpKj-v/DhKNkLpKj-v_description.md"
     }
    ]
   },
@@ -20085,31 +20166,6 @@
      "shortcode": "Defc3koTLIq",
      "saved": "2026-10-15",
      "note": "2026-10-15_0815_Defc3koTLIq/Defc3koTLIq_description.md"
-    }
-   ]
-  },
-  {
-   "account": "thejakeabdo",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-11-22",
-   "last_saved": "2026-11-22",
-   "valid": 0,
-   "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Partly valid": 1
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "Df58Z-PD3K3",
-     "saved": "2026-11-22",
-     "note": "2026-11-22_1312_Df58Z-PD3K3/Df58Z-PD3K3_description.md"
     }
    ]
   },

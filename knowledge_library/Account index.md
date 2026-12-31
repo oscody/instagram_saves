@@ -1,11 +1,11 @@
 # Account index
 
-Built 2026-12-30 by `ig_automation/accounts.py` from 2013 posts across 1375 accounts.
+Built 2026-12-30 by `ig_automation/accounts.py` from 2016 posts across 1377 accounts.
 
 * **Useful** is the share of researched posts with a Valid or Partly valid verdict, out of the posts that had something to find. **Fun** posts (verdict Nothing to find: music, comedy, personal) are not counted against it.
 * **Comment to get it** counts posts that only send the resource after a comment or DM, and that research could not find anywhere else (from `ig_automation/output/dead_ends.json`).
 * **Last 90 days** counts saves since 2026-10-01.
-* 256 accounts have 2 or more saves and are listed below. 1119 accounts have a single save (see `accounts.json`).
+* 257 accounts have 2 or more saves and are listed below. 1120 accounts have a single save (see `accounts.json`).
 
 ## Best sources
 
@@ -281,6 +281,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [saintmethod](https://instagram.com/saintmethod/) | 2 | 2 | 100% | 0 | 0 | 0 | 1 | 2026-11-02 | Health and Wellness Claims Review |
 | [sebastianhardy_](https://instagram.com/sebastianhardy_/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-12-13 |  |
 | [shonenpumpparty](https://instagram.com/shonenpumpparty/) | 2 | 2 | 0% | 0 | 1 | 0 | 1 | 2026-11-17 |  |
+| [thejakeabdo](https://instagram.com/thejakeabdo/) | 2 | 2 | 100% | 0 | 0 | 0 | 1 | 2026-12-30 |  |
 | [themarketinginterns](https://instagram.com/themarketinginterns/) | 2 | 2 | 100% | 0 | 0 | 0 | 1 | 2026-12-23 |  |
 | [thetropixs](https://instagram.com/thetropixs/) | 2 | 2 | 100% | 1 | 0 | 0 | 1 | 2026-12-22 |  |
 | [timessqkungfu](https://instagram.com/timessqkungfu/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-10-27 | Anime, Manga, Comics and Webnovels |
