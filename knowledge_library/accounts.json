@@ -3999,6 +3999,43 @@
    ]
   },
   {
+   "account": "chopdaily",
+   "saves": 3,
+   "recent": 2,
+   "first_saved": "2026-07-03",
+   "last_saved": "2026-11-17",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 3,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Nothing to find": 3
+   },
+   "topics": [
+    "Music, DJ and Dance"
+   ],
+   "posts": [
+    {
+     "shortcode": "DeuVOeNiK-k",
+     "saved": "2026-11-17",
+     "note": "2026-11-17_2153_DeuVOeNiK-k/DeuVOeNiK-k - From Peru to ZUKO Fireboy DML continues to show_description.md"
+    },
+    {
+     "shortcode": "CTDJdXOoDA_",
+     "saved": "2026-11-17",
+     "note": "2026-11-17_2153_CTDJdXOoDA_/CTDJdXOoDA_ - Dance Vibes Which vid are you vibing with_description.md"
+    },
+    {
+     "shortcode": "DaTnhCyCGrI",
+     "saved": "2026-07-03",
+     "note": "2026-07-03_1309_DaTnhCyCGrI/DaTnhCyCGrI - Victony is on smoke this year These are some of_description.md"
+    }
+   ]
+  },
+  {
    "account": "devilco.nitin",
    "saves": 3,
    "recent": 2,
@@ -4381,6 +4418,43 @@
      "shortcode": "DZp8P4Po0ax",
      "saved": "2026-06-26",
      "note": "2026-06-26_1053_DZp8P4Po0ax/DZp8P4Po0ax - GYAL BRUCKOUT DANCEHALL MIX PT2 PT 3 LOADING Full_description.md"
+    }
+   ]
+  },
+  {
+   "account": "goodeatsonlynyc",
+   "saves": 3,
+   "recent": 1,
+   "first_saved": "2024-05-10",
+   "last_saved": "2026-11-17",
+   "valid": 1,
+   "useful": 2,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Valid": 1,
+    "Partly valid": 1,
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "CzOlfKprEei",
+     "saved": "2026-11-17",
+     "note": "2026-11-17_2153_CzOlfKprEei/CzOlfKprEei - Activity Date Nights are top tier Sometimes you_description.md"
+    },
+    {
+     "shortcode": "C8u_VRsRZJ2",
+     "saved": "2024-10-03",
+     "note": "2024-10-03_0540_C8u_VRsRZJ2/C8u_VRsRZJ2 - Jamaican AND Nigerian Fusion_description.md"
+    },
+    {
+     "shortcode": "CvamDqPv7-p",
+     "saved": "2024-05-10",
+     "note": "2024-05-10_0335_CvamDqPv7-p/CvamDqPv7-p - Everyone needs to get on their ZOOM right now_description.md"
     }
    ]
   },
@@ -5886,6 +5960,36 @@
    ]
   },
   {
+   "account": "ceejay_xqlusiv",
+   "saves": 2,
+   "recent": 2,
+   "first_saved": "2026-11-17",
+   "last_saved": "2026-12-16",
+   "valid": 0,
+   "useful": 0,
+   "noise": 2,
+   "useful_share": 0.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Promo": 2
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "CnSSiBPpEQ2",
+     "saved": "2026-12-16",
+     "note": "2026-12-16_0911_CnSSiBPpEQ2/CnSSiBPpEQ2 - New York Dancehall lovers a one time special offer_description.md"
+    },
+    {
+     "shortcode": "CnSSiBPpEQ2DDxWt20xTIoOEqAaD6KYkEJI4UM0",
+     "saved": "2026-11-17",
+     "note": "2026-11-17_2153_CnSSiBPpEQ2DDxWt20xTIoOEqAaD6KYkEJI4UM0/CnSSiBPpEQ2DDxWt20xTIoOEqAaD6KYkEJI4UM0 - New York Dancehall lovers a one time special offer_description.md"
+    }
+   ]
+  },
+  {
    "account": "chaowilliams",
    "saves": 2,
    "recent": 2,
@@ -7159,38 +7263,6 @@
    ]
   },
   {
-   "account": "chopdaily",
-   "saves": 2,
-   "recent": 1,
-   "first_saved": "2026-07-03",
-   "last_saved": "2026-11-17",
-   "valid": 0,
-   "useful": 0,
-   "noise": 0,
-   "useful_share": null,
-   "fun": 2,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Nothing to find": 2
-   },
-   "topics": [
-    "Music, DJ and Dance"
-   ],
-   "posts": [
-    {
-     "shortcode": "DeuVOeNiK-k",
-     "saved": "2026-11-17",
-     "note": "2026-11-17_2153_DeuVOeNiK-k/DeuVOeNiK-k - From Peru to ZUKO Fireboy DML continues to show_description.md"
-    },
-    {
-     "shortcode": "DaTnhCyCGrI",
-     "saved": "2026-07-03",
-     "note": "2026-07-03_1309_DaTnhCyCGrI/DaTnhCyCGrI - Victony is on smoke this year These are some of_description.md"
-    }
-   ]
-  },
-  {
    "account": "danielacebak",
    "saves": 2,
    "recent": 1,
@@ -7383,37 +7455,6 @@
      "shortcode": "Dcw2I9jkohy",
      "saved": "2026-09-04",
      "note": "2026-09-04_1324_Dcw2I9jkohy/Dcw2I9jkohy - You can now command AI to build fully functional_description.md"
-    }
-   ]
-  },
-  {
-   "account": "goodeatsonlynyc",
-   "saves": 2,
-   "recent": 1,
-   "first_saved": "2024-10-03",
-   "last_saved": "2026-11-17",
-   "valid": 1,
-   "useful": 2,
-   "noise": 0,
-   "useful_share": 1.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Valid": 1,
-    "Partly valid": 1
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "CzOlfKprEei",
-     "saved": "2026-11-17",
-     "note": "2026-11-17_2153_CzOlfKprEei/CzOlfKprEei - Activity Date Nights are top tier Sometimes you_description.md"
-    },
-    {
-     "shortcode": "C8u_VRsRZJ2",
-     "saved": "2024-10-03",
-     "note": "2024-10-03_0540_C8u_VRsRZJ2/C8u_VRsRZJ2 - Jamaican AND Nigerian Fusion_description.md"
     }
    ]
   },
@@ -12255,31 +12296,6 @@
    ]
   },
   {
-   "account": "ceejay_xqlusiv",
-   "saves": 1,
-   "recent": 1,
-   "first_saved": "2026-12-16",
-   "last_saved": "2026-12-16",
-   "valid": 0,
-   "useful": 0,
-   "noise": 1,
-   "useful_share": 0.0,
-   "fun": 0,
-   "gated": 0,
-   "not_found": 0,
-   "verdicts": {
-    "Promo": 1
-   },
-   "topics": [],
-   "posts": [
-    {
-     "shortcode": "CnSSiBPpEQ2",
-     "saved": "2026-12-16",
-     "note": "2026-12-16_0911_CnSSiBPpEQ2/CnSSiBPpEQ2 - New York Dancehall lovers a one time special offer_description.md"
-    }
-   ]
-  },
-  {
    "account": "chapter28.kr",
    "saves": 1,
    "recent": 1,
@@ -14473,6 +14489,56 @@
      "shortcode": "CaQBUnpl8bB",
      "saved": "2026-11-17",
      "note": "2026-11-17_2153_CaQBUnpl8bB/CaQBUnpl8bB - has always been a hit at the Harlem Night Market_description.md"
+    }
+   ]
+  },
+  {
+   "account": "hdmegan",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-31",
+   "last_saved": "2026-12-31",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 1,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Nothing to find": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "DIpq6BOu5yS",
+     "saved": "2026-12-31",
+     "note": "2026-12-31_0811_DIpq6BOu5yS/DIpq6BOu5yS - Miss How She Name was outside_description.md"
+    }
+   ]
+  },
+  {
+   "account": "healerofwallets",
+   "saves": 1,
+   "recent": 1,
+   "first_saved": "2026-12-30",
+   "last_saved": "2026-12-30",
+   "valid": 0,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Partly valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "Dhiq-z0xV5K",
+     "saved": "2026-12-30",
+     "note": "2026-12-30_0820_Dhiq-z0xV5K/Dhiq-z0xV5K_description.md"
     }
    ]
   },
@@ -22178,6 +22244,31 @@
    ]
   },
   {
+   "account": "adam.godigital",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-05-07",
+   "last_saved": "2024-05-07",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C3T2bHJSvJ2",
+     "saved": "2024-05-07",
+     "note": "2024-05-07_0827_C3T2bHJSvJ2/C3T2bHJSvJ2 - 3 websites i wish i knew earlier_description.md"
+    }
+   ]
+  },
+  {
    "account": "adamboro",
    "saves": 1,
    "recent": 0,
@@ -25107,6 +25198,31 @@
    ]
   },
   {
+   "account": "coreyemanuel",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-05-19",
+   "last_saved": "2024-05-19",
+   "valid": 1,
+   "useful": 1,
+   "noise": 0,
+   "useful_share": 1.0,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Valid": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C6aWPP8rJhG",
+     "saved": "2024-05-19",
+     "note": "2024-05-19_1115_C6aWPP8rJhG/C6aWPP8rJhG - Ooooh these go deep_description.md"
+    }
+   ]
+  },
+  {
    "account": "cozy_octopus",
    "saves": 1,
    "recent": 0,
@@ -25679,6 +25795,31 @@
      "shortcode": "Dbu2kBzBcf8",
      "saved": "2026-09-08",
      "note": "2026-09-08_1356_Dbu2kBzBcf8/Dbu2kBzBcf8 - Top 5 Free Asset Websites for Game Development_description.md"
+    }
+   ]
+  },
+  {
+   "account": "devanondeck",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-04-23",
+   "last_saved": "2024-04-23",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C6EJavrNjaG",
+     "saved": "2024-04-23",
+     "note": "2024-04-23_2117_C6EJavrNjaG/C6EJavrNjaG_description.md"
     }
    ]
   },
@@ -27203,6 +27344,31 @@
      "shortcode": "DRXq4VCDDjX",
      "saved": "2025-11-26",
      "note": "2025-11-26_2157_DRXq4VCDDjX/DRXq4VCDDjX - These three Nigerian founders turned job hunting_description.md"
+    }
+   ]
+  },
+  {
+   "account": "founditcheaper1",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-05-06",
+   "last_saved": "2024-05-06",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C6maMSIJYxj",
+     "saved": "2024-05-06",
+     "note": "2024-05-06_1235_C6maMSIJYxj/C6maMSIJYxj - Amazon Discount Codes May 5_description.md"
     }
    ]
   },
@@ -29381,6 +29547,31 @@
      "shortcode": "DYDchaOukxb",
      "saved": "2026-05-08",
      "note": "2026-05-08_1838_DYDchaOukxb/DYDchaOukxb - You addicted and dont even know it_description.md"
+    }
+   ]
+  },
+  {
+   "account": "jobtestorg",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-05-05",
+   "last_saved": "2024-05-05",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C4vhKQ_A5Ti",
+     "saved": "2024-05-05",
+     "note": "2024-05-05_0300_C4vhKQ_A5Ti/C4vhKQ_A5Ti_description.md"
     }
    ]
   },
@@ -37863,6 +38054,31 @@
    ]
   },
   {
+   "account": "toooldtocare.us",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-04-25",
+   "last_saved": "2024-04-25",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C2msfrPC3GC",
+     "saved": "2024-04-25",
+     "note": "2024-04-25_1508_C2msfrPC3GC/C2msfrPC3GC - CLEVER PICK UP LINE_description.md"
+    }
+   ]
+  },
+  {
    "account": "toxicbuttruereality",
    "saves": 1,
    "recent": 0,
@@ -38618,6 +38834,31 @@
      "shortcode": "DcfI6MTPTSm",
      "saved": "2026-08-26",
      "note": "2026-08-26_0857_DcfI6MTPTSm/DcfI6MTPTSm - NAHHH do this instead_description.md"
+    }
+   ]
+  },
+  {
+   "account": "vinmatano",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-05-11",
+   "last_saved": "2024-05-11",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C6oOuG9ONl9",
+     "saved": "2024-05-11",
+     "note": "2024-05-11_1419_C6oOuG9ONl9/C6oOuG9ONl9 - Im with asking sellers what is your favorite_description.md"
     }
    ]
   },

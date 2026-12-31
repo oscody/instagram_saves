@@ -1,11 +1,11 @@
 # Account index
 
-Built 2026-12-31 by `ig_automation/accounts.py` from 2022 posts across 1380 accounts.
+Built 2026-12-31 by `ig_automation/accounts.py` from 2034 posts across 1389 accounts.
 
 * **Useful** is the share of researched posts with a Valid or Partly valid verdict, out of the posts that had something to find. **Fun** posts (verdict Nothing to find: music, comedy, personal) are not counted against it.
 * **Comment to get it** counts posts that only send the resource after a comment or DM, and that research could not find anywhere else (from `ig_automation/output/dead_ends.json`).
 * **Last 90 days** counts saves since 2026-10-02.
-* 259 accounts have 2 or more saves and are listed below. 1121 accounts have a single save (see `accounts.json`).
+* 260 accounts have 2 or more saves and are listed below. 1129 accounts have a single save (see `accounts.json`).
 
 ## Best sources
 
@@ -51,6 +51,7 @@ Half or more of their saves were promo or did not hold up. Candidates to stop sa
 | [stridejosh.ai](https://instagram.com/stridejosh.ai/) | 3 | 3 | 33% | 1 | 2 | 0 | 0 | 2026-12-22 | Game Development and Games Showcase |
 | [japanesecarlos](https://instagram.com/japanesecarlos/) | 3 | 2 | 33% | 0 | 2 | 0 | 0 | 2026-11-17 |  |
 | [diane.maximum.wage](https://instagram.com/diane.maximum.wage/) | 3 | 0 | 0% | 0 | 2 | 1 | 0 | 2026-01-22 | Job Search Strategy and Outreach, Resume, Cover Letter and Job Matching |
+| [ceejay_xqlusiv](https://instagram.com/ceejay_xqlusiv/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-12-16 |  |
 | [emilianofilm](https://instagram.com/emilianofilm/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-12-13 |  |
 | [era_clothing](https://instagram.com/era_clothing/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-11-17 |  |
 | [kemoy_martin](https://instagram.com/kemoy_martin/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-11-17 |  |
@@ -107,6 +108,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [tancyacambaco](https://instagram.com/tancyacambaco/) | 4 | 2 | 100% | 0 | 0 | 0 | 3 | 2026-11-02 | Conversation Skills and Icebreakers, Dating and Relationship Advice |
 | [dubshowcase](https://instagram.com/dubshowcase/) | 3 | 3 |  | 0 | 0 | 0 | 3 | 2026-10-07 | Caribbean and Jamaican Culture and History |
 | [fitlifestylefashion_](https://instagram.com/fitlifestylefashion_/) | 3 | 3 |  | 0 | 0 | 0 | 3 | 2026-11-17 | Fashion, Grooming and Style |
+| [chopdaily](https://instagram.com/chopdaily/) | 3 | 2 |  | 0 | 0 | 0 | 3 | 2026-11-17 | Music, DJ and Dance |
 | [dj_prime_1](https://instagram.com/dj_prime_1/) | 3 | 1 |  | 0 | 0 | 0 | 3 | 2026-11-17 | Music, DJ and Dance |
 | [kendallxcel](https://instagram.com/kendallxcel/) | 3 | 1 |  | 0 | 0 | 0 | 3 | 2026-10-26 | Music, DJ and Dance |
 | [pathsofstoicism](https://instagram.com/pathsofstoicism/) | 3 | 3 | 100% | 0 | 0 | 0 | 2 | 2026-12-02 |  |
@@ -123,7 +125,6 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [trophy.bwoy](https://instagram.com/trophy.bwoy/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |
 | [wimmuzik](https://instagram.com/wimmuzik/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |
 | [zoe.isong](https://instagram.com/zoe.isong/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-29 |  |
-| [chopdaily](https://instagram.com/chopdaily/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-11-17 | Music, DJ and Dance |
 | [earnyourleisure](https://instagram.com/earnyourleisure/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-10-29 | Prompting and AI Output Evaluation |
 | [joansonofficial](https://instagram.com/joansonofficial/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-12-15 | Music, DJ and Dance |
 | [john_.sstyl3](https://instagram.com/john_.sstyl3/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |
@@ -208,6 +209,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [stridejosh.ai](https://instagram.com/stridejosh.ai/) | 3 | 3 | 33% | 1 | 2 | 0 | 0 | 2026-12-22 | Game Development and Games Showcase |
 | [tash.putyouon](https://instagram.com/tash.putyouon/) | 3 | 3 | 100% | 2 | 0 | 0 | 0 | 2026-11-17 |  |
 | [theaiautomationsociety](https://instagram.com/theaiautomationsociety/) | 3 | 3 | 100% | 2 | 0 | 0 | 1 | 2026-12-23 |  |
+| [chopdaily](https://instagram.com/chopdaily/) | 3 | 2 |  | 0 | 0 | 0 | 3 | 2026-11-17 | Music, DJ and Dance |
 | [devilco.nitin](https://instagram.com/devilco.nitin/) | 3 | 2 | 100% | 2 | 0 | 0 | 0 | 2026-10-08 | Game Development and Games Showcase, 3D Modeling and World Generation |
 | [fetefinders](https://instagram.com/fetefinders/) | 3 | 2 | 100% | 0 | 0 | 0 | 1 | 2026-11-17 | Travel and Adventure Experiences |
 | [hey_molombo](https://instagram.com/hey_molombo/) | 3 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-10-27 | Game Development and Games Showcase |
@@ -218,6 +220,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [cooper.simson](https://instagram.com/cooper.simson/) | 3 | 1 | 67% | 1 | 1 | 0 | 0 | 2026-10-16 | Coding Agent Configuration and Workflows, AI Services and Business Automation |
 | [deonnahodges](https://instagram.com/deonnahodges/) | 3 | 1 | 100% | 2 | 0 | 0 | 0 | 2026-10-08 | Web and App Development Practices, AI and Machine Learning Study Resources |
 | [dj_prime_1](https://instagram.com/dj_prime_1/) | 3 | 1 |  | 0 | 0 | 0 | 3 | 2026-11-17 | Music, DJ and Dance |
+| [goodeatsonlynyc](https://instagram.com/goodeatsonlynyc/) | 3 | 1 | 100% | 1 | 0 | 0 | 0 | 2026-11-17 |  |
 | [jaeriddleanime](https://instagram.com/jaeriddleanime/) | 3 | 1 | 100% | 1 | 0 | 0 | 1 | 2026-11-06 | Anime, Manga, Comics and Webnovels |
 | [jerryjhlee](https://instagram.com/jerryjhlee/) | 3 | 1 | 100% | 2 | 0 | 0 | 0 | 2026-11-17 |  |
 | [kendallxcel](https://instagram.com/kendallxcel/) | 3 | 1 |  | 0 | 0 | 0 | 3 | 2026-10-26 | Music, DJ and Dance |
@@ -259,6 +262,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [artificialintelligencewing](https://instagram.com/artificialintelligencewing/) | 2 | 2 | 100% | 2 | 0 | 0 | 0 | 2026-12-18 |  |
 | [booksopedia_](https://instagram.com/booksopedia_/) | 2 | 2 | 0% | 0 | 1 | 1 | 0 | 2026-12-10 | Motivation and Mindset Commentary |
 | [businessdrivendreams](https://instagram.com/businessdrivendreams/) | 2 | 2 | 100% | 0 | 0 | 0 | 1 | 2026-12-24 |  |
+| [ceejay_xqlusiv](https://instagram.com/ceejay_xqlusiv/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-12-16 |  |
 | [chaowilliams](https://instagram.com/chaowilliams/) | 2 | 2 | 0% | 0 | 0 | 1 | 1 | 2026-11-17 |  |
 | [circuit_digest](https://instagram.com/circuit_digest/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-10-29 | DIY Hardware and Sensing Prototypes |
 | [emilianofilm](https://instagram.com/emilianofilm/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-12-13 |  |
@@ -300,14 +304,12 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [beyondthebuildpodcast](https://instagram.com/beyondthebuildpodcast/) | 2 | 1 | 100% | 1 | 0 | 0 | 1 | 2026-10-11 | Prompting and AI Output Evaluation, AI Study, Analysis and Reflection Prompts |
 | [bklynmavens](https://instagram.com/bklynmavens/) | 2 | 1 | 0% | 0 | 1 | 0 | 1 | 2026-11-17 |  |
 | [chase.h.ai](https://instagram.com/chase.h.ai/) | 2 | 1 | 100% | 2 | 0 | 0 | 0 | 2026-10-23 | Resume, Cover Letter and Job Matching |
-| [chopdaily](https://instagram.com/chopdaily/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-11-17 | Music, DJ and Dance |
 | [danielacebak](https://instagram.com/danielacebak/) | 2 | 1 | 50% | 0 | 0 | 1 | 0 | 2026-12-18 | Focus, Habits and Self-Regulation |
 | [domo_vang](https://instagram.com/domo_vang/) | 2 | 1 | 0% | 0 | 2 | 0 | 0 | 2026-12-03 | Dating and Relationship Advice |
 | [earnyourleisure](https://instagram.com/earnyourleisure/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-10-29 | Prompting and AI Output Evaluation |
 | [edwin.bigbrain](https://instagram.com/edwin.bigbrain/) | 2 | 1 | 100% | 0 | 0 | 0 | 0 | 2026-10-04 | Learning, Memory and Thinking Skills, Book and Reading Recommendations |
 | [getintoai](https://instagram.com/getintoai/) | 2 | 1 | 50% | 0 | 1 | 0 | 0 | 2026-12-13 | Web and App Development Practices |
 | [globalaiforce](https://instagram.com/globalaiforce/) | 2 | 1 | 100% | 2 | 0 | 0 | 0 | 2026-10-03 | 3D Modeling and World Generation, Game Development and Games Showcase |
-| [goodeatsonlynyc](https://instagram.com/goodeatsonlynyc/) | 2 | 1 | 100% | 1 | 0 | 0 | 0 | 2026-11-17 |  |
 | [jens.heitmann](https://instagram.com/jens.heitmann/) | 2 | 1 | 100% | 1 | 0 | 0 | 0 | 2026-12-24 | Agent Skills, Memory and Knowledge Libraries |
 | [joansonofficial](https://instagram.com/joansonofficial/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-12-15 | Music, DJ and Dance |
 | [john_.sstyl3](https://instagram.com/john_.sstyl3/) | 2 | 1 |  | 0 | 0 | 0 | 2 | 2026-11-17 |  |

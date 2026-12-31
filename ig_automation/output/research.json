@@ -61964,5 +61964,165 @@
   "cost_usd": 0.10464209999999999,
   "checked_at": "2026-12-31",
   "note": "2026-12-30_0821_DhKjG21zOHD/DhKjG21zOHD_description.md"
+ },
+ "DIpq6BOu5yS": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a personal carousel of beach event photos (Frenchmen Rise Up), with no resource, how-to or claim to check. The caption only credits a swimwear account (@coochiannas) and a photographer (@livefeed.jm).",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.030334,
+  "checked_at": "2026-12-31",
+  "note": "2026-12-31_0811_DIpq6BOu5yS/DIpq6BOu5yS - Miss How She Name was outside_description.md"
+ },
+ "Dhiq-z0xV5K": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Amazon's paid 12-month Work-Based Learning Program is real, and the IT help desk and web developer pay figures are close to BLS May 2025 medians. The other figures and ease of entry are overstated: web developers typically need a bachelor's degree, the AV median is $58,100 rather than about $65,000, and national medians are not starting pay.",
+  "resources": [
+   {
+    "name": "AWS Work-Based Learning Program (official page)",
+    "url": "https://atoz.amazon/en-us/jobs/teams/amazon-web-services/data-centers/work-based-learning-program",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Amazon's page confirms a 12-month paid data center training program with no experience required, but shows no pay rates or locations."
+   },
+   {
+    "name": "Guide to the AWS Work-Based Learning Program (FiberCareer, third party)",
+    "url": "https://fibercareer.com/aws-work-based-learning-program",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Dated December 18, 2026; lists a high school diploma or GED, age 18+, 12 months, and a Canton, MS operations technician role at $20.76–$36.44/hr, with no Oregon operations posting."
+   },
+   {
+    "name": "BLS: Computer Support Specialists",
+    "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "May 2025 median for user support is $61,860 (the reel says above $62,000), and a high school diploma plus IT certifications can qualify."
+   },
+   {
+    "name": "BLS: Web Developers and Digital Designers",
+    "url": "https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search results give a May 2025 web developer median of $92,650 and typical entry education of a bachelor's degree; I did not open the page."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/NYC Data Center Companies.md",
+    "covers": "NYC-area data center employers to target for technician or operations roles; it does not cover the Amazon program."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DX8WvHVJj-i",
+    "relation": "similar",
+    "why": "A free 15-week Per Scholas IT support course with CompTIA A+, a route into the help desk job (its June 2026 cohort has passed)."
+   },
+   {
+    "shortcode": "DYAVgNdubs5",
+    "relation": "similar",
+    "why": "A paid 12-month Department of War cyber apprenticeship with a no-degree pathway (the July 2026 window has closed)."
+   },
+   {
+    "shortcode": "DaEwa6Wgamk",
+    "relation": "similar",
+    "why": "Meta's paid, no-degree training for trades tied to AI data centers."
+   }
+  ],
+  "steps": [
+   "Open the AWS Work-Based Learning Program page, select \"View open roles\", or search Amazon Jobs for \"work-based learning program data center operations technician\".",
+   "Check the basics before applying: high school diploma or GED, age 18+, willing to work rotating 24/7 shifts including nights and weekends, lifting up to 40 lbs, and US work authorization with no sponsorship.",
+   "Check the location and pay on each posting. Oregon sites also require \"U.S. Person\" status, according to the third-party guide.",
+   "If the Oregon operations role isn't listed, look at other sites or tracks (install, decommissioning, logistics). The Canton, MS posting I tried (job 10532221) is no longer available."
+  ],
+  "not_found": "No current Oregon operations technician trainee posting was confirmed. The reel's $48,000–$84,000 matches older or third-party listings of about $23–$40/hr. The exact Kansas City Spectrum posting wasn't opened (search results show one at $20.50/hr asking for a high school diploma or GED). The \"start above $60,000\" telecom claim looks wrong for entry level: it doesn't fit the roughly $42,000 starting pay the reel quotes, and $64,310 is the May 2024 median for all telecom technicians (seen in search results only).",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2873991,
+  "checked_at": "2026-12-31",
+  "note": "2026-12-30_0820_Dhiq-z0xV5K/Dhiq-z0xV5K_description.md"
+ },
+ "CnSSiBPpEQ2DDxWt20xTIoOEqAaD6KYkEJI4UM0": {
+  "verdict": "promo",
+  "verdict_reason": "This is an ad for Ceejay Xqlusiv's one-off \"NYC A Run Di Grung\" dancehall workshop. The event was real, but it was on January 28, 2023, and Eventbrite shows it has ended with ticket sales closed.",
+  "resources": [
+   {
+    "name": "NYC A Run Di Grung Dancehall Workshop (Eventbrite, ended)",
+    "url": "https://www.eventbrite.com/e/nyc-a-run-di-grung-dancehall-workshop-tickets-511597300297",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The page matches the event name, organizer Ceejay Xqlusiv, Jan 28, 2023, 6:30–8:30 PM and Ripley-Grier; the URL came from the research note on another saved copy of this post (CnSSiBPpEQ2)."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "CnSSiBPpEQ2",
+    "relation": "same",
+    "why": "Same link: NYC A Run Di Grung Dancehall Workshop (Eventbrite, ended)."
+   },
+   {
+    "shortcode": "CpX3Gr4Dh-i",
+    "relation": "similar",
+    "why": "Ad for the Fully Charge dancehall workshops and battle in NYC, partly at Ripley Grier Studios, March 2023 and also over."
+   }
+  ],
+  "steps": [],
+  "not_found": "The ticket price is not listed on the event page. I did not look for later workshops by this organizer.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0741627,
+  "checked_at": "2026-12-31",
+  "note": "2026-11-17_2153_CnSSiBPpEQ2DDxWt20xTIoOEqAaD6KYkEJI4UM0/CnSSiBPpEQ2DDxWt20xTIoOEqAaD6KYkEJI4UM0 - New York Dancehall lovers a one time special offer_description.md"
+ },
+ "CTDJdXOoDA_": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is entertainment: a @chopdaily carousel of five short dance clips that credits dancers and videographers and asks which one you like. It makes no claim and offers no resource.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0153114,
+  "checked_at": "2026-12-31",
+  "note": "2026-11-17_2153_CTDJdXOoDA_/CTDJdXOoDA_ - Dance Vibes Which vid are you vibing with_description.md"
+ },
+ "C6aWPP8rJhG": {
+  "verdict": "valid",
+  "verdict_reason": "This is a self-contained tip: the three questions are the whole resource, and they are reasonable, open-ended prompts for a friendship check-in. \"Healthy\" is the creator's opinion, and I did not test it against research.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Cslo38KgcD0",
+    "relation": "similar",
+    "why": "Five questions to deepen a couple's connection, including something the other person has wanted to say but hasn't."
+   },
+   {
+    "shortcode": "CsmbgyCoK31",
+    "relation": "similar",
+    "why": "Check-in questions about what is working, what needs improving and what has been missing, aimed at a partner rather than a friend."
+   }
+  ],
+  "steps": [],
+  "not_found": "No external guide or link is named in the post, so I did not search the web. A name and link search of the vault found no note on this post or its creator.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0890199,
+  "checked_at": "2026-12-31",
+  "note": "2024-05-19_1115_C6aWPP8rJhG/C6aWPP8rJhG - Ooooh these go deep_description.md"
  }
 }
