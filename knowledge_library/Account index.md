@@ -64,6 +64,7 @@ Half or more of their saves were promo or did not hold up. Candidates to stop sa
 | [andrewcodesmith](https://instagram.com/andrewcodesmith/) | 2 | 2 | 50% | 0 | 1 | 0 | 0 | 2026-11-30 |  |
 | [booksopedia_](https://instagram.com/booksopedia_/) | 2 | 2 | 0% | 0 | 1 | 1 | 0 | 2026-12-10 | Motivation and Mindset Commentary |
 | [jakebeau_](https://instagram.com/jakebeau_/) | 2 | 2 | 0% | 0 | 1 | 0 | 1 | 2026-12-29 |  |
+| [mysticforalt](https://instagram.com/mysticforalt/) | 2 | 2 | 50% | 1 | 1 | 0 | 0 | 2026-12-30 |  |
 | [newyorkcity.explore](https://instagram.com/newyorkcity.explore/) | 2 | 2 | 0% | 0 | 1 | 0 | 1 | 2026-11-17 |  |
 | [shonenpumpparty](https://instagram.com/shonenpumpparty/) | 2 | 2 | 0% | 0 | 1 | 0 | 1 | 2026-11-17 |  |
 | [veedaily19.ai](https://instagram.com/veedaily19.ai/) | 2 | 2 | 50% | 1 | 1 | 0 | 0 | 2026-12-21 |  |
@@ -275,7 +276,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [justinmendez.ai](https://instagram.com/justinmendez.ai/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-12-22 |  |
 | [kem_glitch](https://instagram.com/kem_glitch/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-11-12 |  |
 | [kemoy_martin](https://instagram.com/kemoy_martin/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-11-17 |  |
-| [mysticforalt](https://instagram.com/mysticforalt/) | 2 | 2 | 100% | 1 | 0 | 0 | 0 | 2026-12-30 |  |
+| [mysticforalt](https://instagram.com/mysticforalt/) | 2 | 2 | 50% | 1 | 1 | 0 | 0 | 2026-12-30 |  |
 | [newyorkcity.explore](https://instagram.com/newyorkcity.explore/) | 2 | 2 | 0% | 0 | 1 | 0 | 1 | 2026-11-17 |  |
 | [nickiniique](https://instagram.com/nickiniique/) | 2 | 2 |  | 0 | 0 | 0 | 2 | 2026-11-04 |  |
 | [openaidevs](https://instagram.com/openaidevs/) | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2026-12-15 |  |

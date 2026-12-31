@@ -61951,5 +61951,18 @@
   "cost_usd": 0.0607112,
   "checked_at": "2026-12-31",
   "note": "2026-12-30_0829_DhNcrexohfW/DhNcrexohfW_description.md"
+ },
+ "DhKjG21zOHD": {
+  "verdict": "promo",
+  "verdict_reason": "This is a launch teaser for The Rouge Testament, apparently by its own creator (\"that will NOT be the final logo\"). I found no public listing for it, so the October 20 Royal Road release is unconfirmed, and \"greatest piece of media ever\" is hype.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No Royal Road page, author name or other public trace of \"The Rouge Testament\" turned up in web searches, including the spelling \"Rogue Testament\". Royal Road's title search returned HTTP 403, so the site itself was not checked and the novel may still be there. Try searching the title on royalroad.com or checking @mysticforalt's profile; the reel doesn't say which year's October 20 it means.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.10464209999999999,
+  "checked_at": "2026-12-31",
+  "note": "2026-12-30_0821_DhKjG21zOHD/DhKjG21zOHD_description.md"
  }
 }

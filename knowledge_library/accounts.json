@@ -6412,13 +6412,13 @@
    "last_saved": "2026-12-30",
    "valid": 1,
    "useful": 1,
-   "noise": 0,
-   "useful_share": 1.0,
+   "noise": 1,
+   "useful_share": 0.5,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1,
+    "Promo": 1,
     "Valid": 1
    },
    "topics": [],
