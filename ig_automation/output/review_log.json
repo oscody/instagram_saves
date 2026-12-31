@@ -4983,5 +4983,69 @@
   "kind": "playbook",
   "title": "Structured vibe-coding workflow (foundation, vertical slices, review)",
   "times": 3
+ },
+ {
+  "at": "2026-12-31T05:00:33-05:00",
+  "event": "no reply",
+  "id": "P16",
+  "kind": "playbook",
+  "title": "Engineering-discipline skill pack (addyosmani/agent-skills)",
+  "sent_at": "2026-12-28T05:00:29-05:00"
+ },
+ {
+  "at": "2026-12-31T05:00:33-05:00",
+  "event": "parked",
+  "id": "P16",
+  "kind": "playbook",
+  "title": "Engineering-discipline skill pack (addyosmani/agent-skills)",
+  "times": 3
+ },
+ {
+  "at": "2026-12-31T05:00:33-05:00",
+  "event": "no reply",
+  "id": "P22",
+  "kind": "playbook",
+  "title": "Running implementation-notes log for agent decisions",
+  "sent_at": "2026-12-27T21:00:31-05:00"
+ },
+ {
+  "at": "2026-12-31T05:00:38-05:00",
+  "event": "sent",
+  "id": "P22",
+  "kind": "playbook",
+  "title": "Running implementation-notes log for agent decisions",
+  "times": 3
+ },
+ {
+  "at": "2026-12-31T08:00:33-05:00",
+  "event": "no reply",
+  "id": "D18",
+  "kind": "digest",
+  "title": "agent-mcts",
+  "sent_at": "2026-12-28T08:00:28-05:00"
+ },
+ {
+  "at": "2026-12-31T08:00:33-05:00",
+  "event": "parked",
+  "id": "D18",
+  "kind": "digest",
+  "title": "agent-mcts",
+  "times": 3
+ },
+ {
+  "at": "2026-12-31T08:00:33-05:00",
+  "event": "no reply",
+  "id": "D24",
+  "kind": "digest",
+  "title": "skill-distill",
+  "sent_at": "2026-12-27T19:00:28-05:00"
+ },
+ {
+  "at": "2026-12-31T08:00:38-05:00",
+  "event": "sent",
+  "id": "D24",
+  "kind": "digest",
+  "title": "skill-distill",
+  "times": 3
  }
 ]

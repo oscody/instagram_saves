@@ -1414,7 +1414,7 @@
    "kind": "playbook",
    "key": "playbook:Engineering-discipline skill pack (addyosmani/agent-skills)",
    "title": "Engineering-discipline skill pack (addyosmani/agent-skills)",
-   "status": "sent",
+   "status": "parked",
    "sends": [
     {
      "at": "2026-12-21T05:01:03-05:00"
@@ -1427,14 +1427,15 @@
     }
    ],
    "replies": [],
-   "added_at": "2026-12-21T05:00:52-05:00"
+   "added_at": "2026-12-21T05:00:52-05:00",
+   "parked_at": "2026-12-31T05:00:33-05:00"
   },
   "digest:https://github.com/natsu0529/agent-mcts": {
    "id": "D18",
    "kind": "digest",
    "key": "digest:https://github.com/natsu0529/agent-mcts",
    "title": "agent-mcts",
-   "status": "sent",
+   "status": "parked",
    "sends": [
     {
      "at": "2026-12-21T08:00:57-05:00"
@@ -1447,7 +1448,8 @@
     }
    ],
    "replies": [],
-   "added_at": "2026-12-21T08:00:52-05:00"
+   "added_at": "2026-12-21T08:00:52-05:00",
+   "parked_at": "2026-12-31T08:00:33-05:00"
   },
   "digest:https://github.com/a-schaefers/claudes-workbench": {
    "id": "D19",
@@ -1715,6 +1717,9 @@
     },
     {
      "at": "2026-12-27T21:00:31-05:00"
+    },
+    {
+     "at": "2026-12-31T05:00:38-05:00"
     }
    ],
    "replies": [],
@@ -1732,6 +1737,9 @@
     },
     {
      "at": "2026-12-27T19:00:28-05:00"
+    },
+    {
+     "at": "2026-12-31T08:00:38-05:00"
     }
    ],
    "replies": [],

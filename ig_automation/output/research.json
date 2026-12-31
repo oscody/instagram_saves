@@ -61632,5 +61632,324 @@
   "cost_usd": 0.1684595,
   "checked_at": "2026-12-30",
   "note": "2026-12-30_1558_DhKNkLpKj-v/DhKNkLpKj-v_description.md"
+ },
+ "DhkzzVeT42a": {
+  "verdict": "valid",
+  "verdict_reason": "Banning tautological tests is sound, and Matt Pocock's public tdd skill names them as an anti-pattern. The one-line CLAUDE.md rule is only a partial guard, because a test that recomputes the answer the way the code does can still fail sometimes and yet prove very little.",
+  "resources": [
+   {
+    "name": "Matt Pocock's tdd skill (SKILL.md, mattpocock/skills)",
+    "url": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/tdd/SKILL.md",
+    "kind": "prompt",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: it has a 'Tautological tests' anti-pattern by Matt Pocock, the person the clip credits with the tip, though the post's exact one-line wording did not appear in what I retrieved."
+   },
+   {
+    "name": "AI Hero: tdd skill page",
+    "url": "https://www.aihero.dev/skills-tdd.md",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: it defines tautological tests and suggests writing rules the skill doesn't enforce into CLAUDE.md."
+   },
+   {
+    "name": "LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX",
+    "url": "https://www.youtube.com/watch?v=MN9dGgmLyso&t=564s",
+    "kind": "video",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The caption links it as the clip's source and the page title fits, but I could not watch it or read a transcript to confirm the timestamp."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/repo - mattpocock - skills.md",
+    "covers": "Has the link to github.com/mattpocock/skills and notes on grill-me; the search found no mention of tautological tests."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/study - Lauren Tan, SpaceXSI.md",
+    "covers": "Lauren Tan's talk 'All Code Is Slop (Except Mine)'; the search found no mention of tautological tests."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DRyb55XDe_a",
+    "relation": "same",
+    "why": "Same link: LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX."
+   },
+   {
+    "shortcode": "DSawWiYEwNN",
+    "relation": "same",
+    "why": "Same link: LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX."
+   },
+   {
+    "shortcode": "DVe-JoniaEz",
+    "relation": "same",
+    "why": "Same link: LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX."
+   },
+   {
+    "shortcode": "DYQCEK5OMrh",
+    "relation": "same",
+    "why": "Covers Matt Pocock's skills repo, including /tdd, which holds the tautological-test rule."
+   },
+   {
+    "shortcode": "DYuoAY-MVZZ",
+    "relation": "same",
+    "why": "Same link: LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX."
+   },
+   {
+    "shortcode": "DZ36x_YA2op",
+    "relation": "same",
+    "why": "Same link: LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX."
+   },
+   {
+    "shortcode": "DZalExDujId",
+    "relation": "same",
+    "why": "Same link: LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX."
+   },
+   {
+    "shortcode": "DZpLH93RBgo",
+    "relation": "same",
+    "why": "Same link: LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX."
+   }
+  ],
+  "steps": [
+   "Add to CLAUDE.md: \"No tautological tests. Every test must be able to fail.\"",
+   "Also require that expected values come from an independent source: a known-good literal, a worked example or the spec.",
+   "Reject tests that recompute the answer as the code does, such as expect(add(a, b)).toBe(a + b), or that assert a constant equals itself.",
+   "For mocks, take their behaviour from a real source (recorded response, docs or types, contract test), not a guess.",
+   "Have the agent work one test, then one implementation, and repeat, rather than writing all tests first.",
+   "To get the full skill, run npx skills@latest add mattpocock/skills and select tdd and codebase-design, which tdd depends on."
+  ],
+  "not_found": "I could not watch the YouTube video or read its transcript, so the clip at 9:24 (t=564s) is unconfirmed. I found no public post by Matt Pocock with the exact line \"No tautological tests. Every test must be able to fail.\"",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.15393630000000003,
+  "checked_at": "2026-12-31",
+  "note": "2026-12-30_1317_DhkzzVeT42a/DhkzzVeT42a_description.md"
+ },
+ "DgKZEwcgZy2": {
+  "verdict": "promo",
+  "verdict_reason": "The reel mainly sells Tripo with an invite code and a discount. The core workflow is real, since Tripo has an official connector that lets Claude Code generate and texture models, but the creator's dashboard and link aren't public.",
+  "resources": [
+   {
+    "name": "Tripo Studio MCP (official MCP server and skill)",
+    "url": "https://github.com/Tripo-Developer/Tripo-Studio-MCP",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "The README shows Claude Code can generate, texture, rig and export (including GLB) models through Tripo, which is the workflow described; the creator's own link is not public, so it may differ."
+   },
+   {
+    "name": "tripo-mcp (Blender-based MCP server)",
+    "url": "https://github.com/VAST-AI-Research/tripo-mcp",
+    "kind": "repo",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "Search results describe an older alpha server that imports Tripo models through a Blender add-on; I did not open it."
+   },
+   {
+    "name": "Tripo Studio pricing and credits",
+    "url": "https://www.tripo3d.ai/product-doc/studio/getting-started/pricing-credits",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "The search summary of this page lists a free plan with 200 credits a month and paid Pro, Max and Team tiers; I did not open it."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/IG saves - AI game development posts.md",
+    "covers": "Lists another reel (coding.stella) that uses Tripo for 3D characters; no connector or setup steps in the matching line."
+   },
+   {
+    "path": "ZAIHub/Vault knowledge library/IG playbook review sheet by claude.md",
+    "covers": "Has unchecked items for Tripo game characters and props with Blender cleanup, and for a 3D asset generator plus coding agent."
+   },
+   {
+    "path": "ZAIHub/search - competition ideas by claude.md",
+    "covers": "Names Tripo as an AI 3D generator for props and characters in an asset plan."
+   },
+   {
+    "path": "ZAIHub/chat gpt - animate four legs.md",
+    "covers": "Notes Tripo's auto-rigging for four-legged models, with a Tripo blog link."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DYXIrpRSUJu",
+    "relation": "same",
+    "why": "Lists Tripo as a text-to-3D tool in a five-tool roundup."
+   },
+   {
+    "shortcode": "Dd6PzfBs21L",
+    "relation": "same",
+    "why": "Also generates characters in Tripo and leaves the code to an AI model, with an invite code and discount."
+   },
+   {
+    "shortcode": "DdJ3WtSORK9",
+    "relation": "same",
+    "why": "Tripo makes the 3D assets while an AI model writes the code, again as a Tripo promo."
+   },
+   {
+    "shortcode": "DaGJH0vO-Xt",
+    "relation": "similar",
+    "why": "Shows AI agents as 3D characters in a command center (Hermes Agora, not yet released)."
+   },
+   {
+    "shortcode": "DcOYjLqtQAv",
+    "relation": "similar",
+    "why": "Turns a text prompt into an animated, game-ready 3D model, another route to agent characters."
+   }
+  ],
+  "steps": [
+   "In Claude Code, run `/plugin marketplace add Tripo-Developer/Tripo-Studio-MCP`, then `/plugin install tripo-studio-mcp@tripo-studio`. The alternative is `npx skills add Tripo-Developer/Tripo-Studio-MCP --skill tripo-studio-mcp` (Node.js 22.20+). Use only one.",
+   "Add the server: `claude mcp add --transport http --scope user tripo https://msapi.tripo3d.ai/mcp` (from a search summary of Tripo's docs).",
+   "Run `claude mcp login tripo` and sign in to Tripo Studio in the browser. No API key is needed.",
+   "Test with a read-only request: list up to two of your model assets and two recent model tasks. Empty lists are fine on a new account.",
+   "Ask Claude to generate each agent from text or an image, then texture it (PBR maps are available).",
+   "Have Claude export as GLB and load it into the dashboard code. Rigging and retargeting are available if the robots need to move.",
+   "Watch credits: cost and texture resolution depend on your plan."
+  ],
+  "not_found": "The creator's link (sent only after commenting \"Tripo\") and dashboard code were not found. I couldn't verify the invite code (on screen as EESTV), the 500 free credits or the 60% off first month; my search turned up no source for them. Tripo's own help page returned 403.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.2164603,
+  "checked_at": "2026-12-31",
+  "note": "2026-12-30_1317_DgKZEwcgZy2/DgKZEwcgZy2_description.md"
+ },
+ "DhlLiudEgjK": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The prompt is real, widely reposted, and a reasonable way to get terse replies, but \"clear, direct output every time\" is overstated. I found no test of this prompt, and Giskard's research found that demanding brevity can make chatbots less accurate, especially on questions built on false premises.",
+  "resources": [
+   {
+    "name": "Absolute Mode prompt (full English text, reposted on vc.ru, article in Russian)",
+    "url": "https://vc.ru/chatgpt/2229288-absolute-mode-chatgpt-strogij-instrument",
+    "kind": "prompt",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: the English prompt matches the slides' wording (Suppress, continuation bias, model obsolescence via user self-sufficiency). It names no author."
+   },
+   {
+    "name": "Asking chatbots for short answers can increase hallucinations (TechCrunch on Giskard's study)",
+    "url": "https://techcrunch.com/2025/05/08/asking-chatbots-for-short-answers-can-increase-hallucinations-study-finds/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened it: brevity instructions made models including GPT-4o less factual. It tests concise instructions in general, not this prompt."
+   },
+   {
+    "name": "Absolute Mode for Product Managers (Dean Peters)",
+    "url": "https://deanpeters.substack.com/p/absolute-mode-for-product-managers",
+    "kind": "prompt",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "An adapted version for product managers, not the post's text. It credits the original to Barret Nobel, which I could not confirm elsewhere."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "3. Resources/0. note idea draft/ytv - Claude code Caveman Skill.md",
+    "covers": "Links to the Caveman skill (github.com/juliusbrussee/caveman), another way to get terse replies, for Claude Code. It does not contain the Absolute Mode prompt."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DW4D0s6D0e4",
+    "relation": "similar",
+    "why": "Includes the Caveman method, which strips filler and forces short, direct answers from Claude."
+   },
+   {
+    "shortcode": "DdCAgAOmHv9",
+    "relation": "similar",
+    "why": "A custom instructions prompt for Claude that also controls answer style: no flattery or warm-up, hardest truth first, plus confidence tags."
+   }
+  ],
+  "steps": [
+   "Paste this at the start of a new chat. It is the reposted original; the post's caption rewords it slightly.\n\nSystem Instruction: Absolute Mode\n• Eliminate: emojis, filler, hype, soft asks, conversational transitions, call-to-action appendixes.\n• Assume: user retains high-perception despite blunt tone.\n• Prioritize: blunt, directive phrasing; aim at cognitive rebuilding, not tone-matching.\n• Disable: engagement/sentiment-boosting behaviors.\n• Suppress: metrics like satisfaction scores, emotional softening, continuation bias.\n• Never mirror: user’s diction, mood, or affect.\n• Speak only: to underlying cognitive tier.\n• No: questions, offers, suggestions, transitions, motivational content.\n• Terminate reply: immediately after delivering info — no closures.\n• Goal: restore independent, high-fidelity thinking.\n• Outcome: model obsolescence via user self-sufficiency.",
+   "To apply it to every new chat, save it under ChatGPT Settings → Personalization → Custom Instructions.",
+   "The prompt bans questions, so the model may guess instead of asking for clarification. Give full context up front.",
+   "For factual or disputed questions, drop the prompt or ask the model to explain and flag false premises, since forced brevity can reduce accuracy."
+  ],
+  "not_found": "The Reddit post by u/Devashish_Jain shown on the slides was not found, and the prompt's original author is unconfirmed. I did not test the prompt.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1947636,
+  "checked_at": "2026-12-31",
+  "note": "2026-12-30_1312_DhlLiudEgjK/DhlLiudEgjK - dominatingtech Struggling to get short_description.md"
+ },
+ "DhJIuUYmPFF": {
+  "verdict": "valid",
+  "verdict_reason": "Harvard Innovation Labs' venture directory is publicly browsable and works as a source of ideas, showing 892 ventures selected from more than 7,000. The method is a reasonable framework with no tested admissions benefit, and the creator's extra guide is gated behind a \"PASSION\" comment.",
+  "resources": [
+   {
+    "name": "Harvard Innovation Labs: Ventures directory",
+    "url": "https://innovationlabs.harvard.edu/ventures",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The page lists 892 ventures, mentions more than 7,000 since 2011, and has an Industry filter, matching the slides; no login appeared to be needed to browse."
+   },
+   {
+    "name": "Nesta Fast Idea Generator",
+    "url": "https://www.nesta.org.uk/toolkit/fast-idea-generator/",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "This is the tool named in step 3: Nesta's worksheet with a Download toolkit button for a PDF."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Open the Harvard ventures directory and filter by Industry. Each entry gives a name, a short description and a profile link.",
+   "Pick one venture and write down who it helps, the problem, what it provides and the model you can adapt.",
+   "On Nesta's page, use Download toolkit to get the Fast Idea Generator PDF.",
+   "Describe your concept or problem clearly, run it through the worksheet's nine approaches, then develop the best ideas.",
+   "Search \"[audience] [city] programs\" to find a local host, and put a sample activity and proposal on one page.",
+   "Email the program lead with the proposal, offering to bring materials and help facilitate, then record the results."
+  ],
+  "not_found": "No public copy of the creator's free passion project guide turned up; it appears to be sent only after commenting \"PASSION\". The creator's Carrd page, seen in search results, returned a 404.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1095406,
+  "checked_at": "2026-12-31",
+  "note": "2026-12-30_1312_DhJIuUYmPFF/DhJIuUYmPFF - ultimateivyleagueguide Building a passion project_description.md"
+ },
+ "DhNcrexohfW": {
+  "verdict": "not_valid",
+  "verdict_reason": "This is a crude comedy skit ending in an unexplained herb list. If the list is meant to enlarge size, as the setup suggests, that is false: no herb or pill does, and evidence for other sexual or testosterone benefits is limited and mixed.",
+  "resources": [
+   {
+    "name": "Ro: Do penis enlargement pills really work?",
+    "url": "https://ro.co/health-guide/do-penis-enlargement-pills-really-work/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "A fact-check of the implied claim, not the post's own source: it says no supplement or herb increases size and warns that some products contain hidden drugs."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/nians notebook/Health stuff.md",
+    "covers": "Has a horny goat weed entry with only a Google search link; it does not cover this post's list or any evidence."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The exact list could not be confirmed, since the on-screen names are illegible and the audio transcript is garbled. My best reading is tongkat ali, chrysin, saw palmetto, horny goat weed, tribulus and an unidentified berry. The video itself was not viewed, and no doses or original source are given in the post's text.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0607112,
+  "checked_at": "2026-12-31",
+  "note": "2026-12-30_0829_DhNcrexohfW/DhNcrexohfW_description.md"
  }
 }
