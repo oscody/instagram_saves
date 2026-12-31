@@ -37,3 +37,24 @@ Salmon with Rice + a Salad
 Cherry + Peach Lemonade
 
 Listen, Get on your zoom NOW because this is the spot to be at 🔥!
+
+## Research
+
+* Verdict: Valid. Supreme Empanadas is a real restaurant in South Ozone Park, Queens, and its own site lists several of the items praised in the post, including lamb chop, rasta pasta, chopped cheese and salmon. The taste claims are the creator's opinion, and I couldn't confirm that it is still open today.
+* Checked: 2026-12-31 by claude-sonnet-5-6
+
+### Resources
+
+* [Supreme Empanadas (official site), 137-32 Rockaway Blvd, South Ozone Park, NY 11436 (supremeempanada.com)](https://supremeempanada.com): page, found by search, verified, high confidence. The site shows the @supremeempanadas handle tagged in the post and lists lamb chop, rasta pasta, chopped cheese and jerk chicken empanadas.
+* [Supreme Empanadas listing on Restaurantji (restaurantji.com)](https://www.restaurantji.com/ny/queens/supreme-empanadas-/): page, found by search, verified, high confidence. Same name and address as the official site, with lamb chop and rasta pasta empanadas; it shows 184 ratings.
+
+### Key steps
+
+1. Go to 137-32 Rockaway Blvd, South Ozone Park, Queens, or order through supremeempanada.com.
+2. Call before going: (718) 374-3318 is on the listings, but the official site also shows (769) 301-9094.
+3. Listed hours: Mon–Thu 9am–11pm, Fri 9am–midnight, Saturday 24 hours, Sunday listed as 12:00 AM–10pm. Another listing (ezCater) shows 10am–7:30pm daily.
+4. Creator's picks: lamb chop and surf & turf empanadas, lemon pepper wings (served wet), salmon with supreme sauce.
+
+### Not found
+
+No closure notice and no recent dated reviews, so current open status is unconfirmed. I did not see surf & turf, the wet lemon pepper wings, the peach or cherry lemonade, or vegan options on the pages I opened. The vault mentions this creator only for other posts.

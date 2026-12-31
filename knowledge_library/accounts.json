@@ -4427,17 +4427,16 @@
    "recent": 1,
    "first_saved": "2024-05-10",
    "last_saved": "2026-11-17",
-   "valid": 1,
-   "useful": 2,
+   "valid": 2,
+   "useful": 3,
    "noise": 0,
    "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Valid": 1,
-    "Partly valid": 1,
-    "Not researched": 1
+    "Valid": 2,
+    "Partly valid": 1
    },
    "topics": [],
    "posts": [
@@ -22250,14 +22249,14 @@
    "first_saved": "2024-05-07",
    "last_saved": "2024-05-07",
    "valid": 0,
-   "useful": 0,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Partly valid": 1
    },
    "topics": [],
    "posts": [
@@ -23691,6 +23690,31 @@
      "shortcode": "Ddl4fGEzDS0",
      "saved": "2026-09-22",
      "note": "2026-09-22_1937_Ddl4fGEzDS0/Ddl4fGEzDS0 - Comment 4d to learn how to do this Im starting to_description.md"
+    }
+   ]
+  },
+  {
+   "account": "billion_dollar_lion",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-04-20",
+   "last_saved": "2024-04-20",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "CHTuLBdBW_N",
+     "saved": "2024-04-20",
+     "note": "2024-04-20_1514_CHTuLBdBW_N/CHTuLBdBW_N_description.md"
     }
    ]
   },
@@ -27355,13 +27379,13 @@
    "last_saved": "2024-05-06",
    "valid": 0,
    "useful": 0,
-   "noise": 0,
-   "useful_share": null,
+   "noise": 1,
+   "useful_share": 0.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Promo": 1
    },
    "topics": [],
    "posts": [
@@ -27481,6 +27505,31 @@
    ]
   },
   {
+   "account": "girlonthego.nyc",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-04-23",
+   "last_saved": "2024-04-23",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C5Q7SCrg5dV",
+     "saved": "2024-04-23",
+     "note": "2024-04-23_1828_C5Q7SCrg5dV/C5Q7SCrg5dV - Gatekeeping should be against the law SOMETIMES_description.md"
+    }
+   ]
+  },
+  {
    "account": "gozie.okenu",
    "saves": 1,
    "recent": 0,
@@ -27508,6 +27557,31 @@
    ]
   },
   {
+   "account": "gradgirlmarketing",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-04-23",
+   "last_saved": "2024-04-23",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C5n650nNA5z",
+     "saved": "2024-04-23",
+     "note": "2024-04-23_1119_C5n650nNA5z/C5n650nNA5z - Questions you should be asking at the end of your_description.md"
+    }
+   ]
+  },
+  {
    "account": "greatbungeecompany",
    "saves": 1,
    "recent": 0,
@@ -27531,6 +27605,31 @@
      "shortcode": "DZY2XEjNX7d",
      "saved": "2026-07-20",
      "note": "2026-07-20_0008_DZY2XEjNX7d/DZY2XEjNX7d - She owns this Come join us Rain or shine weve got_description.md"
+    }
+   ]
+  },
+  {
+   "account": "greatnest.ent",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-04-23",
+   "last_saved": "2024-04-23",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C6HMGYirzXl",
+     "saved": "2024-04-23",
+     "note": "2024-04-23_1832_C6HMGYirzXl/C6HMGYirzXl - The party name ranging Bull_description.md"
     }
    ]
   },
@@ -29445,6 +29544,31 @@
    ]
   },
   {
+   "account": "jes_s758",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-04-22",
+   "last_saved": "2024-04-22",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C5cByXkLHtr",
+     "saved": "2024-04-22",
+     "note": "2024-04-22_0655_C5cByXkLHtr/C5cByXkLHtr - LOVE_description.md"
+    }
+   ]
+  },
+  {
    "account": "jessesaah",
    "saves": 1,
    "recent": 0,
@@ -29558,13 +29682,13 @@
    "last_saved": "2024-05-05",
    "valid": 0,
    "useful": 0,
-   "noise": 0,
-   "useful_share": null,
+   "noise": 1,
+   "useful_share": 0.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Promo": 1
    },
    "topics": [],
    "posts": [
@@ -32000,6 +32124,31 @@
      "shortcode": "Dc9jxR_PuFg",
      "saved": "2026-09-08",
      "note": "2026-09-08_1400_Dc9jxR_PuFg/Dc9jxR_PuFg - Anything else I missed on this list_description.md"
+    }
+   ]
+  },
+  {
+   "account": "millennialwifehood",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-04-22",
+   "last_saved": "2024-04-22",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C5T2NdtO_bK",
+     "saved": "2024-04-22",
+     "note": "2024-04-22_0002_C5T2NdtO_bK/C5T2NdtO_bK - One technique that can help cultivate intimacy is_description.md"
     }
    ]
   },
@@ -38734,6 +38883,31 @@
    ]
   },
   {
+   "account": "varahhaa",
+   "saves": 1,
+   "recent": 0,
+   "first_saved": "2024-04-23",
+   "last_saved": "2024-04-23",
+   "valid": 0,
+   "useful": 0,
+   "noise": 0,
+   "useful_share": null,
+   "fun": 0,
+   "gated": 0,
+   "not_found": 0,
+   "verdicts": {
+    "Not researched": 1
+   },
+   "topics": [],
+   "posts": [
+    {
+     "shortcode": "C5heDHTvwm3",
+     "saved": "2024-04-23",
+     "note": "2024-04-23_1046_C5heDHTvwm3/C5heDHTvwm3 - DOWN HERE_description.md"
+    }
+   ]
+  },
+  {
    "account": "veganmikes",
    "saves": 1,
    "recent": 0,
@@ -38843,15 +39017,15 @@
    "recent": 0,
    "first_saved": "2024-05-11",
    "last_saved": "2024-05-11",
-   "valid": 0,
-   "useful": 0,
+   "valid": 1,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Valid": 1
    },
    "topics": [],
    "posts": [

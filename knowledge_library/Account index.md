@@ -1,11 +1,11 @@
 # Account index
 
-Built 2026-12-31 by `ig_automation/accounts.py` from 2034 posts across 1389 accounts.
+Built 2026-12-31 by `ig_automation/accounts.py` from 2041 posts across 1396 accounts.
 
 * **Useful** is the share of researched posts with a Valid or Partly valid verdict, out of the posts that had something to find. **Fun** posts (verdict Nothing to find: music, comedy, personal) are not counted against it.
 * **Comment to get it** counts posts that only send the resource after a comment or DM, and that research could not find anywhere else (from `ig_automation/output/dead_ends.json`).
 * **Last 90 days** counts saves since 2026-10-02.
-* 260 accounts have 2 or more saves and are listed below. 1129 accounts have a single save (see `accounts.json`).
+* 260 accounts have 2 or more saves and are listed below. 1136 accounts have a single save (see `accounts.json`).
 
 ## Best sources
 
@@ -220,7 +220,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [cooper.simson](https://instagram.com/cooper.simson/) | 3 | 1 | 67% | 1 | 1 | 0 | 0 | 2026-10-16 | Coding Agent Configuration and Workflows, AI Services and Business Automation |
 | [deonnahodges](https://instagram.com/deonnahodges/) | 3 | 1 | 100% | 2 | 0 | 0 | 0 | 2026-10-08 | Web and App Development Practices, AI and Machine Learning Study Resources |
 | [dj_prime_1](https://instagram.com/dj_prime_1/) | 3 | 1 |  | 0 | 0 | 0 | 3 | 2026-11-17 | Music, DJ and Dance |
-| [goodeatsonlynyc](https://instagram.com/goodeatsonlynyc/) | 3 | 1 | 100% | 1 | 0 | 0 | 0 | 2026-11-17 |  |
+| [goodeatsonlynyc](https://instagram.com/goodeatsonlynyc/) | 3 | 1 | 100% | 2 | 0 | 0 | 0 | 2026-11-17 |  |
 | [jaeriddleanime](https://instagram.com/jaeriddleanime/) | 3 | 1 | 100% | 1 | 0 | 0 | 1 | 2026-11-06 | Anime, Manga, Comics and Webnovels |
 | [jerryjhlee](https://instagram.com/jerryjhlee/) | 3 | 1 | 100% | 2 | 0 | 0 | 0 | 2026-11-17 |  |
 | [kendallxcel](https://instagram.com/kendallxcel/) | 3 | 1 |  | 0 | 0 | 0 | 3 | 2026-10-26 | Music, DJ and Dance |

@@ -29,3 +29,12 @@ Amazon Discount Codes - May 5
 #DealiciousDeals
 #DiscountDelights
 #PromoParadise
+
+## Research
+
+* Verdict: Promo. This is a roundup of Amazon deals with promo codes from May 5, 2024, with no guide or tool behind it. The codes and prices were time-limited and are very likely expired; I could not check them.
+* Checked: 2026-12-31 by claude-sonnet-5-6
+
+### Not found
+
+The caption, transcript and on-screen text give no product links or readable codes. One web search found no public page for founditcheaper1, and the vault and saved posts had nothing else on this creator.

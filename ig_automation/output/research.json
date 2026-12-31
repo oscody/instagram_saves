@@ -62124,5 +62124,216 @@
   "cost_usd": 0.0890199,
   "checked_at": "2026-12-31",
   "note": "2024-05-19_1115_C6aWPP8rJhG/C6aWPP8rJhG - Ooooh these go deep_description.md"
+ },
+ "C6oOuG9ONl9": {
+  "verdict": "valid",
+  "verdict_reason": "These are sound, standard open-ended discovery questions, and a Demandbase and 30MPC guide teaches two of them in nearly the same words. The promise that you will \"always\" get a story is overstated; the guide says \"almost always\".",
+  "resources": [
+   {
+    "name": "Six Question Frameworks to Uncover Hidden Deal Killers (Demandbase x 30 Minutes to President's Club)",
+    "url": "https://www.demandbase.com/wp-content/uploads/2024/08/Demandbase-30MPC-Six-Question-Frameworks-To-Uncover-Hidden-Deal-Killers-Report.pdf",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Its first 10 pages include asking what prompted the call and when the prospect realized it was a problem to get a story, as in the reel; it is a companion guide, not one the post links or names."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DWSY_aSD7E8",
+    "relation": "similar",
+    "why": "One of its Claude prompts generates five discovery-call questions to uncover a prospect's biggest time-wasters and what they cost."
+   }
+  ],
+  "steps": [
+   "Open on their reason for meeting: \"I'm sure you don't take every call that comes your way. What prompted you to jump on the call with us?\"",
+   "If they name no problem, ask a \"typically\" question: \"Typically people in your situation find either X or Y. To what extent do either of those resonate?\"",
+   "Once a problem surfaces, ask \"When did you realize that was a problem?\" to get a story that points to the business impact.",
+   "Map the answers as Situation, then Problem, then Impact.",
+   "Check why it is a problem for your contact, for the organization, and why it must be solved now.",
+   "Write the problem statement: \"Despite trying [failed solution], we still can't achieve [desired outcome]. That's because of [problem], costing us [negative outcome].\" If you can't fill it in, do more discovery.",
+   "To surface competitors without naming one, ask how you compare with what else they've seen, how they chose their decision criteria, and what the next evaluation steps are."
+  ],
+  "not_found": "No public source from the creator was found for the \"12 months from now\" question. I read only the first 10 pages of the guide, and did not open the creator's Instagram profile. No vault note covers these questions.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1728305,
+  "checked_at": "2026-12-31",
+  "note": "2024-05-11_1419_C6oOuG9ONl9/C6oOuG9ONl9 - Im with asking sellers what is your favorite_description.md"
+ },
+ "CvamDqPv7-p": {
+  "verdict": "valid",
+  "verdict_reason": "Supreme Empanadas is a real restaurant in South Ozone Park, Queens, and its own site lists several of the items praised in the post, including lamb chop, rasta pasta, chopped cheese and salmon. The taste claims are the creator's opinion, and I couldn't confirm that it is still open today.",
+  "resources": [
+   {
+    "name": "Supreme Empanadas (official site), 137-32 Rockaway Blvd, South Ozone Park, NY 11436",
+    "url": "https://supremeempanada.com",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The site shows the @supremeempanadas handle tagged in the post and lists lamb chop, rasta pasta, chopped cheese and jerk chicken empanadas."
+   },
+   {
+    "name": "Supreme Empanadas listing on Restaurantji",
+    "url": "https://www.restaurantji.com/ny/queens/supreme-empanadas-/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Same name and address as the official site, with lamb chop and rasta pasta empanadas; it shows 184 ratings."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Go to 137-32 Rockaway Blvd, South Ozone Park, Queens, or order through supremeempanada.com.",
+   "Call before going: (718) 374-3318 is on the listings, but the official site also shows (769) 301-9094.",
+   "Listed hours: Mon–Thu 9am–11pm, Fri 9am–midnight, Saturday 24 hours, Sunday listed as 12:00 AM–10pm. Another listing (ezCater) shows 10am–7:30pm daily.",
+   "Creator's picks: lamb chop and surf & turf empanadas, lemon pepper wings (served wet), salmon with supreme sauce."
+  ],
+  "not_found": "No closure notice and no recent dated reviews, so current open status is unconfirmed. I did not see surf & turf, the wet lemon pepper wings, the peach or cherry lemonade, or vegan options on the pages I opened. The vault mentions this creator only for other posts.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.09638380000000002,
+  "checked_at": "2026-12-31",
+  "note": "2024-05-10_0335_CvamDqPv7-p/CvamDqPv7-p - Everyone needs to get on their ZOOM right now_description.md"
+ },
+ "C3T2bHJSvJ2": {
+  "verdict": "partly_valid",
+  "verdict_reason": "All three sites exist and do roughly what the reel says, but Alison's certificates cost money (only the courses are free) and Kickresume's pricing table leaves the AI resume checker out of the free plan. The site is spelled Alison, not \"Allison\".",
+  "resources": [
+   {
+    "name": "Kickresume ATS Resume Checker",
+    "url": "https://www.kickresume.com/en/resume-checker/",
+    "kind": "tool",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The page describes uploading a resume, comparing it with successful resumes, scoring it and listing fixes; the pricing page (kickresume.com/en/pricing/) shows no checker on the free plan, with paid plans from $8/month billed yearly. The vault already has the kickresume.com home link."
+   },
+   {
+    "name": "Alison",
+    "url": "https://alison.com",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The site now advertises 6,000+ free courses (the reel said over 4,000), and its pricing page shows certificates and diplomas are optional paid purchases."
+   },
+   {
+    "name": "Picofme.io",
+    "url": "https://picofme.io",
+    "kind": "tool",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The site is an AI profile picture maker where you upload a photo, it removes the background and adds styles; its FAQ says it is entirely free."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/AI/Learning - AI Tools.md",
+    "covers": "Has the bare kickresume.com link, next to rezi.ai and other resume links; nothing on Alison or Picofme."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DToE52PiELc",
+    "relation": "similar",
+    "why": "A prompt chain that scores a resume as a recruiter would and runs an ATS check."
+   },
+   {
+    "shortcode": "DWg4h7Cko9R",
+    "relation": "similar",
+    "why": "Has a Claude prompt that checks a resume for ATS fit and estimates a score."
+   },
+   {
+    "shortcode": "Dc9td67iHx6",
+    "relation": "similar",
+    "why": "Includes a ChatGPT prompt that turns your photo into a LinkedIn headshot."
+   },
+   {
+    "shortcode": "DeVIz_uS06F",
+    "relation": "similar",
+    "why": "Uses a panel of Claude reviewers to critique a resume."
+   },
+   {
+    "shortcode": "DfZ6wM7uT91",
+    "relation": "similar",
+    "why": "Lists free online courses with free certificates, the thing the reel claims Alison offers."
+   }
+  ],
+  "steps": [
+   "Resume: upload your file to the Kickresume resume checker to get a score and a list of fixes. Expect to need a paid plan; students and teachers can apply for free premium.",
+   "Courses: enrol and study on alison.com for free. Check the certificate price before you start if you need proof of completion.",
+   "Profile picture: upload a well-lit photo with a contrasting background to picofme.io, pick a background or outline, and save it."
+  ],
+  "not_found": "Exact Alison certificate prices are not listed on its pricing page. I did not upload anything to Kickresume or Picofme, so their output and any limits at upload are untested.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1257441,
+  "checked_at": "2026-12-31",
+  "note": "2024-05-07_0827_C3T2bHJSvJ2/C3T2bHJSvJ2 - 3 websites i wish i knew earlier_description.md"
+ },
+ "C6maMSIJYxj": {
+  "verdict": "promo",
+  "verdict_reason": "This is a roundup of Amazon deals with promo codes from May 5, 2024, with no guide or tool behind it. The codes and prices were time-limited and are very likely expired; I could not check them.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The caption, transcript and on-screen text give no product links or readable codes. One web search found no public page for founditcheaper1, and the vault and saved posts had nothing else on this creator.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0411111,
+  "checked_at": "2026-12-31",
+  "note": "2024-05-06_1235_C6maMSIJYxj/C6maMSIJYxj - Amazon Discount Codes May 5_description.md"
+ },
+ "C4vhKQ_A5Ti": {
+  "verdict": "promo",
+  "verdict_reason": "This is an ad for JobTest.org, a real career test with paid reports. The \"over 3 million professionals\" claim is unsupported: the site itself gives figures from 300,000 to over a million, and I saw no validation study for its machine learning matching.",
+  "resources": [
+   {
+    "name": "JobTest.org career test",
+    "url": "https://jobtest.org",
+    "kind": "product",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The site offers an online career test of under 20 minutes using machine learning, matching the reel; it is run by I Realign, Inc."
+   },
+   {
+    "name": "Bold.org review of the JobTest career test",
+    "url": "https://bold.org/blog/jobtest-career-test-review",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search summary reports 2023 report prices of $24.90 to $99.90 plus upgrades; the page itself returned HTTP 429."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DMaAkRozjvl",
+    "relation": "similar",
+    "why": "Promotes Google's free Career Dreamer tool, which also matches your background to career paths."
+   },
+   {
+    "shortcode": "DSSL_b2E3i4",
+    "relation": "similar",
+    "why": "Walkthrough of Google's free Career Dreamer for exploring career paths."
+   }
+  ],
+  "steps": [
+   "Go to jobtest.org and create an account, which is needed to take the test online.",
+   "Answer the multiple-choice questions on personality, preferences and experience (under 20 minutes, untimed).",
+   "Before paying, check the pricing page: a 2023 review listed reports at $24.90 to $99.90 plus upgrades, and the company has said a free report also exists.",
+   "For a free alternative, try Google Career Dreamer (https://grow.google/career-dreamer/, link taken from a saved post)."
+  ],
+  "not_found": "Current JobTest.org prices were not checked, and the Bold.org review could not be opened (HTTP 429). Nothing supports the \"over 3 million\" figure.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.065466,
+  "checked_at": "2026-12-31",
+  "note": "2024-05-05_0300_C4vhKQ_A5Ti/C4vhKQ_A5Ti_description.md"
  }
 }
