@@ -27,3 +27,34 @@ There are multiple slopes available for all skill sets; as beginners, we stuck t
 After you finish you can enjoy hot chocolate at Joe C’s, The Smores is great and it’ll keep your hands warm. 
 
 If you decide to take your date here don’t forget to let them know who sent you ❄️
+
+## Research
+
+* Verdict: Valid. Big SNOW is a real, year-round, real-snow indoor ski and snowboard resort inside American Dream, and its FAQ supports the advice to bring gloves and a hat. The praise of the slopes and date night is personal opinion, and one guide notes the slope is short; I could not confirm the Joe C's s'mores hot chocolate.
+* Checked: 2026-12-31 by claude-sonnet-5-6
+
+### Resources
+
+* [Big SNOW American Dream (official site) (bigsnowamericandream.com)](https://www.bigsnowamericandream.com/): page, found by search, verified, high confidence. The official site describes an indoor, real-snow, year-round ski and snow resort at American Dream, matching the post.
+* [Big SNOW SNOW Day Packages (bigsnowamericandream.com)](https://www.bigsnowamericandream.com/snow-day-packages/): product, found by search, verified, high confidence. The beginner rental bundle lists skis or board, outerwear, helmet and 2 hours on the slope for $99.99 plus tax, with gloves as a $12 add-on.
+* [Big SNOW FAQs (bigsnowamericandream.com)](https://www.bigsnowamericandream.com/faqs/): guide, found by search, verified, high confidence. The official FAQ covers clothing, gloves, online-only booking and arrival rules.
+
+### Already in IG saves
+
+* Same: Web: [Summer things to do in New Jersey list (instagram.com)](https://instagram.com/p/DaLq5z7p6Fc/) (`DaLq5z7p6Fc`). A New Jersey summer bucket list that includes Big SNOW at American Dream.
+* Same: Web: [Summer things to do in New Jersey (instagram.com)](https://instagram.com/p/DaLu4uIJu6s/) (`DaLu4uIJu6s`). A New Jersey attractions list that includes Big SNOW as an indoor ski and snow resort.
+
+### Key steps
+
+1. Book online in advance; there are no on-site ticket sales, sessions can sell out, and tickets are non-refundable and non-transferable.
+2. If you have no gear, pick the SNOW Day Rental Package (age 7+): $99.99 plus tax for skis or a board, jacket, pants, helmet and 2 hours on the slope. Weekends and holidays are priced separately.
+3. If you have your own gear, buy a 2-hour Slope Access ticket instead. A tourism guide listed $59.99 in December 2026 (seen only in search results).
+4. Bring gloves and a hat; gloves are not included (a $12 add-on, or buy them on site).
+5. Wear a synthetic or thermal base layer and wool or synthetic socks, and avoid cotton.
+6. Beginners can use the Terrain Based Learning areas and instructors included with the package.
+7. Arrive no more than 5 minutes before your reserved start time.
+8. Check the official hours page before going, since holiday hours differ (Dec 31 is listed as 10AM–6PM).
+
+### Not found
+
+Joe C's and its s'mores hot chocolate could not be confirmed from an official source. Regular opening hours were not on the pages I opened, and third-party listings disagree.

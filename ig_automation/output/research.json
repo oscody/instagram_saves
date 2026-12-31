@@ -62901,5 +62901,228 @@
   "cost_usd": 0.1629922,
   "checked_at": "2026-12-31",
   "note": "2024-04-14_0921_C5DtRDIoCmW/C5DtRDIoCmW - HIDDEN BARS IN NEW YORK PART 3_description.md"
+ },
+ "C5GP8Vkuw2k": {
+  "verdict": "partly_valid",
+  "verdict_reason": "The diner is real, and its own site says it is vegetarian and dates from 1972. \"First vegetarian diner\" is its own claim that I couldn't confirm, and it was not New York's first vegetarian restaurant: search results date one to 1895.",
+  "resources": [
+   {
+    "name": "Smile of the Beyond (official site)",
+    "url": "https://smileofthebeyond.com",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The opened site shows 8614 Parsons Blvd, Jamaica, Queens, and 'NYC's first vegetarian diner (est. 1972)', matching the reel; the link is also in your vault."
+   },
+   {
+    "name": "Smile of the Beyond on Yelp",
+    "url": "https://www.yelp.com/biz/smile-of-the-beyond-jamaica-4",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search summary shows the same address, a listing updated January 2026 and a note of new ownership; I did not open it."
+   },
+   {
+    "name": "Early vegetarian restaurants (Restaurant-ing through history)",
+    "url": "https://restaurant-ingthroughhistory.com/2015/03/15/early-vegetarian-restaurants-2",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Returned by the search on earlier New York vegetarian restaurants (1895 onward), which limits the 'first' claim; I did not open it."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/nians notebook/vegans delight notes.md",
+    "covers": "Only the bare link to smileofthebeyond.com in a list of vegan sites (2016), with no address or details."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "C-FnZIQR2if",
+    "relation": "similar",
+    "why": "Reviews vegan Mexican options at El Maguey in Sunset Park."
+   },
+   {
+    "shortcode": "DDGByeSpaJE",
+    "relation": "similar",
+    "why": "Recommends Anytime Kitchen, an all-vegan Korean restaurant in Koreatown."
+   },
+   {
+    "shortcode": "DGKTIGEA4Mm",
+    "relation": "similar",
+    "why": "Reviews Caravan of Dreams, a vegan restaurant in Manhattan."
+   },
+   {
+    "shortcode": "DbWigrviiN_",
+    "relation": "similar",
+    "why": "Recommends Aunts et Uncles, a vegan St. Lucian spot in Flatbush."
+   },
+   {
+    "shortcode": "DdPZ6d7s-Bo",
+    "relation": "similar",
+    "why": "Reviews Franchia Vegan Cafe, a fully vegan restaurant at 12 Park Ave."
+   }
+  ],
+  "steps": [
+   "Go to 8614 Parsons Blvd, Jamaica, Queens, NY 11432.",
+   "Hours on the official site: 8:30 am to 3:30 pm, closed Tuesday. It is a breakfast and lunch place, not a dinner spot.",
+   "Call (718) 739-7453 before going to confirm hours. The site also says it opens 'Monday through Sunday', which conflicts with the Tuesday closure."
+  ],
+  "not_found": "I couldn't confirm the \"first vegetarian diner\" title independently, or that the diner is open as of today. The frosted cookie crunch and the reel's menu items weren't checked.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.15261760000000002,
+  "checked_at": "2026-12-31",
+  "note": "2024-04-13_1554_C5GP8Vkuw2k/C5GP8Vkuw2k - Check out the first vegetarian diner in New York_description.md"
+ },
+ "C0hjEr8RVsa": {
+  "verdict": "valid",
+  "verdict_reason": "Big SNOW is a real, year-round, real-snow indoor ski and snowboard resort inside American Dream, and its FAQ supports the advice to bring gloves and a hat. The praise of the slopes and date night is personal opinion, and one guide notes the slope is short; I could not confirm the Joe C's s'mores hot chocolate.",
+  "resources": [
+   {
+    "name": "Big SNOW American Dream (official site)",
+    "url": "https://www.bigsnowamericandream.com/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official site describes an indoor, real-snow, year-round ski and snow resort at American Dream, matching the post."
+   },
+   {
+    "name": "Big SNOW SNOW Day Packages",
+    "url": "https://www.bigsnowamericandream.com/snow-day-packages/",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The beginner rental bundle lists skis or board, outerwear, helmet and 2 hours on the slope for $99.99 plus tax, with gloves as a $12 add-on."
+   },
+   {
+    "name": "Big SNOW FAQs",
+    "url": "https://www.bigsnowamericandream.com/faqs/",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official FAQ covers clothing, gloves, online-only booking and arrival rules."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "DaLq5z7p6Fc",
+    "relation": "same",
+    "why": "A New Jersey summer bucket list that includes Big SNOW at American Dream."
+   },
+   {
+    "shortcode": "DaLu4uIJu6s",
+    "relation": "same",
+    "why": "A New Jersey attractions list that includes Big SNOW as an indoor ski and snow resort."
+   }
+  ],
+  "steps": [
+   "Book online in advance; there are no on-site ticket sales, sessions can sell out, and tickets are non-refundable and non-transferable.",
+   "If you have no gear, pick the SNOW Day Rental Package (age 7+): $99.99 plus tax for skis or a board, jacket, pants, helmet and 2 hours on the slope. Weekends and holidays are priced separately.",
+   "If you have your own gear, buy a 2-hour Slope Access ticket instead. A tourism guide listed $59.99 in December 2026 (seen only in search results).",
+   "Bring gloves and a hat; gloves are not included (a $12 add-on, or buy them on site).",
+   "Wear a synthetic or thermal base layer and wool or synthetic socks, and avoid cotton.",
+   "Beginners can use the Terrain Based Learning areas and instructors included with the package.",
+   "Arrive no more than 5 minutes before your reserved start time.",
+   "Check the official hours page before going, since holiday hours differ (Dec 31 is listed as 10AM–6PM)."
+  ],
+  "not_found": "Joe C's and its s'mores hot chocolate could not be confirmed from an official source. Regular opening hours were not on the pages I opened, and third-party listings disagree.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.12470790000000001,
+  "checked_at": "2026-12-31",
+  "note": "2024-04-13_1552_C0hjEr8RVsa/C0hjEr8RVsa - Anybody wanna do Christmas caroling We singing_description.md"
+ },
+ "C5LMF5oSDpj": {
+  "verdict": "promo",
+  "verdict_reason": "This is a shop advert for Gadgetthrough.com that shows a sink stopper and mesh strainer and makes no real claim or how-to. The store is online, but I did not find the product on it.",
+  "resources": [
+   {
+    "name": "Gadget Through (online shop)",
+    "url": "https://gadgetthrough.com",
+    "kind": "page",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "low",
+    "evidence": "The caption names this site and it loads as a gadget shop, but no drain stopper or strainer appeared in the part of the page read."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The exact product, its price and a direct link. I read only the first half of the homepage, and the site search for \"drain\" returned no listings in the fetched text. The story or highlight link was not checked.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0346292,
+  "checked_at": "2026-12-31",
+  "note": "2024-04-12_0921_C5LMF5oSDpj/C5LMF5oSDpj - Check Story Highlights for The link_description.md"
+ },
+ "C5duHWfgjOm": {
+  "verdict": "valid",
+  "verdict_reason": "The advice holds: First Round Review also says \"What's the culture like?\" is too shallow and recommends specific, example-seeking questions. The post itself gives only two questions.",
+  "resources": [
+   {
+    "name": "Realistic Recruiting: two work-culture interview questions (the post itself)",
+    "url": "https://instagram.com/reel/C5duHWfgjOm/",
+    "kind": "guide",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The two questions appear in the post's on-screen text as recorded in the saved note; I did not reopen the reel."
+   },
+   {
+    "name": "First Round Review: The 40 best questions to ask in an interview (how to go deeper than 'What's the culture like?')",
+    "url": "https://review.firstround.com/the-40-best-questions-to-ask-in-an-interview-how-to-go-deeper-than-whats-the-culture-like/",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "An independent article, not by the post's creator, that makes the same point and has questions on growth and employee-requested changes."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/Career Job/career Job Ask questions interview.md",
+    "covers": "A long list of questions for the interviewer, including culture, training and growth, plus a link to a Muse article on company-culture questions."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/interview - UpClear - Full Stack .Net Developer.md",
+    "covers": "Questions prepared for one interview, with a process and culture section, including one on engineering culture."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "C5n650nNA5z",
+    "relation": "similar",
+    "why": "A list of questions to ask the interviewer, including ones on professional growth and celebrating success."
+   },
+   {
+    "shortcode": "C6HJ2OmyuRe",
+    "relation": "similar",
+    "why": "Includes a ChatGPT prompt that writes 3-5 questions for the hiring manager from the job description."
+   },
+   {
+    "shortcode": "DF_vQvbg_P7",
+    "relation": "similar",
+    "why": "Includes a Claude prompt for 5-7 questions to ask the interviewer, using employee reviews."
+   }
+  ],
+  "steps": [
+   "Skip \"What's the culture like?\" and ask for specifics or an example.",
+   "Ask: \"How does the company encourage learning and growth?\"",
+   "Ask: \"Tell me about a suggestion an employee made that was implemented by the company/team.\"",
+   "From First Round: \"What is something that the company changed at the request of its employees that did not originate from an executive?\"",
+   "From First Round: \"How do you cultivate and foster individual contributor growth on the team?\""
+  ],
+  "not_found": "The Muse article linked in the vault note returned HTTP 403, so it was not checked. I did not search the creator's profile for more questions.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1609188,
+  "checked_at": "2026-12-31",
+  "note": "2024-04-09_0609_C5duHWfgjOm/C5duHWfgjOm - Stop asking whats the culture like on a job_description.md"
  }
 }

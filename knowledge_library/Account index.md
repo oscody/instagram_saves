@@ -382,7 +382,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [power.ai](https://instagram.com/power.ai/) | 2 | 0 | 100% | 1 | 0 | 0 | 0 | 2026-10-01 | AI Study, Analysis and Reflection Prompts, Coding Agent Configuration and Workflows |
 | [prettywiredbuilds](https://instagram.com/prettywiredbuilds/) | 2 | 0 | 50% | 0 | 0 | 1 | 0 | 2026-08-17 | Robotics Learning and Research |
 | [quantumdigest](https://instagram.com/quantumdigest/) | 2 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-08-06 | Spirituality, Philosophy and Personal Development Claims |
-| [realisticrecruiting](https://instagram.com/realisticrecruiting/) | 2 | 0 | 0% | 0 | 0 | 1 | 0 | 2025-02-13 |  |
+| [realisticrecruiting](https://instagram.com/realisticrecruiting/) | 2 | 0 | 50% | 1 | 0 | 1 | 0 | 2025-02-13 |  |
 | [reserve.nyc](https://instagram.com/reserve.nyc/) | 2 | 0 | 100% | 0 | 0 | 0 | 0 | 2025-04-09 |  |
 | [rollerbearding](https://instagram.com/rollerbearding/) | 2 | 0 | 100% | 1 | 0 | 0 | 0 | 2026-08-06 | Inline and Roller Skating |
 | [rosamichael.digital](https://instagram.com/rosamichael.digital/) | 2 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-10-01 | 3D Modeling and World Generation |

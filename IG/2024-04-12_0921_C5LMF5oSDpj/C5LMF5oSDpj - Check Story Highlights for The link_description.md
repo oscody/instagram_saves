@@ -44,3 +44,16 @@ Find it on 🌐 Gadgetthrough.com 🎀
 
 No copyright intended—DM for any inquiries
 #gadgets #appliances #usa
+
+## Research
+
+* Verdict: Promo. This is a shop advert for Gadgetthrough.com that shows a sink stopper and mesh strainer and makes no real claim or how-to. The store is online, but I did not find the product on it.
+* Checked: 2026-12-31 by claude-sonnet-5-6
+
+### Resources
+
+* [Gadget Through (online shop) (gadgetthrough.com)](https://gadgetthrough.com): page, in the post, not opened, low confidence. The caption names this site and it loads as a gadget shop, but no drain stopper or strainer appeared in the part of the page read.
+
+### Not found
+
+The exact product, its price and a direct link. I read only the first half of the homepage, and the site search for "drain" returned no listings in the fetched text. The story or highlight link was not checked.
