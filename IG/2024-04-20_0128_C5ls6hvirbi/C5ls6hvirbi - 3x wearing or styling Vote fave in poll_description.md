@@ -49,3 +49,20 @@ Boots @tods
 Glasses @rayban by @sunglasshut 
 
 Save for later & make sure to let me know which outfits I should do next ✨
+
+## Research
+
+* Verdict: Valid. This is a styling tip with a brand list, and both are in the post itself. Tucking the tee and adding a belt is a reasonable way to make an outfit look more styled, though that is a matter of taste.
+* Checked: 2026-12-31 by claude-sonnet-5-6
+
+### Resources
+
+* [noahaltink reel: 3 outfits, wearing vs styling (brand list in caption) (instagram.com)](https://instagram.com/reel/C5ls6hvirbi/): other, in the post, not opened, high confidence. The saved note's caption lists the brands for all three outfits; I worked from the note and did not open the reel.
+
+### Already in IG saves
+
+* Similar: Web: [Casual-chic outfits: wearing vs styling comparison (instagram.com)](https://instagram.com/p/C8Khz2Fia5B/) (`C8Khz2Fia5B`). Same creator's later wearing vs styling reel, with three casual-chic outfits and tips on tucking, socks and shoes.
+
+### Not found
+
+The caption names brands but not exact items or product links. One web search found no LTK, ShopMy or other outfit-link page for the creator, and the vault has no note on this post or creator.

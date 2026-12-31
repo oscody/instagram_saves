@@ -36,3 +36,28 @@ Written by claude-haiku-5-5.
 If you are looking to improve your style Comment “STYLE” and I will send you the link to my Spring Style Guide that will help you improve your outfits and confidence. This guide will be available for a limited time until 3/24. After that we won’t be selling it anymore. So make sure to get yours! 
 
 #menstyle #allblackoutfit #mensfashiontips
+
+## Research
+
+* Verdict: Valid. The reel gives its three tips in full, and they are sensible style opinion rather than testable fact. The "STYLE" comment leads to a paid Spring Style Guide, and the creator's official site still lists a guide by that name.
+* Checked: 2026-12-31 by claude-sonnet-5-6
+
+### Resources
+
+* [Trey Bryant official site (lists The Spring Style Guide and other seasonal guides) (treybryant.com)](https://treybryant.com/): product, found by search, verified, medium confidence. The site is Trey Bryant's and lists a Spring Style Guide as a paid PDF; it may be a newer edition than the 2024 one, and I saw no all-black advice on the page.
+* [Trey Bryant Ultimate Style Guide (treybryant.com)](https://treybryant.com/products/ultimate-style-guide): product, found by search, not opened, medium confidence. A related paid guide by the same creator, listed in search results at $55; the page returned HTTP 429, and it is not the Spring guide the post names.
+
+### Already in IG saves
+
+* Similar: Web: [How to Dress for the Club: Men's Outfit Tips (instagram.com)](https://instagram.com/p/C946c36g_jr/) (`C946c36g_jr`). Same creator's club-outfit reel, which also suggests an all-black collared or textured crochet shirt with black loafers.
+
+### Key steps
+
+1. Swap the basic black tee and jeans for a black textured polo, black trousers and black loafers.
+2. Add texture in any season: ribbed knit, corduroy or leather.
+3. Accessorize with a watch, bracelet, rings, chain or sunglasses; he prefers gold, but silver works.
+4. Only if you want the paid guide: go to treybryant.com, open "Shop all guides" and look for The Spring Style Guide.
+
+### Not found
+
+No free copy of the Spring Style Guide was found. I did not see its current price or a direct product link, and the 2024 edition offered until 3/24 could not be checked.

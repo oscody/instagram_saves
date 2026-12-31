@@ -62649,5 +62649,257 @@
   "cost_usd": 0.0718859,
   "checked_at": "2026-12-31",
   "note": "2024-04-20_0850_C59q5YJx5t8/C59q5YJx5t8 - Do bad review kill companies My main goal is_description.md"
+ },
+ "C5ls6hvirbi": {
+  "verdict": "valid",
+  "verdict_reason": "This is a styling tip with a brand list, and both are in the post itself. Tucking the tee and adding a belt is a reasonable way to make an outfit look more styled, though that is a matter of taste.",
+  "resources": [
+   {
+    "name": "noahaltink reel: 3 outfits, wearing vs styling (brand list in caption)",
+    "url": "https://instagram.com/reel/C5ls6hvirbi/",
+    "kind": "other",
+    "found_via": "post",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The saved note's caption lists the brands for all three outfits; I worked from the note and did not open the reel."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "C8Khz2Fia5B",
+    "relation": "similar",
+    "why": "Same creator's later wearing vs styling reel, with three casual-chic outfits and tips on tucking, socks and shoes."
+   }
+  ],
+  "steps": [],
+  "not_found": "The caption names brands but not exact items or product links. One web search found no LTK, ShopMy or other outfit-link page for the creator, and the vault has no note on this post or creator.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0751191,
+  "checked_at": "2026-12-31",
+  "note": "2024-04-20_0128_C5ls6hvirbi/C5ls6hvirbi - 3x wearing or styling Vote fave in poll_description.md"
+ },
+ "C4TNIQMscgI": {
+  "verdict": "promo",
+  "verdict_reason": "This is an Afro Nation ad for the Piano People stage, the 2024 tickets and the mini-documentary \"Afro Nation: A Movement\". The documentary is real and on YouTube. The ticket call is out of date, as the 2024 Portugal festival (26–28 June, per your vault) has passed.",
+  "resources": [
+   {
+    "name": "AFRO NATION: A MOVEMENT (mini-documentary)",
+    "url": "https://www.youtube.com/watch?v=se2iXepZTe0",
+    "kind": "video",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The opened YouTube page has the title named in the caption; search coverage describes a 17-minute Afro Nation film on Afrobeats and amapiano, released March 2024."
+   },
+   {
+    "name": "The Yanos Mag: Amapiano takes center stage in new documentary 'Afro Nation: A Movement'",
+    "url": "https://theyanos.co.za/2024/03/amapiano-takes-center-stage-in-new-documentary-afro-nation-a-movement",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "The article describes the same documentary, shot at Afro Nation Portugal 2023, with its amapiano coverage and interviewees."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/nians notebook/2024 parties - AfroNation - 26th - 28th June 2024.md",
+    "covers": "Afro Nation Portugal 2024 dates, travel page, Instagram link and Algarve travel notes. No mention of the documentary."
+   },
+   {
+    "path": "4. Archives/Evernote/nians notebook/2024 parties.md",
+    "covers": "Lists Afro Nation Portugal in June among 2024 parties."
+   },
+   {
+    "path": "4. Archives/Evernote/ToDo/2023 things to do , travel , trips , vacation , party.md",
+    "covers": "Afro Nation Miami and Portugal 2023 dates and Instagram links."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "DRyb55XDe_a",
+    "relation": "same",
+    "why": "Same link: AFRO NATION: A MOVEMENT (mini-documentary)."
+   },
+   {
+    "shortcode": "DSawWiYEwNN",
+    "relation": "same",
+    "why": "Same link: AFRO NATION: A MOVEMENT (mini-documentary)."
+   },
+   {
+    "shortcode": "DVe-JoniaEz",
+    "relation": "same",
+    "why": "Same link: AFRO NATION: A MOVEMENT (mini-documentary)."
+   },
+   {
+    "shortcode": "DYuoAY-MVZZ",
+    "relation": "same",
+    "why": "Same link: AFRO NATION: A MOVEMENT (mini-documentary)."
+   },
+   {
+    "shortcode": "DZ36x_YA2op",
+    "relation": "same",
+    "why": "Same link: AFRO NATION: A MOVEMENT (mini-documentary)."
+   },
+   {
+    "shortcode": "DZalExDujId",
+    "relation": "same",
+    "why": "Same link: AFRO NATION: A MOVEMENT (mini-documentary)."
+   },
+   {
+    "shortcode": "DZpLH93RBgo",
+    "relation": "same",
+    "why": "Same link: AFRO NATION: A MOVEMENT (mini-documentary)."
+   },
+   {
+    "shortcode": "DbRpu01gzLI",
+    "relation": "same",
+    "why": "Same link: AFRO NATION: A MOVEMENT (mini-documentary)."
+   }
+  ],
+  "steps": [],
+  "not_found": "The YouTube page text did not show the channel or upload date, so the 10 March 2024 premiere rests on the caption. The performer in the reel was not identified.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0873083,
+  "checked_at": "2026-12-31",
+  "note": "2024-04-18_0442_C4TNIQMscgI/C4TNIQMscgI - The Piano People stage brings some of the best_description.md"
+ },
+ "C5lX6OrLPVb": {
+  "verdict": "promo",
+  "verdict_reason": "It's an ad for Expressionz Travels' event planning, built around a 2024 Jamaica party calendar whose dates have all passed. Search results support the Reggae Sumfest (July 14–20), Dream Weekend (Aug 2–6) and Reggae Marathon (Dec 8) dates; the other entries weren't checked.",
+  "resources": [
+   {
+    "name": "Expressionz Travels website",
+    "url": "https://expressionztravels.com",
+    "kind": "page",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The domain matches the email addresses in the post, and the site offers carnival and event planning."
+   },
+   {
+    "name": "Expressionz Travels: Jamaica 2026 Event Calendar (newer edition of the post's calendar)",
+    "url": "https://expressionztravels.com/jamaica-2026-event-calendar/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It is on the same company's site (URL read from its homepage) and lists recurring events from the post, such as Mocha Fest, Reggae Sumfest, Dream Weekend and Best Weekend Ever, with 2026 dates."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "Cpf2EScJwL1",
+    "relation": "similar",
+    "why": "It is an ad for a 2023 edition of Mocha Fest Jamaica, one of the events on this calendar."
+   }
+  ],
+  "steps": [],
+  "not_found": "The 2024 calendar itself and the club listing the caption mentions weren't found online. The 2024 dates for Mocha Fest, Sashi Experience, Boston Jerk Festival, Best Weekend Ever, the Frenchmen Heroes Weekend parties and the Food and Drink Festival weren't checked. No 2027 calendar link was seen on the company's homepage.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.12675979999999998,
+  "checked_at": "2026-12-31",
+  "note": "2024-04-16_1942_C5lX6OrLPVb/C5lX6OrLPVb - Need a little bit of excitement on your trip to_description.md"
+ },
+ "C4lPnZkAznl": {
+  "verdict": "valid",
+  "verdict_reason": "The reel gives its three tips in full, and they are sensible style opinion rather than testable fact. The \"STYLE\" comment leads to a paid Spring Style Guide, and the creator's official site still lists a guide by that name.",
+  "resources": [
+   {
+    "name": "Trey Bryant official site (lists The Spring Style Guide and other seasonal guides)",
+    "url": "https://treybryant.com/",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "The site is Trey Bryant's and lists a Spring Style Guide as a paid PDF; it may be a newer edition than the 2024 one, and I saw no all-black advice on the page."
+   },
+   {
+    "name": "Trey Bryant Ultimate Style Guide",
+    "url": "https://treybryant.com/products/ultimate-style-guide",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "A related paid guide by the same creator, listed in search results at $55; the page returned HTTP 429, and it is not the Spring guide the post names."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [
+   {
+    "shortcode": "C946c36g_jr",
+    "relation": "similar",
+    "why": "Same creator's club-outfit reel, which also suggests an all-black collared or textured crochet shirt with black loafers."
+   }
+  ],
+  "steps": [
+   "Swap the basic black tee and jeans for a black textured polo, black trousers and black loafers.",
+   "Add texture in any season: ribbed knit, corduroy or leather.",
+   "Accessorize with a watch, bracelet, rings, chain or sunglasses; he prefers gold, but silver works.",
+   "Only if you want the paid guide: go to treybryant.com, open \"Shop all guides\" and look for The Spring Style Guide."
+  ],
+  "not_found": "No free copy of the Spring Style Guide was found. I did not see its current price or a direct product link, and the 2024 edition offered until 3/24 could not be checked.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1180048,
+  "checked_at": "2026-12-31",
+  "note": "2024-04-14_2208_C4lPnZkAznl/C4lPnZkAznl - 3 STYLE MISTAKES ALL MEN MAKE WHEN WEARING ALL_description.md"
+ },
+ "C5DtRDIoCmW": {
+  "verdict": "partly_valid",
+  "verdict_reason": "All three hidden bars were real, but Borrachito in New York (206 Avenue A) is now permanently closed. Blind Barber and Record Room have live official pages, though I found no current comedy schedule for Blind Barber's East Village bar.",
+  "resources": [
+   {
+    "name": "Blind Barber, East Village (339 E 10th St)",
+    "url": "https://www.blindbarber.com/pages/east-village",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official page shows a working barbershop with a hidden 'Backroom' bar behind it (Thu 7pm-3am, Fri-Sat 7pm-4am); comedy shows are not described."
+   },
+   {
+    "name": "Record Room, Long Island City (4709 Center Blvd)",
+    "url": "https://www.recordroomlic.com/",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official site describes a lounge behind a hidden door, matching @recordroomlic; the cafe front ('Cafe by RR') appears only in search listings."
+   },
+   {
+    "name": "Borrachito, East Village (206 Avenue A): permanently closed",
+    "url": "https://www.borrachito.com/home-1",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The official site still shows the New York spot with a 'behind the vending machine' photo, but the page is out of date on the closure."
+   },
+   {
+    "name": "EV Grieve: Borrachito will not reopen at 206 Avenue A (May 2024)",
+    "url": "https://evgrieve.com/2024/05/kobo-by-nai-has-not-been-open-lately.html",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "It reports the restaurant dark since January 2024 and not reopening; Wanderlog also marks it permanently closed."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Blind Barber: go to 339 E 10th St, East Village. The back bar is listed Thu 7pm-3am and Fri-Sat 7pm-4am; phone 212-228-2123.",
+   "Blind Barber: for comedy, check the Blind Barber app or ask the venue first. For 9 or more people, email newyork@blindbarber.com.",
+   "Record Room: go to 4709 Center Blvd, Long Island City. It is closed Mondays and opens 6pm Tuesday to Sunday.",
+   "Record Room: book through the Resy link on recordroomlic.com. Tuesdays are reservation only.",
+   "Skip Borrachito in New York, which has closed."
+  ],
+  "not_found": "No current comedy calendar for Blind Barber East Village. Yelp blocked the check of Borrachito's listing (403), so the closure rests on EV Grieve and Wanderlog.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1629922,
+  "checked_at": "2026-12-31",
+  "note": "2024-04-14_0921_C5DtRDIoCmW/C5DtRDIoCmW - HIDDEN BARS IN NEW YORK PART 3_description.md"
  }
 }

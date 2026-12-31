@@ -5117,14 +5117,13 @@
    "last_saved": "2024-10-23",
    "valid": 0,
    "useful": 0,
-   "noise": 2,
+   "noise": 3,
    "useful_share": 0.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Promo": 2,
-    "Not researched": 1
+    "Promo": 3
    },
    "topics": [],
    "posts": [
@@ -9567,16 +9566,16 @@
    "recent": 0,
    "first_saved": "2024-04-20",
    "last_saved": "2024-07-08",
-   "valid": 0,
-   "useful": 0,
+   "valid": 1,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 1,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
     "Nothing to find": 1,
-    "Not researched": 1
+    "Valid": 1
    },
    "topics": [],
    "posts": [
@@ -10412,16 +10411,16 @@
    "recent": 0,
    "first_saved": "2024-04-14",
    "last_saved": "2024-08-23",
-   "valid": 0,
-   "useful": 0,
+   "valid": 1,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 1,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
     "Nothing to find": 1,
-    "Not researched": 1
+    "Valid": 1
    },
    "topics": [],
    "posts": [
@@ -22557,13 +22556,13 @@
    "last_saved": "2024-04-18",
    "valid": 0,
    "useful": 0,
-   "noise": 0,
-   "useful_share": null,
+   "noise": 1,
+   "useful_share": 0.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Promo": 1
    },
    "topics": [],
    "posts": [
@@ -31441,14 +31440,14 @@
    "first_saved": "2024-04-14",
    "last_saved": "2024-04-14",
    "valid": 0,
-   "useful": 0,
+   "useful": 1,
    "noise": 0,
-   "useful_share": null,
+   "useful_share": 1.0,
    "fun": 0,
    "gated": 0,
    "not_found": 0,
    "verdicts": {
-    "Not researched": 1
+    "Partly valid": 1
    },
    "topics": [],
    "posts": [
