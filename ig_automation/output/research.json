@@ -62517,5 +62517,137 @@
   "cost_usd": 0.1525646,
   "checked_at": "2026-12-31",
   "note": "2024-04-23_1119_C5n650nNA5z/C5n650nNA5z - Questions you should be asking at the end of your_description.md"
+ },
+ "C5heDHTvwm3": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "The caption already holds the whole list of stock pickup lines (20, though the title says 19), so there is no outside resource to find. Your save C655qfwKTt0 (@flirtchad) has the same list, and the \"comment ISSUE\" line is a bid for relationship-help leads.",
+  "resources": [],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/dating/search - Hinge chats and IG saves review.md",
+    "covers": "Puts @varahhaa's list (\"same list twice\") under Skip, with other pickup line lists, because cheesy lines break the note's rules against generic openers and simping."
+   }
+  ],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0868432,
+  "checked_at": "2026-12-31",
+  "note": "2024-04-23_1046_C5heDHTvwm3/C5heDHTvwm3 - DOWN HERE_description.md"
+ },
+ "C5cByXkLHtr": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a spoken reflection on love and accepting flaws, set over city and waterfront footage. It points to no tool, guide, product or other resource, so no search was run.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "The speaker and source of the spoken text were not checked. The #alanwatts hashtag alone doesn't show that the words are his.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0131814,
+  "checked_at": "2026-12-31",
+  "note": "2024-04-22_0655_C5cByXkLHtr/C5cByXkLHtr - LOVE_description.md"
+ },
+ "C5T2NdtO_bK": {
+  "verdict": "valid",
+  "verdict_reason": "The source is a real Psychology Today article by Nicole K. McNichols with 10 questions; the post gives a condensed, reworded set of 8. The caption's quote on passion and personal growth matches the article, though I did not check the underlying studies.",
+  "resources": [
+   {
+    "name": "10 Questions That Can Build Intimacy With Your Partner (Nicole K. McNichols, Psychology Today, Nov 17, 2022)",
+    "url": "https://psychologytoday.com/ie/blog/everyone-top/202211/10-questions-can-build-intimacy-your-partner",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Opened: the author matches the caption, and the questions and the passion and personal growth passage match the post."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "ZAIHub/dating/search - dating tips - instagram saves.md",
+    "covers": "A roundup of saved conversation and couple question lists. It did not turn up this post or the McNichols article."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "C7sMPpJvjwA",
+    "relation": "similar",
+    "why": "Three braver questions to ask a partner about unmet needs and acceptance."
+   },
+   {
+    "shortcode": "Cslo38KgcD0",
+    "relation": "similar",
+    "why": "Five questions to deepen a couple's connection."
+   },
+   {
+    "shortcode": "CsmbgyCoK31",
+    "relation": "similar",
+    "why": "Relationship check-in questions to ask a partner."
+   },
+   {
+    "shortcode": "DJDqtVnRRfq",
+    "relation": "similar",
+    "why": "30 questions for reconnecting with a partner, several about pride, support, memories and the future."
+   },
+   {
+    "shortcode": "DVrS__-CA0h",
+    "relation": "similar",
+    "why": "Five deeper, uncomfortable questions for couples."
+   },
+   {
+    "shortcode": "Dc_0CDsBolu",
+    "relation": "similar",
+    "why": "A set of questions to ask your partner."
+   }
+  ],
+  "steps": [
+   "Ask the post's 8 questions; the article adds two more below.",
+   "Also ask: \"How have I changed?\" (the article pairs it with \"How have you changed in the past year(s)?\").",
+   "Also ask: \"What's one thing you'd like to try in the bedroom that you're nervous about bringing up?\"",
+   "For the pride question, add the article's follow-up: \"What do we do really well together?\"",
+   "Keep growing individually, then make time to reconnect and share what's new."
+  ],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.17449179999999997,
+  "checked_at": "2026-12-31",
+  "note": "2024-04-22_0002_C5T2NdtO_bK/C5T2NdtO_bK - One technique that can help cultivate intimacy is_description.md"
+ },
+ "CHTuLBdBW_N": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a short, shaky walkthrough of an unfinished building interior, captioned only with emojis and construction hashtags. It makes no claim and names no tool, guide or product.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0109674,
+  "checked_at": "2026-12-31",
+  "note": "2024-04-20_1514_CHTuLBdBW_N/CHTuLBdBW_N_description.md"
+ },
+ "C59q5YJx5t8": {
+  "verdict": "partly_valid",
+  "verdict_reason": "This is the creator's opinion defending his negative review of the Lucid Air Grand Touring, not a how-to or shareable resource. The car and trim are real, but I found nothing that confirms the creaking panels or awkward exit as widespread problems, or that the price reaches $165,000.",
+  "resources": [
+   {
+    "name": "Lucid Air (official model page, Grand Touring trim)",
+    "url": "https://lucidmotors.com/air",
+    "kind": "product",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The page lists the Grand Touring trim of the Air sedan named in the post; it now shows the 2027 model year, starting at $114,900, not the 2024 car he reviewed."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "I did not look for his original Lucid review video. Searches showed no corroboration of creaking body panels (forum noise complaints found were mainly about the steering wheel) and no published fully loaded price for the 2024 Grand Touring. An Edmunds expert view cited in search results calls entry and exit easy, while some owners report difficulty.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0718859,
+  "checked_at": "2026-12-31",
+  "note": "2024-04-20_0850_C59q5YJx5t8/C59q5YJx5t8 - Do bad review kill companies My main goal is_description.md"
  }
 }

@@ -5063,5 +5063,21 @@
   "kind": "focus",
   "title": "Turn one study book into a skill with book-to-skill",
   "times": 3
+ },
+ {
+  "at": "2026-12-31T14:00:33-05:00",
+  "event": "no reply",
+  "id": "X12",
+  "kind": "deadend",
+  "title": "Six Traits of Effective AI Prompts",
+  "sent_at": "2026-12-27T14:00:29-05:00"
+ },
+ {
+  "at": "2026-12-31T14:00:39-05:00",
+  "event": "sent",
+  "id": "X12",
+  "kind": "deadend",
+  "title": "Six Traits of Effective AI Prompts",
+  "times": 3
  }
 ]

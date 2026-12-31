@@ -67,3 +67,12 @@ If you are facing any relationship issues then comment 'ISSUE' and let me fix it
 Dating DatingTips  datingcoach datingideas men relationship howtoapproachh girls.
 .
 #girls #howtotext  #howtotalk #communication  #datingcoachformen  #datingideas  #viral #roadto1million #2024dating
+
+## Research
+
+* Verdict: Nothing to find. The caption already holds the whole list of stock pickup lines (20, though the title says 19), so there is no outside resource to find. Your save C655qfwKTt0 (@flirtchad) has the same list, and the "comment ISSUE" line is a bid for relationship-help leads.
+* Checked: 2026-12-31 by claude-sonnet-5-6
+
+### Already in the vault
+
+* Vault: `ZAIHub/dating/search - Hinge chats and IG saves review.md`: Puts @varahhaa's list ("same list twice") under Skip, with other pickup line lists, because cheesy lines break the note's rules against generic openers and simping.

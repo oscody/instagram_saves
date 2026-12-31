@@ -43,3 +43,33 @@ Written by claude-haiku-5-5.
 🛒: We’ve created an amazing Amazon Storefront filled with suggested products that you can use at any stage in your Wifehood journey. Check it out by clicking the link in our bio. @MillennialWifehood ✨
 
 #relationships #psychology #love #intimacy #communication
+
+## Research
+
+* Verdict: Valid. The source is a real Psychology Today article by Nicole K. McNichols with 10 questions; the post gives a condensed, reworded set of 8. The caption's quote on passion and personal growth matches the article, though I did not check the underlying studies.
+* Checked: 2026-12-31 by claude-sonnet-5-6
+
+### Resources
+
+* [10 Questions That Can Build Intimacy With Your Partner (Nicole K. McNichols, Psychology Today, Nov 17, 2022) (psychologytoday.com)](https://psychologytoday.com/ie/blog/everyone-top/202211/10-questions-can-build-intimacy-your-partner): page, found by search, verified, high confidence. Opened: the author matches the caption, and the questions and the passion and personal growth passage match the post.
+
+### Already in the vault
+
+* Vault: `ZAIHub/dating/search - dating tips - instagram saves.md`: A roundup of saved conversation and couple question lists. It did not turn up this post or the McNichols article.
+
+### Already in IG saves
+
+* Similar: Web: [Three brave questions to ask your partner (instagram.com)](https://instagram.com/p/C7sMPpJvjwA/) (`C7sMPpJvjwA`). Three braver questions to ask a partner about unmet needs and acceptance.
+* Similar: Web: [Five questions to deepen couple connection (instagram.com)](https://instagram.com/p/Cslo38KgcD0/) (`Cslo38KgcD0`). Five questions to deepen a couple's connection.
+* Similar: Web: [Relationship check-in questions to ask partner (instagram.com)](https://instagram.com/p/CsmbgyCoK31/) (`CsmbgyCoK31`). Relationship check-in questions to ask a partner.
+* Similar: Web: [30 questions to reconnect with your partner (instagram.com)](https://instagram.com/p/DJDqtVnRRfq/) (`DJDqtVnRRfq`). 30 questions for reconnecting with a partner, several about pride, support, memories and the future.
+* Similar: Web: [Five uncomfortable but healthy questions for couples (instagram.com)](https://instagram.com/p/DVrS__-CA0h/) (`DVrS__-CA0h`). Five deeper, uncomfortable questions for couples.
+* Similar: Web: [Questions to ask your partner (instagram.com)](https://instagram.com/p/Dc_0CDsBolu/) (`Dc_0CDsBolu`). A set of questions to ask your partner.
+
+### Key steps
+
+1. Ask the post's 8 questions; the article adds two more below.
+2. Also ask: "How have I changed?" (the article pairs it with "How have you changed in the past year(s)?").
+3. Also ask: "What's one thing you'd like to try in the bedroom that you're nervous about bringing up?"
+4. For the pride question, add the article's follow-up: "What do we do really well together?"
+5. Keep growing individually, then make time to reconnect and share what's new.
