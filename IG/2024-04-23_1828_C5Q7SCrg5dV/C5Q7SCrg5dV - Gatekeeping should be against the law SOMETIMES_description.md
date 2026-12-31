@@ -43,3 +43,25 @@ WHAT WAS ORDERED -
 If you are in Brooklyn or planning to visit Brooklyn PLEASE PLEASE PLEASE add this to your list.  Aside from a great Happy Hour they also offer a Boozy Brunch Friday thru Sunday from 11AM to 4PM (I’m checking that out next) ‼️
 
 #rustiktavern #rustiktavernbk #brooklynhappyhour #brooklynrestaurants #brooklyneats #brooklynfood
+
+## Research
+
+* Verdict: Partly valid. Rustik Tavern is a real restaurant at 471 DeKalb Ave, but the April 2024 hours and deals may be out of date: the official site now lists brunch on Saturday and Sunday only, not Friday to Sunday. The 10/10 food praise is the creator's opinion, and other reviews are mixed.
+* Checked: 2026-12-31 by claude-sonnet-5-6
+
+### Resources
+
+* [Rustik Tavern official site (471 DeKalb Ave, Bed-Stuy, Brooklyn) (rustiktavern.com)](https://rustiktavern.com): page, found by search, verified, high confidence. The site shows the DeKalb Ave location with weekend brunch and a menu of American comfort food including wings and shareable starters; it lists no happy hour times or prices.
+* [Rustik Tavern on OpenTable (opentable.com)](https://www.opentable.com/rustik-tavern): page, found by search, not opened, medium confidence. Search results showed a Wed-Fri 4-7 PM happy hour with $7 select cocktails, beers and wines, but the page did not load when opened.
+* [BK Reader: Rustik Tavern turns 16 (Feb 2023) (bkreader.com)](https://www.bkreader.com/business-innovation/rustik-tavern-turns-16-and-despite-financial-woes-vows-to-keep-going-6550748): page, found by search, verified, high confidence. Confirms the address and long neighbourhood history (opened 2008), and reports the owner was carrying over $500,000 in debt at the time.
+
+### Key steps
+
+1. Go to 471 DeKalb Ave, Brooklyn, NY 11205. The Navy Yard location is a separate spot and has no weekend brunch.
+2. Before going, confirm happy hour by phone, (347) 406-9700 per third-party listings. The post says Wed-Fri 4-7 PM with $7 cocktails and wine and $5 beer; listings say $7 applies to select cocktails only.
+3. For brunch, plan on Saturday (11 AM-4 PM) or Sunday (11 AM-6 PM), per the official site.
+4. Order picks from the post: passion fruit mojito, shrimp avocado tostones, mac and cheese, fried salmon bites, spinach dip, sweet chili wings.
+
+### Not found
+
+Current happy hour times and prices are not on the official site, and Yelp, Toast and OpenTable could not be opened. The current menu was not checked for the dishes in the post. The vault has no note on this restaurant.

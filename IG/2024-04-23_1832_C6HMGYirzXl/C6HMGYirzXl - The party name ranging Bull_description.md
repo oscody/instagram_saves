@@ -18,3 +18,8 @@ Written by claude-haiku-5-5.
 ## Caption
 
 The party name ranging Bull 🤣🤣🤣🤣🤣 #ts_affirmations #immaculatehairs #greatnestent #rdx
+
+## Research
+
+* Verdict: Nothing to find. This is a humorous clip of a bull running through a crowded street, set to "Broad Out (Raw)" by RDX. It makes no claim and offers no tool, guide or product.
+* Checked: 2026-12-31 by claude-sonnet-5-6

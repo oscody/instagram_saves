@@ -1,11 +1,11 @@
 # Account index
 
-Built 2026-12-31 by `ig_automation/accounts.py` from 2041 posts across 1396 accounts.
+Built 2026-12-31 by `ig_automation/accounts.py` from 2051 posts across 1402 accounts.
 
 * **Useful** is the share of researched posts with a Valid or Partly valid verdict, out of the posts that had something to find. **Fun** posts (verdict Nothing to find: music, comedy, personal) are not counted against it.
 * **Comment to get it** counts posts that only send the resource after a comment or DM, and that research could not find anywhere else (from `ig_automation/output/dead_ends.json`).
 * **Last 90 days** counts saves since 2026-10-02.
-* 260 accounts have 2 or more saves and are listed below. 1136 accounts have a single save (see `accounts.json`).
+* 263 accounts have 2 or more saves and are listed below. 1139 accounts have a single save (see `accounts.json`).
 
 ## Best sources
 
@@ -51,13 +51,13 @@ Half or more of their saves were promo or did not hold up. Candidates to stop sa
 | [stridejosh.ai](https://instagram.com/stridejosh.ai/) | 3 | 3 | 33% | 1 | 2 | 0 | 0 | 2026-12-22 | Game Development and Games Showcase |
 | [japanesecarlos](https://instagram.com/japanesecarlos/) | 3 | 2 | 33% | 0 | 2 | 0 | 0 | 2026-11-17 |  |
 | [diane.maximum.wage](https://instagram.com/diane.maximum.wage/) | 3 | 0 | 0% | 0 | 2 | 1 | 0 | 2026-01-22 | Job Search Strategy and Outreach, Resume, Cover Letter and Job Matching |
+| [expressionztravels](https://instagram.com/expressionztravels/) | 3 | 0 | 0% | 0 | 2 | 0 | 0 | 2024-10-23 |  |
 | [ceejay_xqlusiv](https://instagram.com/ceejay_xqlusiv/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-12-16 |  |
 | [emilianofilm](https://instagram.com/emilianofilm/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-12-13 |  |
 | [era_clothing](https://instagram.com/era_clothing/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-11-17 |  |
 | [kemoy_martin](https://instagram.com/kemoy_martin/) | 2 | 2 | 0% | 0 | 2 | 0 | 0 | 2026-11-17 |  |
 | [domo_vang](https://instagram.com/domo_vang/) | 2 | 1 | 0% | 0 | 2 | 0 | 0 | 2026-12-03 | Dating and Relationship Advice |
 | [audible](https://instagram.com/audible/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2026-05-04 | Book and Reading Recommendations |
-| [expressionztravels](https://instagram.com/expressionztravels/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2024-10-23 |  |
 | [forbesadvisor](https://instagram.com/forbesadvisor/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2026-01-22 | Paid Offers and Promotions Review |
 | [kekoamac](https://instagram.com/kekoamac/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2026-08-04 | AI Services and Business Automation |
 | [lauraegocheaga](https://instagram.com/lauraegocheaga/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2026-09-25 | Health and Wellness Claims Review |
@@ -238,6 +238,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [codingknowledge](https://instagram.com/codingknowledge/) | 3 | 0 | 100% | 1 | 0 | 0 | 0 | 2026-03-27 | AI and Machine Learning Study Resources, Career Direction and Tech Market Commentary |
 | [diane.maximum.wage](https://instagram.com/diane.maximum.wage/) | 3 | 0 | 0% | 0 | 2 | 1 | 0 | 2026-01-22 | Job Search Strategy and Outreach, Resume, Cover Letter and Job Matching |
 | [explorewithdasom](https://instagram.com/explorewithdasom/) | 3 | 0 | 100% | 0 | 0 | 0 | 0 | 2024-09-23 |  |
+| [expressionztravels](https://instagram.com/expressionztravels/) | 3 | 0 | 0% | 0 | 2 | 0 | 0 | 2024-10-23 |  |
 | [i_am_dre21](https://instagram.com/i_am_dre21/) | 3 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-08-26 | Workouts and Fitness Routines |
 | [itsmeganlieu](https://instagram.com/itsmeganlieu/) | 3 | 0 | 100% | 1 | 0 | 0 | 0 | 2026-08-26 | Job Search Strategy and Outreach, Career Direction and Tech Market Commentary |
 | [jerron_jacques](https://instagram.com/jerron_jacques/) | 3 | 0 | 100% | 0 | 0 | 0 | 2 | 2026-09-06 | Game Development and Games Showcase, Video Reconstruction, Motion Capture and Animation |
@@ -349,7 +350,6 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [editsz.ex](https://instagram.com/editsz.ex/) | 2 | 0 | 100% | 0 | 0 | 0 | 1 | 2026-08-14 | Anime, Manga, Comics and Webnovels |
 | [elijahaifl](https://instagram.com/elijahaifl/) | 2 | 0 | 50% | 0 | 0 | 1 | 0 | 2026-06-29 | AI Study, Analysis and Reflection Prompts, AI Video Generation and Production |
 | [eplleseed](https://instagram.com/eplleseed/) | 2 | 0 | 50% | 0 | 0 | 0 | 0 | 2026-08-13 | Book and Reading Recommendations, African History, Culture and Folklore |
-| [expressionztravels](https://instagram.com/expressionztravels/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2024-10-23 |  |
 | [felixleezd](https://instagram.com/felixleezd/) | 2 | 0 | 100% | 2 | 0 | 0 | 0 | 2026-09-03 | AI Study, Analysis and Reflection Prompts |
 | [flirtchad](https://instagram.com/flirtchad/) | 2 | 0 |  | 0 | 0 | 0 | 2 | 2024-07-21 |  |
 | [forbesadvisor](https://instagram.com/forbesadvisor/) | 2 | 0 | 0% | 0 | 2 | 0 | 0 | 2026-01-22 | Paid Offers and Promotions Review |
@@ -375,12 +375,14 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [motiv.mindsets](https://instagram.com/motiv.mindsets/) | 2 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-07-23 | Spirituality, Philosophy and Personal Development Claims |
 | [nadirahs_world](https://instagram.com/nadirahs_world/) | 2 | 0 | 50% | 0 | 0 | 1 | 0 | 2026-07-09 | Grants, Funding and Business Credit |
 | [newyorklocals](https://instagram.com/newyorklocals/) | 2 | 0 | 100% | 1 | 0 | 0 | 0 | 2024-08-01 |  |
+| [noahaltink](https://instagram.com/noahaltink/) | 2 | 0 |  | 0 | 0 | 0 | 1 | 2024-07-08 |  |
 | [nomadatoast](https://instagram.com/nomadatoast/) | 2 | 0 | 100% | 2 | 0 | 0 | 0 | 2025-08-06 | Game Development and Games Showcase |
 | [onlyrj.tech](https://instagram.com/onlyrj.tech/) | 2 | 0 | 50% | 0 | 1 | 0 | 0 | 2026-09-24 | 3D Modeling and World Generation |
 | [otakuweek](https://instagram.com/otakuweek/) | 2 | 0 | 100% | 1 | 0 | 0 | 1 | 2026-07-02 | Anime, Manga, Comics and Webnovels |
 | [power.ai](https://instagram.com/power.ai/) | 2 | 0 | 100% | 1 | 0 | 0 | 0 | 2026-10-01 | AI Study, Analysis and Reflection Prompts, Coding Agent Configuration and Workflows |
 | [prettywiredbuilds](https://instagram.com/prettywiredbuilds/) | 2 | 0 | 50% | 0 | 0 | 1 | 0 | 2026-08-17 | Robotics Learning and Research |
 | [quantumdigest](https://instagram.com/quantumdigest/) | 2 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-08-06 | Spirituality, Philosophy and Personal Development Claims |
+| [realisticrecruiting](https://instagram.com/realisticrecruiting/) | 2 | 0 | 0% | 0 | 0 | 1 | 0 | 2025-02-13 |  |
 | [reserve.nyc](https://instagram.com/reserve.nyc/) | 2 | 0 | 100% | 0 | 0 | 0 | 0 | 2025-04-09 |  |
 | [rollerbearding](https://instagram.com/rollerbearding/) | 2 | 0 | 100% | 1 | 0 | 0 | 0 | 2026-08-06 | Inline and Roller Skating |
 | [rosamichael.digital](https://instagram.com/rosamichael.digital/) | 2 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-10-01 | 3D Modeling and World Generation |
@@ -399,6 +401,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [theschoolofhardknockz](https://instagram.com/theschoolofhardknockz/) | 2 | 0 | 100% | 0 | 0 | 0 | 1 | 2026-07-16 | Business Ideas, Startups and Management, Motivation and Mindset Commentary |
 | [tomiwabankole__](https://instagram.com/tomiwabankole__/) | 2 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-05-11 | Conversation Skills and Icebreakers, Dating and Relationship Advice |
 | [tpadumke](https://instagram.com/tpadumke/) | 2 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-05-06 | AI Services and Business Automation, Coding Agent Configuration and Workflows |
+| [treybryantstyle](https://instagram.com/treybryantstyle/) | 2 | 0 |  | 0 | 0 | 0 | 1 | 2024-08-23 |  |
 | [v.i.s.h.ai](https://instagram.com/v.i.s.h.ai/) | 2 | 0 | 100% | 2 | 0 | 0 | 0 | 2026-03-22 | Coding Agent Configuration and Workflows, Career Direction and Tech Market Commentary |
 | [vardy.mov](https://instagram.com/vardy.mov/) | 2 | 0 | 0% | 0 | 0 | 2 | 0 | 2026-09-23 | Agent Frameworks and AI Tool References, Software Engineering Learning and Projects |
 | [vyzual.ai](https://instagram.com/vyzual.ai/) | 2 | 0 | 100% | 0 | 0 | 0 | 0 | 2026-06-18 | Agent Frameworks and AI Tool References |

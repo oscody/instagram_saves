@@ -62335,5 +62335,187 @@
   "cost_usd": 0.065466,
   "checked_at": "2026-12-31",
   "note": "2024-05-05_0300_C4vhKQ_A5Ti/C4vhKQ_A5Ti_description.md"
+ },
+ "C2msfrPC3GC": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is an entertainment reel showing a list of 25 pick-up lines over music. The list is the whole content, and the post points to no tool, guide, product or external source.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": "No web, vault or saved-post search was run beyond the supplied note, which lists no vault matches by name or link.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0189974,
+  "checked_at": "2026-12-31",
+  "note": "2024-04-25_1508_C2msfrPC3GC/C2msfrPC3GC - CLEVER PICK UP LINE_description.md"
+ },
+ "C6EJavrNjaG": {
+  "verdict": "promo",
+  "verdict_reason": "This is mainly a discount-code and free-trial ad for Geologie. Gentle scrubbing can make nose bumps less visible, but \"you'll never see him again\" is overstated: if they are sebaceous filaments, as they may be, Cleveland Clinic says they can't be permanently removed.",
+  "resources": [
+   {
+    "name": "Geologie Micro Exfoliator & 3 Minute Clay Mask",
+    "url": "https://geologie.com/products/exfoliator-mask",
+    "kind": "product",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "high",
+    "evidence": "The search listing's product name matches the on-screen text, but the page returned HTTP 429 and could not be opened."
+   },
+   {
+    "name": "Cleveland Clinic: Sebaceous Filaments",
+    "url": "https://my.clevelandclinic.org/health/diseases/24571-sebaceous-filaments",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Independent medical page on small nose bumps that supports gentle scrubbing for up to 30 seconds; the post does not name the condition, so this is an inference."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Wet your face first.",
+   "Apply a gentle face scrub to the nose and massage in small circles for up to 30 seconds, then rinse.",
+   "Do this once or twice a week, as the post says; any gentle scrub will do.",
+   "Other options Cleveland Clinic lists: an over-the-counter salicylic acid cleanser or lotion, or a retinoid such as Differin (every other day or with moisturizer reduces irritation).",
+   "Don't squeeze the bumps, and be careful with pore strips.",
+   "See a healthcare provider if over-the-counter products don't help."
+  ],
+  "not_found": "The Geologie product page could not be opened (HTTP 429), so its ingredients, price and free-trial terms are unchecked. The creator's discount code is not given in the caption text or transcript provided.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.0773131,
+  "checked_at": "2026-12-31",
+  "note": "2024-04-23_2117_C6EJavrNjaG/C6EJavrNjaG_description.md"
+ },
+ "C6HMGYirzXl": {
+  "verdict": "nothing_to_find",
+  "verdict_reason": "This is a humorous clip of a bull running through a crowded street, set to \"Broad Out (Raw)\" by RDX. It makes no claim and offers no tool, guide or product.",
+  "resources": [],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [],
+  "not_found": null,
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.010487400000000001,
+  "checked_at": "2026-12-31",
+  "note": "2024-04-23_1832_C6HMGYirzXl/C6HMGYirzXl - The party name ranging Bull_description.md"
+ },
+ "C5Q7SCrg5dV": {
+  "verdict": "partly_valid",
+  "verdict_reason": "Rustik Tavern is a real restaurant at 471 DeKalb Ave, but the April 2024 hours and deals may be out of date: the official site now lists brunch on Saturday and Sunday only, not Friday to Sunday. The 10/10 food praise is the creator's opinion, and other reviews are mixed.",
+  "resources": [
+   {
+    "name": "Rustik Tavern official site (471 DeKalb Ave, Bed-Stuy, Brooklyn)",
+    "url": "https://rustiktavern.com",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "The site shows the DeKalb Ave location with weekend brunch and a menu of American comfort food including wings and shareable starters; it lists no happy hour times or prices."
+   },
+   {
+    "name": "Rustik Tavern on OpenTable",
+    "url": "https://www.opentable.com/rustik-tavern",
+    "kind": "page",
+    "found_via": "search",
+    "verified": false,
+    "confidence": "medium",
+    "evidence": "Search results showed a Wed-Fri 4-7 PM happy hour with $7 select cocktails, beers and wines, but the page did not load when opened."
+   },
+   {
+    "name": "BK Reader: Rustik Tavern turns 16 (Feb 2023)",
+    "url": "https://www.bkreader.com/business-innovation/rustik-tavern-turns-16-and-despite-financial-woes-vows-to-keep-going-6550748",
+    "kind": "page",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "Confirms the address and long neighbourhood history (opened 2008), and reports the owner was carrying over $500,000 in debt at the time."
+   }
+  ],
+  "vault_notes": [],
+  "ig_posts": [],
+  "steps": [
+   "Go to 471 DeKalb Ave, Brooklyn, NY 11205. The Navy Yard location is a separate spot and has no weekend brunch.",
+   "Before going, confirm happy hour by phone, (347) 406-9700 per third-party listings. The post says Wed-Fri 4-7 PM with $7 cocktails and wine and $5 beer; listings say $7 applies to select cocktails only.",
+   "For brunch, plan on Saturday (11 AM-4 PM) or Sunday (11 AM-6 PM), per the official site.",
+   "Order picks from the post: passion fruit mojito, shrimp avocado tostones, mac and cheese, fried salmon bites, spinach dip, sweet chili wings."
+  ],
+  "not_found": "Current happy hour times and prices are not on the official site, and Yelp, Toast and OpenTable could not be opened. The current menu was not checked for the dishes in the post. The vault has no note on this restaurant.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.10175780000000001,
+  "checked_at": "2026-12-31",
+  "note": "2024-04-23_1828_C5Q7SCrg5dV/C5Q7SCrg5dV - Gatekeeping should be against the law SOMETIMES_description.md"
+ },
+ "C5n650nNA5z": {
+  "verdict": "valid",
+  "verdict_reason": "The post itself is the resource: its image lists 13 sensible questions, and Coursera's guide supports asking about growth, success in the role and what a predecessor did well. \"Stand out\" is not something that can be proven, and Coursera advises preparing 3–5 questions and asking no more than three.",
+  "resources": [
+   {
+    "name": "Grad Girl Marketing: Questions to ask at the end of an interview (the post's image)",
+    "url": "https://instagram.com/p/C5n650nNA5z/",
+    "kind": "guide",
+    "found_via": "post",
+    "verified": true,
+    "confidence": "high",
+    "evidence": "I read the saved image, which holds the full list of 13 questions."
+   },
+   {
+    "name": "Coursera: Questions to ask at the end of an interview",
+    "url": "https://www.coursera.org/articles/questions-to-ask-at-the-end-of-an-interview",
+    "kind": "guide",
+    "found_via": "search",
+    "verified": true,
+    "confidence": "medium",
+    "evidence": "Independent guide with overlapping questions on professional development, predecessor success and early goals, used to check the advice."
+   }
+  ],
+  "vault_notes": [
+   {
+    "path": "4. Archives/Evernote/Career Job/career Job Ask questions interview.md",
+    "covers": "A long list of questions for the interviewer (challenges, success measures, growth, culture, career path) plus a link to a Muse article on culture questions."
+   },
+   {
+    "path": "3. Resources/0. note idea draft/interview - UpClear - Full Stack .Net Developer.md",
+    "covers": "Questions prepared for one interview, grouped by company, role expectations and team."
+   }
+  ],
+  "ig_posts": [
+   {
+    "shortcode": "C5duHWfgjOm",
+    "relation": "similar",
+    "why": "Gives specific work-culture questions to ask the interviewer."
+   },
+   {
+    "shortcode": "C6HJ2OmyuRe",
+    "relation": "similar",
+    "why": "Includes a ChatGPT prompt for 3-5 questions to ask the hiring manager, based on the job description."
+   },
+   {
+    "shortcode": "DF_vQvbg_P7",
+    "relation": "similar",
+    "why": "Includes a Claude prompt for 5-7 questions to ask the interviewer."
+   },
+   {
+    "shortcode": "DWwLNehlmoy",
+    "relation": "similar",
+    "why": "Its interview-prep Claude prompt also asks for 3 questions to put to the interviewer."
+   }
+  ],
+  "steps": [
+   "Ask at least 2 questions; pick a few from the list beforehand.",
+   "Role: \"What do you think will be the most challenging part of this role?\" and \"What have past employees done to succeed in this position?\"",
+   "Team: \"What is a challenge that your team is currently facing?\" and \"What is a current project you're working on that you are excited about?\"",
+   "Research-based: \"I saw that [company] is taking part in this initiative. How will I be able to contribute to this vision in this role?\"",
+   "Standout: \"What would you say makes your best employee stand out?\" and \"What is one piece of advice you would give to someone starting this role?\"",
+   "Growth: \"How do you help your staff grow professionally?\" and \"How has the company invested in your development since you joined?\"",
+   "Interviewer: \"What has been your favourite project?\" and \"What is your favourite aspect of your job here?\"",
+   "Culture: \"What is your favourite workplace tradition?\" and \"How does the company celebrate success?\""
+  ],
+  "not_found": "The search did not turn up a public copy of the creator's series outside Instagram, and I did not look for parts 1 and 2 on the creator's profile.",
+  "model": "claude-sonnet-5-6",
+  "cost_usd": 0.1525646,
+  "checked_at": "2026-12-31",
+  "note": "2024-04-23_1119_C5n650nNA5z/C5n650nNA5z - Questions you should be asking at the end of your_description.md"
  }
 }
