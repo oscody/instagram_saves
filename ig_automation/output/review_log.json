@@ -5191,5 +5191,21 @@
   "kind": "digest",
   "title": "awesome-claude-skills",
   "times": 1
+ },
+ {
+  "at": "2027-01-01T14:00:38-05:00",
+  "event": "no reply",
+  "id": "X13",
+  "kind": "deadend",
+  "title": "Reddit user's Claude-powered Tinder automation claim",
+  "sent_at": "2026-12-28T14:00:29-05:00"
+ },
+ {
+  "at": "2027-01-01T14:00:43-05:00",
+  "event": "sent",
+  "id": "X13",
+  "kind": "deadend",
+  "title": "Reddit user's Claude-powered Tinder automation claim",
+  "times": 3
  }
 ]
