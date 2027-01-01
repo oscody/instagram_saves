@@ -5127,5 +5127,69 @@
   "kind": "playbook",
   "title": "Loop engineering: plan-execute-verify-iterate with a stop condition",
   "times": 1
+ },
+ {
+  "at": "2027-01-01T10:56:58-05:00",
+  "event": "no reply",
+  "id": "P18",
+  "kind": "playbook",
+  "title": "Everything Claude Code (ECC) harness bundle",
+  "sent_at": "2026-12-29T05:00:29-05:00"
+ },
+ {
+  "at": "2027-01-01T10:56:58-05:00",
+  "event": "parked",
+  "id": "P18",
+  "kind": "playbook",
+  "title": "Everything Claude Code (ECC) harness bundle",
+  "times": 3
+ },
+ {
+  "at": "2027-01-01T10:57:09-05:00",
+  "event": "sent",
+  "id": "P24",
+  "kind": "playbook",
+  "title": "Writing /goal prompts and practice projects",
+  "times": 1
+ },
+ {
+  "at": "2027-01-01T10:57:09-05:00",
+  "event": "no reply",
+  "id": "F12",
+  "kind": "focus",
+  "title": "Read the ICM method",
+  "sent_at": "2026-12-28T10:00:29-05:00"
+ },
+ {
+  "at": "2027-01-01T10:57:14-05:00",
+  "event": "sent",
+  "id": "F12",
+  "kind": "focus",
+  "title": "Read the ICM method",
+  "times": 3
+ },
+ {
+  "at": "2027-01-01T10:57:14-05:00",
+  "event": "no reply",
+  "id": "D20",
+  "kind": "digest",
+  "title": "Claude Code verification approach",
+  "sent_at": "2026-12-29T08:00:28-05:00"
+ },
+ {
+  "at": "2027-01-01T10:57:14-05:00",
+  "event": "parked",
+  "id": "D20",
+  "kind": "digest",
+  "title": "Claude Code verification approach",
+  "times": 3
+ },
+ {
+  "at": "2027-01-01T10:57:19-05:00",
+  "event": "sent",
+  "id": "D26",
+  "kind": "digest",
+  "title": "awesome-claude-skills",
+  "times": 1
  }
 ]

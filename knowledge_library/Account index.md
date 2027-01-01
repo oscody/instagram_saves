@@ -1,10 +1,10 @@
 # Account index
 
-Built 2026-12-31 by `ig_automation/accounts.py` from 2051 posts across 1402 accounts.
+Built 2027-01-01 by `ig_automation/accounts.py` from 2051 posts across 1402 accounts.
 
 * **Useful** is the share of researched posts with a Valid or Partly valid verdict, out of the posts that had something to find. **Fun** posts (verdict Nothing to find: music, comedy, personal) are not counted against it.
 * **Comment to get it** counts posts that only send the resource after a comment or DM, and that research could not find anywhere else (from `ig_automation/output/dead_ends.json`).
-* **Last 90 days** counts saves since 2026-10-02.
+* **Last 90 days** counts saves since 2026-10-03.
 * 263 accounts have 2 or more saves and are listed below. 1139 accounts have a single save (see `accounts.json`).
 
 ## Best sources
@@ -15,7 +15,7 @@ Accounts with 3 or more saves, ranked by how often their posts held up.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [simplifyinai](https://instagram.com/simplifyinai/) | 20 | 13 | 100% | 11 | 0 | 0 | 0 | 2026-12-13 | Video Reconstruction, Motion Capture and Animation, 3D Modeling and World Generation |
 | [dominatingtech](https://instagram.com/dominatingtech/) | 13 | 9 | 100% | 5 | 0 | 0 | 2 | 2026-12-30 | AI Study, Analysis and Reflection Prompts, Privacy, Security and Pentesting |
-| [index.opensource](https://instagram.com/index.opensource/) | 5 | 4 | 100% | 5 | 0 | 0 | 0 | 2026-10-13 | Video Reconstruction, Motion Capture and Animation, 3D Modeling and World Generation |
+| [index.opensource](https://instagram.com/index.opensource/) | 5 | 3 | 100% | 5 | 0 | 0 | 0 | 2026-10-13 | Video Reconstruction, Motion Capture and Animation, 3D Modeling and World Generation |
 | [gittrend.io](https://instagram.com/gittrend.io/) | 4 | 3 | 100% | 4 | 0 | 0 | 0 | 2026-10-27 | Agent Skills, Memory and Knowledge Libraries, AI Video Generation and Production |
 | [activeprogrammer](https://instagram.com/activeprogrammer/) | 5 | 2 | 100% | 3 | 0 | 0 | 0 | 2026-10-16 | 3D Modeling and World Generation, Game Development and Games Showcase |
 | [evolving.ai](https://instagram.com/evolving.ai/) | 5 | 1 | 100% | 3 | 0 | 0 | 0 | 2026-12-14 | Game Development and Games Showcase, AI Models, Research and Industry News |
@@ -175,7 +175,7 @@ Accounts where most saves were entertainment or personal, with nothing to find. 
 | [purplehighways](https://instagram.com/purplehighways/) | 6 | 0 | 80% | 1 | 1 | 0 | 1 | 2025-05-14 |  |
 | [alex_prompter](https://instagram.com/alex_prompter/) | 5 | 5 | 100% | 1 | 0 | 0 | 0 | 2026-12-24 |  |
 | [asharasjad](https://instagram.com/asharasjad/) | 5 | 5 | 100% | 2 | 0 | 0 | 0 | 2026-12-24 |  |
-| [index.opensource](https://instagram.com/index.opensource/) | 5 | 4 | 100% | 5 | 0 | 0 | 0 | 2026-10-13 | Video Reconstruction, Motion Capture and Animation, 3D Modeling and World Generation |
+| [index.opensource](https://instagram.com/index.opensource/) | 5 | 3 | 100% | 5 | 0 | 0 | 0 | 2026-10-13 | Video Reconstruction, Motion Capture and Animation, 3D Modeling and World Generation |
 | [thedigitalkinggg](https://instagram.com/thedigitalkinggg/) | 5 | 3 | 100% | 0 | 0 | 0 | 0 | 2026-12-19 | Coding Agent Configuration and Workflows, AI Study, Analysis and Reflection Prompts |
 | [activeprogrammer](https://instagram.com/activeprogrammer/) | 5 | 2 | 100% | 3 | 0 | 0 | 0 | 2026-10-16 | 3D Modeling and World Generation, Game Development and Games Showcase |
 | [algorithmswithpeter](https://instagram.com/algorithmswithpeter/) | 5 | 2 | 100% | 2 | 0 | 0 | 0 | 2026-12-29 | Software Engineering Learning and Projects, Prompting and AI Output Evaluation |
